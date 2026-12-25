@@ -60,7 +60,7 @@ def main():
     print('blocks', len(B), [(b['name'], len(b['C'])) for b in B[:3]], time.time() - t0, flush=True)
     pool = mp.get_context('spawn').Pool(4)
     cuts = []                                                           # (kind, info, cols, vals, rhs)
-    if a.resume and os.path.exists('prev/cuts.pkl'): cuts = pickle.load(open('prev/cuts.pkl', 'rb')); print('resumed cuts', len(cuts))
+    if os.path.exists('prev/cuts.pkl'): cuts = pickle.load(open('prev/cuts.pkl', 'rb')); print('resumed cuts', len(cuts))
     h = highs(fl.c, fl.lb, fl.ub, fl.A, fl.lo, fl.hi); seen = {c[1] for c in cuts if c[0] == 'cell'}
     def add(cs):
         if not cs: return
