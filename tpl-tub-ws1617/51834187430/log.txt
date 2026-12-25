@@ -1,0 +1,181 @@
+name tpl-tub-ws1617 rows 1154615 cols 747601 offset 0 neg False int 713749
+first cols ['X_s-45249_v-166_per-ts-10-1', 'X_s-68105_v-184_per-ts-17-1', 'X_s-61918_v-146_per-ts-11-1', 'X_s-59713_v-168_per-ts-2-1', 'X_s-67745_v-213_per-ts-22-1', 'X_s-67751_v-184_per-ts-23-1', 'X_s-62629_v-153_per-ts-2-1', 'X_s-26605_v-121_per-ts-30-1', 'X_s-66946_v-195_per-ts-31-1', 'X_s-63977_v-154_per-ts-3-1', 'a_s-70778_v-145', 'X_s-61726_v-180_per-ts-10-1', 'X_s-54207_v-121_per-ts-3-1', 'X_s-47909_v-186_per-ts-8-1', 'X_s-58546_v-177_per-ts-16-1', 'X_s-27865_v-211_per-ts-19-1', 'X_s-66008_v-155_per-ts-12-8-ts-13-8', 'X_s-67769_v-161_per-ts-12-1', 'X_s-67388_v-186_per-ts-17-1', 'X_s-69061_v-195_per-ts-25-1', 'X_s-68566_v-186_per-ts-17-1', 'X_s-68087_v-184_per-ts-2-1', 'X_s-27219_v-165_per-ts-17-1', 'X_s-42182_v-186_per-ts-12-1', 'X_s-65307_v-171_per-ts-31-1', 'X_s-67166_v-184_per-ts-19-1', 'X_s-31380_v-120_per-ts-3-1', 'X_s-58629_v-187_per-ts-2-1', 'X_s-52695_v-159_per-ts-32-1', 'X_s-62901_v-178_per-ts-3-8']
+last cols ['Z_g-3629_per-ts-9-1', 'Z_g-3431_per-ts-18-1', 'Z_g-3426_per-ts-18-1', 'Z_g-3646_per-ts-19-1', 'Z_g-3440_per-ts-20-1', 'Z_g-3440_per-ts-23-1', 'Z_g-3511_per-ts-17-1', 'Z_g-3431_per-ts-19-1', 'Z_g-3440_per-ts-22-1', 'Z_g-3586_per-ts-1-1']
+first rows ['One_Tut_per_time_(s-68080,_pts-3,_cli-8-1-11)', 'Set_GroupVar_if_member_is_scheduled_(g-3514,_s-68792,_per-ts-3-1)', 'One_Tut_per_time_(s-67106,_pts-27,_cli-9-1-11)', 'Set_GroupVar_if_member_is_scheduled_(g-5647,_s-38190,_per-ts-3-8)', 'One_Tut_per_time_(s-63282,_pts-9,_cli-8-1-10)', 'One_Tut_per_time_(s-61296,_pts-23,_cli-8-1-10)', 'One_Tut_per_time_(s-65893,_pts-12,_cli-8-1-10)', 'One_Tut_per_time_(s-68684,_pts-24,_cli-9-1-10)', 'One_Tut_per_time_(s-67762,_pts-3,_cli-8-1-10)', 'One_Tut_per_time_(s-58722,_pts-3,_cli-9-1-10)', 'One_Tut_per_time_(s-70049,_pts-9,_cli-8-1-10)', 'One_Tut_per_time_(s-65995,_pts-1,_cli-8-1-11)', 'One_Tut_per_time_(s-60914,_pts-27,_cli-9-1-11)', 'Student_takes_course_(s-51294,_v-168)', 'Set_GroupVar_if_member_is_scheduled_(g-5640,_s-69865,_per-ts-24-1)', 'One_Tut_per_time_(s-30955,_pts-32,_cli-8-1-11)', 'One_Tut_per_time_(s-67106,_pts-27,_cli-9-1-10)', 'One_Tut_per_time_(s-63282,_pts-9,_cli-8-1-11)', 'One_Tut_per_time_(s-51134,_pts-11,_cli-9-1-11)', 'One_Tut_per_time_(s-38627,_pts-11,_cli-8-1-10)', 'One_Tut_per_time_(s-44683,_pts-24,_cli-8-1-11)', 'One_Tut_per_time_(s-38733,_pts-12,_cli-9-1-11)', 'One_Tut_per_time_(s-68684,_pts-24,_cli-9-1-11)', 'One_Tut_per_time_(s-67762,_pts-3,_cli-8-1-11)', 'One_tut_per_Time_in_Room_(r-623,pts-4,cli-9-1-11)', 'One_Tut_per_time_(s-59558,_pts-3,_cli-8-1-10)', 'One_Tut_per_time_(s-69661,_pts-30,_cli-9-1-11)', 'Set_GroupVar_if_member_is_scheduled_(g-2684,_s-59162,_per-ts-31-1)', 'One_Tut_per_time_(s-62814,_pts-16,_cli-8-1-10)', 'Set_GroupVar_if_member_is_scheduled_(g-2950,_s-67147,_per-ts-31-1)']
+last rows ['One_tut_per_Time_in_Room_(r-492,pts-9,cli-9-1-10)', 'One_tut_per_Time_in_Room_(r-1391,pts-18,cli-9-1-10)', 'One_Tut_per_time_(s-39960,_pts-8,_cli-9-1-10)', 'One_Tut_per_time_(s-36312,_pts-17,_cli-8-1-11)', 'One_Tut_per_time_(s-66307,_pts-32,_cli-9-1-10)', 'One_Tut_per_time_(s-68903,_pts-10,_cli-9-1-11)', 'One_Tut_per_time_(s-43068,_pts-19,_cli-9-1-11)', 'One_Tut_per_time_(s-44707,_pts-10,_cli-9-1-10)', 'One_Tut_per_time_(s-70956,_pts-10,_cli-9-1-10)', 'One_Tut_per_time_(s-36909,_pts-33,_cli-8-1-10)']
+col prefixes [('X', 468094), ('Y', 188356), ('Z', 57299), ('a', 28484), ('c', 3357), ('b', 1156), ('d', 855)]
+row prefixes [('One', 962684), ('Set', 133769), ('Student', 28484), ('Right', 10367), ('Penalty', 7713), ('Same', 3588), ('Group', 3357), ('Preset', 1249), ('Tut', 1156), ('Not', 931), ('Assure', 855), ('Max', 462)]
+col fams 15 [('X_s-#_v-#_per-ts-#-#', 451765), ('Y_tut-v-#-#_ts-#-#_r-#', 178253), ('Z_g-#_per-ts-#-#', 55086), ('a_s-#_v-#', 28484), ('X_s-#_v-#_per-ts-#-#-ts-#-#', 16326), ('Y#_tut-v-#-#_per-ts-#-#', 9843), ('c_g-#', 3357), ('Z_g-#_per-ts-#-#-ts-#-#', 2213), ('b#_tut-v-#-#', 1156), ('d_v-#_per-ts-#-#', 775), ('Y#_tut-v-#-#_per-ts-#-#-ts-#-#', 259), ('d_v-#_per-ts-#-#-ts-#-#', 79), ('X_s-#_v-#_per-ts-#-#-ts-#-#-ts-#-#-ts-#-', 3), ('d_v-#_per-ts-#-#-ts-#-#-ts-#-#-ts-#-#-ts', 1), ('Y#_tut-v-#-#_per-ts-#-#-ts-#-#-ts-#-#-ts', 1)]
+row fams 17 [('One_Tut_per_time_(s-#,_pts-#,_cli-#-#-#)', 874364), ('Set_GroupVar_if_member_is_scheduled_(g-#', 133769), ('One_tut_per_Time_in_Room_(r-#,pts-#,cli-', 88320), ('Student_takes_course_(s-#,_v-#)', 28484), ('Right_amount_tuts_at_every_timeslot_(tut', 10367), ('Penalty_if_member_was_not_assigned_at_al', 7713), ('Same_Room_for_consecutive_timeslots_(tut', 3588), ('Group_scheduled_only_at_one_period_(g-#)', 3357), ('Tut_has_to_take_place_(tut-v-#-#)', 1156), ('Not_too_many_students_(v-#,_ts-#-#)', 931), ('Assure_min_number_students_per_period_(v', 855), ('Preset_(tut-v-#-#,_ts-#-#,_r-#)', 674), ('Preset_(tut-v-#-#,_per-ts-#-#', 480), ('Max_number_tuts_(v-#,_per-ts-#-#)', 448), ('Preset_(tut-v-#-#,_per-ts-#-#-ts-#-#', 94), ('Max_number_tuts_(v-#,_per-ts-#-#-ts-#-#)', 14), ('Preset_(tut-v-#-#,_per-ts-#-#-ts-#-#-ts-', 1)]
+COL X_s-#_v-#_per-ts-#-# 451765 int 451765 lb [(0, 451765)] ub [(1, 451765)] cost [(5, 195841), (1, 109077), (2, 104563), (100, 42284)] deg [(7, 301132), (8, 111444), (5, 21897), (6, 17292)] ex ['X_s-45249_v-166_per-ts-10-1', 'X_s-68105_v-184_per-ts-17-1', 'X_s-70901_v-162_per-ts-3-1', 'X_s-70383_v-186_per-ts-8-1']
+COL Y_tut-v-#-#_ts-#-#_r-# 178253 int 178253 lb [(0, 178253)] ub [(1, 178253)] cost [(0, 165929), (-1, 12324)] deg [(6, 164817), (4, 11136), (11, 1320), (3, 671), (8, 270)] ex ['Y_tut-v-154-10_ts-4-1_r-378', 'Y_tut-v-154-10_ts-4-1_r-391', 'Y_tut-v-165-8_ts-11-1_r-18', 'Y_tut-v-147-8_ts-22-8_r-165']
+COL Z_g-#_per-ts-#-# 55086 int 55086 lb [(0, 55086)] ub [(1, 55086)] cost [(0, 55086)] deg [(3, 28338), (4, 22656), (2, 4092)] ex ['Z_g-3514_per-ts-3-1', 'Z_g-5647_per-ts-3-8', 'Z_g-2840_per-ts-2-1', 'Z_g-3586_per-ts-1-1']
+COL a_s-#_v-# 28484 int 0 lb [(0, 28484)] ub [(1, 28484)] cost [(500, 28484)] deg [(1, 20771), (2, 7713)] ex ['a_s-70778_v-145', 'a_s-58244_v-214', 'a_s-46050_v-184', 'a_s-67468_v-210']
+COL X_s-#_v-#_per-ts-#-#-ts-#-# 16326 int 16326 lb [(0, 16326)] ub [(1, 16326)] cost [(5, 7674), (2, 3538), (100, 3290), (1, 1824)] deg [(12, 7937), (8, 3356), (13, 3309), (9, 1724)] ex ['X_s-66008_v-155_per-ts-12-8-ts-13-8', 'X_s-39215_v-190_per-ts-18-1-ts-19-1', 'X_s-61188_v-156_per-ts-26-1-ts-27-1', 'X_s-52421_v-132_per-ts-22-1-ts-8-1']
+COL Y#_tut-v-#-#_per-ts-#-# 9843 int 9843 lb [(0, 9843)] ub [(1, 9843)] cost [(0, 9843)] deg [(3, 6049), (4, 3794)] ex ['Y#_tut-v-186-52_per-ts-24-1', 'Y#_tut-v-166-13_per-ts-8-1', 'Y#_tut-v-166-9_per-ts-24-1', 'Y#_tut-v-209-23_per-ts-22-8']
+COL c_g-# 3357 int 0 lb [(0, 3357)] ub [(3, 3357)] cost [(2, 3357)] deg [(3, 1814), (4, 1271), (2, 272)] ex ['c_g-2988', 'c_g-2989', 'c_g-5192', 'c_g-5404']
+COL Z_g-#_per-ts-#-#-ts-#-# 2213 int 2213 lb [(0, 2213)] ub [(1, 2213)] cost [(0, 2213)] deg [(3, 1152), (4, 834), (2, 227)] ex ['Z_g-3853_per-ts-34-1-ts-33-1', 'Z_g-5844_per-ts-17-1-ts-18-1', 'Z_g-6051_per-ts-3-1-ts-4-1', 'Z_g-3517_per-ts-23-1-ts-9-1']
+COL b#_tut-v-#-# 1156 int 0 lb [(0, 1156)] ub [(1, 1156)] cost [(10000, 1156)] deg [(1, 1156)] ex ['b#_tut-v-195-40', 'b#_tut-v-195-41', 'b#_tut-v-134-1', 'b#_tut-v-129-10']
+COL d_v-#_per-ts-#-# 775 int 0 lb [(0, 775)] ub [(2147483647, 775)] cost [(10, 775)] deg [(1, 775)] ex ['d_v-123_per-ts-17-1', 'd_v-176_per-ts-9-1', 'd_v-147_per-ts-11-8', 'd_v-187_per-ts-29-1']
+COL Y#_tut-v-#-#_per-ts-#-#-ts-#-# 259 int 259 lb [(0, 259)] ub [(1, 259)] cost [(0, 259)] deg [(4, 215), (5, 44)] ex ['Y#_tut-v-137-19_per-ts-11-1-ts-12-1', 'Y#_tut-v-140-6_per-ts-4-1-ts-5-1', 'Y#_tut-v-156-2_per-ts-1-1-ts-2-1', 'Y#_tut-v-193-22_per-ts-11-9-ts-12-9']
+COL d_v-#_per-ts-#-#-ts-#-# 79 int 0 lb [(0, 79)] ub [(2147483647, 79)] cost [(10, 79)] deg [(1, 79)] ex ['d_v-132_per-ts-2-1-ts-30-1', 'd_v-155_per-ts-3-8-ts-4-8', 'd_v-156_per-ts-12-1-ts-13-1', 'd_v-132_per-ts-2-1-ts-29-1']
+COL X_s-#_v-#_per-ts-#-#-ts-#-#-ts-#-#-ts-#- 3 int 3 lb [(0, 3)] ub [(1, 3)] cost [(2, 3)] deg [(20, 3)] ex ['X_s-55462_v-205_per-ts-34-11-ts-29-11-ts-30-11-ts-31-11-ts-32-11-ts-33-11', 'X_s-68049_v-205_per-ts-34-11-ts-29-11-ts-30-11-ts-31-11-ts-32-11-ts-33-11', 'X_s-68049_v-205_per-ts-34-11-ts-29-11-ts-30-11-ts-31-11-ts-32-11-ts-33-11', 'X_s-53248_v-205_per-ts-34-11-ts-29-11-ts-30-11-ts-31-11-ts-32-11-ts-33-11']
+COL d_v-#_per-ts-#-#-ts-#-#-ts-#-#-ts-#-#-ts 1 int 0 lb [(0, 1)] ub [(2147483647, 1)] cost [(10, 1)] deg [(1, 1)] ex ['d_v-205_per-ts-34-11-ts-29-11-ts-30-11-ts-31-11-ts-32-11-ts-33-11', 'd_v-205_per-ts-34-11-ts-29-11-ts-30-11-ts-31-11-ts-32-11-ts-33-11', 'd_v-205_per-ts-34-11-ts-29-11-ts-30-11-ts-31-11-ts-32-11-ts-33-11']
+COL Y#_tut-v-#-#_per-ts-#-#-ts-#-#-ts-#-#-ts 1 int 1 lb [(0, 1)] ub [(1, 1)] cost [(0, 1)] deg [(8, 1)] ex ['Y#_tut-v-205-1_per-ts-34-11-ts-29-11-ts-30-11-ts-31-11-ts-32-11-ts-33-11', 'Y#_tut-v-205-1_per-ts-34-11-ts-29-11-ts-30-11-ts-31-11-ts-32-11-ts-33-11', 'Y#_tut-v-205-1_per-ts-34-11-ts-29-11-ts-30-11-ts-31-11-ts-32-11-ts-33-11']
+ROW One_Tut_per_time_(s-#,_pts-#,_cli-#-#-#) 874364 {'L': 874364} rhs [(1, 874364)] len [(1, 318914), (2, 275274), (3, 186784), (4, 66914), (5, 18384), (6, 7306)] coef [(('X_s-#_v-#_per-ts-#-#', 1), 1728682), (('X_s-#_v-#_per-ts-#-#-ts-#-#', 1), 110288), (('X_s-#_v-#_per-ts-#-#-ts-#-#-ts-#-#-ts-#-', 1), 36)]
+     One_Tut_per_time_(s-68080,_pts-3,_cli-8-1-11) None <= 1*X_s-68080_v-158_per-ts-3-1 1*X_s-68080_v-134_per-ts-3-1 1*X_s-68080_v-186_per-ts-3-1  <= 1
+     One_Tut_per_time_(s-70691,_pts-17,_cli-8-1-11) None <= 1*X_s-70691_v-189_per-ts-17-1 1*X_s-70691_v-184_per-ts-17-1 1*X_s-70691_v-186_per-ts-17-1  <= 1
+ROW Set_GroupVar_if_member_is_scheduled_(g-# 133769 {'G': 133769} rhs [(0, 133769)] len [(2, 133769)] coef [(('X_s-#_v-#_per-ts-#-#', -1), 128736), (('Z_g-#_per-ts-#-#', 1), 128736), (('X_s-#_v-#_per-ts-#-#-ts-#-#', -1), 5033), (('Z_g-#_per-ts-#-#-ts-#-#', 1), 5033)]
+     Set_GroupVar_if_member_is_scheduled_(g-3514,_s-68792,_per-ts-3-1) 0 <= -1*X_s-68792_v-186_per-ts-3-1 1*Z_g-3514_per-ts-3-1  <= None
+     Set_GroupVar_if_member_is_scheduled_(g-3492,_s-69238,_per-ts-33-1) 0 <= -1*X_s-69238_v-213_per-ts-33-1 1*Z_g-3492_per-ts-33-1  <= None
+ROW One_tut_per_Time_in_Room_(r-#,pts-#,cli- 88320 {'L': 88320} rhs [(1, 88320)] len [(0, 85028), (22, 240), (9, 132), (245, 76), (15, 76), (204, 76)] coef [(('Y_tut-v-#-#_ts-#-#_r-#', 1), 688056)]
+     One_tut_per_Time_in_Room_(r-623,pts-4,cli-9-1-11) None <=   <= 1
+     One_tut_per_Time_in_Room_(r-233,pts-23,cli-9-1-11) None <=   <= 1
+ROW Student_takes_course_(s-#,_v-#) 28484 {'E': 28484} rhs [(1, 28484)] len [(29, 3446), (30, 2794), (10, 2489), (13, 2470), (16, 1749), (14, 1612)] coef [(('X_s-#_v-#_per-ts-#-#', 1), 451765), (('a_s-#_v-#', 1), 28484), (('X_s-#_v-#_per-ts-#-#-ts-#-#', 1), 16326), (('X_s-#_v-#_per-ts-#-#-ts-#-#-ts-#-#-ts-#-', 1), 3)]
+     Student_takes_course_(s-51294,_v-168) 1 <= 1*a_s-51294_v-168 1*X_s-51294_v-168_per-ts-2-1 1*X_s-51294_v-168_per-ts-8-1 1*X_s-51294_v-168_per-ts-9-1 1*X_s-51294_v-168_per-ts-3-1 1*X_s-51294_v-168_per-ts-4-1 1*X_s-51294_v-168_per-ts-5-1 1*X_s-51294_v-168_per-ts-10-1 1*X_s-51294_v-168_per-ts-11-1  <= 1
+     Student_takes_course_(s-52567,_v-147) 1 <= 1*X_s-52567_v-147_per-ts-26-8 1*X_s-52567_v-147_per-ts-24-8 1*X_s-52567_v-147_per-ts-24-9 1*X_s-52567_v-147_per-ts-22-8 1*X_s-52567_v-147_per-ts-15-8 1*X_s-52567_v-147_per-ts-15-9 1*X_s-52567_v-147_per-ts-12-9 1*X_s-52567_v-147_per-ts-12-8 1*X_s-52567_v-147_per-ts-10-9 1*X_s-52567_v-147_per-ts-11-8 1*X_s-52567_v-147_per-ts-11-9 1*X_s-52567_v-147_per-ts-8-9 1*X_s-52567_v-147_per-ts-3-9 1*a_s-52567_v-147  <= 1
+ROW Right_amount_tuts_at_every_timeslot_(tut 10367 {'E': 10367} rhs [(0, 10367)] len [(1, 776), (2, 752), (24, 592), (22, 541), (20, 539), (17, 507)] coef [(('Y_tut-v-#-#_ts-#-#_r-#', -1), 178253), (('Y#_tut-v-#-#_per-ts-#-#', 1), 9843), (('Y#_tut-v-#-#_per-ts-#-#-ts-#-#', 1), 518), (('Y#_tut-v-#-#_per-ts-#-#-ts-#-#-ts-#-#-ts', 1), 6)]
+     Right_amount_tuts_at_every_timeslot_(tut-v-186-52,_ts-24-1) 0 <= -1*Y_tut-v-186-52_ts-24-1_r-3 -1*Y_tut-v-186-52_ts-24-1_r-9 -1*Y_tut-v-186-52_ts-24-1_r-7 1*Y#_tut-v-186-52_per-ts-24-1 -1*Y_tut-v-186-52_ts-24-1_r-400 -1*Y_tut-v-186-52_ts-24-1_r-382 -1*Y_tut-v-186-52_ts-24-1_r-386 -1*Y_tut-v-186-52_ts-24-1_r-384 -1*Y_tut-v-186-52_ts-24-1_r-29 -1*Y_tut-v-186-52_ts-24-1_r-26 -1*Y_tut-v-186-52_ts-24-1_r-17 -1*Y_tut-v-186-52_ts-24-1_r-16 -1*Y_tut-v-186-52_ts-24-1_r-18 -1*Y_tut-v-186-52_ts-24-1_r-57 ... <= 0
+     Right_amount_tuts_at_every_timeslot_(tut-v-161-13,_ts-4-1) 0 <= -1*Y_tut-v-161-13_ts-4-1_r-11 -1*Y_tut-v-161-13_ts-4-1_r-15 -1*Y_tut-v-161-13_ts-4-1_r-17 -1*Y_tut-v-161-13_ts-4-1_r-61 -1*Y_tut-v-161-13_ts-4-1_r-70 -1*Y_tut-v-161-13_ts-4-1_r-36 -1*Y_tut-v-161-13_ts-4-1_r-58 -1*Y_tut-v-161-13_ts-4-1_r-56 -1*Y_tut-v-161-13_ts-4-1_r-4 -1*Y_tut-v-161-13_ts-4-1_r-7 -1*Y_tut-v-161-13_ts-4-1_r-9 1*Y#_tut-v-161-13_per-ts-4-1  <= 0
+ROW Penalty_if_member_was_not_assigned_at_al 7713 {'G': 7713} rhs [(0, 7713)] len [(2, 7713)] coef [(('a_s-#_v-#', -1), 7713), (('c_g-#', 1), 7713)]
+     Penalty_if_member_was_not_assigned_at_all(_g-5488,_s-59536) 0 <= -1*a_s-59536_v-212 1*c_g-5488  <= None
+     Penalty_if_member_was_not_assigned_at_all(_g-2894,_s-65886) 0 <= -1*a_s-65886_v-156 1*c_g-2894  <= None
+ROW Same_Room_for_consecutive_timeslots_(tut 3588 {'L': 3588} rhs [(1, 3588)] len [(2, 3588)] coef [(('Y_tut-v-#-#_ts-#-#_r-#', 1), 7176)]
+     Same_Room_for_consecutive_timeslots_(tut-v-140-6,_ts-18-1,_ts-19-1,_r-288,_r-289) None <= 1*Y_tut-v-140-6_ts-18-1_r-288 1*Y_tut-v-140-6_ts-19-1_r-289  <= 1
+     Same_Room_for_consecutive_timeslots_(tut-v-137-16,_ts-31-1,_ts-32-1,_r-280,_r-282) None <= 1*Y_tut-v-137-16_ts-32-1_r-282 1*Y_tut-v-137-16_ts-31-1_r-280  <= 1
+ROW Group_scheduled_only_at_one_period_(g-#) 3357 {'L': 3357} rhs [(1, 3357)] len [(29, 414), (10, 374), (30, 313), (13, 247), (16, 236), (9, 219)] coef [(('Z_g-#_per-ts-#-#', 1), 55086), (('c_g-#', -1), 3357), (('Z_g-#_per-ts-#-#-ts-#-#', 1), 2213)]
+     Group_scheduled_only_at_one_period_(g-3720) None <= -1*c_g-3720 1*Z_g-3720_per-ts-2-1 1*Z_g-3720_per-ts-5-1 1*Z_g-3720_per-ts-3-1 1*Z_g-3720_per-ts-4-1 1*Z_g-3720_per-ts-9-1 1*Z_g-3720_per-ts-30-1 1*Z_g-3720_per-ts-10-1 1*Z_g-3720_per-ts-11-1 1*Z_g-3720_per-ts-12-1 1*Z_g-3720_per-ts-15-1 1*Z_g-3720_per-ts-18-1 1*Z_g-3720_per-ts-19-1  <= 1
+     Group_scheduled_only_at_one_period_(g-2780) None <= -1*c_g-2780 1*Z_g-2780_per-ts-12-1 1*Z_g-2780_per-ts-15-1 1*Z_g-2780_per-ts-17-1 1*Z_g-2780_per-ts-18-1 1*Z_g-2780_per-ts-19-1 1*Z_g-2780_per-ts-23-1 1*Z_g-2780_per-ts-22-1 1*Z_g-2780_per-ts-25-1 1*Z_g-2780_per-ts-24-1 1*Z_g-2780_per-ts-26-1 1*Z_g-2780_per-ts-32-1 1*Z_g-2780_per-ts-30-1 1*Z_g-2780_per-ts-31-1 ... <= 1
+ROW Tut_has_to_take_place_(tut-v-#-#) 1156 {'E': 1156} rhs [(1, 1156)] len [(2, 576), (29, 76), (30, 66), (15, 52), (13, 49), (11, 40)] coef [(('Y#_tut-v-#-#_per-ts-#-#', 1), 9843), (('b#_tut-v-#-#', 1), 1156), (('Y#_tut-v-#-#_per-ts-#-#-ts-#-#', 1), 259), (('Y#_tut-v-#-#_per-ts-#-#-ts-#-#-ts-#-#-ts', 1), 1)]
+     Tut_has_to_take_place_(tut-v-130-1) 1 <= 1*b#_tut-v-130-1 1*Y#_tut-v-130-1_per-ts-17-1  <= 1
+     Tut_has_to_take_place_(tut-v-186-60) 1 <= 1*b#_tut-v-186-60 1*Y#_tut-v-186-60_per-ts-22-1 1*Y#_tut-v-186-60_per-ts-23-1 1*Y#_tut-v-186-60_per-ts-24-1 1*Y#_tut-v-186-60_per-ts-25-1 1*Y#_tut-v-186-60_per-ts-26-1 1*Y#_tut-v-186-60_per-ts-27-1 1*Y#_tut-v-186-60_per-ts-29-1 1*Y#_tut-v-186-60_per-ts-2-1 1*Y#_tut-v-186-60_per-ts-1-1 1*Y#_tut-v-186-60_per-ts-4-1 1*Y#_tut-v-186-60_per-ts-3-1 1*Y#_tut-v-186-60_per-ts-6-1 1*Y#_tut-v-186-60_per-ts-5-1 ... <= 1
+ROW Not_too_many_students_(v-#,_ts-#-#) 931 {'L': 931} rhs [(0, 931)] len [(534, 43), (170, 40), (470, 26), (287, 23), (20, 15), (402, 13)] coef [(('X_s-#_v-#_per-ts-#-#', 1), 451765), (('X_s-#_v-#_per-ts-#-#-ts-#-#', 1), 32652), (('Y_tut-v-#-#_ts-#-#_r-#', -38), 20500), (('Y_tut-v-#-#_ts-#-#_r-#', -25), 17231), (('Y_tut-v-#-#_ts-#-#_r-#', -28), 14991), (('Y_tut-v-#-#_ts-#-#_r-#', -41), 13252), (('Y_tut-v-#-#_ts-#-#_r-#', -20), 12895), (('Y_tut-v-#-#_ts-#-#_r-#', -31), 11908), (('Y_tut-v-#-#_ts-#-#_r-#', -34), 8078), (('Y_tut-v-#-#_ts-#-#_r-#', -23), 6454), (('Y_tut-v-#-#_ts-#-#_r-#', -36), 6236), (('Y_tut-v-#-#_ts-#-#_r-#', -50), 5940), (('Y_tut-v-#-#_ts-#-#_r-#', -33), 5804), (('Y_tut-v-#-#_ts-#-#_r-#', -22), 5716)]
+     Not_too_many_students_(v-121,_ts-24-1) None <= 1*X_s-51801_v-121_per-ts-24-1 1*X_s-44421_v-121_per-ts-24-1 1*X_s-26605_v-121_per-ts-24-1 1*X_s-51359_v-121_per-ts-24-1 1*X_s-44483_v-121_per-ts-24-1 1*X_s-43610_v-121_per-ts-24-1 1*X_s-53629_v-121_per-ts-24-1 1*X_s-38796_v-121_per-ts-24-1 1*X_s-20070_v-121_per-ts-24-1 1*X_s-40714_v-121_per-ts-24-1 1*X_s-52892_v-121_per-ts-24-1 1*X_s-53449_v-121_per-ts-24-1 1*X_s-37792_v-121_per-ts-24-1 1*X_s-40235_v-121_per-ts-24-1 ... <= 0
+     Not_too_many_students_(v-186,_ts-34-1) None <= 1*X_s-68806_v-186_per-ts-34-1 1*X_s-68918_v-186_per-ts-34-1 1*X_s-60462_v-186_per-ts-34-1 1*X_s-69330_v-186_per-ts-34-1 1*X_s-69427_v-186_per-ts-34-1 1*X_s-69598_v-186_per-ts-34-1 1*X_s-70518_v-186_per-ts-34-1 1*X_s-61083_v-186_per-ts-34-1 1*X_s-70406_v-186_per-ts-34-1 1*X_s-68030_v-186_per-ts-34-1 1*X_s-67580_v-186_per-ts-34-1 1*X_s-61258_v-186_per-ts-34-1 1*X_s-67154_v-186_per-ts-34-1 1*X_s-68332_v-186_per-ts-34-1 ... <= 0
+ROW Assure_min_number_students_per_period_(v 855 {'G': 855} rhs [(0, 855)] len [(535, 43), (112, 32), (2795, 29), (3447, 28), (520, 22), (288, 22)] coef [(('X_s-#_v-#_per-ts-#-#', 1), 451765), (('X_s-#_v-#_per-ts-#-#-ts-#-#', 1), 16326), (('Y#_tut-v-#-#_per-ts-#-#', -27), 830), (('d_v-#_per-ts-#-#', 1), 775), (('Y#_tut-v-#-#_per-ts-#-#', -32), 474), (('Y#_tut-v-#-#_per-ts-#-#', -11), 363), (('Y#_tut-v-#-#_per-ts-#-#', -29), 330), (('Y#_tut-v-#-#_per-ts-#-#', -17), 280), (('Y#_tut-v-#-#_per-ts-#-#', -14), 270), (('Y#_tut-v-#-#_per-ts-#-#', -10), 264), (('Y#_tut-v-#-#_per-ts-#-#', -34), 170), (('Y#_tut-v-#-#_per-ts-#-#', -16), 151), (('Y#_tut-v-#-#_per-ts-#-#', -19), 129), (('Y#_tut-v-#-#_per-ts-#-#', -15), 127)]
+     Assure_min_number_students_per_period_(v-186,_per-ts-33-1) 0 <= 1*X_s-60462_v-186_per-ts-33-1 1*X_s-70421_v-186_per-ts-33-1 1*X_s-70533_v-186_per-ts-33-1 1*X_s-69427_v-186_per-ts-33-1 1*X_s-61083_v-186_per-ts-33-1 1*X_s-69598_v-186_per-ts-33-1 1*X_s-69330_v-186_per-ts-33-1 1*X_s-70689_v-186_per-ts-33-1 1*X_s-67580_v-186_per-ts-33-1 1*X_s-70577_v-186_per-ts-33-1 1*X_s-68030_v-186_per-ts-33-1 1*X_s-70406_v-186_per-ts-33-1 1*X_s-70518_v-186_per-ts-33-1 1*X_s-63200_v-186_per-ts-33-1 ... <= None
+     Assure_min_number_students_per_period_(v-189,_per-ts-30-1) 0 <= 1*X_s-53823_v-189_per-ts-30-1 1*X_s-69233_v-189_per-ts-30-1 1*X_s-26572_v-189_per-ts-30-1 1*X_s-53901_v-189_per-ts-30-1 1*X_s-69087_v-189_per-ts-30-1 1*X_s-60017_v-189_per-ts-30-1 1*X_s-60428_v-189_per-ts-30-1 1*X_s-67150_v-189_per-ts-30-1 1*X_s-67782_v-189_per-ts-30-1 1*X_s-51756_v-189_per-ts-30-1 1*X_s-66545_v-189_per-ts-30-1 1*X_s-45044_v-189_per-ts-30-1 1*X_s-67926_v-189_per-ts-30-1 1*X_s-68547_v-189_per-ts-30-1 ... <= None
+ROW Preset_(tut-v-#-#,_ts-#-#,_r-#) 674 {'E': 674} rhs [(1, 674)] len [(1, 674)] coef [(('Y_tut-v-#-#_ts-#-#_r-#', 1), 674)]
+     Preset_(tut-v-209-10,_ts-11-8,_r-121) 1 <= 1*Y_tut-v-209-10_ts-11-8_r-121  <= 1
+     Preset_(tut-v-193-15,_ts-12-9,_r-184) 1 <= 1*Y_tut-v-193-15_ts-12-9_r-184  <= 1
+ROW Preset_(tut-v-#-#,_per-ts-#-# 480 {'E': 480} rhs [(1, 480)] len [(1, 480)] coef [(('Y#_tut-v-#-#_per-ts-#-#', 1), 480)]
+     Preset_(tut-v-195-45,_per-ts-25-1 1 <= 1*Y#_tut-v-195-45_per-ts-25-1  <= 1
+     Preset_(tut-v-209-6,_per-ts-13-8 1 <= 1*Y#_tut-v-209-6_per-ts-13-8  <= 1
+ROW Max_number_tuts_(v-#,_per-ts-#-#) 448 {'L': 448} rhs [(1, 203), (2, 151), (3, 65), (4, 24), (5, 5)] len [(8, 50), (29, 42), (7, 40), (10, 36), (66, 29), (76, 28)] coef [(('Y#_tut-v-#-#_per-ts-#-#', 1), 9363)]
+     Max_number_tuts_(v-126,_per-ts-25-1) None <= 1*Y#_tut-v-126-6_per-ts-25-1 1*Y#_tut-v-126-10_per-ts-25-1 1*Y#_tut-v-126-1_per-ts-25-1 1*Y#_tut-v-126-7_per-ts-25-1 1*Y#_tut-v-126-2_per-ts-25-1 1*Y#_tut-v-126-8_per-ts-25-1 1*Y#_tut-v-126-3_per-ts-25-1 1*Y#_tut-v-126-9_per-ts-25-1 1*Y#_tut-v-126-4_per-ts-25-1 1*Y#_tut-v-126-5_per-ts-25-1  <= 1
+     Max_number_tuts_(v-178,_per-ts-1-8) None <= 1*Y#_tut-v-178-4_per-ts-1-8 1*Y#_tut-v-178-13_per-ts-1-8 1*Y#_tut-v-178-26_per-ts-1-8 1*Y#_tut-v-178-10_per-ts-1-8 1*Y#_tut-v-178-1_per-ts-1-8 1*Y#_tut-v-178-23_per-ts-1-8 1*Y#_tut-v-178-17_per-ts-1-8 1*Y#_tut-v-178-8_per-ts-1-8 1*Y#_tut-v-178-20_per-ts-1-8 1*Y#_tut-v-178-14_per-ts-1-8 1*Y#_tut-v-178-27_per-ts-1-8 1*Y#_tut-v-178-5_per-ts-1-8 1*Y#_tut-v-178-11_per-ts-1-8 1*Y#_tut-v-178-2_per-ts-1-8 ... <= 1
+ROW Preset_(tut-v-#-#,_per-ts-#-#-ts-#-# 94 {'E': 94} rhs [(1, 94)] len [(1, 94)] coef [(('Y#_tut-v-#-#_per-ts-#-#-ts-#-#', 1), 94)]
+     Preset_(tut-v-190-4,_per-ts-11-1-ts-12-1 1 <= 1*Y#_tut-v-190-4_per-ts-11-1-ts-12-1  <= 1
+     Preset_(tut-v-155-18,_per-ts-8-9-ts-9-9 1 <= 1*Y#_tut-v-155-18_per-ts-8-9-ts-9-9  <= 1
+ROW Max_number_tuts_(v-#,_per-ts-#-#-ts-#-#) 14 {'L': 14} rhs [(1, 5), (2, 4), (5, 3), (3, 1), (4, 1)] len [(22, 5), (9, 5), (3, 3), (1, 1)] coef [(('Y#_tut-v-#-#_per-ts-#-#-ts-#-#', 1), 165)]
+     Max_number_tuts_(v-137,_per-ts-4-1-ts-5-1) None <= 1*Y#_tut-v-137-17_per-ts-4-1-ts-5-1 1*Y#_tut-v-137-7_per-ts-4-1-ts-5-1 1*Y#_tut-v-137-14_per-ts-4-1-ts-5-1 1*Y#_tut-v-137-4_per-ts-4-1-ts-5-1 1*Y#_tut-v-137-11_per-ts-4-1-ts-5-1 1*Y#_tut-v-137-1_per-ts-4-1-ts-5-1 1*Y#_tut-v-137-21_per-ts-4-1-ts-5-1 1*Y#_tut-v-137-19_per-ts-4-1-ts-5-1 1*Y#_tut-v-137-16_per-ts-4-1-ts-5-1 1*Y#_tut-v-137-9_per-ts-4-1-ts-5-1 1*Y#_tut-v-137-13_per-ts-4-1-ts-5-1 1*Y#_tut-v-137-3_per-ts-4-1-ts-5-1 1*Y#_tut-v-137-6_per-ts-4-1-ts-5-1 1*Y#_tut-v-137-10_per-ts-4-1-ts-5-1 ... <= 5
+     Max_number_tuts_(v-139,_per-ts-18-1-ts-19-1) None <= 1*Y#_tut-v-139-3_per-ts-18-1-ts-19-1 1*Y#_tut-v-139-2_per-ts-18-1-ts-19-1 1*Y#_tut-v-139-1_per-ts-18-1-ts-19-1  <= 1
+ROW Preset_(tut-v-#-#,_per-ts-#-#-ts-#-#-ts- 1 {'E': 1} rhs [(1, 1)] len [(1, 1)] coef [(('Y#_tut-v-#-#_per-ts-#-#-ts-#-#-ts-#-#-ts', 1), 1)]
+     Preset_(tut-v-205-1,_per-ts-34-11-ts-29-11-ts-30-11-ts-31-11-ts-32-11-ts-33-11 1 <= 1*Y#_tut-v-205-1_per-ts-34-11-ts-29-11-ts-30-11-ts-31-11-ts-32-11-ts-33-11  <= 1
+     Preset_(tut-v-205-1,_per-ts-34-11-ts-29-11-ts-30-11-ts-31-11-ts-32-11-ts-33-11 1 <= 1*Y#_tut-v-205-1_per-ts-34-11-ts-29-11-ts-30-11-ts-31-11-ts-32-11-ts-33-11  <= 1
+SOL data/tpl-tub-ws1617.1.sol.gz obj 149397 149397.0 bad 0 []
+    X_s-#_v-#_per-ts-#-# nz 26886 cost 35330.0 values [(1, 26886)] nonint 0
+    X_s-#_v-#_per-ts-#-#-ts-#-# nz 1400 cost 6056.0 values [(1, 1400)] nonint 0
+    a_s-#_v-# nz 195 cost 97500.0 values [(1, 195)] nonint 0
+    Y_tut-v-#-#_ts-#-#_r-# nz 1289 cost -147.0 values [(1, 1289)] nonint 0
+    d_v-#_per-ts-#-# nz 20 cost 330.0 values [(2, 13), (1, 7)] nonint 0
+    X_s-#_v-#_per-ts-#-#-ts-#-#-ts-#-#-ts-#- nz 3 cost 6.0 values [(1, 3)] nonint 0
+    c_g-# nz 160 cost 322.0 values [(1, 159), (2, 1)] nonint 0
+    b#_tut-v-#-# nz 1 cost 10000.0 values [(1, 1)] nonint 0
+    Z_g-#_per-ts-#-# nz 3297 cost 0.0 values [(1, 3297)] nonint 0
+    Y#_tut-v-#-#_per-ts-#-# nz 1025 cost 0.0 values [(1, 1025)] nonint 0
+    Y#_tut-v-#-#_per-ts-#-#-ts-#-# nz 129 cost 0.0 values [(1, 129)] nonint 0
+    Z_g-#_per-ts-#-#-ts-#-# nz 199 cost 0.0 values [(1, 199)] nonint 0
+    Y#_tut-v-#-#_per-ts-#-#-ts-#-#-ts-#-#-ts nz 1 cost 0.0 values [(1, 1)] nonint 0
+SOL data/tpl-tub-ws1617.2.sol.gz obj 144704 144704.0 bad 0 []
+    X_s-#_v-#_per-ts-#-# nz 26921 cost 37689.0 values [(1, 26921)] nonint 0
+    X_s-#_v-#_per-ts-#-#-ts-#-# nz 1400 cost 6160.0 values [(1, 1400)] nonint 0
+    a_s-#_v-# nz 160 cost 80000.0 values [(1, 160)] nonint 0
+    Y_tut-v-#-#_ts-#-#_r-# nz 1288 cost -145.0 values [(1, 1288)] nonint 0
+    d_v-#_per-ts-#-# nz 23 cost 490.0 values [(2, 13), (1, 8), (10, 1), (5, 1)] nonint 0
+    X_s-#_v-#_per-ts-#-#-ts-#-#-ts-#-#-ts-#- nz 3 cost 6.0 values [(1, 3)] nonint 0
+    b#_tut-v-#-# nz 2 cost 20000.0 values [(1, 2)] nonint 0
+    c_g-# nz 250 cost 504.0 values [(1, 248), (2, 2)] nonint 0
+    Z_g-#_per-ts-#-# nz 3401 cost 0.0 values [(1, 3401)] nonint 0
+    Y#_tut-v-#-#_per-ts-#-# nz 1024 cost 0.0 values [(1, 1024)] nonint 0
+    Y#_tut-v-#-#_per-ts-#-#-ts-#-# nz 129 cost 0.0 values [(1, 129)] nonint 0
+    Z_g-#_per-ts-#-#-ts-#-# nz 197 cost 0.0 values [(1, 197)] nonint 0
+    Y#_tut-v-#-#_per-ts-#-#-ts-#-#-ts-#-#-ts nz 1 cost 0.0 values [(1, 1)] nonint 0
+SOL data/tpl-tub-ws1617.3.sol.gz obj 121210 121210.0 bad 0 []
+    X_s-#_v-#_per-ts-#-# nz 26921 cost 34655.0 values [(1, 26921)] nonint 0
+    X_s-#_v-#_per-ts-#-#-ts-#-# nz 1400 cost 6056.0 values [(1, 1400)] nonint 0
+    Y_tut-v-#-#_ts-#-#_r-# nz 1290 cost -145.0 values [(1, 1290)] nonint 0
+    a_s-#_v-# nz 160 cost 80000.0 values [(1, 160)] nonint 0
+    d_v-#_per-ts-#-# nz 21 cost 340.0 values [(2, 13), (1, 8)] nonint 0
+    X_s-#_v-#_per-ts-#-#-ts-#-#-ts-#-#-ts-#- nz 3 cost 6.0 values [(1, 3)] nonint 0
+    c_g-# nz 148 cost 298.0 values [(1, 147), (2, 1)] nonint 0
+    Z_g-#_per-ts-#-# nz 3301 cost 0.0 values [(1, 3301)] nonint 0
+    Y#_tut-v-#-#_per-ts-#-# nz 1026 cost 0.0 values [(1, 1026)] nonint 0
+    Z_g-#_per-ts-#-#-ts-#-# nz 199 cost 0.0 values [(1, 199)] nonint 0
+    Y#_tut-v-#-#_per-ts-#-#-ts-#-# nz 129 cost 0.0 values [(1, 129)] nonint 0
+    Y#_tut-v-#-#_per-ts-#-#-ts-#-#-ts-#-#-ts nz 1 cost 0.0 values [(1, 1)] nonint 0
+SOL data/tpl-tub-ws1617.4.sol.gz obj 121108 121108.0 bad 0 []
+    X_s-#_v-#_per-ts-#-# nz 26921 cost 34574.0 values [(1, 26921)] nonint 0
+    X_s-#_v-#_per-ts-#-#-ts-#-# nz 1400 cost 6058.0 values [(1, 1400)] nonint 0
+    Y_tut-v-#-#_ts-#-#_r-# nz 1290 cost -144.0 values [(1, 1290)] nonint 0
+    a_s-#_v-# nz 160 cost 80000.0 values [(1, 160)] nonint 0
+    X_s-#_v-#_per-ts-#-#-ts-#-#-ts-#-#-ts-#- nz 3 cost 6.0 values [(1, 3)] nonint 0
+    d_v-#_per-ts-#-# nz 19 cost 320.0 values [(2, 13), (1, 6)] nonint 0
+    c_g-# nz 146 cost 294.0 values [(1, 145), (2, 1)] nonint 0
+    Z_g-#_per-ts-#-# nz 3297 cost 0.0 values [(1, 3297)] nonint 0
+    Y#_tut-v-#-#_per-ts-#-# nz 1026 cost 0.0 values [(1, 1026)] nonint 0
+    Z_g-#_per-ts-#-#-ts-#-# nz 198 cost 0.0 values [(1, 198)] nonint 0
+    Y#_tut-v-#-#_per-ts-#-#-ts-#-# nz 129 cost 0.0 values [(1, 129)] nonint 0
+    Y#_tut-v-#-#_per-ts-#-#-ts-#-#-ts-#-#-ts nz 1 cost 0.0 values [(1, 1)] nonint 0
+SOL data/tpl-tub-ws1617.5.sol.gz obj 121067 121067.0 bad 0 []
+    X_s-#_v-#_per-ts-#-# nz 26921 cost 34537.0 values [(1, 26921)] nonint 0
+    X_s-#_v-#_per-ts-#-#-ts-#-# nz 1400 cost 6054.0 values [(1, 1400)] nonint 0
+    Y_tut-v-#-#_ts-#-#_r-# nz 1290 cost -142.0 values [(1, 1290)] nonint 0
+    a_s-#_v-# nz 160 cost 80000.0 values [(1, 160)] nonint 0
+    X_s-#_v-#_per-ts-#-#-ts-#-#-ts-#-#-ts-#- nz 3 cost 6.0 values [(1, 3)] nonint 0
+    d_v-#_per-ts-#-# nz 19 cost 320.0 values [(2, 13), (1, 6)] nonint 0
+    c_g-# nz 144 cost 292.0 values [(1, 142), (2, 2)] nonint 0
+    Z_g-#_per-ts-#-# nz 3296 cost 0.0 values [(1, 3296)] nonint 0
+    Y#_tut-v-#-#_per-ts-#-# nz 1026 cost 0.0 values [(1, 1026)] nonint 0
+    Z_g-#_per-ts-#-#-ts-#-# nz 199 cost 0.0 values [(1, 199)] nonint 0
+    Y#_tut-v-#-#_per-ts-#-#-ts-#-# nz 129 cost 0.0 values [(1, 129)] nonint 0
+    Y#_tut-v-#-#_per-ts-#-#-ts-#-#-ts-#-#-ts nz 1 cost 0.0 values [(1, 1)] nonint 0
+SOL data/tpl-tub-ws1617.6.sol.gz obj 121066 121066.0 bad 0 []
+    X_s-#_v-#_per-ts-#-# nz 26921 cost 34539.0 values [(1, 26921)] nonint 0
+    X_s-#_v-#_per-ts-#-#-ts-#-# nz 1400 cost 6054.0 values [(1, 1400)] nonint 0
+    a_s-#_v-# nz 160 cost 80000.0 values [(1, 160)] nonint 0
+    Y_tut-v-#-#_ts-#-#_r-# nz 1290 cost -143.0 values [(1, 1290)] nonint 0
+    X_s-#_v-#_per-ts-#-#-ts-#-#-ts-#-#-ts-#- nz 3 cost 6.0 values [(1, 3)] nonint 0
+    d_v-#_per-ts-#-# nz 19 cost 320.0 values [(2, 13), (1, 6)] nonint 0
+    c_g-# nz 143 cost 290.0 values [(1, 141), (2, 2)] nonint 0
+    Z_g-#_per-ts-#-# nz 3296 cost 0.0 values [(1, 3296)] nonint 0
+    Y#_tut-v-#-#_per-ts-#-# nz 1026 cost 0.0 values [(1, 1026)] nonint 0
+    Z_g-#_per-ts-#-#-ts-#-# nz 199 cost 0.0 values [(1, 199)] nonint 0
+    Y#_tut-v-#-#_per-ts-#-#-ts-#-# nz 129 cost 0.0 values [(1, 129)] nonint 0
+    Y#_tut-v-#-#_per-ts-#-#-ts-#-#-ts-#-#-ts nz 1 cost 0.0 values [(1, 1)] nonint 0
+SOL data/tpl-tub-ws1617.7.sol.gz obj 121065 121065.0 bad 0 []
+    X_s-#_v-#_per-ts-#-# nz 26921 cost 34532.0 values [(1, 26921)] nonint 0
+    X_s-#_v-#_per-ts-#-#-ts-#-# nz 1400 cost 6063.0 values [(1, 1400)] nonint 0
+    a_s-#_v-# nz 160 cost 80000.0 values [(1, 160)] nonint 0
+    Y_tut-v-#-#_ts-#-#_r-# nz 1290 cost -142.0 values [(1, 1290)] nonint 0
+    X_s-#_v-#_per-ts-#-#-ts-#-#-ts-#-#-ts-#- nz 3 cost 6.0 values [(1, 3)] nonint 0
+    d_v-#_per-ts-#-# nz 19 cost 320.0 values [(2, 13), (1, 6)] nonint 0
+    c_g-# nz 142 cost 286.0 values [(1, 141), (2, 1)] nonint 0
+    Y#_tut-v-#-#_per-ts-#-# nz 1026 cost 0.0 values [(1, 1026)] nonint 0
+    Z_g-#_per-ts-#-# nz 3297 cost 0.0 values [(1, 3297)] nonint 0
+    Y#_tut-v-#-#_per-ts-#-#-ts-#-# nz 129 cost 0.0 values [(1, 129)] nonint 0
+    Z_g-#_per-ts-#-#-ts-#-# nz 196 cost 0.0 values [(1, 196)] nonint 0
+    Y#_tut-v-#-#_per-ts-#-#-ts-#-#-ts-#-#-ts nz 1 cost 0.0 values [(1, 1)] nonint 0
+SOL data/tpl-tub-ws1617.sol.gz obj 121064 121064.0 bad 0 []
+    X_s-#_v-#_per-ts-#-# nz 26921 cost 34533.0 values [(1, 26921)] nonint 0
+    X_s-#_v-#_per-ts-#-#-ts-#-# nz 1400 cost 6055.0 values [(1, 1400)] nonint 0
+    a_s-#_v-# nz 160 cost 80000.0 values [(1, 160)] nonint 0
+    Y_tut-v-#-#_ts-#-#_r-# nz 1290 cost -142.0 values [(1, 1290)] nonint 0
+    X_s-#_v-#_per-ts-#-#-ts-#-#-ts-#-#-ts-#- nz 3 cost 6.0 values [(1, 3)] nonint 0
+    d_v-#_per-ts-#-# nz 19 cost 320.0 values [(2, 13), (1, 6)] nonint 0
+    c_g-# nz 144 cost 292.0 values [(1, 142), (2, 2)] nonint 0
+    Z_g-#_per-ts-#-# nz 3294 cost 0.0 values [(1, 3294)] nonint 0
+    Y#_tut-v-#-#_per-ts-#-# nz 1026 cost 0.0 values [(1, 1026)] nonint 0
+    Z_g-#_per-ts-#-#-ts-#-# nz 199 cost 0.0 values [(1, 199)] nonint 0
+    Y#_tut-v-#-#_per-ts-#-#-ts-#-# nz 129 cost 0.0 values [(1, 129)] nonint 0
+    Y#_tut-v-#-#_per-ts-#-#-ts-#-#-ts-#-#-ts nz 1 cost 0.0 values [(1, 1)] nonint 0
