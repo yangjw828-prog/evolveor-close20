@@ -7,8 +7,8 @@ with the summed rank function, so the aggregation loses nothing for them. The ot
 """
 from core import *
 class Agg: pass
-def build(c, keep_overlap=True, verbose=True):
-    s, m = c.s, c.m; dropr = set(); dropc = set(); groups = {}; ind = []; stat = collections.Counter()
+def build(c, keep_overlap=True, verbose=True, all_ind=False):
+    s, m = c.s, c.m; dropr = set(); dropc = set(); groups = {}; ind = []; cm = []; stat = collections.Counter()
     for k, ch in enumerate(s.chains):
         if s.kind[k] != 'CUST': continue
         ship = {}; dc = None
@@ -32,6 +32,12 @@ def build(c, keep_overlap=True, verbose=True):
                         for i3, _ in m.col[p]:
                             if i3 != i2: demands[i3].append((t, m.cost[p], p))
         used = collections.Counter(t for d in demands.values() for t, _, _ in d); over = any(v > 1 and caps[t][0] is not None for t, v in used.items())
+        zero = []; split = {}
+        for t, i in enumerate(ch):
+            for j, v in s.rows[i]:
+                for i2, a2 in m.col[j]:
+                    if i2 not in s.chain: split[t] = i2
+        cm.append(dict(k=k, rows=ch, ship={t: q[1] for t, q in ship.items()}, lag=lag, split=split, zero=zero, dem=list(demands)))
         for i3, parts in demands.items():
             dropr.add(i3); d = m.lo[i3]; assert m.hi[i3] == d
             pset = {p for _, _, p in parts}; lost = []
@@ -40,11 +46,11 @@ def build(c, keep_overlap=True, verbose=True):
                 dropc.add(j); oth = [i for i, _ in m.col[j] if i != i3]
                 if not oth: lost.append(j)
                 else:                                  # served in a week without a sales column: the split row forces it to zero
-                    assert len(oth) == 1 and all(v < 0 for _, v in s.rows[oth[0]]) and m.lo[oth[0]] == m.hi[oth[0]] == 0; dropr.add(oth[0])
+                    assert len(oth) == 1 and all(v < 0 for _, v in s.rows[oth[0]]) and m.lo[oth[0]] == m.hi[oth[0]] == 0; dropr.add(oth[0]); zero.append(oth[0])
             lc = m.cost[lost[0]]
             reach = tuple(sorted((s.t[ship[t][1]], cp + caps[t][1] + m.cost[ship[t][0]]) for t, cp, _ in parts if t in ship)); capv = {caps[t][0] for t, _, _ in parts}
             assert len(lost) == 1 and len(capv) == 1; capv = capv.pop(); stat['demands'] += 1; stat['d>cap'] += d > capv; stat['d>2cap'] += d > 2 * capv
-            if over and keep_overlap: ind.append((dc, k, reach, d, lc, capv)); stat['overlap demands'] += 1
+            if all_ind or (over and keep_overlap): ind.append((dc, k, reach, d, lc, capv, i3)); stat['overlap demands'] += 1
             else: groups.setdefault((dc, reach, lc), []).append((d, capv))
     # any other rows/cols that only see dropped columns
     volume = [i for i in range(s.M) if i not in dropr and i not in s.chain and len(s.rows[i]) > 10 and not any(m.isint[j] for j, _ in s.rows[i])]
@@ -55,7 +61,7 @@ def build(c, keep_overlap=True, verbose=True):
     for j in A.old: mm.cname.append(m.cname[j]); mm.lb.append(m.lb[j]); mm.ub.append(m.ub[j]); mm.isint.append(m.isint[j]); mm.cost.append(m.cost[j]); mm.col.append([(rn[i], v) for i, v in m.col[j] if i in rn])
     def col(name, cost, ent, ub=None): mm.cname.append(name); mm.lb.append(F(0)); mm.ub.append(ub); mm.isint.append(False); mm.cost.append(cost); mm.col.append(ent); return len(mm.cname) - 1
     def row(name, lo, hi): mm.rname.append(name); mm.lo.append(lo); mm.hi.append(hi); return len(mm.rname) - 1
-    A.groups = groups; A.ind = ind
+    A.groups = groups; A.ind = ind; A.cm = cm; A.capr = {}
     for g, ((dc, reach, lc), ds) in enumerate(sorted(groups.items())):
         tot = sum(d for d, _ in ds); r = row('G%d' % g, tot, tot); ents = [[(rn[s.chains[dc][t]], F(-1)), (r, F(1))] for t, _ in reach]
         for size in range(1, len(reach)):
@@ -68,12 +74,12 @@ def build(c, keep_overlap=True, verbose=True):
         cap1 = sum(min(d, cp) for d, cp in ds)
         for z, (t, cst) in enumerate(reach): col('g%d_%d' % (g, z), cst, ents[z], cap1)
         col('l%d' % g, lc, [(r, F(1))], tot)
-    capr = {}
-    for g, (dc, k, reach, d, lc, cp) in enumerate(ind):
+    capr = A.capr
+    for g, (dc, k, reach, d, lc, cp, i3) in enumerate(ind):
         r = row('I%d' % g, d, d)
         for z, (t, cst) in enumerate(reach):
             if (k, t) not in capr: capr[k, t] = row('Q%d_%d' % (k, t), None, cp)
-            col('i%d_%d' % (g, z), cst, [(rn[s.chains[dc][t]], F(-1)), (r, F(1)), (capr[k, t], F(1))], min(d, cp))
+            col('i%d_%d' % (g, z), cst, [(rn[s.chains[dc][t]], F(-1)), (r, F(1)), (capr[k, t], F(1))], d)
         col('j%d' % g, lc, [(r, F(1))], d)
     mm.cid = {v: q for q, v in enumerate(mm.cname)}; mm.rid = {v: q for q, v in enumerate(mm.rname)}
     if verbose: print('agg stats', dict(stat), 'groups', len(groups), 'individual', len(ind), 'dropped volume rows', len(volume), 'model', len(mm.cname), 'cols', len(mm.rname), 'rows', sum(map(len, mm.col)), 'nnz', flush=True)

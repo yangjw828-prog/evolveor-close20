@@ -9,7 +9,7 @@ class Core:
         T0 = time.time(); self.s = s = S(path); self.m = m = s.m; self.cost = np.array([float(v) for v in m.cost]); self.path = path
         self.name = os.path.basename(path)[:-7]
         # ---- supplier chains: sum of the first t rows / lot:  first + ints - s_t/lot = 0, first <= r non integer
-        cuts = []            # (dict col->F, lo F, tag)
+        cuts = []; self.mult = {}
         for k, ch in enumerate(s.chains):
             if s.kind[k] != 'SUP': continue
             lot = next(abs(v) for i in ch for j, v in s.rows[i] if m.isint[j]); agg = collections.defaultdict(F)
@@ -22,7 +22,9 @@ class Core:
                 rhs = sum((v * m.ub[j] for j, v in agg.items() if v > 0 and not m.isint[j]), F(0))   # ints + rhs >= 0
                 if any(v.denominator != 1 for v in base.values()): print('nonint', k, t); continue
                 lo = -math.floor(rhs)
-                if lo > -rhs: cuts.append((base, F(lo), 'SUP%d,%d' % (k, t)))
+                if lo > -rhs:
+                    cuts.append((base, F(lo), 'SUP%d,%d' % (k, t)))
+                    self.mult['SUP%d,%d' % (k, t)] = ({m.rname[q]: str(1 / lot) for q in ch[:t + 1]}, [m.cname[j] for j, v in agg.items() if v > 0 and not m.isint[j]])
         print('supplier cuts', len(cuts))
         # ---- line sets: rows  a.x - o <= cap,  a.x + u >= low  with same ints
         lines = collections.defaultdict(dict)

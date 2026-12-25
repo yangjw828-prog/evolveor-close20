@@ -36,7 +36,9 @@ class S:
     def show(s, i, k=70):
         m = s.m
         return '%s: %s in [%s,%s]' % (m.rname[i], ' '.join('%+g*%s(%s%s,%g)' % (float(v), m.cname[j], 'I' if m.isint[j] else 'C', '' if m.ub[j] is None else '<=%g' % float(m.ub[j]), float(m.cost[j])) for j, v in s.rows[i][:k]), m.lo[i] and float(m.lo[i]), m.hi[i] and float(m.hi[i]))
-def highs(m, relax=True, ints=None, threads=4):
+THREADS = [4]
+def highs(m, relax=True, ints=None, threads=None):
+    threads = threads or THREADS[0]
     import highspy, numpy as np
     inf = highspy.kHighsInf; f = lambda v, d: d if v is None else float(v); n = len(m.cname)
     lp = highspy.HighsLp(); lp.num_col_ = n; lp.num_row_ = len(m.rname)
