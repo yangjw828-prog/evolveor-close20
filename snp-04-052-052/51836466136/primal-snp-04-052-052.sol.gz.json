@@ -1,0 +1,9 @@
+{
+ "model_sha256": "d52c2c64a063518517258e3e40bf5dd128f25b59bf0d49d58ac800b9896f513b",
+ "feasible_exact": true,
+ "objective_min_sense": "440322956988961476136176353/500000000000000000",
+ "objective_float": 880645913.9779229,
+ "violations": 0,
+ "worst": [],
+ "warnings": []
+}
