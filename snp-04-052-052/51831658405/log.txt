@@ -1,0 +1,4 @@
+columns without implied bound: up 1577, down 0, both 0
+23s open=1 closed=0 stuck=0 bound=728196431.9160423
+330s open=64 closed=0 stuck=0 bound=728196599.5538017
+495s open=96 closed=0 stuck=0 bound=728196603.0672535
