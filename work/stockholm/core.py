@@ -60,7 +60,7 @@ class Net:
         for (k, a), i in s.rowG.items():
             r = dict(rows[i]); assert r[s.pivar[k, int(s.h[a])]] == 1 and r[s.pivar[k, int(s.u[a])]] == -1
         s.arcs = arcs; s.xname = [m.cname[s.x[t]] for t in arcs]; s.canname = [m.rname[s.can[t]] for t in arcs]
-        s.N = lib('neg'); s.N.ninit(s.n, M, K, P(s.u), P(s.h), P(s.l), P(s.lb)); s.N.neg.argtypes = [ctypes.c_int, ctypes.c_void_p, ctypes.c_longlong, ctypes.c_void_p, ctypes.c_int]
+        s.N = lib('neg'); s.l3 = s.l * 1000; s.lb3 = s.lb * 1000; s.N.ninit(s.n, M, K, P(s.u), P(s.h), P(s.l3), P(s.lb3)); s.N.neg.argtypes = [ctypes.c_int, ctypes.c_void_p, ctypes.c_longlong, ctypes.c_void_p, ctypes.c_int]
         s.D = lib('sep'); s.D.init(s.n, M, K, P(s.u), P(s.h), P(s.l), P(s.lb)); s.D.sep.argtypes = [ctypes.c_int, ctypes.c_int, ctypes.c_void_p, ctypes.c_void_p, ctypes.c_double, ctypes.c_int, ctypes.c_void_p, ctypes.c_void_p, ctypes.c_int, ctypes.c_int]
         s.buf = np.zeros(400000, np.int32); s.pot = np.zeros((K, s.n), np.int64); s.start = np.arange(M)
         print('decoded: %d nodes, %d arcs, %d commodities, %d used pairs' % (s.n, M, K, len(s.rowG)), flush=True)
@@ -87,7 +87,7 @@ class Net:
 class Toll:
     """LP over tolls only; lazily generated rows  sum_F t - sum_B t >= gap  (one closed walk each)."""
     def __init__(s, net):
-        s.net = net; m = net.m; s.h = highspy.Highs(); s.h.setOptionValue('output_flag', False); s.h.setOptionValue('presolve', 'off'); s.h.setOptionValue('threads', 1)
+        s.net = net; m = net.m; s.h = highspy.Highs(); s.h.setOptionValue('output_flag', False); s.h.setOptionValue('presolve', 'off'); s.h.setOptionValue('threads', 1); s.h.setOptionValue('primal_feasibility_tolerance', 1e-9); s.h.setOptionValue('dual_feasibility_tolerance', 1e-9)
         s.h.addVars(m, np.zeros(m), np.full(m, inf)); s.rows = []; s.key = {}; s.ub = np.full(m, inf); s.ns = 0
         for a in range(m): s.h.changeColCost(a, 1.0)
     def row(s, k, cyc):
@@ -115,9 +115,9 @@ class Toll:
                 if not r[1]: raise RuntimeError('no ray')
                 return False, np.array(r[2])
             if st != S.kOptimal: raise RuntimeError(str(st))
-            t = np.array(s.h.getSolution().col_value); ti = np.rint(np.maximum(t, 0) * SC).astype(np.int64); ti[ub == 0] = 0; new = 0
+            t = np.array(s.h.getSolution().col_value); ti = np.rint(np.maximum(t, 0) * SC * 1000).astype(np.int64); ti[ub == 0] = 0; new = 0
             for k in range(s.net.K):
-                c = s.net.N.neg(k, P(ti), 500, P(s.net.buf), len(s.net.buf)); p = 0
+                c = s.net.N.neg(k, P(ti), 600, P(s.net.buf), len(s.net.buf)); p = 0
                 for _ in range(c): L = s.net.buf[p]; new += s.add(k, s.net.buf[p + 1:p + 1 + L].tolist()); p += 1 + L
             if not new: return True, t
     def cut(s, y):
