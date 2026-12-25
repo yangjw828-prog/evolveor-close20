@@ -1,0 +1,15 @@
+cells 4680 raw 2236 big 103 10.630290508270264
+Traceback (most recent call last):
+  File "/home/runner/work/evolveor-close20/evolveor-close20/work/snp-10-052-052/lag.py", line 118, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/home/runner/work/evolveor-close20/evolveor-close20/work/snp-10-052-052/lag.py", line 43, in main
+    for al, g in FAC(key):
+                 ^^^^^^^^
+  File "/home/runner/work/evolveor-close20/evolveor-close20/work/snp-10-052-052/lag.py", line 116, in FAC
+    if key not in _f: _f[key] = cell_facets(key)
+                                ^^^^^^^^^^^^^^^^
+  File "/home/runner/work/evolveor-close20/evolveor-close20/work/snp-10-052-052/cells.py", line 76, in cell_facets
+    q = lcm(den, *(v.denominator for v in al)); f = z * (q // den) - P[:, 0] * int(al[0] * q) - P[:, 1] * int(al[1] * q)
+                                                                     ~~~~~~~~^~~~~~~~~~~~~~~~
+OverflowError: Python int too large to convert to C long
