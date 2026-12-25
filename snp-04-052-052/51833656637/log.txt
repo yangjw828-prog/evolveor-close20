@@ -1,0 +1,56 @@
+Running HiGHS 1.16.1 (git hash: ae2dc9e): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+MIP has 129662 rows; 221438 cols; 459205 nonzeros; 9092 integer variables (4546 binary)
+Coefficient ranges:
+  Matrix  [6e-01, 3e+03]
+  Cost    [1e-01, 1e+08]
+  Bound   [1e+00, 3e+03] (continuous)
+  Bound   [1e+00, 1e+03] (non-continuous)
+  RHS     [1e+00, 2e+04]
+WARNING: Problem has some excessively large costs
+WARNING:    Consider scaling the objective by 1e-3, or setting the user_objective_scale option to -7
+WARNING: Problem has excessively large ratio (1e+15) between max objective coefficient (1e+08) and dual feasibility tolerance (1e-07)
+WARNING:    Improve scaling and/or increase tolerance
+WARNING: Problem is badly scaled, particularly relative to tolerances, which may compromise the speed, accuracy and reliability of solvers in HiGHS
+Assessing feasibility of MIP solution using primal feasibility and integrality tolerances of 1e-06: feasible
+Presolving model
+129662 rows, 221438 cols, 459205 nonzeros 0s
+84215 rows, 172721 cols, 360083 nonzeros 0s
+66152 rows, 149073 cols, 314704 nonzeros 0s
+59283 rows, 142053 cols, 300124 nonzeros 0s
+Presolve reductions: rows 59283(-70379); columns 142053(-79385); nonzeros 300124(-159081) 
+
+Solving MIP model with:
+   59283 rows
+   142053 cols (4364 binary, 4356 integer, 875 implied int., 132458 continuous, 0 domain fixed)
+   300124 nonzeros
+   Thread count: 2 available cores, 4 logical processors, using up to 4 workers across 4 threads.
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   -inf            880645913.9779     Large        0      0      0         0     2.5s
+         0       0         0   0.00%   743217509.1598  880645913.9779    15.61%        0      0      1     57439     6.7s
+         0       0         0   0.00%   793840468.4078  880645913.9779     9.86%     5591   2022      1     59776    13.2s
+         0       0         0   0.00%   823478046.2718  880645913.9779     6.49%     7884   2503     69     60264    87.7s
+         0       0         0   0.00%   859576879.7914  880645913.9779     2.39%     8468   3034     69     60785    93.3s
+         0       0         0   0.00%   863428020.0796  880645913.9779     1.96%     9279   3255     69     61036    99.1s
+         0       0         0   0.00%   864085860.6379  880645913.9779     1.88%     9537   3558     69     61400   105.1s
+         0       0         0   0.00%   864320606.4853  880645913.9779     1.85%     9907   3498     69     61541   111.9s
+         0       0         0   0.00%   864320632.6028  880645913.9779     1.85%     9934   3598     69     61642   117.0s
+         0       0         0   0.00%   864320632.6028  880645913.9779     1.85%     9934   2833     69    142734   214.0s
+
+0.1% inactive integer columns, restarting
+Model after restart has 59230 rows, 141980 cols (4359 bin., 4349 int., 875 impl., 132397 cont., 0 dom.fix.), and 299774 nonzeros
+
+         0       0         0   0.00%   864320632.6028  880645913.9779     1.85%     2833      0      0    142734   214.8s
+         0       0         0   0.00%   864320632.6028  880645913.9779     1.85%     2833   2791      1    147022   216.1s
+         0       0         0   0.00%   864521609.8182  880645913.9779     1.83%     4056   3050      1    147350   222.8s
+         0       0         0   0.00%   864621171.6805  880645913.9779     1.82%     4392   3234      1    147563   230.0s
+         0       0         0   0.00%   864621184.7647  880645913.9779     1.82%     4621   3325      1    147679   235.2s
+         0       0         0   0.00%   864621205.4755  880645913.9779     1.82%     4758   3359      1    147717   240.2s
