@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/runner/work/evolveor-close20/evolveor-close20/work/tpl-tub-ws1617/audit.py", line 5, in <module>
+    A = agg.load(sys.argv[1]); m = A.m; path = sys.argv[1].replace('.mps.gz', '.sol.gz')
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/evolveor-close20/evolveor-close20/work/tpl-tub-ws1617/agg.py", line 113, in load
+    else: raise ValueError(n)
+          ^^^^^^^^^^^^^^^^^^^
+ValueError: Penalty_if_member_was_not_assigned_at_all(_g-5488,_s-59536)
