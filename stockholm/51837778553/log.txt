@@ -1,0 +1,52 @@
+decoded: 416 nodes, 962 arcs, 45 commodities, 13094 used pairs
+decoded: 416 nodes, 962 arcs, 45 commodities, 13094 used pairs
+decoded: 416 nodes, 962 arcs, 45 commodities, 13094 used pairs
+decoded: 416 nodes, 962 arcs, 45 commodities, 13094 used pairs
+decoded: 416 nodes, 962 arcs, 45 commodities, 13094 used pairs
+    22s r=4 kOptimal obj 118.0 bound 118.0 size (2384, 371, 0) tm 1.1 t 18.9 new 32 pool 11029
+    39s r=7 kOptimal obj 117.0 bound 117.0 size (2384, 371, 0) tm 1.6 t 36.1 new 48 pool 11077
+    42s r=13 kOptimal obj 116.0 bound 116.0 size (2384, 371, 0) tm 7.3 t 39.3 new 61 pool 11138
+    45s r=4 kOptimal obj 119.00000000000011 bound 119.00000000000011 size (2408, 371, 0) tm 3.5 t 23.4 new 37 pool 11175
+    55s r=4 kOptimal obj 119.0 bound 119.0 size (2549, 371, 0) tm 2.0 t 9.4 new 10 pool 11185
+    57s r=10 kOptimal obj 116.00000000000009 bound 116.00000000000009 size (2384, 371, 0) tm 2.2 t 53.7 new 74 pool 11259
+    60s r=7 kOptimal obj 118.00000000000034 bound 118.00000000000034 size (2456, 371, 0) tm 6.0 t 20.5 new 29 pool 11288
+    78s r=4 kOptimal obj 119.00000000000003 bound 119.0 size (2559, 371, 0) tm 3.6 t 23.1 new 39 pool 11327
+    86s r=13 kOptimal obj 116.99999999999874 bound 116.99999999999874 size (2514, 371, 0) tm 15.2 t 44.0 new 55 pool 11382
+    92s r=10 kOptimal obj 118.0 bound 118.0 size (2632, 371, 0) tm 13.3 t 35.5 new 42 pool 11424
+   106s r=4 kOptimal obj 118.99999999999991 bound 118.99999999999991 size (2700, 371, 0) tm 4.8 t 27.8 new 33 pool 11457
+   108s r=7 kOptimal obj 119.0 bound 119.0 size (2661, 371, 0) tm 7.9 t 48.0 new 58 pool 11515
+   113s r=4 kInfeasible obj None bound None size (2829, 371, 0) tm 7.2 t 7.2 new 0 pool 11515
+   113s no support of size <= 119 within removal radius 4 (float)
+   136s r=7 kOptimal obj 118.99999999999997 bound 118.99999999999997 size (2886, 371, 0) tm 8.9 t 28.1 new 32 pool 11547
+   139s r=10 kOptimal obj 118.00000000000001 bound 118.00000000000001 size (2796, 371, 0) tm 23.6 t 46.5 new 46 pool 11593
+   166s r=13 kOptimal obj 118.0 bound 118.0 size (2754, 371, 0) tm 45.0 t 79.1 new 41 pool 11634
+   178s r=7 kOptimal obj 118.99999999017736 bound 118.99999999017736 size (2918, 371, 0) tm 12.2 t 41.5 new 53 pool 11687
+   206s r=7 kOptimal obj 119.0 bound 119.0 size (3055, 371, 0) tm 12.3 t 28.5 new 31 pool 11718
+   209s r=10 kOptimal obj 117.9999999999999 bound 117.9999999999999 size (2963, 371, 0) tm 27.7 t 69.7 new 62 pool 11780
+   217s r=16 kOptimal obj 117.00000000000003 bound 117.00000000000003 size (2886, 371, 0) tm 62.7 t 103.3 new 53 pool 11833
+   258s r=7 kOptimal obj 118.99999999999983 bound 118.99999999999983 size (3086, 371, 0) tm 26.3 t 51.4 new 43 pool 11876
+   270s r=13 kOptimal obj 118.0 bound 118.0 size (3004, 371, 0) tm 72.1 t 104.3 new 49 pool 11925
+   284s r=10 kOptimal obj 119.0 bound 119.0 size (3148, 371, 0) tm 48.0 t 75.1 new 56 pool 11981
+   311s r=7 kOptimal obj 119.0 bound 119.0 size (3235, 371, 0) tm 40.5 t 52.7 new 25 pool 12006
+   343s r=7 kInfeasible obj None bound None size (3365, 371, 0) tm 32.6 t 32.6 new 0 pool 12006
+   343s no support of size <= 119 within removal radius 7 (float)
+   356s r=10 kOptimal obj 119.0 bound 119.0 size (3340, 371, 0) tm 49.8 t 72.0 new 34 pool 12040
+   376s r=13 kOptimal obj 118.00000000000001 bound 118.00000000000001 size (3284, 371, 0) tm 86.0 t 106.3 new 31 pool 12071
+   448s r=16 kOptimal obj 118.0 bound 118.0 size (3192, 371, 0) tm 191.1 t 231.4 new 56 pool 12127
+   450s r=13 kOptimal obj 118.00000000000487 bound 118.00000000000487 size (3430, 371, 0) tm 56.4 t 73.5 new 35 pool 12162
+   461s r=10 kOptimal obj 118.99999999999997 bound 118.99999999999997 size (3399, 371, 0) tm 56.8 t 104.3 new 83 pool 12245
+   525s r=10 kOptimal obj 118.99999999995164 bound 118.99999999995164 size (3604, 372, 0) tm 45.3 t 64.5 new 29 pool 12274
+   544s r=19 kOptimal obj 117.0 bound 117.0 size (3365, 371, 0) tm 164.9 t 200.4 new 40 pool 12314
+   601s r=10 kOptimal obj 118.99999999999336 bound 118.99999999999336 size (3625, 371, 0) tm 53.7 t 75.6 new 35 pool 12349
+   705s r=10 kOptimal obj 119.00000000000013 bound 119.00000000000013 size (3699, 371, 0) tm 59.3 t 104.0 new 62 pool 12411
+   732s r=16 kOptimal obj 117.99999999999997 bound 117.99999999999997 size (3486, 372, 0) tm 246.7 t 283.4 new 62 pool 12473
+   754s r=13 kOptimal obj 119.0 bound 119.0 size (3521, 372, 0) tm 264.0 t 303.4 new 51 pool 12524
+   764s r=10 kOptimal obj 119.0 bound 119.0 size (3761, 371, 0) tm 39.3 t 58.9 new 42 pool 12566
+   829s r=10 kOptimal obj 118.99999999999993 bound 118.99999999999993 size (3914, 371, 0) tm 50.4 t 65.1 new 19 pool 12585
+   915s r=10 kOptimal obj 119.0 bound 119.0 size (3933, 371, 0) tm 56.3 t 85.6 new 53 pool 12638
+  1011s r=10 kOptimal obj 119.0 bound 119.0 size (3985, 371, 0) tm 63.4 t 95.3 new 42 pool 12680
+  1099s r=16 kOptimal obj 118.0 bound 118.0 size (3823, 371, 0) tm 343.3 t 367.3 new 42 pool 12722
+  1100s r=13 kOptimal obj 119.0 bound 119.0 size (3872, 371, 0) tm 321.9 t 346.1 new 35 pool 12757
+  1122s r=10 kOptimal obj 119.00000000000004 bound 119.00000000000004 size (4027, 371, 0) tm 88.5 t 111.0 new 27 pool 12784
+  1186s r=19 kTimeLimit obj 117.99999999999989 bound 116.0 size (3665, 371, 0) tm 603.2 t 641.9 new 49 pool 12833
+  1258s r=10 kOptimal obj 118.99999999999999 bound 118.99999999999999 size (4131, 371, 0) tm 112.7 t 136.5 new 31 pool 12864
