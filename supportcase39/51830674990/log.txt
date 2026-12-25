@@ -1,0 +1,4 @@
+1s open=1 closed=0 stuck=0 bound=-1085325.2306985417
+302s open=6186 closed=0 stuck=0 bound=-1085313.5204859797
+604s open=12313 closed=0 stuck=0 bound=-1085312.6659385276
+903s open=18630 closed=0 stuck=0 bound=-1085312.1657377414
