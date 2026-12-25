@@ -24,9 +24,10 @@ struct BB {
   const Win &w; int n; D cut = INFD; D eps = 1e-9; long nodes = 0, piv = 0; long maxnodes = -1; double tl = 1e18; bool stop = false;
   std::vector<int> pool; std::vector<char> inpool; std::vector<D> best; std::vector<std::vector<D>> sols; bool enumerate = false; size_t maxsols = 0;
   std::chrono::steady_clock::time_point t0 = std::chrono::steady_clock::now();
+  int infr = -1; bool infbelow = false; bool fixing = true; // last infeasible tableau row; reduced-cost fixing switch
   D openb = INFD;                  // smallest bound of nodes left open when stopped
   std::function<void(const std::vector<D>&, D)> onsol;
-  std::function<void(const Node&, bool)> onleaf;   // called at every pruned node (bool: infeasible)
+  std::function<bool(const Node&, bool, bool)> onleaf;   // pruned node, infeasible?, fresh tableau? ; false = proof rejected
   BB(const Win &w_) : w(w_), n(w_.n), inpool(w_.R(), 0) {}
   void root(Node &N) {
     N.nb.resize(n); N.pos.resize(n); N.up.assign(n, 0); N.d = w.c; N.l = w.l; N.u = w.u; N.x.resize(n); N.z = w.c0; N.m = 0;
@@ -65,7 +66,7 @@ struct BB {
         int k = N.nb[j]; D rg = hi(N, k) - lo(N, k);
         if (rg * std::fabs(t[j]) < need) { need -= rg * std::fabs(t[j]); move(N, j, N.up[j] ? -rg : rg); N.up[j] ^= 1; } else { e = j; break; }
       }
-      if (e < 0) return 2;
+      if (e < 0) { infr = r; infbelow = below; return 2; }
       piv++; int lv = N.bas[r], en = N.nb[e]; D target = below ? lo(N, lv) : hi(N, lv), p = t[e], dl = (target - N.v[r]) / p, xe = nbval(N, e) + dl; move(N, e, dl);
       D *tr = &N.T[(size_t)r * n]; D ip = 1 / p; for (int j = 0; j < n; j++) tr[j] *= -ip; tr[e] = ip;
       for (int i = 0; i < N.m; i++) if (i != r) { D *q = &N.T[(size_t)i * n]; D f = q[e]; if (std::fabs(f) < 1e-14) { q[e] = 0; continue; } q[e] = 0; for (int j = 0; j < n; j++) q[j] += f * tr[j]; }
@@ -106,13 +107,13 @@ struct BB {
         if (sc >= 1e12 + g) break; } }
     downfirst = cs[b].df; fl = std::floor(N.v[cs[b].r]); return cs[b].r;
   }
-  void tighten(Node &N) const { if (cut == INFD) return; D g = cut - N.z; for (int j = 0; j < n; j++) { int k = N.nb[j]; if (k >= n) continue; D dd = std::fabs(N.d[j]); if (dd < 1e-9) continue; D mv = std::floor(g / dd + 1e-9); if (mv < N.u[k] - N.l[k]) { if (N.up[j]) N.l[k] = N.u[k] - mv; else N.u[k] = N.l[k] + mv; } } }
-  void rec(Node &N) {
+  void tighten(Node &N) const { if (cut == INFD || !fixing) return; D g = cut - N.z; for (int j = 0; j < n; j++) { int k = N.nb[j]; if (k >= n) continue; D dd = std::fabs(N.d[j]); if (dd < 1e-9) continue; D mv = std::floor(g / dd + 1e-9); if (mv < N.u[k] - N.l[k]) { if (N.up[j]) N.l[k] = N.u[k] - mv; else N.u[k] = N.l[k] + mv; } } }
+  void rec(Node &N, bool fresh = false) { // fresh: tableau rebuilt from the original data
     nodes++; hd[std::min(dep,399)]++; if (stop) { openb = std::min(openb, N.z); return; }
     if ((maxnodes > 0 && nodes > maxnodes) || ((nodes & 255) == 0 && std::chrono::duration<double>(std::chrono::steady_clock::now() - t0).count() > tl)) { stop = true; openb = std::min(openb, N.z); return; }
     int s = lp(N); D fl = 0; bool df = true; int r = -1;
     if (!s) { r = pick(N, fl, df); if (r < 0) { s = lp(N, true); if (!s) r = pick(N, fl, df); } }
-    if (s) { if (onleaf) onleaf(N, s == 2); return; }
+    if (s) { if (onleaf && !onleaf(N, s == 2, fresh)) { if (fresh) return; Node M; root(M); for (int k = 0; k < n; k++) if (N.l[k] != M.l[k] || N.u[k] != M.u[k]) setb(M, k, N.l[k], N.u[k]); rec(M, true); } return; }
     if (r < 0) { // integral
       for (auto &q : N.x) q = std::rint(q);
       if (onsol) onsol(N.x, N.z);
