@@ -1,0 +1,9 @@
+== data/snp-10-052-052.1.sol.gz printed point 16136245760.445309 violations 35546 max 5.745045356505128e-07
+== data/snp-10-052-052.2.sol.gz printed point 6364531568.737058 violations 9249 max 1.03e-10
+== data/snp-10-052-052.3.sol.gz printed point 6060151386.059653 violations 35947 max 9.33e-11
+== data/snp-10-052-052.4.sol.gz printed point 6059865443.559939 violations 36761 max 6.725995e-09
+== data/snp-10-052-052.5.sol.gz printed point 6059860690.259939 violations 39536 max 6.51478956e-09
+== data/snp-10-052-052.6.sol.gz printed point 6059329714.620618 violations 37105 max 3.00000029e-06
+== data/snp-10-052-052.7.sol.gz printed point 6059312655.040658 violations 0 max 0.0
+== data/snp-10-052-052.8.sol.gz printed point 6059209273.649901 violations 38525 max 3.0768561032346e-08
+== data/snp-10-052-052.sol.gz printed point 6059084186.985549 violations 21345 max 2.106e-11
