@@ -2,7 +2,7 @@
 import argparse, random
 from core import *
 import exactfix
-a = argparse.ArgumentParser(); a.add_argument('model'); a.add_argument('out'); a.add_argument('--minutes', type=float); a.add_argument('--resume'); a.add_argument('--seed', type=int, default=1); a.add_argument('--diag', type=int, default=1); a.add_argument('--start'); a = a.parse_args(); T0 = time.time()
+a = argparse.ArgumentParser(); a.add_argument('model'); a.add_argument('out'); a.add_argument('--minutes', type=float); a.add_argument('--resume'); a.add_argument('--seed', type=int, default=1); a.add_argument('--diag', type=int, default=1); a.add_argument('--start'); a.add_argument('--wid', type=int, default=3); a.add_argument('--lo', type=int, default=-1); a.add_argument('--tl', type=float, default=60); a = a.parse_args(); T0 = time.time()
 random.seed(a.seed); c = Core(a.model); m = c.m; XF = c.sol(a.start); best = float(check_primal.check(m, XF)[0]); X = np.array([float(v) for v in XF])
 h = c.root(); ints = np.array([j for j in range(c.s.n) if m.isint[j]]); own = {b: j for j, b in c.bin.items()}
 tau = np.array([c.tau[own.get(j, j)] for j in ints]); kind = np.array([c.kindof[own.get(j, j)] for j in ints])
@@ -21,12 +21,12 @@ def nb(mask, tl):
         x = np.array(hm.getSolution().col_value); r = c.exact(x)
         if r and float(r[0]) < best - 1e-6: best = float(r[0]); X = np.array([float(v) for v in r[1]]); exactfix.write(c, r[1], 'out/best.sol'); print('NEW %.6f' % best, flush=True)
     return o, g
-wid = 3; stat = collections.defaultdict(lambda: [0, 0.0])
+wid = a.wid; stat = {}
 passes = 0
 while time.time() - T0 < a.minutes * 60:
-    order = list(range(-1, 52 - wid + 1, max(1, wid - 1))); random.shuffle(order) if passes else None
+    order = list(range(a.lo, 52 - wid + 1, max(1, wid - 1))); random.shuffle(order) if passes else None
     for t in order:
         if time.time() - T0 > a.minutes * 60: break
-        b0 = best; t1 = time.time(); mask = (tau < t) | (tau >= t + wid); o, g = nb(mask, 60 + 40 * wid)
+        b0 = best; t1 = time.time(); mask = (tau < t) | (tau >= t + wid); o, g = nb(mask, a.tl)
         print('win %d w%d: obj %.3f dual %.3f gain %.3f time %.0f' % (t, wid, o, g, b0 - best, time.time() - t1), flush=True)
     passes += 1; wid = min(wid + 2, 12)
