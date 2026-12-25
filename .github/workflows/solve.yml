@@ -10,6 +10,7 @@ on:
       resume_run: {description: run id whose out.json to resume, default: ""}
       ref_tag: {description: free label shown in the run name, default: ""}
 permissions: {contents: write, actions: read}
+defaults: {run: {shell: bash}}
 jobs:
   run:
     runs-on: ubuntu-latest

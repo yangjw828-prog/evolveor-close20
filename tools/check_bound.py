@@ -24,6 +24,35 @@ class Checker:
                 s.rows[i][j] = s.rows[i].get(j, 0) + a
         s.rows = [r or {} for r in s.rows]
         s.lo = list(m.lo); s.hi = list(m.hi); s.id = dict(m.rid); s.leaves = 0
+        s.il = list(m.lb); s.iu = list(m.ub); s.imply()
+
+    def imply(s, rounds=6):
+        """Fill infinite column bounds from exact row activities (valid for every feasible point)."""
+        m = s.m; need = {j for j in range(len(m.cname)) if s.il[j] is None or s.iu[j] is None}
+        rows = sorted({i for j in need for i, _ in m.col[j]})
+        for _ in range(rounds):
+            hit = False
+            for i in rows:
+                row = s.rows[i]
+                for sg, side in ((1, s.lo[i]), (-1, s.hi[i])):      # sg*row >= sg*side
+                    if side is None: continue
+                    top = F(0); inf = []                             # max of sg*row
+                    for j, a in row.items():
+                        if not a: continue
+                        b = s.iu[j] if sg * a > 0 else s.il[j]
+                        if b is None:
+                            inf.append(j)
+                            if len(inf) > 1: break
+                        else: top += sg * a * b
+                    if len(inf) > 1: continue
+                    for j in (inf or [j for j in row if j in need]):
+                        a = sg * row[j]
+                        if not a: continue
+                        own = 0 if inf else a * (s.iu[j] if a > 0 else s.il[j])
+                        v = (sg * side - (top - own)) / a            # a*x_j >= sg*side - rest
+                        if a > 0 and s.il[j] is None: s.il[j] = v; hit = True
+                        if a < 0 and s.iu[j] is None: s.iu[j] = v; hit = True
+            if not hit: break
 
     def combine(s, mult, local=()):
         agg = {}; rhs = F(0)
@@ -46,7 +75,7 @@ class Checker:
         agg, rhs = s.combine(c['mult']); flip = {m.cid[n] for n in c.get('flip', [])}; new = {}
         for j, a in agg.items():                       # substitute x = l + t  or  x = u - t, t >= 0
             if not a: continue
-            b = m.ub[j] if j in flip else m.lb[j]
+            b = m.ub[j] if j in flip else m.lb[j]    # original bounds only
             if b is None: raise Bad('cut needs a finite bound on ' + m.cname[j])
             rhs -= a * b; at = -a if j in flip else a
             if m.isint[j]:
@@ -68,6 +97,7 @@ class Checker:
             d = (m.cost[j] if cost else 0) - agg.get(j, 0)
             if not d: continue
             l, u = box.get(j, (m.lb[j], m.ub[j])); b = l if d > 0 else u
+            if b is None: b = s.il[j] if d > 0 else s.iu[j]
             if b is None: raise Bad('residual %g on unbounded column %s' % (float(d), m.cname[j]))
             val += d * b
         return val + (m.offset if cost else 0)

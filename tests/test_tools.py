@@ -12,7 +12,7 @@ def write(p, seed):
         for i in range(k):
             if r.random() < .5: a = r.randint(-5, 9); act[i] += a * x0[j]; out.append(' x%d r%d %d' % (j, i, a))
     out += ['RHS'] + [' rhs r%d %d' % (i, act[i] - (r.randint(0, 2) if typ[i] == 'G' else -r.randint(0, 2) if typ[i] == 'L' else 0)) for i in range(k)]
-    out += [' rhs obj 3', 'BOUNDS'] + [' UP bnd x%d %d' % (j, r.randint(2, 4)) for j in range(n)] + ['ENDATA']
+    out += [' rhs obj 3', 'BOUNDS'] + [(' PL bnd x%d' % j if seed % 4 == 3 and j == n - 1 else ' MI bnd x%d\n UP bnd x%d 3' % (j, j) if seed % 4 == 2 and j == n - 2 else ' UP bnd x%d %d' % (j, r.randint(2, 4))) for j in range(n)] + ['ENDATA']
     open(p, 'w').write('\n'.join(out) + '\n')
 
 def bound(m, c): return check_bound.Checker(m).run(c)[1]
@@ -21,7 +21,8 @@ with tempfile.TemporaryDirectory() as d:
     for seed in range(40):
         p, c, sol = d + '/m.mps', d + '/c.json', d + '/s.sol'; write(p, seed); h = highspy.Highs(); h.setOptionValue('output_flag', False)
         h.setOptionValue('mip_rel_gap', 0.0); h.readModel(p); h.run(); opt = h.getInfo().objective_function_value
-        subprocess.run([sys.executable, T + '/bb_cert.py', p, c, '--minutes', '1'], check=True, capture_output=True)
+        subprocess.run([sys.executable, T + '/bb_cert.py', p, c, '--minutes', '1'], check=True, capture_output=True) if h.getModelStatus() == highspy.HighsModelStatus.kOptimal else None
+        if h.getModelStatus() != highspy.HighsModelStatus.kOptimal: continue
         m = mps.read(p); cert = json.load(open(c)); L = bound(m, cert)
         assert abs(float(L) - opt) < 1e-5, (seed, float(L), opt)
         x = [f'{m.cname[j]} {round(v) if m.isint[j] else v!r}' for j, v in enumerate(h.getSolution().col_value)]

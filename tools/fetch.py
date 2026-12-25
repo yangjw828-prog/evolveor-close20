@@ -11,7 +11,16 @@ os.makedirs('data', exist_ok=True); p = 'data/%s.mps.gz' % name; get(B + 'WebDat
 h = mps.sha256(p); want = plan[name]['sha256']; print('sha256', h)
 if want is None: print('NOTE: no frozen hash for this model; record this one in plan.json')
 elif h != want: sys.exit('HASH MISMATCH, expected ' + want)
-for i in range(12, 0, -1):
-    try: get(B + 'downloads/solutions/%s/%d/%s.sol.gz' % (name, i, name), 'data/%s.sol.gz' % name); print('solution id', i); break
-    except urllib.error.HTTPError: pass
-else: print('no solution file found')
+import gzip, re
+def try_sol(i):
+    q = 'data/%s.%d.sol.gz' % (name, i)
+    try:
+        get(B + 'downloads/solutions/%s/%d/%s.sol.gz' % (name, i, name), q)
+        with gzip.open(q, 'rt') as f: head = f.readline()      # the site answers 200 with HTML for missing files
+        print('solution', i, head.strip()[:80]); return True
+    except (urllib.error.HTTPError, gzip.BadGzipFile, UnicodeDecodeError):
+        if os.path.exists(q): os.remove(q)
+        return False
+ok = [i for i in range(1, 16) if try_sol(i)]
+print('valid solution ids', ok)
+if ok: os.replace('data/%s.%d.sol.gz' % (name, ok[-1]), 'data/%s.sol.gz' % name)
