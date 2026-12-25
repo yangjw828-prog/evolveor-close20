@@ -1,0 +1,37 @@
+cc1plus: warning: ‘-mavx10.1’ is aliased to 512 bit since GCC14.3 and GCC15.1 while ‘-mavx10.1-256’ and ‘-mavx10.1-512’ will be deprecated in GCC 16 due to all machines 512 bit vector size supported
+cc1plus: warning: ‘-mavx10.1’ is aliased to 512 bit since GCC14.3 and GCC15.1 while ‘-mavx10.1-256’ and ‘-mavx10.1-512’ will be deprecated in GCC 16 due to all machines 512 bit vector size supported
+LP -1036773.2306985414 incumbent -1036533.0912269247
+11 windows core [10, 14, 18, 11, 14, 8, 10, 20, 6, 7, 13] ext [4, 3, 5, 2, 4, 1, 3, 5, 1, 1, 1]
+windows 11 rest -351652.796 UB -1036533.091227
+(95,1374) (169,2782) (167,2900) (104,1457) (164,2480) (102,2024) (121,2436) (216,4009) (85,1535) (80,1350) (71,1103) 
+120s start gap 49.133 unsolved 3
+244s it 1 - gap 49.133 (trial 68.022 model 5.478) unsolved 4 maxt 120.0 tot 487.3 pats 102 |e| 91.5 t 0.002
+368s it 2 - gap 49.133 (trial 49.129 model 22.324) unsolved 4 maxt 120.0 tot 485.6 pats 143 |e| 93.6 t 0.002
+488s it 3 - gap 49.133 (trial 51.423 model 33.153) unsolved 3 maxt 120.0 tot 389.0 pats 166 |e| 68.1 t 0.002
+608s it 4 - gap 49.133 (trial 51.124 model 38.993) unsolved 3 maxt 120.0 tot 439.0 pats 180 |e| 70.0 t 0.002
+730s it 5 S gap 47.990 (trial 47.990 model 40.444) unsolved 3 maxt 120.0 tot 483.3 pats 190 |e| 66.9 t 0.002
+850s it 6 - gap 47.990 (trial 49.322 model 37.258) unsolved 3 maxt 120.0 tot 399.8 pats 213 |e| 44.1 t 0.002
+971s it 7 S gap 43.367 (trial 43.367 model 41.710) unsolved 3 maxt 120.0 tot 405.7 pats 220 |e| 28.1 t 0.002
+1094s it 8 S gap 42.870 (trial 42.870 model 41.273) unsolved 4 maxt 120.0 tot 484.6 pats 231 |e| 18.1 t 0.0032
+1214s it 9 - gap 42.870 (trial 42.781 model 40.921) unsolved 3 maxt 120.0 tot 400.9 pats 238 |e| 15.3 t 0.0032
+1334s it 10 S gap 42.129 (trial 42.129 model 41.195) unsolved 3 maxt 120.0 tot 396.9 pats 244 |e| 14.8 t 0.0032
+1454s it 11 - gap 42.129 (trial 42.221 model 40.697) unsolved 3 maxt 120.0 tot 408.0 pats 257 |e| 15.4 t 0.0032
+1574s it 12 - gap 42.129 (trial 42.151 model 41.079) unsolved 3 maxt 120.0 tot 433.4 pats 261 |e| 15.6 t 0.0032
+1694s it 13 S gap 41.924 (trial 41.924 model 41.400) unsolved 3 maxt 120.0 tot 383.1 pats 264 |e| 16.6 t 0.0032
+1814s it 14 S gap 41.604 (trial 41.604 model 41.088) unsolved 3 maxt 120.0 tot 455.8 pats 270 |e| 10.9 t 0.0032
+1934s it 15 - gap 41.604 (trial 44.113 model 40.793) unsolved 3 maxt 120.0 tot 422.5 pats 281 |e| 10.4 t 0.0032
+2054s it 16 - gap 41.604 (trial 42.471 model 42.111) unsolved 3 maxt 120.0 tot 433.7 pats 282 |e| 17.0 t 0.0019
+2178s it 17 - gap 41.604 (trial 42.303 model 41.900) unsolved 4 maxt 120.0 tot 484.5 pats 284 |e| 12.0 t 0.0046
+2298s it 18 - gap 41.604 (trial 42.273 model 41.641) unsolved 3 maxt 120.0 tot 407.4 pats 291 |e| 10.8 t 0.011
+2418s it 19 - gap 41.604 (trial 42.021 model 40.204) unsolved 3 maxt 120.0 tot 429.4 pats 307 |e| 9.9 t 0.027
+2538s it 20 S gap 40.609 (trial 40.609 model 39.945) unsolved 3 maxt 120.0 tot 426.5 pats 314 |e| 9.6 t 0.027
+[0 t0.0 n2901] [1 t120.0 n9020305*] [2 t120.0 n5927723*] [3 t6.0 n468347] [4 t59.8 n7265029] [5 t0.0 n299] [6 t0.0 n747] [7 t120.0 n5558821*] [8 t0.0 n487] [9 t0.6 n68761] [10 t0.1 n13973] 
+2658s it 21 - gap 40.609 (trial 60.588 model 37.948) unsolved 3 maxt 120.0 tot 398.3 pats 340 |e| 6.8 t 0.042
+2782s it 22 S gap 39.045 (trial 39.045 model 38.485) unsolved 4 maxt 120.0 tot 484.4 pats 344 |e| 7.3 t 0.025
+2902s it 23 S gap 38.295 (trial 38.295 model 37.586) unsolved 3 maxt 120.0 tot 445.9 pats 353 |e| 4.5 t 0.041
+3022s it 24 S gap 37.881 (trial 37.881 model 36.844) unsolved 3 maxt 120.0 tot 444.6 pats 363 |e| 3.7 t 0.065
+3147s it 25 S gap 36.483 (trial 36.483 model 35.939) unsolved 3 maxt 120.0 tot 485.7 pats 369 |e| 3.8 t 0.065
+3267s it 26 - gap 36.483 (trial 54.145 model 34.792) unsolved 3 maxt 120.0 tot 407.0 pats 388 |e| 3.6 t 0.1
+3387s it 27 - gap 36.483 (trial 38.158 model 35.419) unsolved 3 maxt 120.0 tot 390.3 pats 400 |e| 3.1 t 0.063
+3513s it 28 - gap 36.483 (trial 38.616 model 36.426) unsolved 4 maxt 120.0 tot 486.2 pats 406 |e| 3.2 t 0.038
+3638s it 29 - gap 36.483 (trial 37.389 model 37.059) unsolved 4 maxt 120.0 tot 486.1 pats 406 |e| 3.6 t 0.023
