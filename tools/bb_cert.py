@@ -24,7 +24,19 @@ class BB:
         lp.a_matrix_.format_ = highspy.MatrixFormat.kColwise
         lp.a_matrix_.start_ = np.cumsum([0] + [len(c) for c in m.col])
         lp.a_matrix_.index_ = np.array([i for c in m.col for i, _ in c]); lp.a_matrix_.value_ = np.array([float(a) for c in m.col for _, a in c])
-        s.h.passModel(lp); s.ints = np.flatnonzero(m.isint); s.set = {}
+        s.h.setOptionValue('dual_feasibility_tolerance', 1e-9)
+        # Shift costs of columns that have no usable bound on one side, so float noise in the duals
+        # cannot leave an unpayable residual. The checker still uses the true costs.
+        s.openup = [j for j in range(n) if s.ck.iu[j] is None and s.ck.il[j] is not None]
+        s.opendn = [j for j in range(n) if s.ck.il[j] is None and s.ck.iu[j] is not None]
+        s.free = [j for j in range(n) if s.ck.il[j] is None and s.ck.iu[j] is None]
+        print('columns without implied bound: up %d, down %d, both %d' % (len(s.openup), len(s.opendn), len(s.free)), flush=True)
+        s.h.passModel(lp); s.eps = 0; s.shift(1e-8); s.ints = np.flatnonzero(m.isint); s.set = {}
+
+    def shift(s, eps):
+        s.eps = eps
+        for js, sg in ((s.openup, -1), (s.opendn, 1)):
+            for j in js: s.h.changeColCost(j, float(s.m.cost[j]) + sg * eps)
 
     def mult(s, y):
         out = {}
@@ -51,7 +63,10 @@ class BB:
         if st != highspy.HighsModelStatus.kOptimal: return None, None, None
         sol = s.h.getSolution(); mu = s.mult(np.array(sol.row_dual))
         try: b = s.ck.leaf(mu, box, [], True)
-        except check_bound.Bad as e: s.err = str(e); return None, None, np.array(sol.col_value)
+        except check_bound.Bad as e: 
+            s.err = str(e)
+            if s.eps < 1e-3 and (s.openup or s.opendn): s.shift(s.eps * 30); s.set = {**s.set}; return s.solve(box)
+            return None, None, np.array(sol.col_value)
         return {'mult': mu}, b, np.array(sol.col_value)
 
 def main():
