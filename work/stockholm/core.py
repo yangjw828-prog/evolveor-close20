@@ -8,7 +8,7 @@ import numpy as np, highspy
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, '..', '..', 'tools'))
 import mps
 from fractions import Fraction as F
-SC = 100000; inf = highspy.kHighsInf; P = lambda x: x.ctypes.data_as(ctypes.c_void_p)
+SC = 100000; NONE = -(1 << 55); inf = highspy.kHighsInf; P = lambda x: x.ctypes.data_as(ctypes.c_void_p)
 
 def lib(name):
     so = os.path.join(HERE, name + '.so'); src = os.path.join(HERE, name + '.cpp')
@@ -48,7 +48,7 @@ class Net:
                 if le: o[u][0].append(a); o[h][1].append(a)
             for v, (a, b) in o.items():
                 q = (tuple(sorted(a)), tuple(sorted(b))); nid[v] = sig.setdefault(q, len(sig)); s.pivar[k, nid[v]] = v
-        s.n, s.m, s.K = len(sig), M, K; s.u = np.zeros(M, np.int32); s.h = np.zeros(M, np.int32); s.l = np.zeros(M, np.int64); s.lb = -np.ones((K, M), np.int64)
+        s.n, s.m, s.K = len(sig), M, K; s.u = np.zeros(M, np.int32); s.h = np.zeros(M, np.int32); s.l = np.zeros(M, np.int64); s.lb = np.full((K, M), NONE, np.int64)
         s.rowL = {}; s.rowG = {}; seen = {}
         for k, c in enumerate(comps):
             for i, a, u, h, le, b in by[c]:
@@ -60,7 +60,7 @@ class Net:
         for (k, a), i in s.rowG.items():
             r = dict(rows[i]); assert r[s.pivar[k, int(s.h[a])]] == 1 and r[s.pivar[k, int(s.u[a])]] == -1
         s.arcs = arcs; s.xname = [m.cname[s.x[t]] for t in arcs]; s.canname = [m.rname[s.can[t]] for t in arcs]
-        s.N = lib('neg'); s.l3 = s.l * 1000; s.lb3 = s.lb * 1000; s.N.ninit(s.n, M, K, P(s.u), P(s.h), P(s.l3), P(s.lb3)); s.N.neg.argtypes = [ctypes.c_int, ctypes.c_void_p, ctypes.c_longlong, ctypes.c_void_p, ctypes.c_int]
+        s.N = lib('neg'); s.l3 = s.l * 1000; s.lb3 = np.where(s.lb == NONE, NONE, s.lb * 1000); s.N.ninit(s.n, M, K, P(s.u), P(s.h), P(s.l3), P(s.lb3)); s.N.neg.argtypes = [ctypes.c_int, ctypes.c_void_p, ctypes.c_longlong, ctypes.c_void_p, ctypes.c_int]
         s.D = lib('sep'); s.D.init(s.n, M, K, P(s.u), P(s.h), P(s.l), P(s.lb)); s.D.sep.argtypes = [ctypes.c_int, ctypes.c_int, ctypes.c_void_p, ctypes.c_void_p, ctypes.c_double, ctypes.c_int, ctypes.c_void_p, ctypes.c_void_p, ctypes.c_int, ctypes.c_int]
         s.buf = np.zeros(400000, np.int32); s.pot = np.zeros((K, s.n), np.int64); s.start = np.arange(M)
         print('decoded: %d nodes, %d arcs, %d commodities, %d used pairs' % (s.n, M, K, len(s.rowG)), flush=True)

@@ -12,7 +12,7 @@ struct Arc{int u,h; ll l;}; static int n,m,K; static vector<Arc> A; static vecto
 struct Out{int to; int a; int dir;}; static vector<vector<vector<Out>>> G;
 extern "C" void init(int n_,int m_,int K_,const int*u,const int*h,const ll*l,const ll*lb){n=n_;m=m_;K=K_;A.resize(m);
  for(int a=0;a<m;a++)A[a]={u[a],h[a],l[a]}; B.assign(K,vector<ll>(m)); G.assign(K,vector<vector<Out>>(n));
- for(int k=0;k<K;k++)for(int a=0;a<m;a++){B[k][a]=lb[k*m+a]; G[k][A[a].u].push_back({A[a].h,a,1}); if(B[k][a]>=0)G[k][A[a].h].push_back({A[a].u,a,0});}}
+ for(int k=0;k<K;k++)for(int a=0;a<m;a++){B[k][a]=lb[k*m+a]; G[k][A[a].u].push_back({A[a].h,a,1}); if(B[k][a]>-(1LL<<50))G[k][A[a].h].push_back({A[a].u,a,0});}}
 struct Lab{float w; ll c; int v; int par; int a; int dir; bool dead;};
 // labels ordered by weight; cost dominance. start arc a0 (u->h): search h -> u with total cost < -l.
 // pot: K*n potentials (any), used only for the ordering inside equal weights; returns number of cycles written

@@ -10,7 +10,7 @@ extern "C" int neg(int k,const ll*t,ll tol,int*out,int cap){
  vector<int> dn,sn; 
  for(int it=0;it<n+2;it++){ bool ch=false;
   for(int a=0;a<m;a++){ ll c=Lf[a]+t[a]; if(d[U[a]]+c<d[H[a]]){d[H[a]]=d[U[a]]+c;pa[H[a]]=2*a+1;ch=true;}
-   if(B[a]>=0){ ll b=B[a]+t[a]; if(d[H[a]]-b<d[U[a]]-0){ d[U[a]]=d[H[a]]-b; pa[U[a]]=2*a; ch=true;} } }
+   if(B[a]>-(1LL<<50)){ ll b=B[a]+t[a]; if(d[H[a]]-b<d[U[a]]-0){ d[U[a]]=d[H[a]]-b; pa[U[a]]=2*a; ch=true;} } }
   if(!ch)return cnt;
   // look for cycles in predecessor graph
   vector<int> st(n,0); int cyc=0;
