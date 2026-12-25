@@ -1,0 +1,20 @@
+name: verify
+on:
+  push: {paths: ["certificates/**", "tools/**", "tests/**"]}
+  workflow_dispatch:
+permissions: {contents: read}
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install highspy numpy && python tests/test_tools.py
+      - name: replay every committed certificate from the original MPS
+        run: |
+          for d in certificates/*/; do [ -d "$d" ] || continue; i=$(basename "$d"); echo "== $i"
+            python tools/fetch.py "$i"; gunzip -kf "$d/cert.json.gz"
+            python tools/check_gap.py "data/$i.mps.gz" "$d/witness.sol" "$d/cert.json" || echo "::warning::$i still open"
+          done

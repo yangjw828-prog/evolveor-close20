@@ -1,0 +1,142 @@
+{
+ "supportcase39": {
+  "wave": 1,
+  "sha256": "f81ed6f54424a444aa176045b4dcf921f100d696f9d995fba7a2cca9279af406",
+  "upper_public": "-1085083.85682057046",
+  "lower_public": "-1085325.230699",
+  "status": "not_started"
+ },
+ "snp-10-052-052": {
+  "wave": 1,
+  "sha256": "56350ec2e835ec51ad134bbb452697e0cfeb823e4f01f3ff3b65af377ca54df6",
+  "upper_public": "6059234264.4986582121085450028589365556815",
+  "lower_public": "6055563163.869654",
+  "status": "not_started"
+ },
+ "snp-04-052-052": {
+  "wave": 1,
+  "sha256": "d52c2c64a063518517258e3e40bf5dd128f25b59bf0d49d58ac800b9896f513b",
+  "upper_public": "881740229.202574",
+  "lower_public": "880540652.1100941",
+  "status": "not_started"
+ },
+ "tpl-tub-ws1617": {
+  "wave": 1,
+  "sha256": "b1364d3147834de324008686b08508b915e702096141c469b952f9b659691c97",
+  "upper_public": "121065",
+  "lower_public": "120885",
+  "status": "not_started"
+ },
+ "stockholm": {
+  "wave": 1,
+  "sha256": "42f1fa8ba37eaf11999579b09562be30d6b26df151b06dcbaa710dab0eb82498",
+  "upper_public": "122",
+  "lower_public": "106",
+  "status": "not_started"
+ },
+ "siena1": {
+  "wave": 2,
+  "sha256": "8ac80c909a24dc88ddcd6661bb5aed1da7114485c1bc0ea9876cdee37f437fde",
+  "upper_public": "10449008.9",
+  "lower_public": "10219502.195349596",
+  "status": "not_started"
+ },
+ "seqsolve3short4288excess384": {
+  "wave": 2,
+  "sha256": "f21e0e0fd71f39f9297de1b7ed93e16e7ec8536896e6b0afb4bb4c93f76fd8ba",
+  "upper_public": "-40035",
+  "lower_public": "-41168",
+  "status": "not_started"
+ },
+ "splan1": {
+  "wave": 2,
+  "sha256": "7b78023f9fda594582e39f347650d54a626031798a01f6e909fc3ca0e50353ae",
+  "upper_public": "-194385.9533424612",
+  "lower_public": "-201513.19679922966",
+  "status": "not_started"
+ },
+ "z26": {
+  "wave": 2,
+  "sha256": "63ca4683d1311d5e1390472d5dfb880af2a6100dd11a8a08006d90fa1e27b783",
+  "upper_public": "-1198",
+  "lower_public": "-1646",
+  "status": "not_started"
+ },
+ "sct1": {
+  "wave": 2,
+  "sha256": "49423b96c7a5f3c64590ec8f283d0111e4a7730348693e5c1f53df09542fb7a2",
+  "upper_public": "-187.52765083903063",
+  "lower_public": "-199.81870652161473",
+  "status": "not_started"
+ },
+ "t1722": {
+  "wave": 3,
+  "sha256": "c082336ddc966656cc084c90bdb281d50f5729901c8d6e0066196931c6c67daa",
+  "upper_public": "108953",
+  "lower_public": null,
+  "status": "not_started"
+ },
+ "t1717": {
+  "wave": 3,
+  "sha256": "f2672f9861745d4c8925a40c7cf9344870c7b2da6136b1d331b176e4e22fc8bb",
+  "upper_public": "158260",
+  "lower_public": "137323.70814993372",
+  "status": "not_started"
+ },
+ "tokyometro": {
+  "wave": 3,
+  "sha256": "18ac2912e6f03494a044463b17296d70d2cb97e094f3def29cba2faa764a17cc",
+  "upper_public": "8263.1",
+  "lower_public": "7117.5",
+  "status": "not_started"
+ },
+ "scpm1": {
+  "wave": 3,
+  "sha256": "fef145329bf9dd25fd9ff59a51816c044adf41ae627a23ab8c93eeb31cffed41",
+  "upper_public": "537",
+  "lower_public": "416",
+  "status": "not_started"
+ },
+ "shipsched": {
+  "wave": 3,
+  "sha256": "152d733821a90eae633bef181fe0e0907dc23e6a8afa8413bc98c22cc115b9f1",
+  "upper_public": "111919.8337342348",
+  "lower_public": "85777.6824670317",
+  "status": "not_started"
+ },
+ "set3-16": {
+  "wave": 4,
+  "sha256": "2f5e7e75a84cb4dc3fc5b43f011fd2d4a8acdef3bcb4a117ed812e6a2b9fcad5",
+  "upper_public": "134040.40975228781",
+  "lower_public": "101848.66004485569",
+  "status": "not_started"
+ },
+ "set3-09": {
+  "wave": 4,
+  "sha256": "e33898791dd888af8a025d438ec1fb7a7bb6c5f3aaf847ea5d234a2fed0bb631",
+  "upper_public": "176497.152425682499961401493852",
+  "lower_public": null,
+  "status": "not_started"
+ },
+ "scpn2": {
+  "wave": 4,
+  "sha256": "4dd5529879b2bde7051913d61968c9e731e226d3cf6e84eedb4ef0de735fbc69",
+  "upper_public": "485",
+  "lower_public": "352",
+  "status": "not_started"
+ },
+ "neos-4535459-waipa": {
+  "wave": 4,
+  "sha256": null,
+  "upper_public": "22614615",
+  "lower_public": "15474160.819061",
+  "status": "not_started"
+ },
+ "dlr2": {
+  "wave": 4,
+  "sha256": null,
+  "upper_public": "18265839.45029593",
+  "lower_public": "11601762.345761254",
+  "status": "not_started"
+ }
+}

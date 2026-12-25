@@ -1,0 +1,42 @@
+name: solve
+run-name: "${{ inputs.instance }} · ${{ inputs.script }}"
+on:
+  workflow_dispatch:
+    inputs:
+      instance: {description: instance name, required: true}
+      script: {description: "python script in the repo, called as: script model out.json --minutes M", default: tools/bb_cert.py}
+      args: {description: extra arguments, default: ""}
+      minutes: {description: search minutes (max 330), default: "300"}
+      resume_run: {description: run id whose out.json to resume, default: ""}
+permissions: {contents: read, actions: read}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    env:
+      I: ${{ inputs.instance }}
+      S: ${{ inputs.script }}
+      A: ${{ inputs.args }}
+      M: ${{ inputs.minutes }}
+      R: ${{ inputs.resume_run }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install highspy numpy scipy ortools python-sat && nproc && free -g
+      - run: python tools/fetch.py "$I"
+      - if: inputs.resume_run != ''
+        run: gh run download "$R" -n "$I" -D prev
+      - name: search
+        run: |
+          mkdir -p out; [ -f prev/out.json ] && A="$A --resume prev/out.json"
+          python "$S" "data/$I.mps.gz" out/out.json --minutes "$M" $A 2>&1 | tee out/log.txt
+      - name: exact replay
+        if: always()
+        run: |
+          [ -f out/out.json ] && timeout 1200 python tools/check_bound.py "data/$I.mps.gz" out/out.json | tee out/bound.json
+          for s in out/best.sol data/$I.sol.gz; do [ -f "$s" ] && timeout 1200 python tools/check_primal.py "data/$I.mps.gz" "$s" | tee "out/primal-$(basename $s).json"; done; true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: "${{ inputs.instance }}", path: out, retention-days: 90}
