@@ -1,0 +1,1 @@
+root LP gave no usable dual: residual -3.63798e-13 on unbounded column ID405
