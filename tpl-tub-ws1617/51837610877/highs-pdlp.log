@@ -1,0 +1,41 @@
+LP has 327647 rows; 566941 cols; 2233309 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [1e+00, 1e+04]
+  Bound   [1e+00, 8e+01]
+  RHS     [1e+00, 8e+01]
+Presolving model
+327647 rows, 566941 cols, 2233309 nonzeros 0s
+Initial sweep removes 0 + 1067 = 1067 / 566941 empty + fixed columns
+Initial sweep identifies 455 + 228 + 299 = 982 / 327647 empty + singleton + redundant rows
+304747 rows, 532614 cols, 1857259 nonzeros 1s
+Presolve reductions: rows 304747(-22900); columns 532614(-34327); nonzeros 1857259(-376050) 
+Presolve reductions: rows 304747(-22900); columns 532614(-34327); nonzeros 1857259(-376050) 
+Solving the presolved LP
+WARNING: Solution optimality conditions: Before postsolve
+Using active cost norm =      500; active bound norm =      140
+num/max    438 /  0.00248 (relative      9 / 1.76e-05) primal infeasibilities     (tolerance = 1e-05)
+num/max    178 / 0.000362 (relative      0 / 7.23e-07)   dual infeasibilities     (tolerance = 1e-05)
+num/max      0 /  2.9e-13 (relative      0 / 2.06e-15) primal residual errors     (tolerance = 1e-07)
+num/max      0 / 7.65e-08 (relative      0 / 1.53e-10)   dual residual errors     (tolerance = 1e-07)
+                                         0 / 2.09e-08  P-D objective error        (tolerance = 1e-07)
+WARNING: LP solver claims optimality, but with
+WARNING:    num/max      9 / 1.76e-05 relative primal infeasibilities (tolerance = 1e-05)
+Model status is "Optimal" since relative violation of tolerances is no more than     1.76
+Performed postsolve
+WARNING: Solution optimality conditions
+Using active cost norm =    1e+04; active bound norm =       76
+num/max    438 /  0.00248 (relative     35 / 3.23e-05) primal infeasibilities     (tolerance = 1e-05)
+num/max    178 / 0.000362 (relative      0 / 3.62e-08)   dual infeasibilities     (tolerance = 1e-05)
+num/max      0 /        0 (relative      0 /        0) primal residual errors     (tolerance = 1e-07)
+num/max      0 / 7.65e-08 (relative      0 / 7.65e-12)   dual residual errors     (tolerance = 1e-07)
+                                         1 / 2.71e-07  P-D objective error        (tolerance = 1e-07)
+WARNING: LP solver claims optimality, but with
+WARNING:    num/max     35 / 3.23e-05 relative primal infeasibilities (tolerance = 1e-05)
+WARNING:                     2.71e-07 relative P-D objective error    (tolerance = 1e-07)
+Model status is "Optimal" since relative violation of tolerances is no more than     3.23
+Model status        : Optimal
+PDLP      iterations: 23840
+Objective value     :  1.2069796933e+05
+P-D objective error :  2.7071180869e-07
+HiGHS run time      :        377.17

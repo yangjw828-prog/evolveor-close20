@@ -1,0 +1,179 @@
+42s cols 566941 rows 327647 nnz 2233596 cols Counter({'x': 468094, 'z': 57299, 'a': 28484, 'w': 7911, 'c': 3357, 'n': 855, 'd': 855, 'b': 86}) rows Counter({'conf': 150683, 'grp': 133769, 'stu': 28484, 'gpen': 7713, 'gone': 3357, 'amt': 931, 'cap': 931, 'min': 855, 'room': 838, 'tut': 86})
+projected U 121064.0 row viol 0.0 bound viol 0.0
+Running HiGHS 1.16.1 (git hash: ae2dc9e): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.1 (git hash: ae2dc9e): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.1 (git hash: ae2dc9e): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+LP pdlp HighsModelStatus.kOptimal 120697.96933299954 379s
+LP ipm HighsModelStatus.kOptimal 120698.03424047232 541s
+== highs-ipm.log
+Running crossover as requested
+    Primal residual before push phase:                  8.55e-08
+    Dual residual before push phase:                    2.65e-06
+    Number of dual pushes required:                     138188
+    Number of primal pushes required:                   50005
+Summary
+    Runtime:                                            539.76s
+    Status interior point solve:                        optimal
+    Status crossover:                                   optimal
+    objective value:                                    1.20698034e+05
+    interior solution primal residual (abs/rel):        8.67e-12 / 3.92e-14
+    interior solution dual residual (abs/rel):          5.64e-10 / 5.64e-14
+    interior solution objective gap (abs/rel):          8.46e-05 / 7.01e-10
+    basic solution primal infeasibility:                3.56e-13
+    basic solution dual infeasibility:                  9.59e-10
+Ipx: IPM       optimal
+Ipx: Crossover optimal
+Performed postsolve
+Solving the original LP from the solution after postsolve
+Model status        : Optimal
+IPM       iterations: 106
+Crossover iterations: 31036
+Objective value     :  1.2069803424e+05
+P-D objective error :  0.0000000000e+00
+HiGHS run time      :        540.28
+
+== highs-pdlp.log
+num/max    438 /  0.00248 (relative      9 / 1.76e-05) primal infeasibilities     (tolerance = 1e-05)
+num/max    178 / 0.000362 (relative      0 / 7.23e-07)   dual infeasibilities     (tolerance = 1e-05)
+num/max      0 /  2.9e-13 (relative      0 / 2.06e-15) primal residual errors     (tolerance = 1e-07)
+num/max      0 / 7.65e-08 (relative      0 / 1.53e-10)   dual residual errors     (tolerance = 1e-07)
+                                         0 / 2.09e-08  P-D objective error        (tolerance = 1e-07)
+WARNING: LP solver claims optimality, but with
+WARNING:    num/max      9 / 1.76e-05 relative primal infeasibilities (tolerance = 1e-05)
+Model status is "Optimal" since relative violation of tolerances is no more than     1.76
+Performed postsolve
+WARNING: Solution optimality conditions
+Using active cost norm =    1e+04; active bound norm =       76
+num/max    438 /  0.00248 (relative     35 / 3.23e-05) primal infeasibilities     (tolerance = 1e-05)
+num/max    178 / 0.000362 (relative      0 / 3.62e-08)   dual infeasibilities     (tolerance = 1e-05)
+num/max      0 /        0 (relative      0 /        0) primal residual errors     (tolerance = 1e-07)
+num/max      0 / 7.65e-08 (relative      0 / 7.65e-12)   dual residual errors     (tolerance = 1e-07)
+                                         1 / 2.71e-07  P-D objective error        (tolerance = 1e-07)
+WARNING: LP solver claims optimality, but with
+WARNING:    num/max     35 / 3.23e-05 relative primal infeasibilities (tolerance = 1e-05)
+WARNING:                     2.71e-07 relative P-D objective error    (tolerance = 1e-07)
+Model status is "Optimal" since relative violation of tolerances is no more than     3.23
+Model status        : Optimal
+PDLP      iterations: 23840
+Objective value     :  1.2069796933e+05
+P-D objective error :  2.7071180869e-07
+HiGHS run time      :        377.17
+
+== highs-simplex.log
+      53109     2.2100681395e+04 Pr: 21970(121975); Du: 0(6.55317e-06) 399.9s
+      53735     2.2100681651e+04 Pr: 22097(153284); Du: 0(7.73251e-06) 406.0s
+      54340     2.2100681843e+04 Pr: 21991(173769); Du: 0(7.26591e-06) 411.8s
+      54960     2.2100682035e+04 Pr: 21973(183513); Du: 0(7.47058e-06) 417.5s
+      55590     2.2100682248e+04 Pr: 21921(102418); Du: 0(6.47654e-06) 423.2s
+      56207     2.2100682432e+04 Pr: 21866(99019); Du: 0(7.01407e-06) 428.7s
+      56829     2.2100682625e+04 Pr: 21835(72257.8); Du: 0(6.76598e-06) 434.5s
+      57473     2.2100682799e+04 Pr: 21854(71508.1); Du: 0(7.42735e-06) 440.5s
+      58082     2.2100683010e+04 Pr: 21820(96750.8); Du: 0(7.48244e-06) 445.5s
+      58709     2.2100683188e+04 Pr: 21752(68466.4); Du: 0(7.66655e-06) 450.6s
+      59636     2.2100683524e+04 Pr: 21753(75923.3); Du: 0(7.38623e-06) 458.3s
+      60264     2.2100683789e+04 Pr: 21658(239165); Du: 0(6.99308e-06) 463.6s
+      60889     2.2100684096e+04 Pr: 21702(186972); Du: 0(6.27915e-06) 469.5s
+      62910     4.2847797041e+04 Pr: 21296(110849); Du: 0(7.62112e-06) 475.4s
+      63547     4.2847797216e+04 Pr: 21322(348801); Du: 0(7.52111e-06) 481.3s
+      64178     4.2847797494e+04 Pr: 21122(61847.6); Du: 0(6.86201e-06) 486.8s
+      64794     4.2847797750e+04 Pr: 21047(47320.8); Du: 0(7.20739e-06) 492.2s
+      65465     4.2847798052e+04 Pr: 20956(39384.7); Du: 0(8.1135e-06) 497.8s
+      66077     4.2847798200e+04 Pr: 20918(62433.7); Du: 0(6.90659e-06) 503.2s
+      66768     4.4396807854e+04 Pr: 20946(49490.3); Du: 0(6.8654e-06) 508.8s
+      67714     4.8817831765e+04 Pr: 20964(96783); Du: 0(7.60993e-06) 513.8s
+      68325     4.8817831927e+04 Pr: 20922(191092); Du: 0(7.60214e-06) 519.1s
+      68948     4.8817832108e+04 Pr: 20917(68515.3); Du: 0(8.79425e-06) 524.8s
+      69596     4.8817832229e+04 Pr: 20827(101769); Du: 0(7.34867e-06) 530.1s
+      70581     4.8817832443e+04 Pr: 20846(80453.1); Du: 0(6.99777e-06) 537.4s
+
+v 120 U-LP 4.50 {'x': np.float64(3.46), 'a': 0.0, 'c': np.float64(1.0), 'd': 0.0, 'w': np.float64(0.04), 'b': 0.0} frac {'n': 9, 'w': 11, 'x': 28, 'z': 7} T 10 preN 0 nfrac [('ts-2-1', np.float64(0.174), 0), ('ts-32-1', np.float64(0.896), 1), ('ts-4-1', np.float64(1.784), 1), ('ts-3-1', np.float64(0.493), 1), ('ts-23-1', np.float64(0.78), 1), ('ts-18-1', np.float64(0.043), 0), ('ts-31-1', np.float64(1.614), 2), ('ts-16-1', np.float64(0.708), 1), ('ts-9-1', np.float64(1.508), 1)]
+v 121 U-LP 9.00 {'x': np.float64(9.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'n': 10, 'w': 12, 'x': 6} T 6 preN 0 nfrac [('ts-32-1', np.float64(0.104), 0), ('ts-24-1', np.float64(0.408), 1), ('ts-10-1', np.float64(1.351), 1), ('ts-4-1', np.float64(0.091), 0), ('ts-3-1', np.float64(0.136), 1), ('ts-23-1', np.float64(0.136), 0), ('ts-18-1', np.float64(0.091), 0), ('ts-31-1', np.float64(0.136), 0), ('ts-16-1', np.float64(0.136), 1), ('ts-9-1', np.float64(0.409), 0)]
+v 122 U-LP 30.75 {'x': np.float64(30.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.75), 'b': 0.0} frac {'n': 10, 'w': 10, 'x': 2} T 3 preN 0 nfrac [('ts-2-1', np.float64(0.167), 0), ('ts-24-1', np.float64(0.592), 0), ('ts-4-1', np.float64(0.125), 0), ('ts-3-1', np.float64(0.167), 1), ('ts-23-1', np.float64(0.083), 0), ('ts-16-1', np.float64(0.292), 0), ('ts-17-1', np.float64(0.2), 0), ('ts-31-1', np.float64(0.25), 0), ('ts-9-1', np.float64(0.083), 1), ('ts-30-1', np.float64(1.042), 1)]
+v 123 U-LP 3.00 {'x': np.float64(3.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'n': 3, 'w': 3} T 1 preN 0 nfrac [('ts-18-1', np.float64(0.067), 0), ('ts-3-1', np.float64(0.133), 0), ('ts-17-1', np.float64(0.8), 1)]
+v 124 U-LP 18.00 {'x': np.float64(18.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'n': 2, 'w': 2} T 1 preN 0 nfrac [('ts-2-1', np.float64(0.659), 1), ('ts-3-1', np.float64(0.341), 0)]
+v 125 U-LP 0.00 {'x': np.float64(0.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {} T 1 preN 1 nfrac []
+v 126 U-LP 6.60 {'x': np.float64(5.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(1.6), 'b': 0.0} frac {'n': 7, 'w': 13, 'x': 52, 'z': 6} T 10 preN 0 nfrac [('ts-10-1', np.float64(0.565), 1), ('ts-4-1', np.float64(0.317), 0), ('ts-3-1', np.float64(0.825), 1), ('ts-23-1', np.float64(0.948), 1), ('ts-16-1', np.float64(0.345), 1), ('ts-17-1', np.float64(0.733), 1), ('ts-9-1', np.float64(0.267), 0)]
+v 128 U-LP -0.63 {'x': np.float64(-0.63), 'a': 0.0, 'c': np.float64(0.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 8, 'z': 2} T 4 preN 4 nfrac []
+v 129 U-LP -0.60 {'x': np.float64(-2.1), 'a': 0.0, 'c': np.float64(1.5), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 99, 'z': 30} T 16 preN 16 nfrac []
+v 130 U-LP 1.00 {'x': np.float64(1.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 14, 'z': 4} T 13 preN 13 nfrac []
+v 131 U-LP 0.00 {'x': np.float64(0.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 8} T 7 preN 7 nfrac []
+v 132 U-LP 1.00 {'x': np.float64(2.0), 'a': 0.0, 'c': np.float64(-1.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 58, 'z': 9} T 12 preN 12 nfrac []
+v 133 U-LP 6.56 {'x': np.float64(8.56), 'a': 0.0, 'c': np.float64(-2.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'n': 8, 'w': 18, 'x': 150, 'z': 33} T 14 preN 0 nfrac [('ts-8-1', np.float64(0.902), 1), ('ts-2-1', np.float64(0.669), 1), ('ts-10-1', np.float64(0.862), 1), ('ts-11-1', np.float64(0.663), 0), ('ts-4-1', np.float64(1.306), 1), ('ts-12-1', np.float64(2.301), 2), ('ts-9-1', np.float64(0.354), 1), ('ts-1-1', np.float64(0.943), 1)]
+v 134 U-LP 37.47 {'x': np.float64(39.0), 'a': 0.0, 'c': np.float64(2.0), 'd': np.float64(-3.53), 'w': np.float64(0.0), 'b': 0.0} frac {'n': 14, 'w': 19, 'x': 12} T 7 preN 0 nfrac [('ts-8-1', np.float64(0.64), 1), ('ts-2-1', np.float64(0.206), 0), ('ts-10-1', np.float64(0.284), 1), ('ts-1-1', np.float64(0.724), 0), ('ts-11-1', np.float64(0.318), 1), ('ts-12-1', np.float64(0.619), 0), ('ts-3-1', np.float64(0.734), 1), ('ts-5-1', np.float64(0.912), 1), ('ts-4-1', np.float64(0.322), 1), ('ts-18-1', np.float64(0.182), 0), ('ts-17-1', np.float64(0.147), 0), ('ts-9-1', np.float64(0.25), 0)]
+v 135 U-LP 17.48 {'x': np.float64(13.48), 'a': 0.0, 'c': np.float64(4.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'n': 11, 'w': 26, 'x': 128, 'z': 46} T 17 preN 0 nfrac [('ts-8-1', np.float64(1.407), 2), ('ts-2-1', np.float64(0.309), 1), ('ts-10-1', np.float64(1.559), 1), ('ts-1-1', np.float64(0.5), 1), ('ts-11-1', np.float64(1.018), 1), ('ts-4-1', np.float64(1.628), 1), ('ts-5-1', np.float64(1.736), 1), ('ts-18-1', np.float64(0.736), 0), ('ts-17-1', np.float64(0.103), 1), ('ts-9-1', np.float64(0.292), 0), ('ts-19-1', np.float64(1.714), 2)]
+v 136 U-LP 3.00 {'x': np.float64(2.0), 'a': np.float64(0.0), 'c': np.float64(1.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 64, 'z': 15} T 23 preN 23 nfrac []
+v 137 U-LP 0.00 {'x': np.float64(0.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 2} T 22 preN 0 nfrac []
+v 138 U-LP 0.00 {'x': np.float64(0.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {} T 1 preN 0 nfrac []
+v 139 U-LP 0.00 {'x': np.float64(0.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {} T 3 preN 0 nfrac []
+v 140 U-LP 0.50 {'x': np.float64(0.5), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 2} T 9 preN 0 nfrac []
+v 141 U-LP 4.00 {'x': np.float64(4.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 12, 'z': 2} T 6 preN 6 nfrac []
+v 142 U-LP 1.00 {'x': np.float64(-1.0), 'a': 0.0, 'c': np.float64(2.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 14} T 6 preN 6 nfrac []
+v 144 U-LP 0.00 {'x': np.float64(0.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'w': 6} T 5 preN 0 nfrac []
+v 145 U-LP -0.12 {'x': np.float64(-0.12), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 64, 'z': 8} T 29 preN 29 nfrac []
+v 146 U-LP 4.42 {'x': np.float64(4.25), 'a': np.float64(0.0), 'c': np.float64(0.17), 'd': np.float64(0.0), 'w': np.float64(0.0), 'b': 0.0} frac {'x': 211, 'z': 62} T 32 preN 32 nfrac []
+v 147 U-LP 6.00 {'x': np.float64(4.0), 'a': np.float64(0.0), 'c': np.float64(2.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 124, 'z': 40} T 13 preN 13 nfrac []
+v 148 U-LP 0.42 {'x': np.float64(0.42), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'w': 6, 'x': 8} T 7 preN 0 nfrac []
+v 150 U-LP -0.08 {'x': np.float64(-0.08), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'w': 4, 'x': 12} T 4 preN 0 nfrac []
+v 152 U-LP 7.27 {'x': np.float64(8.27), 'a': 0.0, 'c': np.float64(-1.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'n': 4, 'w': 9, 'x': 120, 'z': 35} T 17 preN 0 nfrac [('ts-2-1', np.float64(0.816), 1), ('ts-10-1', np.float64(2.457), 2), ('ts-4-1', np.float64(2.683), 3), ('ts-9-1', np.float64(1.044), 2)]
+v 153 U-LP 1.66 {'x': np.float64(-0.34), 'a': 0.0, 'c': np.float64(2.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 98, 'z': 28} T 22 preN 22 nfrac []
+v 154 U-LP 9.21 {'x': np.float64(11.21), 'a': 0.0, 'c': np.float64(-2.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'w': 16, 'x': 172, 'z': 40} T 28 preN 0 nfrac []
+v 155 U-LP 21.50 {'x': np.float64(23.5), 'a': 0.0, 'c': np.float64(-2.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 196, 'z': 42} T 20 preN 20 nfrac []
+v 156 U-LP 13.75 {'x': np.float64(10.75), 'a': 0.0, 'c': np.float64(3.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 183, 'z': 34} T 26 preN 26 nfrac []
+v 158 U-LP 5.58 {'x': np.float64(4.94), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.64), 'b': 0.0} frac {'n': 7, 'w': 16, 'x': 30, 'z': 4} T 12 preN 0 nfrac [('ts-10-1', np.float64(0.922), 1), ('ts-25-1', np.float64(1.059), 1), ('ts-3-1', np.float64(0.441), 0), ('ts-23-1', np.float64(0.459), 0), ('ts-18-1', np.float64(0.419), 1), ('ts-17-1', np.float64(0.5), 1), ('ts-9-1', np.float64(0.2), 1)]
+v 159 U-LP 7.00 {'x': np.float64(5.0), 'a': 0.0, 'c': np.float64(2.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 70, 'z': 8} T 11 preN 11 nfrac []
+v 160 U-LP -1.00 {'x': np.float64(-1.0), 'a': 0.0, 'c': np.float64(0.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 44, 'z': 8} T 13 preN 13 nfrac []
+v 161 U-LP 14.00 {'x': np.float64(12.0), 'a': 0.0, 'c': np.float64(2.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'n': 7, 'w': 17, 'x': 46, 'z': 10} T 14 preN 0 nfrac [('ts-8-1', np.float64(0.905), 1), ('ts-15-1', np.float64(0.667), 1), ('ts-3-1', np.float64(1.186), 1), ('ts-18-1', np.float64(0.606), 0), ('ts-17-1', np.float64(0.435), 1), ('ts-16-1', np.float64(0.409), 1), ('ts-19-1', np.float64(0.792), 1)]
+v 162 U-LP 0.00 {'x': np.float64(0.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {} T 4 preN 4 nfrac []
+v 163 U-LP -3.52 {'x': np.float64(-0.52), 'a': 0.0, 'c': np.float64(-3.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 24, 'z': 5} T 6 preN 6 nfrac []
+v 165 U-LP 2.33 {'x': np.float64(1.33), 'a': 0.0, 'c': np.float64(1.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'n': 3, 'w': 17, 'x': 46, 'z': 9} T 13 preN 0 nfrac [('ts-18-1', np.float64(2.583), 2), ('ts-17-1', np.float64(0.75), 1), ('ts-16-1', np.float64(0.667), 1)]
+v 166 U-LP 4.17 {'x': np.float64(1.17), 'a': 0.0, 'c': np.float64(3.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'n': 13, 'w': 32, 'x': 139, 'z': 30} T 29 preN 0 nfrac [('ts-17-1', np.float64(0.785), 0), ('ts-31-1', np.float64(2.463), 3), ('ts-8-1', np.float64(2.525), 3), ('ts-10-1', np.float64(0.795), 1), ('ts-24-1', np.float64(1.711), 1), ('ts-29-1', np.float64(1.627), 1), ('ts-11-1', np.float64(0.914), 2), ('ts-9-1', np.float64(0.929), 1), ('ts-25-1', np.float64(1.992), 2), ('ts-18-1', np.float64(0.424), 1), ('ts-16-1', np.float64(1.411), 1), ('ts-1-1', np.float64(1.648), 2)]
+v 168 U-LP -0.31 {'x': np.float64(-0.31), 'a': 0.0, 'c': np.float64(0.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 83, 'z': 18} T 8 preN 8 nfrac []
+v 169 U-LP 2.00 {'x': np.float64(0.0), 'a': 0.0, 'c': np.float64(2.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'w': 2, 'x': 42, 'z': 8} T 15 preN 0 nfrac []
+v 171 U-LP 0.97 {'x': np.float64(1.89), 'a': 0.0, 'c': np.float64(-0.92), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 106, 'z': 37} T 22 preN 22 nfrac []
+v 172 U-LP -3.96 {'x': np.float64(-3.96), 'a': 0.0, 'c': np.float64(0.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'n': 3, 'w': 9, 'x': 6, 'z': 4} T 8 preN 0 nfrac [('ts-11-1', np.float64(1.933), 2), ('ts-16-1', np.float64(0.087), 1), ('ts-9-1', np.float64(1.98), 2)]
+v 173 U-LP 0.00 {'x': np.float64(0.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 23, 'z': 4} T 6 preN 6 nfrac []
+v 174 U-LP 6.50 {'x': np.float64(4.5), 'a': 0.0, 'c': np.float64(2.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'n': 4, 'w': 23, 'x': 58, 'z': 13} T 18 preN 0 nfrac [('ts-24-1', np.float64(0.767), 1), ('ts-4-1', np.float64(2.332), 3), ('ts-17-1', np.float64(0.557), 1), ('ts-16-1', np.float64(1.344), 0)]
+v 175 U-LP 0.00 {'x': np.float64(0.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {} T 2 preN 2 nfrac []
+v 176 U-LP 41.00 {'x': np.float64(41.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'n': 14, 'w': 17, 'x': 12, 'z': 2} T 4 preN 0 nfrac [('ts-8-1', np.float64(0.172), 0), ('ts-10-1', np.float64(0.472), 0), ('ts-24-1', np.float64(0.22), 0), ('ts-29-1', np.float64(0.207), 0), ('ts-25-1', np.float64(0.389), 1), ('ts-11-1', np.float64(0.086), 0), ('ts-15-1', np.float64(0.206), 1), ('ts-23-1', np.float64(0.171), 0), ('ts-18-1', np.float64(0.011), 0), ('ts-22-1', np.float64(0.314), 0), ('ts-16-1', np.float64(0.189), 1), ('ts-9-1', np.float64(0.233), 0)]
+v 177 U-LP 12.00 {'x': np.float64(10.0), 'a': 0.0, 'c': np.float64(2.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'n': 12, 'w': 17, 'x': 4} T 8 preN 0 nfrac [('ts-2-1', np.float64(0.076), 0), ('ts-15-1', np.float64(0.4), 1), ('ts-3-1', np.float64(0.857), 0), ('ts-31-1', np.float64(0.933), 1), ('ts-17-1', np.float64(0.067), 1), ('ts-8-1', np.float64(0.6), 1), ('ts-23-1', np.float64(0.067), 0), ('ts-22-1', np.float64(0.8), 1), ('ts-29-1', np.float64(0.2), 0), ('ts-11-1', np.float64(0.067), 0), ('ts-9-1', np.float64(0.133), 0), ('ts-12-1', np.float64(0.8), 0)]
+v 178 U-LP 1.37 {'x': np.float64(1.37), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'n': 2, 'w': 6, 'x': 107, 'z': 20} T 29 preN 0 nfrac [('ts-25-8', np.float64(1.659), 1), ('ts-23-8', np.float64(0.341), 1)]
+v 179 U-LP 1.96 {'x': np.float64(-1.13), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(3.09), 'b': 0.0} frac {'w': 12, 'x': 46, 'z': 10} T 25 preN 0 nfrac []
+v 180 U-LP 1.00 {'x': np.float64(1.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'w': 25, 'x': 32, 'z': 8} T 12 preN 0 nfrac []
+v 181 U-LP -0.37 {'x': np.float64(-0.37), 'a': 0.0, 'c': np.float64(0.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'w': 6, 'x': 16, 'z': 4} T 7 preN 0 nfrac []
+v 182 U-LP 3.48 {'x': np.float64(3.48), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'w': 21, 'x': 123, 'z': 22} T 11 preN 0 nfrac []
+v 183 U-LP 0.00 {'x': np.float64(0.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'w': 4} T 3 preN 0 nfrac []
+v 184 U-LP -12.95 {'x': np.float64(-11.29), 'a': 0.0, 'c': np.float64(-1.67), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'n': 7, 'w': 47, 'x': 384, 'z': 99} T 76 preN 0 nfrac [('ts-17-1', np.float64(1.818), 1), ('ts-10-1', np.float64(2.544), 4), ('ts-24-1', np.float64(2.777), 3), ('ts-11-1', np.float64(3.998), 4), ('ts-4-1', np.float64(3.991), 4), ('ts-18-1', np.float64(1.114), 2), ('ts-16-1', np.float64(3.758), 2)]
+v 185 U-LP 1.86 {'x': np.float64(3.86), 'a': 0.0, 'c': np.float64(-2.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'n': 10, 'w': 14, 'x': 4} T 10 preN 0 nfrac [('ts-32-1', np.float64(1.143), 1), ('ts-24-1', np.float64(0.2), 1), ('ts-25-1', np.float64(0.4), 0), ('ts-12-1', np.float64(0.667), 1), ('ts-23-1', np.float64(0.391), 0), ('ts-18-1', np.float64(0.067), 0), ('ts-17-1', np.float64(0.4), 0), ('ts-16-1', np.float64(0.2), 1), ('ts-33-1', np.float64(1.6), 1), ('ts-26-1', np.float64(0.933), 1)]
+v 186 U-LP 34.52 {'x': np.float64(25.52), 'a': 0.0, 'c': np.float64(9.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'n': 11, 'w': 50, 'x': 335, 'z': 74} T 66 preN 0 nfrac [('ts-2-1', np.float64(1.896), 1), ('ts-3-1', np.float64(3.846), 4), ('ts-17-1', np.float64(0.704), 0), ('ts-10-1', np.float64(1.662), 1), ('ts-24-1', np.float64(0.992), 1), ('ts-23-1', np.float64(3.808), 4), ('ts-11-1', np.float64(3.002), 4), ('ts-4-1', np.float64(2.15), 3), ('ts-9-1', np.float64(1.069), 1), ('ts-25-1', np.float64(3.306), 4), ('ts-16-1', np.float64(1.565), 1)]
+v 187 U-LP 12.00 {'x': np.float64(12.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'n': 17, 'w': 23, 'x': 6, 'z': 2} T 8 preN 0 nfrac [('ts-8-1', np.float64(0.411), 0), ('ts-2-1', np.float64(0.028), 0), ('ts-10-1', np.float64(0.528), 0), ('ts-24-1', np.float64(0.333), 1), ('ts-29-1', np.float64(0.586), 1), ('ts-25-1', np.float64(0.194), 1), ('ts-15-1', np.float64(0.207), 0), ('ts-4-1', np.float64(0.603), 0), ('ts-3-1', np.float64(0.841), 0), ('ts-5-1', np.float64(0.552), 1), ('ts-23-1', np.float64(0.222), 0), ('ts-18-1', np.float64(0.25), 1)]
+v 188 U-LP 1.63 {'x': np.float64(1.63), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'n': 2, 'w': 12, 'x': 20, 'z': 2} T 7 preN 0 nfrac [('ts-4-1', np.float64(0.668), 1), ('ts-16-1', np.float64(0.332), 1)]
+v 189 U-LP -1.00 {'x': np.float64(-1.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 66, 'z': 4} T 23 preN 23 nfrac []
+v 190 U-LP -1.00 {'x': np.float64(-1.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 12} T 6 preN 6 nfrac []
+v 191 U-LP 0.22 {'x': np.float64(3.22), 'a': np.float64(0.0), 'c': np.float64(-3.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 92, 'z': 17} T 9 preN 9 nfrac []
+v 192 U-LP 1.00 {'x': np.float64(1.0), 'a': 0.0, 'c': np.float64(0.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 88, 'z': 22} T 3 preN 3 nfrac []
+v 193 U-LP 8.00 {'x': np.float64(10.0), 'a': 0.0, 'c': np.float64(-2.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 219, 'z': 47} T 24 preN 24 nfrac []
+v 195 U-LP -0.41 {'x': np.float64(-0.41), 'a': 0.0, 'c': np.float64(0.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 157, 'z': 28} T 57 preN 57 nfrac []
+v 196 U-LP 9.96 {'x': np.float64(7.96), 'a': 0.0, 'c': np.float64(2.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 104, 'z': 24} T 9 preN 9 nfrac []
+v 197 U-LP -1.00 {'x': np.float64(-1.0), 'a': 0.0, 'c': np.float64(0.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 33, 'z': 5} T 8 preN 8 nfrac []
+v 198 U-LP -0.00 {'x': np.float64(-0.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 6, 'z': 2} T 15 preN 15 nfrac []
+v 199 U-LP 0.00 {'x': np.float64(0.0), 'a': np.float64(0.0), 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {} T 1 preN 1 nfrac []
+v 200 U-LP 0.00 {'x': np.float64(0.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {} T 1 preN 1 nfrac []
+v 201 U-LP 0.00 {'x': np.float64(0.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {} T 1 preN 1 nfrac []
+v 202 U-LP 0.00 {'x': np.float64(0.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {} T 2 preN 2 nfrac []
+v 203 U-LP 0.00 {'x': np.float64(0.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {} T 2 preN 2 nfrac []
+v 204 U-LP 0.00 {'x': np.float64(0.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {} T 1 preN 1 nfrac []
+v 205 U-LP 0.00 {'x': np.float64(0.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {} T 1 preN 1 nfrac []
+v 206 U-LP 0.58 {'x': np.float64(-0.42), 'a': 0.0, 'c': np.float64(0.0), 'd': 0.0, 'w': np.float64(1.0), 'b': 0.0} frac {'n': 2, 'w': 14, 'x': 72, 'z': 20} T 30 preN 0 nfrac [('ts-23-1', np.float64(3.593), 4), ('ts-18-1', np.float64(0.407), 1)]
+v 207 U-LP 0.00 {'x': np.float64(0.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {} T 1 preN 1 nfrac []
+v 208 U-LP 0.00 {'x': np.float64(0.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 6} T 3 preN 3 nfrac []
+v 209 U-LP 11.39 {'x': np.float64(8.3), 'a': 0.0, 'c': np.float64(3.09), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 628, 'z': 193} T 43 preN 43 nfrac []
+v 210 U-LP -0.50 {'x': np.float64(-0.5), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 26, 'z': 6} T 18 preN 18 nfrac []
+v 211 U-LP -2.18 {'x': np.float64(-0.18), 'a': 0.0, 'c': np.float64(-2.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 65, 'z': 16} T 14 preN 14 nfrac []
+v 212 U-LP 0.73 {'x': np.float64(2.45), 'a': 0.0, 'c': np.float64(-1.73), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'w': 17, 'x': 73, 'z': 15} T 11 preN 0 nfrac []
+v 213 U-LP 2.28 {'x': np.float64(3.28), 'a': 0.0, 'c': np.float64(-1.0), 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {'x': 48, 'z': 11} T 28 preN 28 nfrac []
+v 214 U-LP 0.00 {'x': np.float64(0.0), 'a': 0.0, 'c': 0.0, 'd': 0.0, 'w': np.float64(0.0), 'b': 0.0} frac {} T 3 preN 3 nfrac []
+total diff 365.96575952771485
+dual mass {'stu': np.float64(891667.5921257293), 'conf': np.float64(7222.502121898212), 'grp': np.float64(58597.759189990196), 'gone': np.float64(6501.0836493234765), 'gpen': np.float64(204.63613870223344), 'tut': np.float64(150212.76216515223), 'amt': np.float64(14620.696152967394), 'cap': np.float64(26939.5672927764), 'min': np.float64(281.59424632109784), 'room': np.float64(4646.463833423923)} {'stu': 28484, 'conf': 5403, 'grp': 42773, 'gone': 3352, 'gpen': 363, 'tut': 33, 'amt': 286, 'cap': 362, 'min': 71, 'room': 326}
