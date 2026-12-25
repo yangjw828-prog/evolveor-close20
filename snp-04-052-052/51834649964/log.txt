@@ -1,0 +1,113 @@
+SUP 989 lot 460 cont []
+SUP 990 lot 640 cont [('ID201', 640.0, 2.067802343517542, 704.0, [('ID203', 2.067802343517542), ('ID338350', 0.0)])]
+SUP 993 lot 620 cont [('ID498', 620.0, 2.806000548414886, 682.0, [('ID500', 2.806000548414886), ('ID338506', 0.0)])]
+SUP 994 lot 56 cont []
+SUP 995 lot 30 cont [('ID905', 30.0, 2.6495382161810994, 32.85000000000001, [('ID907', 2.6495382161810994), ('ID338611', 0.0)]), ('ID908', 30.0, 1.148950601927936, 32.7, [('ID910', 1.148950601927936), ('ID338612', 0.0)])]
+SUP 997 lot 620 cont [('ID1156', 620.0, 2.7697795033454895, 682.0, [('ID1158', 2.7697795033454895), ('ID338714', 0.0)])]
+SUP 998 lot 56 cont []
+SUP 999 lot 30 cont [('ID1555', 30.0, 2.388879672624171, 33.0, [('ID1557', 2.388879672624171), ('ID338818', 0.0)]), ('ID1562', 30.0, 1.3020833199843764, 32.400000000000006, [('ID1564', 1.3020833199843764), ('ID338822', 0.0)])]
+SUP 1001 lot 620 cont [('ID1804', 620.0, 2.393272178247571, 682.0, [('ID1806', 2.393272178247571), ('ID338922', 0.0)])]
+SUP 1002 lot 56 cont []
+SUP 1003 lot 30 cont []
+SUP 1005 lot 620 cont [('ID2466', 620.0, 2.28700677677989, 682.0, [('ID2468', 2.28700677677989), ('ID339130', 0.0)])]
+SUP 1006 lot 56 cont []
+SUP 1007 lot 30 cont [('ID2877', 30.0, 2.0097701214253902, 32.85000000000001, [('ID2879', 2.0097701214253902), ('ID339235', 0.0)]), ('ID2884', 30.0, 2.707945743575692, 32.550000000000004, [('ID2886', 2.707945743575692), ('ID339237', 0.0)])]
+supplier cuts 414
+line sets 1872 Counter({('G', 'L'): 1836, ('L',): 36})
+hull [12.0, 16.5] 1000.0 [125, 90] [2, 2] pts 5582 facets 23 5s
+hull [12.0, 16.5] 1000.0 [125, 90] [2, 2] pts 5582 facets 15 5s
+hull [12.0, 16.5] 520.0 [65, 47] [2, 2] pts 1486 facets 24 5s
+hull [12.0, 16.5] 520.0 [65, 47] [2, 2] pts 1486 facets 16 5s
+hull [9.6, 5.8500000000000005] 1000.0 [156, 256] [2, 2] pts 19827 facets 33 9s
+hull [9.6, 5.8500000000000005] 1000.0 [156, 256] [2, 2] pts 19827 facets 20 11s
+hull [9.6, 5.8500000000000005] 520.0 [81, 133] [2, 2] pts 5312 facets 30 12s
+hull [9.6, 5.8500000000000005] 520.0 [81, 133] [2, 2] pts 5312 facets 20 12s
+hull [15.399999999999999] 1000.0 [97] [2] pts 97 facets 6 12s
+hull [15.399999999999999] 1000.0 [97] [2] pts 97 facets 4 12s
+hull [15.399999999999999] 520.0 [50] [2] pts 50 facets 6 12s
+hull [15.399999999999999] 520.0 [50] [2] pts 50 facets 4 12s
+hull [18.0, 24.0] 1000.0 [83, 62] [2, 2] pts 2544 facets 20 12s
+hull [18.0, 24.0] 1000.0 [83, 62] [2, 2] pts 2544 facets 14 12s
+hull [18.0, 24.0] 520.0 [43, 32] [2, 2] pts 674 facets 18 12s
+hull [18.0, 24.0] 520.0 [43, 32] [2, 2] pts 674 facets 13 13s
+hull [13.600000000000001, 8.1] 1000.0 [110, 185] [2, 2] pts 10067 facets 24 14s
+hull [13.600000000000001, 8.1] 1000.0 [110, 185] [2, 2] pts 10067 facets 17 15s
+hull [13.600000000000001, 8.1] 520.0 [57, 96] [2, 2] pts 2687 facets 23 15s
+hull [13.600000000000001, 8.1] 520.0 [57, 96] [2, 2] pts 2687 facets 17 15s
+hull [20.9] 1000.0 [71] [2] pts 71 facets 6 15s
+hull [20.9] 1000.0 [71] [2] pts 71 facets 4 15s
+hull [20.9] 520.0 [37] [2] pts 37 facets 6 15s
+hull [20.9] 520.0 [37] [2] pts 37 facets 4 15s
+hull [24.0, 31.5] 1000.0 [62, 47] [2, 2] pts 1437 facets 26 15s
+hull [24.0, 31.5] 1000.0 [62, 47] [2, 2] pts 1437 facets 17 16s
+hull [24.0, 31.5] 520.0 [32, 24] [2, 2] pts 376 facets 20 16s
+hull [24.0, 31.5] 520.0 [32, 24] [2, 2] pts 376 facets 14 16s
+hull [17.6, 10.35] 1000.0 [85, 144] [2, 2] pts 6065 facets 29 16s
+hull [17.6, 10.35] 1000.0 [85, 144] [2, 2] pts 6065 facets 19 17s
+hull [17.6, 10.35] 520.0 [44, 75] [2, 2] pts 1613 facets 28 17s
+hull [17.6, 10.35] 520.0 [44, 75] [2, 2] pts 1613 facets 18 17s
+hull [26.400000000000006] 1000.0 [56] [2] pts 56 facets 6 17s
+hull [26.400000000000006] 1000.0 [56] [2] pts 56 facets 4 17s
+hull [26.400000000000006] 520.0 [29] [2] pts 29 facets 6 17s
+hull [26.400000000000006] 520.0 [29] [2] pts 29 facets 4 17s
+hull [30.0, 39.0] 1000.0 [50, 38] [2, 2] pts 922 facets 24 17s
+hull [30.0, 39.0] 1000.0 [50, 38] [2, 2] pts 922 facets 17 17s
+hull [30.0, 39.0] 520.0 [26, 20] [2, 2] pts 241 facets 21 17s
+hull [30.0, 39.0] 520.0 [26, 20] [2, 2] pts 241 facets 14 17s
+hull [21.6, 12.6] 1000.0 [69, 119] [2, 2] pts 4044 facets 21 18s
+hull [21.6, 12.6] 1000.0 [69, 119] [2, 2] pts 4044 facets 15 18s
+hull [21.6, 12.6] 520.0 [36, 61] [2, 2] pts 1072 facets 21 18s
+hull [21.6, 12.6] 520.0 [36, 61] [2, 2] pts 1072 facets 15 18s
+hull [31.900000000000006] 1000.0 [47] [2] pts 47 facets 6 18s
+hull [31.900000000000006] 1000.0 [47] [2] pts 47 facets 4 18s
+hull [31.900000000000006] 520.0 [24] [2] pts 24 facets 6 18s
+hull [31.900000000000006] 520.0 [24] [2] pts 24 facets 4 18s
+warehouse->plant lag {2: 700}
+core ready: supplier cuts 414, hull pool 33950, 18s
+Running HiGHS 1.16.1 (git hash: ae2dc9e): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+strengthened root LP 879843798.6121 rows added 3559
+tau range [((np.str_('P'), np.int64(-2)), 120), ((np.str_('P'), np.int64(-1)), 120), ((np.str_('P'), np.int64(0)), 120)] -2 51
+DIAG fix tau<0, LP rest           s.kOptimal LP 879843798.61  below U 802115.37
+DIAG fix tau<1, LP rest           s.kOptimal LP 879895171.75  below U 750742.23
+DIAG fix tau<2, LP rest           s.kOptimal LP 879904623.47  below U 741290.51
+DIAG fix tau<3, LP rest           s.kOptimal LP 880231474.96  below U 414439.02
+DIAG fix tau<4, LP rest           s.kOptimal LP 880590464.28  below U 55449.69
+DIAG fix tau<5, LP rest           s.kOptimal LP 880596950.90  below U 48963.08
+DIAG fix tau<6, LP rest           s.kOptimal LP 880602745.83  below U 43168.15
+DIAG fix tau<8, LP rest           s.kOptimal LP 880609580.28  below U 36333.70
+DIAG fix tau<10, LP rest          s.kOptimal LP 880615648.77  below U 30265.21
+DIAG fix tau<15, LP rest          s.kOptimal LP 880620475.01  below U 25438.97
+DIAG fix tau<20, LP rest          s.kOptimal LP 880624560.21  below U 21353.77
+DIAG fix tau<30, LP rest          s.kOptimal LP 880630275.55  below U 15638.43
+DIAG fix tau<40, LP rest          s.kOptimal LP 880636016.68  below U 9897.30
+DIAG fix tau<48, LP rest          s.kOptimal LP 880644618.74  below U 1295.24
+DIAG fix tau<52, LP rest          s.kOptimal LP 880645913.98  below U 0.00
+DIAG fix tau>=1, LP early         s.kOptimal LP 880645713.29  below U 200.69
+DIAG fix tau>=2, LP early         s.kOptimal LP 880590865.43  below U 55048.55
+DIAG fix tau>=3, LP early         s.kOptimal LP 880577544.03  below U 68369.95
+DIAG fix tau>=4, LP early         s.kOptimal LP 880206115.52  below U 439798.46
+DIAG fix tau>=5, LP early         s.kOptimal LP 879897940.81  below U 747973.17
+DIAG fix tau>=6, LP early         s.kOptimal LP 879892740.81  below U 753173.17
+DIAG fix tau>=8, LP early         s.kOptimal LP 879887123.42  below U 758790.56
+DIAG fix tau>=10, LP early        s.kOptimal LP 879880930.55  below U 764983.43
+DIAG fix tau>=15, LP early        s.kOptimal LP 879868967.26  below U 776946.72
+DIAG fix tau>=20, LP early        s.kOptimal LP 879865717.62  below U 780196.36
+DIAG fix tau>=30, LP early        s.kOptimal LP 879859814.71  below U 786099.27
+DIAG fix tau>=40, LP early        s.kOptimal LP 879853355.93  below U 792558.05
+DIAG fix tau>=48, LP early        s.kOptimal LP 879845210.17  below U 800703.81
+DIAG fix kind P                   s.kOptimal LP 880027313.52  below U 618600.46
+DIAG fix kind S                   s.kOptimal LP 880509285.58  below U 136628.40
+DIAG fix kind B                   s.kOptimal LP 879909310.33  below U 736603.65
+DIAG fix all but window 0-4       s.kOptimal LP 879897940.81  below U 747973.17
+DIAG fix all but window 5-9       s.kOptimal LP 880630813.75  below U 15100.23
+DIAG fix all but window 10-14     s.kOptimal LP 880640817.41  below U 5096.56
+DIAG fix all but window 15-19     s.kOptimal LP 880642394.02  below U 3519.96
+DIAG fix all but window 20-24     s.kOptimal LP 880643208.44  below U 2705.54
+DIAG fix all but window 25-29     s.kOptimal LP 880643029.04  below U 2884.94
+DIAG fix all but window 30-34     s.kOptimal LP 880642636.06  below U 3277.92
+DIAG fix all but window 35-39     s.kOptimal LP 880642615.99  below U 3297.98
+DIAG fix all but window 40-44     s.kOptimal LP 880641882.06  below U 4031.92
+DIAG fix all but window 45-49     s.kOptimal LP 880640724.45  below U 5189.53
+win -1 w3: obj 880645913.978 dual 880645754.013 gain 0.000 time 180
+win 1 w3: obj 880645913.978 dual 880581725.630 gain 0.000 time 360
