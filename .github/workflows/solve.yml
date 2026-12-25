@@ -9,7 +9,8 @@ on:
       minutes: {description: search minutes (max 330), default: "300"}
       resume_run: {description: run id whose out.json to resume, default: ""}
       ref_tag: {description: free label shown in the run name, default: ""}
-permissions: {contents: write, actions: read}
+      chain: {description: "automatic follow-up runs that resume from out.json (0-6)", default: "0"}
+permissions: {contents: write, actions: write}
 defaults: {run: {shell: bash}}
 jobs:
   run:
@@ -54,3 +55,12 @@ jobs:
             mkdir -p "/tmp/r/$D"; find out -type f -size -20M ! -name out.json -exec cp {} "/tmp/r/$D/" \;
             cd /tmp/r; git add -A; git commit -qm "$I run $GITHUB_RUN_ID"; git push -q origin results && exit 0
             cd "$GITHUB_WORKSPACE"; sleep $((RANDOM % 20 + 3)); done; exit 1
+      - name: continue in a follow-up run
+        if: success() && inputs.chain != '0' && inputs.chain != ''
+        env: {C: "${{ inputs.chain }}", T: "${{ inputs.ref_tag }}", A0: "${{ inputs.args }}"}
+        run: |
+          [[ "$C" =~ ^[1-6]$ ]] || exit 0
+          [ -f out/out.json ] && [ ! -f out/DONE ] || exit 0
+          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/solve.yml/dispatches" -f ref="$GITHUB_REF_NAME" \
+            -f "inputs[instance]=$I" -f "inputs[script]=$S" -f "inputs[minutes]=$M" -f "inputs[args]=$A0" \
+            -f "inputs[resume_run]=$GITHUB_RUN_ID" -f "inputs[ref_tag]=$T+" -f "inputs[chain]=$((C-1))"
