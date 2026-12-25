@@ -1,6 +1,8 @@
 """Structure of the block decomposition: relax raw-material balance and global rows, then price every block."""
 import argparse, json, os, multiprocessing as mp
 from common import *
+def fullLP(q, fl):
+    h = highs(fl.c, fl.lb, fl.ub, fl.A, fl.lo, fl.hi); h.run(); s = h.getSolution(); q.put((np.array(s.row_dual), np.array(s.col_value), h.getInfo().objective_function_value))
 def solve(q):
     name, c, lb, ub, A, lo, hi, it, xinc, tl = q; t0 = time.time()
     h = highs(c, lb, ub, A, lo, hi, None, 0, threads=1); h.run(); z = h.getInfo().objective_function_value
@@ -30,7 +32,7 @@ if __name__ == '__main__':
     comp = collections.defaultdict(list)
     for j in range(n): comp[find(j)].append(j)
     L = sorted(comp.values(), key=len, reverse=True); print('components', len(L), [(len(c), int(fl.int[c].sum())) for c in L[:80]])
-    h = highs(fl.c, fl.lb, fl.ub, fl.A, fl.lo, fl.hi); h.run(); s = h.getSolution(); y = np.array(s.row_dual); x = np.array(s.col_value); z = h.getInfo().objective_function_value
+    Q = mp.Queue(); p0 = mp.Process(target=fullLP, args=(Q, fl)); p0.start(); y, x, z = Q.get(); p0.join()
     print('LP', z, time.time() - t0, flush=True); np.savez_compressed('out/lp.npz', x=x, y=y, inc=xi)
     lk = np.array(sorted(link)); yl = np.zeros(k); yl[lk] = y[lk]
     const = sum(yl[i] * (fl.lo[i] if yl[i] > 0 else fl.hi[i]) for i in lk if yl[i]); rc = fl.c - fl.A.T @ yl; keep = np.ones(k, bool); keep[lk] = False
@@ -45,7 +47,7 @@ if __name__ == '__main__':
         if not len(rr) or not fl.int[C].any():
             v = sum(rc[j] * (fl.lb[j] if rc[j] > 0 else fl.ub[j]) for j in C if abs(rc[j]) > 1e-7); 
             if len(rr): 
-                hh = highs(rc[C], fl.lb[C], fl.ub[C], fl.A[rr][:, C], fl.lo[rr], fl.hi[rr]); hh.run(); v = hh.getInfo().objective_function_value
+                print('unexpected rows in continuous block', len(rr))
             free += v; continue
         qs.append(('B%d:%s' % (ci, m.cname[C[0]]), rc[C], fl.lb[C], fl.ub[C], fl.A[rr][:, C], fl.lo[rr], fl.hi[rr], fl.int[C], xi[C], a.tl))
     print('blocks', len(qs), 'free part', free, flush=True); tot = np.zeros(4)
