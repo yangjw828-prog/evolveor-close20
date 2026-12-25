@@ -1,5 +1,5 @@
 name: solve
-run-name: "${{ inputs.instance }} · ${{ inputs.script }}"
+run-name: "${{ inputs.instance }} · ${{ inputs.script }} · ${{ inputs.ref_tag }}"
 on:
   workflow_dispatch:
     inputs:
@@ -8,7 +8,8 @@ on:
       args: {description: extra arguments, default: ""}
       minutes: {description: search minutes (max 330), default: "300"}
       resume_run: {description: run id whose out.json to resume, default: ""}
-permissions: {contents: read, actions: read}
+      ref_tag: {description: free label shown in the run name, default: ""}
+permissions: {contents: write, actions: read}
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -40,3 +41,15 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: "${{ inputs.instance }}", path: out, retention-days: 90}
+      - name: publish small results to the results branch
+        if: always()
+        run: |
+          D="$I/$GITHUB_RUN_ID"; [ -d out ] || exit 0
+          [ -f out/out.json ] && gzip -kf out/out.json
+          git config --global user.name actions; git config --global user.email actions@users.noreply.github.com
+          for k in 1 2 3 4 5 6 7 8; do
+            rm -rf /tmp/r; if ! git clone -q --depth 1 -b results "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" /tmp/r; then
+              mkdir /tmp/r; git -C /tmp/r init -q -b results; git -C /tmp/r remote add origin "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY"; fi
+            mkdir -p "/tmp/r/$D"; find out -type f -size -20M ! -name out.json -exec cp {} "/tmp/r/$D/" \;
+            cd /tmp/r; git add -A; git commit -qm "$I run $GITHUB_RUN_ID"; git push -q origin results && exit 0
+            cd "$GITHUB_WORKSPACE"; sleep $((RANDOM % 20 + 3)); done; exit 1
