@@ -116,7 +116,7 @@ while left() > 300:
     tl = min(a.blocktime * (1 if rnd < 20 else 2), max(30, left() / 6)); tasks = sorted([(v, rc[cols[v]], tl) for v in cols], key=lambda t: -len(t[1])); tot = const; new = []; rep = []
     with mp.Pool(4) as pool:
         for v, b, o, tt, sol in pool.imap_unordered(block, tasks):
-            lpv = float(rc[cols[v]] @ x[cols[v]]); b = max(b, lpv - 1) if not np.isfinite(b) else b; tot += b; rep.append((b - lpv, v, o - b, tt))
+            lpv = float(rc[cols[v]] @ x[cols[v]]); cc = rc[cols[v]]; b = b if abs(b) < 1e15 else -1e6; tot += b; rep.append((b - lpv, v, o - b, tt))
             if b - lpv > 0.02: nz = np.flatnonzero(rc[cols[v]]); new.append((int(v), cols[v][nz].astype(np.int32), rc[cols[v]][nz], b - 1e-6))
     addrows([(c[1], c[2], c[3], inf) for c in new]); state['cuts'] += new
     if tot > state['best']: state['best'] = tot; state['y'] = {(L.rn[i][:2] if L.rn[i][0] == 'room' else (L.rn[i][1], tuple(L.cn[j] for j in M0.indices[M0.indptr[i]:M0.indptr[i+1]]))): float(y[i]) for i in np.flatnonzero(y)}
