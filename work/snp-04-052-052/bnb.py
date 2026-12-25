@@ -17,9 +17,10 @@ BS = [highspy.HighsBasisStatus.kLower, highspy.HighsBasisStatus.kBasic, highspy.
 def upk(z):
     c, r = pickle.loads(zlib.decompress(z)); b = highspy.HighsBasis(); b.col_status = [BS[i] for i in c]; b.row_status = [BS[i] for i in r]; b.valid = True; return b
 class Worker:
-    def __init__(w, e, a): w.e = e; w.a = a; e.start(); w.pc = {}; w.cls = {}; w.rng = np.random.default_rng(os.getpid()); w.xint = set(int(j) for j in e.ints)
+    def __init__(w, e, a): w.e = e; w.a = a; e.start(); w.pc = {}; w.cls = {}; w.rng = np.random.default_rng(os.getpid()); w.gi = np.array([j for j in e.ints if e.m.ub[j] != 1]); w.yof = np.array([e.c.bin.get(int(j), -1) for j in w.gi]); w.dead = 1e7
     def cands(w, z):
-        e = w.e; v = z[e.ints]; f = v - np.floor(v + 1e-7); out = [(int(e.ints[i]), float(v[i])) for i in np.flatnonzero(f > 1e-5)]
+        e = w.e; v = z[w.gi]; f = v - np.floor(v + 1e-7); out = [(int(w.gi[i]), float(v[i])) for i in np.flatnonzero(f > 1e-5)]
+        out += [(int(w.yof[i]), 0.5) for i in np.flatnonzero((v > 1e-5) & (v < 2 - 1e-5) & (w.yof >= 0))]      # amounts strictly between 0 and the minimum lot 2
         act = e.E[e.ncut:] @ z; f = act - np.floor(act + 1e-7); return out + [(e.n + e.ncut + int(i), float(act[i])) for i in np.flatnonzero(f > 1e-5)]
     def klass(w, k):
         e = w.e
@@ -51,7 +52,8 @@ class Worker:
             e.one(k, box.get(k)); p = w.pc.setdefault(k, [0, 0, 0]); c = w.cls.setdefault(w.klass(k), [0, 0, 0])
             for q, wt in ((p, 0.5), (c, 0.1)):
                 a_ = 1 if q[2] == 0 else wt; q[0] += a_ * (min(gain[0], 3e6) / f - q[0]); q[1] += a_ * (min(gain[1], 3e6) / (1 - f) - q[1]); q[2] += 1
-            sc = max(min(gain), 1e-3) * max(min(max(gain), 50 * min(gain) + 1), 1e-3)
+            room = w.a.target - o0; one = max(gain) > room
+            sc = 1e15 + min(gain) if one and min(gain) > 20 else max(min(gain), 1e-3) * max(min(max(gain), 50 * min(gain) + 1), 1e-3)
             if best is None or sc > best[0]: best = (sc, k, x, gain)
         e.g.setOptionValue('simplex_iteration_limit', 2147483647); _, k, x, gain = best; fl, bl, br = w.split(box, k, x); kids = []
         for bx in (bl, br):
@@ -73,7 +75,7 @@ def run(e, a, qi, qo):
 def main():
     a = argparse.ArgumentParser(); a.add_argument('model'); a.add_argument('out'); a.add_argument('--minutes', type=float); a.add_argument('--resume'); a.add_argument('--sb', type=int, default=8); a.add_argument('--sbit', type=int, default=80); a.add_argument('--official', type=int, default=1); a.add_argument('--procs', type=int, default=4); a = a.parse_args(); T0 = time.time()
     e = Engine(a.model); m = e.m; U, bad = check_primal.check(m, e.c.sol()); assert not bad; target = U - abs(U) / 10 ** 6
-    e.start(); st, v, z, y = e.solve({}); print('root', st, 'LP', e.lpobj, 'exact', v and float(v), '%.0fs' % (time.time() - T0), flush=True)
+    a.target = float(target); e.start(); st, v, z, y = e.solve({}); print('root', st, 'LP', e.lpobj, 'exact', v and float(v), '%.0fs' % (time.time() - T0), flush=True)
     if a.official: official(e, a.out)
     t1 = time.time(); e.start(); st, v, z, y = e.solve({}); print('exact root again %.6f, %.1fs' % (float(v), time.time() - t1), flush=True)
     # node: parent, side, key tag, floor, bound, kids
@@ -139,6 +141,8 @@ def main():
             N[i].update(k=k, fl=r['fl'], kids=ks)
             if done <= 60 or done % 200 == 0: print('  node %d depth %d b %.1f branch %s=%.3f kids %s' % (done, len(box), float(N[i]['b']), name(k), r['x'], ['dead' if b is None else round(float(b), 1) for b, _ in r['kids']]), flush=True)
         if time.time() - last > 300: save(); last = time.time()
-    save(); cnt = collections.Counter(name(x['k'])[0] + (name(x['k']).split(',')[1] if ',' in name(x['k']) else ':%s%d' % (e.c.kindof.get(x['k'], 'y'), e.c.tau.get(x['k'], -9))) for x in N if 'kids' in x); print('branch use', cnt.most_common(40))
+    save()
+    if not heap and not busy: open('out/DONE', 'w').write('1')
+    cnt = collections.Counter(name(x['k'])[0] + (name(x['k']).split(',')[1] if ',' in name(x['k']) else ':%s%d' % (e.c.kindof.get(x['k'], 'y'), e.c.tau.get(x['k'], -9))) for x in N if 'kids' in x); print('branch use', cnt.most_common(40))
     [p.terminate() for p in ps]
 if __name__ == '__main__': main()
