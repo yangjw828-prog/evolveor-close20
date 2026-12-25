@@ -1,0 +1,28 @@
+decoded: 416 nodes, 962 arcs, 45 commodities, 13094 used pairs
+decoded: 416 nodes, 962 arcs, 45 commodities, 13094 used pairs
+decoded: 416 nodes, 962 arcs, 45 commodities, 13094 used pairs
+decoded: 416 nodes, 962 arcs, 45 commodities, 13094 used pairs
+    17s root 0.0 LP 105.6857 -> 108.0128 rows 2487 cols 370 modk 226 covers 9 (tried 73, still cut 4) store 13611
+    94s root 0.5 LP 108.7822 -> 108.9199 rows 2553 cols 371 modk 230 covers 9 (tried 83, still cut 6) store 14846
+   172s root 0.10 LP 109.2876 -> 109.3541 rows 2554 cols 371 modk 223 covers 11 (tried 65, still cut 1) store 16032
+   251s root 0.15 LP 109.5379 -> 109.5428 rows 2585 cols 371 modk 236 covers 10 (tried 93, still cut 1) store 17226
+   343s root 0.20 LP 109.6908 -> 109.7277 rows 2590 cols 371 modk 233 covers 7 (tried 99, still cut 0) store 18404
+   428s root 0.25 LP 109.7934 -> 109.8683 rows 2606 cols 371 modk 237 covers 1 (tried 66, still cut 1) store 19580
+   505s root 0.30 LP 109.8872 -> 109.8949 rows 2622 cols 371 modk 234 covers 2 (tried 91, still cut 2) store 20756
+   539s root 0.32 LP 109.9140 -> 109.9456 rows 2622 cols 371 modk 230 covers 0 (tried 77, still cut 0) store 21217
+   585s root 0.35 LP 110.1517 -> 110.1982 rows 2627 cols 371 modk 232 covers 0 (tried 106, still cut 0) store 21918
+   691s root 0.40 LP 110.3762 -> 110.3800 rows 2666 cols 371 modk 236 covers 3 (tried 62, still cut 0) store 23118
+   756s root 0.44 LP 110.3913 -> 110.3942 rows 2666 cols 371 modk 229 covers 0 (tried 96, still cut 0) store 24049
+   771s root 0.45 LP 110.3942 -> 110.3978 rows 2663 cols 371 modk 238 covers 0 (tried 71, still cut 0) store 24287
+   834s root 0.49 LP 110.4406 -> 110.4636 rows 2672 cols 371 modk 233 covers 0 (tried 99, still cut 0) store 25207
+   851s root 0.50 LP 110.4636 -> 110.4776 rows 2668 cols 371 modk 231 covers 3 (tried 61, still cut 2) store 25441
+   932s root 0.55 LP 110.5035 -> 110.5047 rows 2697 cols 371 modk 234 covers 2 (tried 70, still cut 1) store 26618
+  1061s root 0.60 LP 110.5151 -> 110.5192 rows 2703 cols 371 modk 233 covers 5 (tried 70, still cut 2) store 27803
+  1113s root 0.63 LP 110.5415 -> 110.5420 rows 2714 cols 371 modk 236 covers 0 (tried 82, still cut 0) store 28509
+  1148s root 0.65 LP 110.5498 -> 110.5565 rows 2711 cols 371 modk 234 covers 0 (tried 100, still cut 0) store 28981
+  1237s root 0.70 LP 110.5621 -> 110.5621 rows 2718 cols 371 modk 232 covers 0 (tried 107, still cut 0) store 30150
+  1290s root 0.73 LP 110.5665 -> 110.5671 rows 2712 cols 371 modk 230 covers 0 (tried 78, still cut 0) store 30839
+  1326s root 0.75 LP 110.5686 -> 110.5693 rows 2712 cols 371 modk 228 covers 1 (tried 78, still cut 0) store 31295
+  1344s root 0.76 LP 110.5693 -> 110.5701 rows 2718 cols 371 modk 236 covers 0 (tried 89, still cut 0) store 31531
+  1380s root 0.78 LP 110.5706 -> 110.5706 rows 2719 cols 371 modk 231 covers 0 (tried 125, still cut 0) store 31993
+  1478s root 0.80 LP 110.5744 -> 110.5744 rows 2717 cols 371 modk 235 covers 2 (tried 97, still cut 0) store 32460
