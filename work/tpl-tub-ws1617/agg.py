@@ -45,7 +45,7 @@ def load(path):
     A.cap = {}; A.mn = {}; A.mx = {}; A.room = {}; A.preN = {}; A.preY = {}; A.same = []; A.T = dd(set); A.optN = dd(set); A.optY = dd(set)
     lo, hi = m.lo, m.hi; seen = collections.Counter()
     for i, r in enumerate(rows):
-        n = m.rname[i]; ks = [kind[j] for j, _ in r]; t = n.split('_(')[0]; seen[t] += 1
+        n = m.rname[i]; ks = [kind[j] for j, _ in r]; t = n.split('(')[0].rstrip('_'); seen[t] += 1
         if t == 'One_Tut_per_time':
             if not r: continue
             assert hi[i] == 1 and lo[i] is None and all(a == 1 for _, a in r) and set(ks) == {'X'}
