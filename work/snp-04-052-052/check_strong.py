@@ -21,6 +21,13 @@ class Strong(check_bound.Checker):
             if v > 0 and a < 0: up.add(y)
         w = max([lo[y] for y in lo if y in up], default=F(0)); return w
     def add_cut(s, c):
+        if 'lemma' in c:                                       # sum(obj) >= lo, proved by a branching tree over the original rows
+            m = s.m; co = {m.cid[n]: F(v) for n, v in c['lemma']['obj'].items()}; keep = m.cost, m.offset, getattr(s, 'costly', set()); m.cost = [co.get(j, F(0)) for j in range(len(m.cname))]; m.offset = F(0); s.costly = set(co)
+            try: v = s.node(c['lemma']['tree'], {}, [])
+            finally: m.cost, m.offset, s.costly = keep
+            if v is not None and v < F(c['lo']): raise Bad('lemma value too small')
+            if c['name'] in s.id: raise Bad('cut name reused')
+            s.id[c['name']] = len(s.rows); s.rows.append(co); s.lo.append(F(c['lo'])); s.hi.append(None); return
         if 'hull' not in c: return super().add_cut(c)
         m = s.m; co = {m.cid[n]: F(v) for n, v in c['hull'].items() if F(v)}; rhs = F(c['lo']); ints = [j for j in co if m.isint[j]]; cont = [j for j in co if not m.isint[j]]
         if c['name'] in s.id or c['name'].startswith('@'): raise Bad('cut name reused')

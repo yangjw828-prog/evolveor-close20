@@ -17,7 +17,7 @@ BS = [highspy.HighsBasisStatus.kLower, highspy.HighsBasisStatus.kBasic, highspy.
 def upk(z):
     c, r = pickle.loads(zlib.decompress(z)); b = highspy.HighsBasis(); b.col_status = [BS[i] for i in c]; b.row_status = [BS[i] for i in r]; b.valid = True; return b
 class Worker:
-    def __init__(w, e, a): w.e = e; w.a = a; e.start(); w.pc = {}; w.cls = {}; w.rng = np.random.default_rng(os.getpid()); w.gi = np.array([j for j in e.ints if e.m.ub[j] != 1]); w.yof = np.array([e.c.bin.get(int(j), -1) for j in w.gi]); w.dead = 1e7
+    def __init__(w, e, a): e.g = None; w.e = e; w.a = a; e.start(); w.pc = {}; w.cls = {}; w.rng = np.random.default_rng(os.getpid()); w.gi = np.array([j for j in e.ints if e.m.ub[j] != 1]); w.yof = np.array([e.c.bin.get(int(j), -1) for j in w.gi]); w.dead = 1e7
     def cands(w, z):
         e = w.e; v = z[w.gi]; f = v - np.floor(v + 1e-7); out = [(int(w.gi[i]), float(v[i])) for i in np.flatnonzero(f > 1e-5)]
         out += [(int(w.yof[i]), 0.5) for i in np.flatnonzero((v > 1e-5) & (v < 2 - 1e-5) & (w.yof >= 0))]      # amounts strictly between 0 and the minimum lot 2
@@ -100,7 +100,7 @@ def main():
         if q['b'] > target: closed += 1
         else: heapq.heappush(heap, (q['b'], i))
     qi = [mp.Queue() for _ in range(a.procs)]; qo = mp.Queue(); ps = []
-    del e.g
+    e.g = None
     def wrap(p): 
         class R: put = lambda s, x: qo.put((p,) + x)
         run(e, a, qi[p], R())

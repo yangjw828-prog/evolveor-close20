@@ -2,14 +2,15 @@
 import argparse, gzip, multiprocessing as mp
 from strong import *
 import check_strong
-a = argparse.ArgumentParser(); a.add_argument('model'); a.add_argument('out'); a.add_argument('--minutes', type=float); a.add_argument('--resume'); a.add_argument('--slack', type=float, default=5.0); a = a.parse_args(); T0 = time.time()
-J = json.load(gzip.open('prev/tree.json.gz', 'rt')); e = Engine(a.model); m = e.m; assert J['model_sha256'] == m.sha256; goal = F(J['bound']); print('claimed', float(goal))
+a = argparse.ArgumentParser(); a.add_argument('model'); a.add_argument('out'); a.add_argument('--minutes', type=float); a.add_argument('--resume'); a.add_argument('--thin', type=int, default=0); a = a.parse_args(); T0 = time.time()
+J = json.load(gzip.open('prev/tree.json.gz', 'rt')); e = Engine(a.model, thin=a.thin); m = e.m; assert J['model_sha256'] == m.sha256; goal = F(J['bound']); print('claimed', float(goal))
 S_ = check_strong.Strong(mps.read(a.model)); ck = S_; ck.costly = {j for j, v in enumerate(m.cost) if v}
 for d, lo, _, tag in e.ext[:e.ncut]: pass
 nm = {}
 for q in range(e.ncut):
     d, lo, _, tag = e.ext[q]
     if tag in e.c.mult: ck.add_cut({'name': tag, 'mult': e.c.mult[tag][0], 'flip': e.c.mult[tag][1]}); assert ck.lo[-1] == lo and {j: v for j, v in ck.rows[-1].items() if v} == d; nm[e.M + q] = tag
+    elif tag.startswith('LEM'): ck.add_cut({'name': tag, 'lemma': dict(x[1] for x in [(z[0][2], z[1]) for z in e.c.lemmas])[tag], 'lo': str(lo)}); nm[e.M + q] = tag
     else: ck.add_cut({'name': 'HULL%d' % q, 'hull': {m.cname[j]: str(v) for j, v in d.items()}, 'lo': str(lo)}); nm[e.M + q] = 'HULL%d' % q
 print('cuts verified', e.ncut, '%.0fs' % (time.time() - T0), flush=True)
 expr = {x[3]: (e.n + e.ncut + q, x[0]) for q, x in enumerate(e.ext[e.ncut:])}; leaves = []; stk = [(J['tree'], {}, [])]

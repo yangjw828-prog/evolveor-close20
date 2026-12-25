@@ -5,9 +5,46 @@ from core import *
 THREADS[0] = 1                       # single-threaded HiGHS so that worker processes can be forked safely
 INF = highspy.kHighsInf; Q = 10 * 2 ** 32
 MS = highspy.HighsModelStatus
+def lemmas(c):
+    """Supplier chains with several opening orders: minimum of stock + shortage cost over the chain's own rows, proved by a small tree."""
+    s, m = c.s, c.m; out = []
+    for k, ch in enumerate(s.chains):
+        if s.kind[k] != 'SUP': continue
+        rows = set(ch); cols = {j for i in ch for j, _ in s.rows[i]}
+        for j in list(cols):
+            for i, _ in m.col[j]:
+                r = s.rows[i]
+                if i not in s.chain and len(r) == 2 and all(q == j or len(m.col[q]) <= 2 for q, _ in r): rows.add(i); cols |= {q for q, _ in r}
+        obj = {j: m.cost[j] for j in cols if not m.isint[j] and (m.cost[j] == 10000 or m.cost[j] > 100000)}
+        rl = sorted(rows); cl = sorted(cols); rn = {i: q for q, i in enumerate(rl)}; cn = {j: q for q, j in enumerate(cl)}; mm = mps.Model()
+        mm.rname = [m.rname[i] for i in rl]; mm.lo = [m.lo[i] for i in rl]; mm.hi = [m.hi[i] for i in rl]; mm.offset = F(0); mm.cname = [m.cname[j] for j in cl]
+        mm.lb = [m.lb[j] for j in cl]; mm.ub = [m.ub[j] for j in cl]; mm.isint = [m.isint[j] for j in cl]; mm.cost = [obj.get(j, F(0)) for j in cl]; mm.col = [[(rn[i], v) for i, v in m.col[j] if i in rn] for j in cl]
+        sup = [q for q in c.cuts if q[2].startswith('SUP%d,' % k)]; tr = [({cn[j]: v for j, v in q[0].items()}, q[1], q[2]) for q in sup]
+        g = highs(mm, relax=False); g.setOptionValue('output_flag', False); c.add(g, tr); g.setOptionValue('mip_rel_gap', 1e-9); g.setOptionValue('time_limit', 60); g.run(); best = g.getInfo().objective_function_value; low = g.getInfo().mip_dual_bound
+        g = highs(mm); g.setOptionValue('output_flag', False); g.setOptionValue('dual_feasibility_tolerance', 1e-9); c.add(g, tr); g.run(); lp = g.getInfo().objective_function_value
+        if low < lp + 100 or best - low > 1: print('chain', k, 'lp', lp, 'mip', best, low); continue
+        goal = math.floor(low * 10) / 10 - 0.1; cnt = [0]; biny = {cn[j]: cn[c.bin[j]] for j in cl if j in c.bin and c.bin[j] in cn}
+        def rec(box, dep):
+            cnt[0] += 1
+            if cnt[0] > 3000: raise RuntimeError('lemma tree too large')
+            for j in cn.values(): l, u = box.get(j, (mm.lb[j], mm.ub[j])); g.changeColBounds(j, float(l), inf if u is None else float(u))
+            g.run(); st = g.getModelStatus(); nmr = lambda i: mm.rname[i] if i < len(rl) else sup[i - len(rl)][2]
+            if st == highspy.HighsModelStatus.kInfeasible:
+                ray = np.array(g.getDualRay()[2]); ray /= np.abs(ray).max(); return {'farkas': {nmr(i): str(F(round(v * 2 ** 30), 2 ** 30)) for i, v in enumerate(ray) if abs(v) > 1e-9}}
+            z = np.array(g.getSolution().col_value)
+            if g.getInfo().objective_function_value > goal + 1e-3: return {'mult': {nmr(i): str(F(round(v * 2 ** 30), 2 ** 30)) for i, v in enumerate(g.getSolution().row_dual) if abs(v) > 1e-9}}
+            cand = [y for x, y in biny.items() if 1e-6 < z[x] < 2 - 1e-6 and box.get(y, (0, 1))[0] != 1]
+            if cand: j, f = cand[0], 0
+            else: fr = [(abs(z[q] - round(z[q])), q) for q in range(len(cl)) if mm.isint[q] and q not in biny.values()]; mx, j = max(fr); f = math.floor(z[j])
+            l, u = box.get(j, (mm.lb[j], mm.ub[j])); return {'expr': {mm.cname[j]: 1}, 'floor': int(f), 'left': rec({**box, j: (l, F(f))}, dep + 1), 'right': rec({**box, j: (F(f + 1), u)}, dep + 1)}
+        try: tree = rec({}, 0)
+        except Exception as x: print('chain', k, 'lemma failed', repr(x)); continue
+        print('chain lemma', k, 'lp %.3f value %.3f tree nodes %d' % (lp, goal, cnt[0]), flush=True)
+        out.append(((obj, F(str(round(goal, 1))), 'LEM%d' % k), {'obj': {m.cname[j]: str(v) for j, v in obj.items()}, 'tree': tree}))
+    return out
 class Engine:
     def __init__(e, path, eps=2e-8, thin=0):
-        e.c = c = Core(path); e.m = m = c.m; s = c.s; e.eps = eps; c.root(); e.A = A = agg.build(c, all_ind=True) if not thin else e.thin(c, thin); e.n = s.n; e.M = s.M
+        e.c = c = Core(path); e.m = m = c.m; s = c.s; e.eps = eps; c.root(); c.lemmas = lemmas(c); c.active = c.cuts + [q[0] for q in c.lemmas] + c.active[len(c.cuts):]; e.A = A = agg.build(c, all_ind=True) if not thin else e.thin(c, thin); e.n = s.n; e.M = s.M
         # extended rows: cuts (sup, hull) then integer expressions
         e.ext = [(d, lo, None, tag) for d, lo, tag in c.active]; e.ncut = len(e.ext)
         for k, ch in enumerate(s.chains):
@@ -68,10 +105,13 @@ class Engine:
             o = sorted((float(cs) + y[rn[s.chains[dc][t]]], z) for z, (t, cs) in enumerate(reach)); o.append((float(lc), -1)); big = d > cp
             if d > 2 * cp or (big and len(o) < 3) or o[1][0] - o[0][0] < marg or (big and o[2][0] - o[1][0] < marg) or o[1 if big else 0][1] < 0: continue
             plan[g_] = [(o[0][1], min(d, cp))] + ([(o[1][1], d - cp)] if big else [])
-        for g_, (dc, k, reach, d, lc, cp, i3) in enumerate(A.ind):
-            zs = [z for z, _ in plan[g_]] if g_ in plan else range(len(reach))
-            for z in zs: load[k, reach[z][0]] += 1 if g_ in plan else 1
-        plan = {g_: al for g_, al in plan.items() if all(load[A.ind[g_][1], A.ind[g_][2][z][0]] == 1 for z, _ in al)}
+        while True:                                            # until no fixed demand shares a sales week with any other demand
+            load.clear()
+            for g_, (dc, k, reach, d, lc, cp, i3) in enumerate(A.ind):
+                for z in ([z for z, _ in plan[g_]] if g_ in plan else range(len(reach))): load[k, reach[z][0]] += 1
+            keep = {g_: al for g_, al in plan.items() if all(load[A.ind[g_][1], A.ind[g_][2][z][0]] == 1 for z, _ in al)}
+            if len(keep) == len(plan): break
+            plan = keep
         print('fixed demands', len(plan), 'of', len(A.ind), 'root', g.getInfo().objective_function_value, flush=True); return agg.build(c, all_ind=True, fixed=plan)
     def start(e):
         g = highs(e.A.m, threads=1); g.setOptionValue('output_flag', False); f = lambda v, d: d if v is None else float(v)
