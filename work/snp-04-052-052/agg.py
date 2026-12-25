@@ -7,7 +7,7 @@ with the summed rank function, so the aggregation loses nothing for them. The ot
 """
 from core import *
 class Agg: pass
-def build(c, keep_overlap=True, verbose=True, all_ind=False):
+def build(c, keep_overlap=True, verbose=True, all_ind=False, fixed=None):
     s, m = c.s, c.m; dropr = set(); dropc = set(); groups = {}; ind = []; cm = []; stat = collections.Counter()
     for k, ch in enumerate(s.chains):
         if s.kind[k] != 'CUST': continue
@@ -52,6 +52,9 @@ def build(c, keep_overlap=True, verbose=True, all_ind=False):
             assert len(lost) == 1 and len(capv) == 1; capv = capv.pop(); stat['demands'] += 1; stat['d>cap'] += d > capv; stat['d>2cap'] += d > 2 * capv
             if all_ind or (over and keep_overlap): ind.append((dc, k, reach, d, lc, capv, i3)); stat['overlap demands'] += 1
             else: groups.setdefault((dc, reach, lc), []).append((d, capv))
+    A_fix = []
+    if fixed is not None:
+        A_fix = [(ind[g], al) for g, al in sorted(fixed.items())]; ind = [x for g, x in enumerate(ind) if g not in fixed]
     # any other rows/cols that only see dropped columns
     volume = [i for i in range(s.M) if i not in dropr and i not in s.chain and len(s.rows[i]) > 10 and not any(m.isint[j] for j, _ in s.rows[i])]
     dropr |= set(volume)
@@ -74,7 +77,9 @@ def build(c, keep_overlap=True, verbose=True, all_ind=False):
         cap1 = sum(min(d, cp) for d, cp in ds)
         for z, (t, cst) in enumerate(reach): col('g%d_%d' % (g, z), cst, ents[z], cap1)
         col('l%d' % g, lc, [(r, F(1))], tot)
-    capr = A.capr
+    capr = A.capr; A.fix = A_fix
+    for (dc, k, reach, d, lc, cp, i3), al in A_fix:           # demand served as in the root solution: constants in the depot rows
+        for z, amt in al: q = rn[s.chains[dc][reach[z][0]]]; mm.lo[q] += amt; mm.hi[q] += amt; mm.offset += amt * reach[z][1]
     for g, (dc, k, reach, d, lc, cp, i3) in enumerate(ind):
         r = row('I%d' % g, d, d)
         for z, (t, cst) in enumerate(reach):

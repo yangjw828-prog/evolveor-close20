@@ -73,8 +73,8 @@ def run(e, a, qi, qo):
             qo.put((i, r))
     except Exception: qo.put((-1, {'stuck': traceback.format_exc()}))
 def main():
-    a = argparse.ArgumentParser(); a.add_argument('model'); a.add_argument('out'); a.add_argument('--minutes', type=float); a.add_argument('--resume'); a.add_argument('--sb', type=int, default=8); a.add_argument('--sbit', type=int, default=80); a.add_argument('--official', type=int, default=1); a.add_argument('--procs', type=int, default=4); a = a.parse_args(); T0 = time.time()
-    e = Engine(a.model); m = e.m; U, bad = check_primal.check(m, e.c.sol()); assert not bad; target = U - abs(U) / 10 ** 6
+    a = argparse.ArgumentParser(); a.add_argument('model'); a.add_argument('out'); a.add_argument('--minutes', type=float); a.add_argument('--resume'); a.add_argument('--sb', type=int, default=8); a.add_argument('--sbit', type=int, default=80); a.add_argument('--official', type=int, default=1); a.add_argument('--thin', type=int, default=0); a.add_argument('--procs', type=int, default=4); a = a.parse_args(); T0 = time.time()
+    e = Engine(a.model, thin=a.thin); m = e.m; U, bad = check_primal.check(m, e.c.sol()); assert not bad; target = U - abs(U) / 10 ** 6
     a.target = float(target); e.start(); st, v, z, y = e.solve({}); print('root', st, 'LP', e.lpobj, 'exact', v and float(v), '%.0fs' % (time.time() - T0), flush=True)
     if a.official: official(e, a.out)
     t1 = time.time(); e.start(); st, v, z, y = e.solve({}); print('exact root again %.6f, %.1fs' % (float(v), time.time() - t1), flush=True)

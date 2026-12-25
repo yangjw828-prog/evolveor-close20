@@ -6,8 +6,8 @@ THREADS[0] = 1                       # single-threaded HiGHS so that worker proc
 INF = highspy.kHighsInf; Q = 10 * 2 ** 32
 MS = highspy.HighsModelStatus
 class Engine:
-    def __init__(e, path, eps=2e-8):
-        e.c = c = Core(path); e.m = m = c.m; s = c.s; e.eps = eps; c.root(); e.A = A = agg.build(c, all_ind=True); e.n = s.n; e.M = s.M
+    def __init__(e, path, eps=2e-8, thin=0):
+        e.c = c = Core(path); e.m = m = c.m; s = c.s; e.eps = eps; c.root(); e.A = A = agg.build(c, all_ind=True) if not thin else e.thin(c, thin); e.n = s.n; e.M = s.M
         # extended rows: cuts (sup, hull) then integer expressions
         e.ext = [(d, lo, None, tag) for d, lo, tag in c.active]; e.ncut = len(e.ext)
         for k, ch in enumerate(s.chains):
@@ -48,6 +48,10 @@ class Engine:
             for t, i in r['split'].items():
                 e.spl[q, t] = i; j = next(j for j, v in s.rows[r['rows'][t]] if any(i2 == i for i2, _ in m.col[j])); e.csa[q, t] = int(m.cost[j] * Q)
         e.zero = np.array([i for r in cm for i in r['zero']]); e.demo = np.array([x[6] for x in A.ind]); e.demr = np.array([A.m.rid['I%d' % g] for g in range(len(A.ind))])
+        kix = {q['k']: x for x, q in enumerate(cm)}; nf = len(A.fix); e.fk = np.zeros((nf, 4), dtype=np.int64); e.ft = np.zeros((nf, 4), dtype=np.int64); e.fdc = np.zeros((nf, 4), dtype=np.int64); e.fc = np.zeros((nf, 4), dtype=np.int64); e.fhas = np.zeros((nf, 4), bool)
+        e.fbig = np.array([x[3] > x[5] for x, _ in A.fix], dtype=bool); e.fl = np.array([int(x[4] * Q) for x, _ in A.fix], dtype=np.int64); e.fi = np.array([x[6] for x, _ in A.fix], dtype=np.int64)
+        for q, ((dc, k, reach, d, lc, cp, i3), _) in enumerate(A.fix):
+            for z, (t, cs) in enumerate(reach): e.fk[q, z] = kix[k]; e.ft[q, z] = t + cm[kix[k]]['lag']; e.fdc[q, z] = s.chains[dc][t]; e.fc[q, z] = int(cs * Q); e.fhas[q, z] = True
         e.kept = np.array(A.rows); e.nk = len(A.rows)
         e.dcrows = np.array([i for k, ch in enumerate(s.chains) if s.kind[k] == 'DC' for i in ch])
         e.newcol = np.full(s.n, -1); e.newcol[A.old] = np.arange(len(A.old))
@@ -55,6 +59,20 @@ class Engine:
         r = [q for q, x in enumerate(e.ext) for _ in x[0]]; cc = [j for x in e.ext for j in x[0]]; v = [float(z) for x in e.ext for z in x[0].values()]
         e.E = sp.csr_matrix((v, (r, cc)), shape=(len(e.ext), s.n)); e.nA = len(A.m.rname)
         print('engine ready: ext rows', len(e.ext), 'exprs', len(e.ext) - e.ncut, 'DA digits', len(str(e.DA)), 'DB digits', len(str(e.DB)), 'open columns', len(e.open_), flush=True)
+    def thin(e, c, first, marg=40.0):
+        """Fix late demands whose service pattern is optimal with a clear price margin; only the search LP shrinks, bounds stay exact."""
+        A = agg.build(c, all_ind=True, verbose=False); g = highs(A.m); g.setOptionValue('output_flag', False); c.add(g, [agg.cut(A, q) for q in c.active]); g.run(); y = np.array(g.getSolution().row_dual); s = c.s
+        rn = {i: q for q, i in enumerate(A.rows)}; load = collections.Counter(); plan = {}
+        for g_, (dc, k, reach, d, lc, cp, i3) in enumerate(A.ind):
+            if not reach or reach[0][0] < first: continue
+            o = sorted((float(cs) + y[rn[s.chains[dc][t]]], z) for z, (t, cs) in enumerate(reach)); o.append((float(lc), -1)); big = d > cp
+            if d > 2 * cp or (big and len(o) < 3) or o[1][0] - o[0][0] < marg or (big and o[2][0] - o[1][0] < marg) or o[1 if big else 0][1] < 0: continue
+            plan[g_] = [(o[0][1], min(d, cp))] + ([(o[1][1], d - cp)] if big else [])
+        for g_, (dc, k, reach, d, lc, cp, i3) in enumerate(A.ind):
+            zs = [z for z, _ in plan[g_]] if g_ in plan else range(len(reach))
+            for z in zs: load[k, reach[z][0]] += 1 if g_ in plan else 1
+        plan = {g_: al for g_, al in plan.items() if all(load[A.ind[g_][1], A.ind[g_][2][z][0]] == 1 for z, _ in al)}
+        print('fixed demands', len(plan), 'of', len(A.ind), 'root', g.getInfo().objective_function_value, flush=True); return agg.build(c, all_ind=True, fixed=plan)
     def start(e):
         g = highs(e.A.m, threads=1); g.setOptionValue('output_flag', False); f = lambda v, d: d if v is None else float(v)
         ptr = [0]; idx = []; val = []
@@ -80,13 +98,17 @@ class Engine:
         """float duals of the aggregated LP -> integer duals (units 1/Q) on original + extended rows."""
         yi = np.rint(np.clip(yl, -1.5e8, 1.5e8) * Q / 4).astype(np.int64) * 4
         y = np.zeros(e.R, dtype=np.int64); y[e.kept] = yi[:e.nk]; y[e.M:] = yi[e.nA:]; u = yi[e.demr]; y[e.demo] = u
+        if len(e.fi):
+            fcst = np.where(e.fhas, y[e.fdc] + fac * e.fc, 2 ** 62); o = np.sort(np.concatenate([fcst, (fac * e.fl)[:, None]], axis=1), axis=1); fu = np.where(e.fbig, o[:, 1], o[:, 0]); y[e.fi] = fu; u = np.concatenate([u, fu])
         big = int(max(0, u.max())) + Q; y[e.zero] = big
         T = e.rowk.shape[1]; mu = np.zeros(e.rowk.shape, dtype=np.int64); prev = np.full(e.K, big, dtype=np.int64)
         for t in range(T):
             cand = np.where(e.shipr[:, t] >= 0, y[e.shipr[:, t]] + fac * e.csh[:, t], prev + fac * Q)
             prev = np.minimum(cand, prev + fac * Q) if t else np.where(e.shipr[:, t] >= 0, cand, big); mu[:, t] = prev
         y[e.rowk.ravel()] = mu.ravel()
-        v = np.where(e.capr >= 0, np.minimum(yi[e.capr], 0), 0); ok = e.spl >= 0; y[e.spl[ok]] = (mu + fac * e.csa - v)[ok]
+        v = np.where(e.capr >= 0, np.minimum(yi[e.capr], 0), 0)
+        if len(e.fi): h_ = e.fhas; np.minimum.at(v, (e.fk[h_], e.ft[h_]), np.minimum((fcst - fu[:, None])[h_], 0))
+        ok = e.spl >= 0; y[e.spl[ok]] = (mu + fac * e.csa - v)[ok]
         return y
     def value(e, y, box, fac=1):
         """Exact lower bound over the box; (None, columns) if a needed bound is missing."""
