@@ -1,0 +1,1374 @@
+SUP 989 lot 460 cont []
+SUP 990 lot 640 cont [('ID201', 640.0, 2.067802343517542, 704.0, [('ID203', 2.067802343517542), ('ID338350', 0.0)])]
+SUP 993 lot 620 cont [('ID498', 620.0, 2.806000548414886, 682.0, [('ID500', 2.806000548414886), ('ID338506', 0.0)])]
+SUP 994 lot 56 cont []
+SUP 995 lot 30 cont [('ID905', 30.0, 2.6495382161810994, 32.85000000000001, [('ID907', 2.6495382161810994), ('ID338611', 0.0)]), ('ID908', 30.0, 1.148950601927936, 32.7, [('ID910', 1.148950601927936), ('ID338612', 0.0)])]
+SUP 997 lot 620 cont [('ID1156', 620.0, 2.7697795033454895, 682.0, [('ID1158', 2.7697795033454895), ('ID338714', 0.0)])]
+SUP 998 lot 56 cont []
+SUP 999 lot 30 cont [('ID1555', 30.0, 2.388879672624171, 33.0, [('ID1557', 2.388879672624171), ('ID338818', 0.0)]), ('ID1562', 30.0, 1.3020833199843764, 32.400000000000006, [('ID1564', 1.3020833199843764), ('ID338822', 0.0)])]
+SUP 1001 lot 620 cont [('ID1804', 620.0, 2.393272178247571, 682.0, [('ID1806', 2.393272178247571), ('ID338922', 0.0)])]
+SUP 1002 lot 56 cont []
+SUP 1003 lot 30 cont []
+SUP 1005 lot 620 cont [('ID2466', 620.0, 2.28700677677989, 682.0, [('ID2468', 2.28700677677989), ('ID339130', 0.0)])]
+SUP 1006 lot 56 cont []
+SUP 1007 lot 30 cont [('ID2877', 30.0, 2.0097701214253902, 32.85000000000001, [('ID2879', 2.0097701214253902), ('ID339235', 0.0)]), ('ID2884', 30.0, 2.707945743575692, 32.550000000000004, [('ID2886', 2.707945743575692), ('ID339237', 0.0)])]
+supplier cuts 414
+line sets 1872 Counter({('G', 'L'): 1836, ('L',): 36})
+hull [12.0, 16.5] 1000.0 [125, 90] [2, 2] pts 5582 facets 23 3s
+hull [12.0, 16.5] 1000.0 [125, 90] [2, 2] pts 5582 facets 15 4s
+hull [12.0, 16.5] 520.0 [65, 47] [2, 2] pts 1486 facets 24 4s
+hull [12.0, 16.5] 520.0 [65, 47] [2, 2] pts 1486 facets 16 4s
+hull [9.6, 5.8500000000000005] 1000.0 [156, 256] [2, 2] pts 19827 facets 33 6s
+hull [9.6, 5.8500000000000005] 1000.0 [156, 256] [2, 2] pts 19827 facets 20 8s
+hull [9.6, 5.8500000000000005] 520.0 [81, 133] [2, 2] pts 5312 facets 30 8s
+hull [9.6, 5.8500000000000005] 520.0 [81, 133] [2, 2] pts 5312 facets 20 9s
+hull [15.399999999999999] 1000.0 [97] [2] pts 97 facets 6 9s
+hull [15.399999999999999] 1000.0 [97] [2] pts 97 facets 4 9s
+hull [15.399999999999999] 520.0 [50] [2] pts 50 facets 6 9s
+hull [15.399999999999999] 520.0 [50] [2] pts 50 facets 4 9s
+hull [18.0, 24.0] 1000.0 [83, 62] [2, 2] pts 2544 facets 20 9s
+hull [18.0, 24.0] 1000.0 [83, 62] [2, 2] pts 2544 facets 14 9s
+hull [18.0, 24.0] 520.0 [43, 32] [2, 2] pts 674 facets 18 9s
+hull [18.0, 24.0] 520.0 [43, 32] [2, 2] pts 674 facets 13 9s
+hull [13.600000000000001, 8.1] 1000.0 [110, 185] [2, 2] pts 10067 facets 24 10s
+hull [13.600000000000001, 8.1] 1000.0 [110, 185] [2, 2] pts 10067 facets 17 11s
+hull [13.600000000000001, 8.1] 520.0 [57, 96] [2, 2] pts 2687 facets 23 11s
+hull [13.600000000000001, 8.1] 520.0 [57, 96] [2, 2] pts 2687 facets 17 11s
+hull [20.9] 1000.0 [71] [2] pts 71 facets 6 11s
+hull [20.9] 1000.0 [71] [2] pts 71 facets 4 11s
+hull [20.9] 520.0 [37] [2] pts 37 facets 6 11s
+hull [20.9] 520.0 [37] [2] pts 37 facets 4 11s
+hull [24.0, 31.5] 1000.0 [62, 47] [2, 2] pts 1437 facets 26 11s
+hull [24.0, 31.5] 1000.0 [62, 47] [2, 2] pts 1437 facets 17 11s
+hull [24.0, 31.5] 520.0 [32, 24] [2, 2] pts 376 facets 20 11s
+hull [24.0, 31.5] 520.0 [32, 24] [2, 2] pts 376 facets 14 11s
+hull [17.6, 10.35] 1000.0 [85, 144] [2, 2] pts 6065 facets 29 12s
+hull [17.6, 10.35] 1000.0 [85, 144] [2, 2] pts 6065 facets 19 12s
+hull [17.6, 10.35] 520.0 [44, 75] [2, 2] pts 1613 facets 28 12s
+hull [17.6, 10.35] 520.0 [44, 75] [2, 2] pts 1613 facets 18 12s
+hull [26.400000000000006] 1000.0 [56] [2] pts 56 facets 6 12s
+hull [26.400000000000006] 1000.0 [56] [2] pts 56 facets 4 12s
+hull [26.400000000000006] 520.0 [29] [2] pts 29 facets 6 12s
+hull [26.400000000000006] 520.0 [29] [2] pts 29 facets 4 12s
+hull [30.0, 39.0] 1000.0 [50, 38] [2, 2] pts 922 facets 24 12s
+hull [30.0, 39.0] 1000.0 [50, 38] [2, 2] pts 922 facets 17 13s
+hull [30.0, 39.0] 520.0 [26, 20] [2, 2] pts 241 facets 21 13s
+hull [30.0, 39.0] 520.0 [26, 20] [2, 2] pts 241 facets 14 13s
+hull [21.6, 12.6] 1000.0 [69, 119] [2, 2] pts 4044 facets 21 13s
+hull [21.6, 12.6] 1000.0 [69, 119] [2, 2] pts 4044 facets 15 13s
+hull [21.6, 12.6] 520.0 [36, 61] [2, 2] pts 1072 facets 21 13s
+hull [21.6, 12.6] 520.0 [36, 61] [2, 2] pts 1072 facets 15 13s
+hull [31.900000000000006] 1000.0 [47] [2] pts 47 facets 6 13s
+hull [31.900000000000006] 1000.0 [47] [2] pts 47 facets 4 13s
+hull [31.900000000000006] 520.0 [24] [2] pts 24 facets 6 13s
+hull [31.900000000000006] 520.0 [24] [2] pts 24 facets 4 13s
+warehouse->plant lag {2: 700}
+core ready: supplier cuts 414, hull pool 33950, 13s
+Running HiGHS 1.16.1 (git hash: ae2dc9e): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+strengthened root LP 879843798.6121 rows added 3559
+
+WAREHOUSE chain 970 WH feeds {1008: 2}
+  w0 ID337310 rhs 0.0 | ID65858I:+460*(1000|1000 ub 1000.0 c 46 rc -5.32e+04) ID66066:-1*(7560|7876.92 ub None c 0.2 rc 0) ID219594:-1*(452440|452123 ub None c 0.5 rc 0) dual 116.9
+  w1 ID337311 rhs 0.0 | ID65862I:+460*(1000|1000 ub 1000.0 c 46 rc 0) ID66067:-1*(391680|391130 ub None c 0.2 rc 0) ID219594:+1*(452440|452123 ub None c 0.5 rc 0) ID219595:-1*(520760|520993 ub None c 0.5 rc 0) dual 117.4
+  w2 ID337312 rhs 0.0 | ID65866I:+460*(0|-0 ub 1000.0 c 46 rc 0) ID66068:-1*(217320|230961 ub None c 0.2 rc 0) ID219595:+1*(520760|520993 ub None c 0.5 rc 0) ID219596:-1*(303440|290032 ub None c 0.5 rc 0) dual 117.9
+  w3 ID337313 rhs 0.0 | ID65870I:+460*(0|-0 ub 1000.0 c 46 rc 0) ID66069:-1*(303408|290032 ub None c 0.2 rc 0) ID219596:+1*(303440|290032 ub None c 0.5 rc 0) ID219597:-1*(32|0 ub None c 0.5 rc 112) dual 118.4
+  w4 ID337314 rhs 0.0 | ID65874I:+460*(1000|1000 ub 1000.0 c 46 rc 0) ID66070:-1*(459840|460000 ub None c 0.2 rc 0) ID219597:+1*(32|0 ub None c 0.5 rc 112) ID219598:-1*(192|0 ub None c 0.5 rc 1.83) dual 6.486
+  w5 ID337315 rhs 0.0 | ID65878I:+460*(1000|1000 ub 1000.0 c 46 rc 0) ID66071:-1*(460176|460000 ub None c 0.2 rc 0) ID219598:+1*(192|0 ub None c 0.5 rc 1.83) ID219599:-1*(16|0 ub None c 0.5 rc 1.83) dual 5.154
+  w6 ID337316 rhs 0.0 | ID65882I:+460*(1000|1000 ub 1000.0 c 46 rc 0) ID66072:-1*(460008|460000 ub None c 0.2 rc 0) ID219599:+1*(16|0 ub None c 0.5 rc 1.83) ID219600:-1*(8|0 ub None c 0.5 rc 1.83) dual 3.823
+  w7 ID337317 rhs 0.0 | ID65886I:+460*(1000|1000 ub 1000.0 c 46 rc 0) ID66073:-1*(459864|460000 ub None c 0.2 rc 0) ID219600:+1*(8|0 ub None c 0.5 rc 1.83) ID219601:-1*(144|0 ub None c 0.5 rc 1.83) dual 2.491
+  w8 ID337318 rhs 0.0 | ID65890I:+460*(937|938.232 ub 1000.0 c 46 rc 0) ID66074:-1*(431112|431587 ub None c 0.2 rc 0) ID219601:+1*(144|0 ub None c 0.5 rc 1.83) ID219602:-1*(52|0 ub None c 0.5 rc 0.505) dual 1.16
+
+WAREHOUSE chain 971 WH feeds {1009: 2}
+  w0 ID337362 rhs 0.0 | ID66116I:+640*(2|2 ub 1000.0 c 64 rc 0) ID66324:-1*(1228.5|1280 ub None c 0.2 rc 0) ID219646:-1*(51.5|0 ub None c 0.5 rc 773) dual 785.9
+  w1 ID337363 rhs 0.0 | ID66120I:+640*(1000|1000 ub 1000.0 c 64 rc -8.11e+03) ID66325:-1*(330477|330451 ub None c 0.2 rc 0) ID219646:+1*(51.5|0 ub None c 0.5 rc 773) ID219647:-1*(309574|309549 ub None c 0.5 rc 0) dual 13.87
+  w2 ID337364 rhs 0.0 | ID66124I:+640*(0|0 ub 1000.0 c 64 rc 6.39e+06) ID66326:-1*(309568|309549 ub None c 0.2 rc 0) ID219647:+1*(309574|309549 ub None c 0.5 rc 0) ID219648:-1*(6|0 ub None c 0.5 rc 11.3) dual 14.37
+  w3 ID337365 rhs 0.0 | ID66128I:+640*(1000|1000 ub 1000.0 c 64 rc -1.55e+03) ID66327:-1*(447321|448514 ub None c 0.2 rc 0) ID219648:+1*(6|0 ub None c 0.5 rc 11.3) ID219649:-1*(192685|191486 ub None c 0.5 rc 0) dual 3.602
+  w4 ID337366 rhs 0.0 | ID66132I:+640*(1000|1000 ub 1000.0 c 64 rc -1.87e+03) ID66328:-1*(643125|644220 ub None c 0.2 rc 0) ID219649:+1*(192685|191486 ub None c 0.5 rc 0) ID219650:-1*(189560|187266 ub None c 0.5 rc 0) dual 4.102
+  w5 ID337367 rhs 0.0 | ID66136I:+640*(1000|1000 ub 1000.0 c 64 rc -2.19e+03) ID66329:-1*(608685|596552 ub None c 0.2 rc 0) ID219650:+1*(189560|187266 ub None c 0.5 rc 0) ID219651:-1*(220875|230715 ub None c 0.5 rc 0) dual 4.602
+  w6 ID337368 rhs 0.0 | ID66140I:+640*(1000|1000 ub 1000.0 c 64 rc -2.52e+03) ID66330:-1*(546904|545231 ub None c 0.2 rc 0) ID219651:+1*(220875|230715 ub None c 0.5 rc 0) ID219652:-1*(313970|325484 ub None c 0.5 rc 0) dual 5.102
+  w7 ID337369 rhs 0.0 | ID66144I:+640*(1000|1000 ub 1000.0 c 64 rc -2.84e+03) ID66331:-1*(486476|486248 ub None c 0.2 rc 0) ID219652:+1*(313970|325484 ub None c 0.5 rc 0) ID219653:-1*(467495|479236 ub None c 0.5 rc 0) dual 5.602
+  w8 ID337370 rhs 0.0 | ID66148I:+640*(0|-0 ub 1000.0 c 64 rc 0) ID66332:-1*(467470|479236 ub None c 0.2 rc 0) ID219653:+1*(467495|479236 ub None c 0.5 rc 0) ID219654:-1*(24.5|0 ub None c 0.5 rc 3.82) dual 6.102
+
+WAREHOUSE chain 972 CUST feeds {1010: 2}
+  w0 ID337414 rhs 0.0 | ID66374:+1*(16322|16332.3 ub None c 0.1 rc 0) ID66426:-1*(16322|16332.3 ub None c 0.2 rc 0) ID219698:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.2
+  w1 ID337415 rhs 0.0 | ID66375:+1*(140807|140455 ub None c 0.1 rc 0) ID66427:-1*(25530|25533 ub None c 0.2 rc 0) ID219698:+1*(0|0 ub None c 0.5 rc 0.505) ID219699:-1*(115277|114922 ub None c 0.5 rc 0) dual 1.195
+  w2 ID337416 rhs 0.0 | ID66376:+1*(0|0 ub None c 0.1 rc 1e+04) ID66428:-1*(41104|41050.5 ub None c 0.2 rc 0) ID219699:+1*(115277|114922 ub None c 0.5 rc 0) ID219700:-1*(74173|73871.8 ub None c 0.5 rc 0) dual 1.695
+  w3 ID337417 rhs 0.0 | ID66377:+1*(0|0 ub None c 0.1 rc 2e+04) ID66429:-1*(41146|41237.7 ub None c 0.2 rc 0) ID219700:+1*(74173|73871.8 ub None c 0.5 rc 0) ID219701:-1*(33027|32634.1 ub None c 0.5 rc 0) dual 2.195
+  w4 ID337418 rhs 0.0 | ID66378:+1*(0|0 ub None c 0.1 rc 3e+04) ID66430:-1*(33027|32634.1 ub None c 0.2 rc 0) ID219701:+1*(33027|32634.1 ub None c 0.5 rc 0) ID219702:-1*(0|0 ub None c 0.5 rc 2.02) dual 2.695
+  w5 ID337419 rhs 0.0 | ID66379:+1*(35351|35775.4 ub None c 0.1 rc 0) ID66431:-1*(35351|35775.4 ub None c 0.2 rc 0) ID219702:+1*(0|0 ub None c 0.5 rc 2.02) ID219703:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.175
+  w6 ID337420 rhs 0.0 | ID66380:+1*(36472|36228 ub None c 0.1 rc 0) ID66432:-1*(36472|36228 ub None c 0.2 rc 0) ID219703:+1*(0|0 ub None c 0.5 rc 0.505) ID219704:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.17
+  w7 ID337421 rhs 0.0 | ID66381:+1*(39215|38983.3 ub None c 0.1 rc 0) ID66433:-1*(39215|38983.3 ub None c 0.2 rc 0) ID219704:+1*(0|0 ub None c 0.5 rc 0.505) ID219705:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.165
+  w8 ID337422 rhs 0.0 | ID66382:+1*(39192|39053.1 ub None c 0.1 rc 0) ID66434:-1*(39192|39053.1 ub None c 0.2 rc 0) ID219705:+1*(0|0 ub None c 0.5 rc 0.505) ID219706:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.16
+
+WAREHOUSE chain 973 CUST feeds {1011: 2}
+  w0 ID337466 rhs 0.0 | ID66476:+1*(0|-0 ub None c 0.1 rc 0) ID66528:-1*(0|-0 ub None c 0.2 rc 0) ID219750:-1*(0|-0 ub None c 0.5 rc 0) dual 3.367e+06
+  w1 ID337467 rhs 0.0 | ID66477:+1*(0|0 ub None c 0.1 rc 1e+04) ID66529:-1*(0|0 ub None c 0.2 rc 1.64e+06) ID219750:+1*(0|-0 ub None c 0.5 rc 0) ID219751:-1*(0|0 ub None c 0.5 rc 3.37e+06) dual 3.367e+06
+  w2 ID337468 rhs 0.0 | ID66478:+1*(36702.1|36708.6 ub None c 0.1 rc 0) ID66530:-1*(18607.3|18710 ub None c 0.2 rc 0) ID219751:+1*(0|0 ub None c 0.5 rc 3.37e+06) ID219752:-1*(18094.8|17998.6 ub None c 0.5 rc 0) dual 1.19
+  w3 ID337469 rhs 0.0 | ID66479:+1*(0|0 ub None c 0.1 rc 1e+04) ID66531:-1*(18094.8|17998.6 ub None c 0.2 rc 0) ID219752:+1*(18094.8|17998.6 ub None c 0.5 rc 0) ID219753:-1*(0|0 ub None c 0.5 rc 1.01) dual 1.69
+  w4 ID337470 rhs 0.0 | ID66480:+1*(18525.5|17977.2 ub None c 0.1 rc 0) ID66532:-1*(18525.5|17977.2 ub None c 0.2 rc 0) ID219753:+1*(0|0 ub None c 0.5 rc 1.01) ID219754:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.18
+  w5 ID337471 rhs 0.0 | ID66481:+1*(18642.1|18676.7 ub None c 0.1 rc 0) ID66533:-1*(18642.1|18676.7 ub None c 0.2 rc 0) ID219754:+1*(0|0 ub None c 0.5 rc 0.505) ID219755:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.175
+  w6 ID337472 rhs 0.0 | ID66482:+1*(19143.9|19486.4 ub None c 0.1 rc 0) ID66534:-1*(19143.9|19486.4 ub None c 0.2 rc 0) ID219755:+1*(0|0 ub None c 0.5 rc 0.505) ID219756:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.17
+  w7 ID337473 rhs 0.0 | ID66483:+1*(20484.8|20142.4 ub None c 0.1 rc 0) ID66535:-1*(20484.8|20142.4 ub None c 0.2 rc 0) ID219756:+1*(0|0 ub None c 0.5 rc 0.505) ID219757:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.165
+  w8 ID337474 rhs 0.0 | ID66484:+1*(20988.3|20735.1 ub None c 0.1 rc 0) ID66536:-1*(20988.3|20735.1 ub None c 0.2 rc 0) ID219757:+1*(0|0 ub None c 0.5 rc 0.505) ID219758:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.16
+
+WAREHOUSE chain 974 WH feeds {1012: 2}
+  w0 ID337518 rhs 0.0 | ID66578I:+620*(2|2 ub 1000.0 c 62 rc 0) ID66786:-1*(0|0 ub None c 0.2 rc 2e+04) ID219802:-1*(1240|1240 ub None c 0.5 rc 0) dual 0.695
+  w1 ID337519 rhs 0.0 | ID66582I:+620*(327|323.219 ub 1000.0 c 62 rc 0) ID66787:-1*(0|0 ub None c 0.2 rc 1e+04) ID219802:+1*(1240|1240 ub None c 0.5 rc 0) ID219803:-1*(203980|201636 ub None c 0.5 rc 0) dual 1.195
+  w2 ID337520 rhs 0.0 | ID66586I:+620*(0|0 ub 1000.0 c 62 rc 6.2e+06) ID66788:-1*(203668|201636 ub None c 0.2 rc 0) ID219803:+1*(203980|201636 ub None c 0.5 rc 0) ID219804:-1*(312|0 ub None c 0.5 rc 1.01) dual 1.695
+  w3 ID337521 rhs 0.0 | ID66590I:+620*(290|292.969 ub 1000.0 c 62 rc 0) ID66789:-1*(179968|181641 ub None c 0.2 rc 0) ID219804:+1*(312|0 ub None c 0.5 rc 1.01) ID219805:-1*(144|0 ub None c 0.5 rc 0.505) dual 1.185
+  w4 ID337522 rhs 0.0 | ID66594I:+620*(602|602.417 ub 1000.0 c 62 rc 0) ID66790:-1*(373270|373498 ub None c 0.2 rc 0) ID219805:+1*(144|0 ub None c 0.5 rc 0.505) ID219806:-1*(114|0 ub None c 0.5 rc 0.505) dual 1.18
+  w5 ID337523 rhs 0.0 | ID66598I:+620*(566|570.671 ub 1000.0 c 62 rc 0) ID66791:-1*(350646|353816 ub None c 0.2 rc 0) ID219806:+1*(114|0 ub None c 0.5 rc 0.505) ID219807:-1*(388|0 ub None c 0.5 rc 0.505) dual 1.175
+  w6 ID337524 rhs 0.0 | ID66602I:+620*(600|603.509 ub 1000.0 c 62 rc 0) ID66792:-1*(372114|374176 ub None c 0.2 rc 0) ID219807:+1*(388|0 ub None c 0.5 rc 0.505) ID219808:-1*(274|0 ub None c 0.5 rc 0.505) dual 1.17
+  w7 ID337525 rhs 0.0 | ID66606I:+620*(615|616.536 ub 1000.0 c 62 rc 0) ID66793:-1*(381568|382252 ub None c 0.2 rc 0) ID219808:+1*(274|0 ub None c 0.5 rc 0.505) ID219809:-1*(6|0 ub None c 0.5 rc 0.505) dual 1.165
+  w8 ID337526 rhs 0.0 | ID66610I:+620*(651|651.723 ub 1000.0 c 62 rc 0) ID66794:-1*(403468|404068 ub None c 0.2 rc 0) ID219809:+1*(6|0 ub None c 0.5 rc 0.505) ID219810:-1*(158|0 ub None c 0.5 rc 0.505) dual 1.16
+
+WAREHOUSE chain 975 WH feeds {1013: 2}
+  w0 ID337570 rhs 0.0 | ID66836I:+56*(0|-0 ub 1000.0 c 5.6 rc 0) ID67044:-1*(0|0 ub None c 0.2 rc 2e+04) ID219854:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.2
+  w1 ID337571 rhs 0.0 | ID66840I:+56*(653|661.992 ub 1000.0 c 5.6 rc 0) ID67045:-1*(0|0 ub None c 0.2 rc 1e+04) ID219854:+1*(0|0 ub None c 0.5 rc 0.505) ID219855:-1*(36568|37071.5 ub None c 0.5 rc 0) dual 1.195
+  w2 ID337572 rhs 0.0 | ID66844I:+56*(1000|1000 ub 1000.0 c 5.6 rc 0) ID67046:-1*(26967|26800.7 ub None c 0.2 rc 0) ID219855:+1*(36568|37071.5 ub None c 0.5 rc 0) ID219856:-1*(65601|66270.8 ub None c 0.5 rc 0) dual 1.695
+  w3 ID337573 rhs 0.0 | ID66848I:+56*(0|-0 ub 1000.0 c 5.6 rc 0) ID67047:-1*(26172|26323.1 ub None c 0.2 rc 0) ID219856:+1*(65601|66270.8 ub None c 0.5 rc 0) ID219857:-1*(39429|39947.7 ub None c 0.5 rc 0) dual 2.195
+  w4 ID337574 rhs 0.0 | ID66852I:+56*(0|-0 ub 1000.0 c 5.6 rc 0) ID67048:-1*(39420|39947.7 ub None c 0.2 rc 0) ID219857:+1*(39429|39947.7 ub None c 0.5 rc 0) ID219858:-1*(9|0 ub None c 0.5 rc 2.02) dual 2.695
+  w5 ID337575 rhs 0.0 | ID66856I:+56*(755|758.084 ub 1000.0 c 5.6 rc 0) ID67049:-1*(42234|42452.7 ub None c 0.2 rc 0) ID219858:+1*(9|0 ub None c 0.5 rc 2.02) ID219859:-1*(55|0 ub None c 0.5 rc 0.505) dual 1.175
+  w6 ID337576 rhs 0.0 | ID66860I:+56*(709|711.812 ub 1000.0 c 5.6 rc 0) ID67050:-1*(39756|39861.5 ub None c 0.2 rc 0) ID219859:+1*(55|0 ub None c 0.5 rc 0.505) ID219860:-1*(3|0 ub None c 0.5 rc 0.505) dual 1.17
+  w7 ID337577 rhs 0.0 | ID66864I:+56*(694|693.456 ub 1000.0 c 5.6 rc 0) ID67051:-1*(38862|38833.5 ub None c 0.2 rc 0) ID219860:+1*(3|0 ub None c 0.5 rc 0.505) ID219861:-1*(5|0 ub None c 0.5 rc 0.505) dual 1.165
+  w8 ID337578 rhs 0.0 | ID66868I:+56*(635|643.875 ub 1000.0 c 5.6 rc 0) ID67052:-1*(35547|36057 ub None c 0.2 rc 0) ID219861:+1*(5|0 ub None c 0.5 rc 0.505) ID219862:-1*(18|0 ub None c 0.5 rc 0.505) dual 1.16
+
+WAREHOUSE chain 976 WH feeds {1014: 2}
+  w0 ID337622 rhs 0.0 | ID67094I:+30*(53|50.8674 ub 1000.0 c 3 rc 0) ID67302:-1*(0|0 ub None c 0.2 rc 2e+04) ID219906:-1*(1590|1526.02 ub None c 0.5 rc 0) dual 1.2
+  w1 ID337623 rhs 0.0 | ID67098I:+30*(2|1.85105 ub 1000.0 c 3 rc 0) ID67303:-1*(0|0 ub None c 0.2 rc 1e+04) ID219906:+1*(1590|1526.02 ub None c 0.5 rc 0) ID219907:-1*(1650|1581.55 ub None c 0.5 rc 0) dual 1.7
+  w2 ID337624 rhs 0.0 | ID67102I:+30*(0|1.14895 ub 1000.0 c 3 rc 0) ID67304:-1*(1629|1616.02 ub None c 0.2 rc 0) ID219907:+1*(1650|1581.55 ub None c 0.5 rc 0) ID219908:-1*(21|0 ub None c 0.5 rc 1.52) dual 2.2
+  w3 ID337625 rhs 0.0 | ID67106I:+30*(54|54.8202 ub 1000.0 c 3 rc 0) ID67305:-1*(1632|1644.6 ub None c 0.2 rc 0) ID219908:+1*(21|0 ub None c 0.5 rc 1.52) ID219909:-1*(9|0 ub None c 0.5 rc 0.505) dual 1.185
+  w4 ID337626 rhs 0.0 | ID67110I:+30*(85|86.3325 ub 1000.0 c 3 rc 0) ID67306:-1*(2559|2589.98 ub None c 0.2 rc 0) ID219909:+1*(9|0 ub None c 0.5 rc 0.505) ID219910:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.18
+  w5 ID337627 rhs 0.0 | ID67114I:+30*(101|100.647 ub 1000.0 c 3 rc 0) ID67307:-1*(3009|3019.4 ub None c 0.2 rc 0) ID219910:+1*(0|0 ub None c 0.5 rc 0.505) ID219911:-1*(21|0 ub None c 0.5 rc 0.505) dual 1.175
+  w6 ID337628 rhs 0.0 | ID67118I:+30*(86|85.8399 ub 1000.0 c 3 rc 0) ID67308:-1*(2601|2575.2 ub None c 0.2 rc 0) ID219911:+1*(21|0 ub None c 0.5 rc 0.505) ID219912:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.17
+  w7 ID337629 rhs 0.0 | ID67122I:+30*(81|79.966 ub 1000.0 c 3 rc 0) ID67309:-1*(2406|2398.98 ub None c 0.2 rc 0) ID219912:+1*(0|0 ub None c 0.5 rc 0.505) ID219913:-1*(24|0 ub None c 0.5 rc 0.505) dual 1.165
+  w8 ID337630 rhs 0.0 | ID67126I:+30*(62|64.1 ub 1000.0 c 3 rc 0) ID67310:-1*(1857|1923 ub None c 0.2 rc 0) ID219913:+1*(24|0 ub None c 0.5 rc 0.505) ID219914:-1*(27|0 ub None c 0.5 rc 0.505) dual 1.16
+
+WAREHOUSE chain 977 CUST feeds {1015: 2}
+  w0 ID337674 rhs 0.0 | ID67352:+1*(35467.6|35501 ub None c 0.1 rc 0) ID67404:-1*(11167|11178.8 ub None c 0.2 rc 0) ID219958:-1*(24300.6|24322.2 ub None c 0.5 rc 0) dual 1.2
+  w1 ID337675 rhs 0.0 | ID67353:+1*(0|0 ub None c 0.1 rc 1e+04) ID67405:-1*(12826.8|12848.4 ub None c 0.2 rc 0) ID219958:+1*(24300.6|24322.2 ub None c 0.5 rc 0) ID219959:-1*(11473.8|11473.8 ub None c 0.5 rc 0) dual 1.7
+  w2 ID337676 rhs 0.0 | ID67354:+1*(0|0 ub None c 0.1 rc 2e+04) ID67406:-1*(11473.8|11473.8 ub None c 0.2 rc 0) ID219959:+1*(11473.8|11473.8 ub None c 0.5 rc 0) ID219960:-1*(0|0 ub None c 0.5 rc 1.51) dual 2.2
+  w3 ID337677 rhs 0.0 | ID67355:+1*(23556.1|23549 ub None c 0.1 rc 0) ID67407:-1*(13851.3|13853.6 ub None c 0.2 rc 0) ID219960:+1*(0|0 ub None c 0.5 rc 1.51) ID219961:-1*(9704.8|9695.33 ub None c 0.5 rc 0) dual 1.185
+  w4 ID337678 rhs 0.0 | ID67356:+1*(0|0 ub None c 0.1 rc 1e+04) ID67408:-1*(9704.8|9695.33 ub None c 0.2 rc 0) ID219961:+1*(9704.8|9695.33 ub None c 0.5 rc 0) ID219962:-1*(0|0 ub None c 0.5 rc 1.01) dual 1.685
+  w5 ID337679 rhs 0.0 | ID67357:+1*(13816.8|13820.7 ub None c 0.1 rc 0) ID67409:-1*(13816.8|13820.7 ub None c 0.2 rc 0) ID219962:+1*(0|0 ub None c 0.5 rc 1.01) ID219963:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.175
+  w6 ID337680 rhs 0.0 | ID67358:+1*(14092.1|13730.4 ub None c 0.1 rc 0) ID67410:-1*(14092.1|13730.4 ub None c 0.2 rc 0) ID219963:+1*(0|0 ub None c 0.5 rc 0.505) ID219964:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.17
+  w7 ID337681 rhs 0.0 | ID67359:+1*(14127.9|13990.9 ub None c 0.1 rc 0) ID67411:-1*(14127.9|13990.9 ub None c 0.2 rc 0) ID219964:+1*(0|0 ub None c 0.5 rc 0.505) ID219965:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.165
+  w8 ID337682 rhs 0.0 | ID67360:+1*(13843.3|13850.1 ub None c 0.1 rc 0) ID67412:-1*(13843.3|13850.1 ub None c 0.2 rc 0) ID219965:+1*(0|0 ub None c 0.5 rc 0.505) ID219966:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.16
+
+WAREHOUSE chain 978 WH feeds {1016: 2}
+  w0 ID337726 rhs 0.0 | ID67454I:+620*(2|2 ub 1000.0 c 62 rc 0) ID67662:-1*(0|0 ub None c 0.2 rc 1e+04) ID220010:-1*(1240|1240 ub None c 0.5 rc 0) dual 0.695
+  w1 ID337727 rhs 0.0 | ID67458I:+620*(26|25.6419 ub 1000.0 c 62 rc 0) ID67663:-1*(17138|17138 ub None c 0.2 rc 0) ID220010:+1*(1240|1240 ub None c 0.5 rc 0) ID220011:-1*(222|0 ub None c 0.5 rc 0.505) dual 1.195
+  w2 ID337728 rhs 0.0 | ID67462I:+620*(404|405.213 ub 1000.0 c 62 rc 0) ID67664:-1*(3938|3938 ub None c 0.2 rc 0) ID220011:+1*(222|0 ub None c 0.5 rc 0.505) ID220012:-1*(246764|247294 ub None c 0.5 rc 0) dual 1.19
+  w3 ID337729 rhs 0.0 | ID67466I:+620*(0|0 ub 1000.0 c 62 rc 6.2e+06) ID67665:-1*(246638|247294 ub None c 0.2 rc 0) ID220012:+1*(246764|247294 ub None c 0.5 rc 0) ID220013:-1*(126|0 ub None c 0.5 rc 1.01) dual 1.69
+  w4 ID337730 rhs 0.0 | ID67470I:+620*(401|404.734 ub 1000.0 c 62 rc 0) ID67666:-1*(248738|250935 ub None c 0.2 rc 0) ID220013:+1*(126|0 ub None c 0.5 rc 1.01) ID220014:-1*(8|0 ub None c 0.5 rc 0.505) dual 1.18
+  w5 ID337731 rhs 0.0 | ID67474I:+620*(395|394.681 ub 1000.0 c 62 rc 0) ID67667:-1*(244538|244702 ub None c 0.2 rc 0) ID220014:+1*(8|0 ub None c 0.5 rc 0.505) ID220015:-1*(370|0 ub None c 0.5 rc 0.505) dual 1.175
+  w6 ID337732 rhs 0.0 | ID67478I:+620*(416|416.305 ub 1000.0 c 62 rc 0) ID67668:-1*(258016|258109 ub None c 0.2 rc 0) ID220015:+1*(370|0 ub None c 0.5 rc 0.505) ID220016:-1*(274|0 ub None c 0.5 rc 0.505) dual 1.17
+  w7 ID337733 rhs 0.0 | ID67482I:+620*(416|413.793 ub 1000.0 c 62 rc 0) ID67669:-1*(257884|256552 ub None c 0.2 rc 0) ID220016:+1*(274|0 ub None c 0.5 rc 0.505) ID220017:-1*(310|0 ub None c 0.5 rc 0.505) dual 1.165
+  w8 ID337734 rhs 0.0 | ID67486I:+620*(407|402.236 ub 1000.0 c 62 rc 0) ID67670:-1*(252638|249386 ub None c 0.2 rc 0) ID220017:+1*(310|0 ub None c 0.5 rc 0.505) ID220018:-1*(12|0 ub None c 0.5 rc 0.505) dual 1.16
+
+WAREHOUSE chain 979 WH feeds {1017: 2}
+  w0 ID337778 rhs 0.0 | ID67712I:+56*(0|-0 ub 1000.0 c 5.6 rc 0) ID67920:-1*(0|-0 ub None c 0.2 rc 0) ID220062:-1*(0|0 ub None c 0.5 rc 1.44e+05) dual 1.44e+05
+  w1 ID337779 rhs 0.0 | ID67716I:+56*(228|227.036 ub 1000.0 c 5.6 rc 0) ID67921:-1*(6807|6807 ub None c 0.2 rc 0) ID220062:+1*(0|0 ub None c 0.5 rc 1.44e+05) ID220063:-1*(5961|5907 ub None c 0.5 rc 0) dual 1.195
+  w2 ID337780 rhs 0.0 | ID67720I:+56*(0|-0 ub 1000.0 c 5.6 rc 0) ID67922:-1*(5907|5907 ub None c 0.2 rc 0) ID220063:+1*(5961|5907 ub None c 0.5 rc 0) ID220064:-1*(54|0 ub None c 0.5 rc 1.01) dual 1.695
+  w3 ID337781 rhs 0.0 | ID67724I:+56*(495|497.282 ub 1000.0 c 5.6 rc 0) ID67923:-1*(27732|27847.8 ub None c 0.2 rc 0) ID220064:+1*(54|0 ub None c 0.5 rc 1.01) ID220065:-1*(42|0 ub None c 0.5 rc 0.505) dual 1.185
+  w4 ID337782 rhs 0.0 | ID67728I:+56*(504|505.032 ub 1000.0 c 5.6 rc 0) ID67924:-1*(28227|28281.8 ub None c 0.2 rc 0) ID220065:+1*(42|0 ub None c 0.5 rc 0.505) ID220066:-1*(39|0 ub None c 0.5 rc 0.505) dual 1.18
+  w5 ID337783 rhs 0.0 | ID67732I:+56*(509|509.102 ub 1000.0 c 5.6 rc 0) ID67925:-1*(28527|28509.7 ub None c 0.2 rc 0) ID220066:+1*(39|0 ub None c 0.5 rc 0.505) ID220067:-1*(16|0 ub None c 0.5 rc 0.505) dual 1.175
+  w6 ID337784 rhs 0.0 | ID67736I:+56*(963|970.596 ub 1000.0 c 5.6 rc 0) ID67926:-1*(27069|27094.5 ub None c 0.2 rc 0) ID220067:+1*(16|0 ub None c 0.5 rc 0.505) ID220068:-1*(26875|27258.9 ub None c 0.5 rc 0) dual 1.17
+  w7 ID337785 rhs 0.0 | ID67740I:+56*(0|-0 ub 1000.0 c 5.6 rc 0) ID67927:-1*(26871|27258.9 ub None c 0.2 rc 0) ID220068:+1*(26875|27258.9 ub None c 0.5 rc 0) ID220069:-1*(4|0 ub None c 0.5 rc 1.01) dual 1.67
+  w8 ID337786 rhs 0.0 | ID67744I:+56*(495|500.273 ub 1000.0 c 5.6 rc 0) ID67928:-1*(27672|28015.3 ub None c 0.2 rc 0) ID220069:+1*(4|0 ub None c 0.5 rc 1.01) ID220070:-1*(52|0 ub None c 0.5 rc 0.505) dual 1.16
+
+WAREHOUSE chain 980 WH feeds {1018: 2}
+  w0 ID337830 rhs 0.0 | ID67970I:+30*(2|2 ub 1000.0 c 3 rc 0) ID68178:-1*(0|0 ub None c 0.2 rc 1e+04) ID220114:-1*(60|60 ub None c 0.5 rc 0) dual 1.934e+04
+  w1 ID337831 rhs 0.0 | ID67974I:+30*(0|-0 ub 1000.0 c 3 rc 0) ID68179:-1*(60|60 ub None c 0.2 rc 0) ID220114:+1*(60|60 ub None c 0.5 rc 0) ID220115:-1*(0|-0 ub None c 0.5 rc 0) dual 1.934e+04
+  w2 ID337832 rhs 0.0 | ID67978I:+30*(0|0 ub 1000.0 c 3 rc 1.98e+04) ID68180:-1*(0|-0 ub None c 0.2 rc 0) ID220115:+1*(0|-0 ub None c 0.5 rc 0) ID220116:-1*(0|0 ub None c 0.5 rc 1.93e+04) dual 1.934e+04
+  w3 ID337833 rhs 0.0 | ID67982I:+30*(121|122.224 ub 1000.0 c 3 rc 0) ID68181:-1*(1815|1827.56 ub None c 0.2 rc 0) ID220116:+1*(0|0 ub None c 0.5 rc 1.93e+04) ID220117:-1*(1815|1839.17 ub None c 0.5 rc 0) dual 1.185
+  w4 ID337834 rhs 0.0 | ID67986I:+30*(2|1 ub 1000.0 c 3 rc 0) ID68182:-1*(1872|1869.17 ub None c 0.2 rc 0) ID220117:+1*(1815|1839.17 ub None c 0.5 rc 0) ID220118:-1*(3|0 ub None c 0.5 rc 1.01) dual 1.685
+  w5 ID337835 rhs 0.0 | ID67990I:+30*(65|64.2968 ub 1000.0 c 3 rc 0) ID68183:-1*(1932|1928.9 ub None c 0.2 rc 0) ID220118:+1*(3|0 ub None c 0.5 rc 1.01) ID220119:-1*(21|0 ub None c 0.5 rc 0.505) dual 1.175
+  w6 ID337836 rhs 0.0 | ID67994I:+30*(56|55.8553 ub 1000.0 c 3 rc 0) ID68184:-1*(1677|1675.66 ub None c 0.2 rc 0) ID220119:+1*(21|0 ub None c 0.5 rc 0.505) ID220120:-1*(24|0 ub None c 0.5 rc 0.505) dual 1.17
+  w7 ID337837 rhs 0.0 | ID67998I:+30*(56|56.8359 ub 1000.0 c 3 rc 0) ID68185:-1*(1677|1705.08 ub None c 0.2 rc 0) ID220120:+1*(24|0 ub None c 0.5 rc 0.505) ID220121:-1*(27|0 ub None c 0.5 rc 0.505) dual 1.165
+  w8 ID337838 rhs 0.0 | ID68002I:+30*(59|61.3475 ub 1000.0 c 3 rc 0) ID68186:-1*(1779|1840.43 ub None c 0.2 rc 0) ID220121:+1*(27|0 ub None c 0.5 rc 0.505) ID220122:-1*(18|0 ub None c 0.5 rc 0.505) dual 1.16
+
+WAREHOUSE chain 981 CUST feeds {1019: 2}
+  w0 ID337882 rhs 0.0 | ID68228:+1*(8683.2|8684 ub None c 0.1 rc 0) ID68280:-1*(8683.2|8684 ub None c 0.2 rc 0) ID220166:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.2
+  w1 ID337883 rhs 0.0 | ID68229:+1*(11872.2|11848 ub None c 0.1 rc 0) ID68281:-1*(11872.2|11848 ub None c 0.2 rc 0) ID220166:+1*(0|0 ub None c 0.5 rc 0.505) ID220167:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.195
+  w2 ID337884 rhs 0.0 | ID68230:+1*(10765.2|10747.5 ub None c 0.1 rc 0) ID68282:-1*(10765.2|10747.5 ub None c 0.2 rc 0) ID220167:+1*(0|0 ub None c 0.5 rc 0.505) ID220168:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.19
+  w3 ID337885 rhs 0.0 | ID68231:+1*(10738.2|10789.4 ub None c 0.1 rc 0) ID68283:-1*(10738.2|10789.4 ub None c 0.2 rc 0) ID220168:+1*(0|0 ub None c 0.5 rc 0.505) ID220169:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.185
+  w4 ID337886 rhs 0.0 | ID68232:+1*(18861.4|19147.7 ub None c 0.1 rc 0) ID68284:-1*(10955.7|10946 ub None c 0.2 rc 0) ID220169:+1*(0|0 ub None c 0.5 rc 0.505) ID220170:-1*(7905.7|8201.62 ub None c 0.5 rc 0) dual 1.18
+  w5 ID337887 rhs 0.0 | ID68233:+1*(0|0 ub None c 0.1 rc 1e+04) ID68285:-1*(7905.7|8201.62 ub None c 0.2 rc 0) ID220170:+1*(7905.7|8201.62 ub None c 0.5 rc 0) ID220171:-1*(0|0 ub None c 0.5 rc 1.01) dual 1.68
+  w6 ID337888 rhs 0.0 | ID68234:+1*(9448.2|9205.45 ub None c 0.1 rc 0) ID68286:-1*(9448.2|9205.45 ub None c 0.2 rc 0) ID220171:+1*(0|0 ub None c 0.5 rc 1.01) ID220172:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.17
+  w7 ID337889 rhs 0.0 | ID68235:+1*(11091.2|11089.1 ub None c 0.1 rc 0) ID68287:-1*(11091.2|11089.1 ub None c 0.2 rc 0) ID220172:+1*(0|0 ub None c 0.5 rc 0.505) ID220173:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.165
+  w8 ID337890 rhs 0.0 | ID68236:+1*(11104.2|11168.7 ub None c 0.1 rc 0) ID68288:-1*(11104.2|11168.7 ub None c 0.2 rc 0) ID220173:+1*(0|0 ub None c 0.5 rc 0.505) ID220174:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.16
+
+WAREHOUSE chain 982 WH feeds {1020: 2}
+  w0 ID337934 rhs 0.0 | ID68330I:+620*(2|2 ub 1000.0 c 62 rc 0) ID68538:-1*(1232|1240 ub None c 0.2 rc 0) ID220218:-1*(8|0 ub None c 0.5 rc 1.41e+03) dual 1412
+  w1 ID337935 rhs 0.0 | ID68334I:+620*(388|384.03 ub 1000.0 c 62 rc 0) ID68539:-1*(240102|238099 ub None c 0.2 rc 0) ID220218:+1*(8|0 ub None c 0.5 rc 1.41e+03) ID220219:-1*(466|0 ub None c 0.5 rc 0.505) dual 1.195
+  w2 ID337936 rhs 0.0 | ID68338I:+620*(617|620.978 ub 1000.0 c 62 rc 0) ID68540:-1*(188502|187682 ub None c 0.2 rc 0) ID220219:+1*(466|0 ub None c 0.5 rc 0.505) ID220220:-1*(194504|197324 ub None c 0.5 rc 0) dual 1.19
+  w3 ID337937 rhs 0.0 | ID68342I:+620*(0|0 ub 1000.0 c 62 rc 6.2e+06) ID68541:-1*(193902|197324 ub None c 0.2 rc 0) ID220220:+1*(194504|197324 ub None c 0.5 rc 0) ID220221:-1*(602|0 ub None c 0.5 rc 1.01) dual 1.69
+  w4 ID337938 rhs 0.0 | ID68346I:+620*(568|569.334 ub 1000.0 c 62 rc 0) ID68542:-1*(352602|352987 ub None c 0.2 rc 0) ID220221:+1*(602|0 ub None c 0.5 rc 1.01) ID220222:-1*(160|0 ub None c 0.5 rc 0.505) dual 1.18
+  w5 ID337939 rhs 0.0 | ID68350I:+620*(378|369.004 ub 1000.0 c 62 rc 0) ID68543:-1*(234402|228782 ub None c 0.2 rc 0) ID220222:+1*(160|0 ub None c 0.5 rc 0.505) ID220223:-1*(118|0 ub None c 0.5 rc 0.505) dual 1.175
+  w6 ID337940 rhs 0.0 | ID68354I:+620*(302|300.095 ub 1000.0 c 62 rc 0) ID68544:-1*(187302|186059 ub None c 0.2 rc 0) ID220223:+1*(118|0 ub None c 0.5 rc 0.505) ID220224:-1*(56|0 ub None c 0.5 rc 0.505) dual 1.17
+  w7 ID337941 rhs 0.0 | ID68358I:+620*(320|322.981 ub 1000.0 c 62 rc 0) ID68545:-1*(198102|200248 ub None c 0.2 rc 0) ID220224:+1*(56|0 ub None c 0.5 rc 0.505) ID220225:-1*(354|0 ub None c 0.5 rc 0.505) dual 1.165
+  w8 ID337942 rhs 0.0 | ID68362I:+620*(328|324.131 ub 1000.0 c 62 rc 0) ID68546:-1*(203502|200961 ub None c 0.2 rc 0) ID220225:+1*(354|0 ub None c 0.5 rc 0.505) ID220226:-1*(212|0 ub None c 0.5 rc 0.505) dual 1.16
+
+WAREHOUSE chain 983 WH feeds {1021: 2}
+  w0 ID337986 rhs 0.0 | ID68588I:+56*(33|33.2143 ub 1000.0 c 5.6 rc 0) ID68796:-1*(1848|1860 ub None c 0.2 rc 0) ID220270:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.2
+  w1 ID337987 rhs 0.0 | ID68592I:+56*(525|521.333 ub 1000.0 c 5.6 rc 0) ID68797:-1*(29373|29194.6 ub None c 0.2 rc 0) ID220270:+1*(0|0 ub None c 0.5 rc 0.505) ID220271:-1*(27|0 ub None c 0.5 rc 0.505) dual 1.195
+  w2 ID337988 rhs 0.0 | ID68596I:+56*(386|386.543 ub 1000.0 c 5.6 rc 0) ID68798:-1*(21633|21646.4 ub None c 0.2 rc 0) ID220271:+1*(27|0 ub None c 0.5 rc 0.505) ID220272:-1*(10|0 ub None c 0.5 rc 0.505) dual 1.19
+  w3 ID337989 rhs 0.0 | ID68600I:+56*(423|426.647 ub 1000.0 c 5.6 rc 0) ID68799:-1*(23643|23892.3 ub None c 0.2 rc 0) ID220272:+1*(10|0 ub None c 0.5 rc 0.505) ID220273:-1*(55|0 ub None c 0.5 rc 0.505) dual 1.185
+  w4 ID337990 rhs 0.0 | ID68604I:+56*(642|644.286 ub 1000.0 c 5.6 rc 0) ID68800:-1*(35988|36080 ub None c 0.2 rc 0) ID220273:+1*(55|0 ub None c 0.5 rc 0.505) ID220274:-1*(19|0 ub None c 0.5 rc 0.505) dual 1.18
+  w5 ID337991 rhs 0.0 | ID68608I:+56*(415|405.569 ub 1000.0 c 5.6 rc 0) ID68801:-1*(23238|22711.8 ub None c 0.2 rc 0) ID220274:+1*(19|0 ub None c 0.5 rc 0.505) ID220275:-1*(21|0 ub None c 0.5 rc 0.505) dual 1.175
+  w6 ID337992 rhs 0.0 | ID68612I:+56*(391|390.909 ub 1000.0 c 5.6 rc 0) ID68802:-1*(21903|21890.9 ub None c 0.2 rc 0) ID220275:+1*(21|0 ub None c 0.5 rc 0.505) ID220276:-1*(14|0 ub None c 0.5 rc 0.505) dual 1.17
+  w7 ID337993 rhs 0.0 | ID68616I:+56*(371|366.575 ub 1000.0 c 5.6 rc 0) ID68803:-1*(20763|20528.2 ub None c 0.2 rc 0) ID220276:+1*(14|0 ub None c 0.5 rc 0.505) ID220277:-1*(27|0 ub None c 0.5 rc 0.505) dual 1.165
+  w8 ID337994 rhs 0.0 | ID68620I:+56*(361|365.421 ub 1000.0 c 5.6 rc 0) ID68804:-1*(20193|20463.6 ub None c 0.2 rc 0) ID220277:+1*(27|0 ub None c 0.5 rc 0.505) ID220278:-1*(50|0 ub None c 0.5 rc 0.505) dual 1.16
+
+WAREHOUSE chain 984 WH feeds {1022: 2}
+  w0 ID338038 rhs 0.0 | ID68846I:+30*(0|-0 ub 1000.0 c 3 rc 0) ID69054:-1*(0|0 ub None c 0.2 rc 0.895) ID220322:-1*(0|-0 ub None c 0.5 rc 0) dual 0.695
+  w1 ID338039 rhs 0.0 | ID68850I:+30*(75|73.9087 ub 1000.0 c 3 rc 0) ID69055:-1*(2232|2217.26 ub None c 0.2 rc 0) ID220322:+1*(0|-0 ub None c 0.5 rc 0) ID220323:-1*(18|0 ub None c 0.5 rc 0.505) dual 1.195
+  w2 ID338040 rhs 0.0 | ID68854I:+30*(47|47.7875 ub 1000.0 c 3 rc 0) ID69056:-1*(1428|1433.62 ub None c 0.2 rc 0) ID220323:+1*(18|0 ub None c 0.5 rc 0.505) ID220324:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.19
+  w3 ID338041 rhs 0.0 | ID68858I:+30*(56|56.3902 ub 1000.0 c 3 rc 0) ID69057:-1*(1674|1691.7 ub None c 0.2 rc 0) ID220324:+1*(0|0 ub None c 0.5 rc 0.505) ID220325:-1*(6|0 ub None c 0.5 rc 0.505) dual 1.185
+  w4 ID338042 rhs 0.0 | ID68862I:+30*(87|87.0539 ub 1000.0 c 3 rc 0) ID69058:-1*(2601|2611.62 ub None c 0.2 rc 0) ID220325:+1*(6|0 ub None c 0.5 rc 0.505) ID220326:-1*(15|0 ub None c 0.5 rc 0.505) dual 1.18
+  w5 ID338043 rhs 0.0 | ID68866I:+30*(48|46.2056 ub 1000.0 c 3 rc 0) ID69059:-1*(1431|1386.17 ub None c 0.2 rc 0) ID220326:+1*(15|0 ub None c 0.5 rc 0.505) ID220327:-1*(24|0 ub None c 0.5 rc 0.505) dual 1.175
+  w6 ID338044 rhs 0.0 | ID68870I:+30*(49|49.1384 ub 1000.0 c 3 rc 0) ID69060:-1*(1470|1474.15 ub None c 0.2 rc 0) ID220327:+1*(24|0 ub None c 0.5 rc 0.505) ID220328:-1*(24|0 ub None c 0.5 rc 0.505) dual 1.17
+  w7 ID338045 rhs 0.0 | ID68874I:+30*(42|40.8116 ub 1000.0 c 3 rc 0) ID69061:-1*(1266|1224.35 ub None c 0.2 rc 0) ID220328:+1*(24|0 ub None c 0.5 rc 0.505) ID220329:-1*(18|0 ub None c 0.5 rc 0.505) dual 1.165
+  w8 ID338046 rhs 0.0 | ID68878I:+30*(112|116.884 ub 1000.0 c 3 rc 0) ID69062:-1*(1164|1212.32 ub None c 0.2 rc 0) ID220329:+1*(18|0 ub None c 0.5 rc 0.505) ID220330:-1*(2214|2294.2 ub None c 0.5 rc 0) dual 1.16
+
+WAREHOUSE chain 985 CUST feeds {1023: 2}
+  w0 ID338090 rhs 0.0 | ID69104:+1*(0|-0 ub None c 0.1 rc 0) ID69156:-1*(0|-0 ub None c 0.2 rc 0) ID220374:-1*(0|0 ub None c 0.5 rc 1.64e+06) dual 1.64e+06
+  w1 ID338091 rhs 0.0 | ID69105:+1*(10166.1|10114 ub None c 0.1 rc 0) ID69157:-1*(10166.1|10114 ub None c 0.2 rc 0) ID220374:+1*(0|0 ub None c 0.5 rc 1.64e+06) ID220375:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.195
+  w2 ID338092 rhs 0.0 | ID69106:+1*(8886.1|8907.86 ub None c 0.1 rc 0) ID69158:-1*(8886.1|8907.86 ub None c 0.2 rc 0) ID220375:+1*(0|0 ub None c 0.5 rc 0.505) ID220376:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.19
+  w3 ID338093 rhs 0.0 | ID69107:+1*(8875.1|8894.76 ub None c 0.1 rc 0) ID69159:-1*(8875.1|8894.76 ub None c 0.2 rc 0) ID220376:+1*(0|0 ub None c 0.5 rc 0.505) ID220377:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.185
+  w4 ID338094 rhs 0.0 | ID69108:+1*(8582.1|8608.24 ub None c 0.1 rc 0) ID69160:-1*(8582.1|8608.24 ub None c 0.2 rc 0) ID220377:+1*(0|0 ub None c 0.5 rc 0.505) ID220378:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.18
+  w5 ID338095 rhs 0.0 | ID69109:+1*(8237.6|8367.03 ub None c 0.1 rc 0) ID69161:-1*(8237.6|8367.03 ub None c 0.2 rc 0) ID220378:+1*(0|0 ub None c 0.5 rc 0.505) ID220379:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.175
+  w6 ID338096 rhs 0.0 | ID69110:+1*(9234.6|9143.13 ub None c 0.1 rc 0) ID69162:-1*(9234.6|9143.13 ub None c 0.2 rc 0) ID220379:+1*(0|0 ub None c 0.5 rc 0.505) ID220380:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.17
+  w7 ID338097 rhs 0.0 | ID69111:+1*(8693.1|8819.41 ub None c 0.1 rc 0) ID69163:-1*(8693.1|8819.41 ub None c 0.2 rc 0) ID220380:+1*(0|0 ub None c 0.5 rc 0.505) ID220381:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.165
+  w8 ID338098 rhs 0.0 | ID69112:+1*(8438.6|8040.77 ub None c 0.1 rc 0) ID69164:-1*(8438.6|8040.77 ub None c 0.2 rc 0) ID220381:+1*(0|0 ub None c 0.5 rc 0.505) ID220382:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.16
+
+WAREHOUSE chain 986 WH feeds {1024: 2}
+  w0 ID338142 rhs 0.0 | ID69206I:+620*(2|2 ub 1000.0 c 62 rc 0) ID69414:-1*(0|0 ub None c 0.2 rc 1e+04) ID220426:-1*(1240|1240 ub None c 0.5 rc 0) dual 0.695
+  w1 ID338143 rhs 0.0 | ID69210I:+620*(450|447.99 ub 1000.0 c 62 rc 0) ID69415:-1*(280096|278994 ub None c 0.2 rc 0) ID220426:+1*(1240|1240 ub None c 0.5 rc 0) ID220427:-1*(144|0 ub None c 0.5 rc 0.505) dual 1.195
+  w2 ID338144 rhs 0.0 | ID69214I:+620*(291|291.506 ub 1000.0 c 62 rc 0) ID69416:-1*(180496|180733 ub None c 0.2 rc 0) ID220427:+1*(144|0 ub None c 0.5 rc 0.505) ID220428:-1*(68|0 ub None c 0.5 rc 0.505) dual 1.19
+  w3 ID338145 rhs 0.0 | ID69218I:+620*(250|250.011 ub 1000.0 c 62 rc 0) ID69417:-1*(154696|155007 ub None c 0.2 rc 0) ID220428:+1*(68|0 ub None c 0.5 rc 0.505) ID220429:-1*(372|0 ub None c 0.5 rc 0.505) dual 1.185
+  w4 ID338146 rhs 0.0 | ID69222I:+620*(870|847.184 ub 1000.0 c 62 rc 0) ID69418:-1*(280096|282024 ub None c 0.2 rc 0) ID220429:+1*(372|0 ub None c 0.5 rc 0.505) ID220430:-1*(259676|243230 ub None c 0.5 rc 0) dual 1.18
+  w5 ID338147 rhs 0.0 | ID69226I:+620*(0|0 ub 1000.0 c 62 rc 6.2e+06) ID69419:-1*(259396|243230 ub None c 0.2 rc 0) ID220430:+1*(259676|243230 ub None c 0.5 rc 0) ID220431:-1*(280|0 ub None c 0.5 rc 1.01) dual 1.68
+  w6 ID338148 rhs 0.0 | ID69230I:+620*(496|495.629 ub 1000.0 c 62 rc 0) ID69420:-1*(307396|307290 ub None c 0.2 rc 0) ID220431:+1*(280|0 ub None c 0.5 rc 1.01) ID220432:-1*(404|0 ub None c 0.5 rc 0.505) dual 1.17
+  w7 ID338149 rhs 0.0 | ID69234I:+620*(247|246.252 ub 1000.0 c 62 rc 0) ID69421:-1*(153496|152676 ub None c 0.2 rc 0) ID220432:+1*(404|0 ub None c 0.5 rc 0.505) ID220433:-1*(48|0 ub None c 0.5 rc 0.505) dual 1.165
+  w8 ID338150 rhs 0.0 | ID69238I:+620*(228|218.7 ub 1000.0 c 62 rc 0) ID69422:-1*(141196|135594 ub None c 0.2 rc 0) ID220433:+1*(48|0 ub None c 0.5 rc 0.505) ID220434:-1*(212|0 ub None c 0.5 rc 0.505) dual 1.16
+
+WAREHOUSE chain 987 WH feeds {1025: 2}
+  w0 ID338194 rhs 0.0 | ID69464I:+56*(0|-0 ub 1000.0 c 5.6 rc 0) ID69672:-1*(0|0 ub None c 0.2 rc 1e+04) ID220478:-1*(0|0 ub None c 0.5 rc 0.505) dual 1.2
+  w1 ID338195 rhs 0.0 | ID69468I:+56*(901|898.927 ub 1000.0 c 5.6 rc 0) ID69673:-1*(29499|29639.2 ub None c 0.2 rc 0) ID220478:+1*(0|0 ub None c 0.5 rc 0.505) ID220479:-1*(20957|20700.7 ub None c 0.5 rc 0) dual 1.195
+  w2 ID338196 rhs 0.0 | ID69472I:+56*(0|-0 ub 1000.0 c 5.6 rc 0) ID69674:-1*(20949|20700.7 ub None c 0.2 rc 0) ID220479:+1*(20957|20700.7 ub None c 0.5 rc 0) ID220480:-1*(8|0 ub None c 0.5 rc 1.01) dual 1.695
+  w3 ID338197 rhs 0.0 | ID69476I:+56*(374|376.247 ub 1000.0 c 5.6 rc 0) ID69675:-1*(20949|21069.8 ub None c 0.2 rc 0) ID220480:+1*(8|0 ub None c 0.5 rc 1.01) ID220481:-1*(3|0 ub None c 0.5 rc 0.505) dual 1.185
+  w4 ID338198 rhs 0.0 | ID69480I:+56*(527|524.367 ub 1000.0 c 5.6 rc 0) ID69676:-1*(29499|29364.6 ub None c 0.2 rc 0) ID220481:+1*(3|0 ub None c 0.5 rc 0.505) ID220482:-1*(16|0 ub None c 0.5 rc 0.505) dual 1.18
+  w5 ID338199 rhs 0.0 | ID69484I:+56*(558|524.52 ub 1000.0 c 5.6 rc 0) ID69677:-1*(31254|29373.1 ub None c 0.2 rc 0) ID220482:+1*(16|0 ub None c 0.5 rc 0.505) ID220483:-1*(10|0 ub None c 0.5 rc 0.505) dual 1.175
+  w6 ID338200 rhs 0.0 | ID69488I:+56*(481|478.384 ub 1000.0 c 5.6 rc 0) ID69678:-1*(26904|26789.5 ub None c 0.2 rc 0) ID220483:+1*(10|0 ub None c 0.5 rc 0.505) ID220484:-1*(42|0 ub None c 0.5 rc 0.505) dual 1.17
+  w7 ID338201 rhs 0.0 | ID69492I:+56*(310|311.13 ub 1000.0 c 5.6 rc 0) ID69679:-1*(17349|17423.3 ub None c 0.2 rc 0) ID220484:+1*(42|0 ub None c 0.5 rc 0.505) ID220485:-1*(53|0 ub None c 0.5 rc 0.505) dual 1.165
+  w8 ID338202 rhs 0.0 | ID69496I:+56*(330|340.988 ub 1000.0 c 5.6 rc 0) ID69680:-1*(18504|19095.3 ub None c 0.2 rc 0) ID220485:+1*(53|0 ub None c 0.5 rc 0.505) ID220486:-1*(29|0 ub None c 0.5 rc 0.505) dual 1.16
+
+WAREHOUSE chain 988 WH feeds {1026: 2}
+  w0 ID338246 rhs 0.0 | ID69722I:+30*(71|71.6091 ub 1000.0 c 3 rc 0) ID69930:-1*(0|0 ub None c 0.2 rc 1e+04) ID220530:-1*(2130|2148.27 ub None c 0.5 rc 0) dual 1.2
+  w1 ID338247 rhs 0.0 | ID69726I:+30*(2|1.29205 ub 1000.0 c 3 rc 0) ID69931:-1*(2163|2187.04 ub None c 0.2 rc 0) ID220530:+1*(2130|2148.27 ub None c 0.5 rc 0) ID220531:-1*(27|0 ub None c 0.5 rc 1.01) dual 1.7
+  w2 ID338248 rhs 0.0 | ID69730I:+30*(172|170.03 ub 1000.0 c 3 rc 0) ID69932:-1*(1473|1438.41 ub None c 0.2 rc 0) ID220531:+1*(27|0 ub None c 0.5 rc 1.01) ID220532:-1*(3714|3662.51 ub None c 0.5 rc 0) dual 1.19
+  w3 ID338249 rhs 0.0 | ID69734I:+30*(2|2.70795 ub 1000.0 c 3 rc 0) ID69933:-1*(1593|1607.85 ub None c 0.2 rc 0) ID220532:+1*(3714|3662.51 ub None c 0.5 rc 0) ID220533:-1*(2181|2135.9 ub None c 0.5 rc 0) dual 1.69
+  w4 ID338250 rhs 0.0 | ID69738I:+30*(0|0 ub 1000.0 c 3 rc 3e+05) ID69934:-1*(2163|2135.9 ub None c 0.2 rc 0) ID220533:+1*(2181|2135.9 ub None c 0.5 rc 0) ID220534:-1*(18|0 ub None c 0.5 rc 1.51) dual 2.19
+  w5 ID338251 rhs 0.0 | ID69742I:+30*(83|77.2498 ub 1000.0 c 3 rc 0) ID69935:-1*(2496|2317.49 ub None c 0.2 rc 0) ID220534:+1*(18|0 ub None c 0.5 rc 1.51) ID220535:-1*(12|0 ub None c 0.5 rc 0.505) dual 1.175
+  w6 ID338252 rhs 0.0 | ID69746I:+30*(56|55.7015 ub 1000.0 c 3 rc 0) ID69936:-1*(1686|1671.05 ub None c 0.2 rc 0) ID220535:+1*(12|0 ub None c 0.5 rc 0.505) ID220536:-1*(6|0 ub None c 0.5 rc 0.505) dual 1.17
+  w7 ID338253 rhs 0.0 | ID69750I:+30*(37|37.5611 ub 1000.0 c 3 rc 0) ID69937:-1*(1113|1126.83 ub None c 0.2 rc 0) ID220536:+1*(6|0 ub None c 0.5 rc 0.505) ID220537:-1*(3|0 ub None c 0.5 rc 0.505) dual 1.165
+  w8 ID338254 rhs 0.0 | ID69754I:+30*(45|47.7273 ub 1000.0 c 3 rc 0) ID69938:-1*(1326|1431.82 ub None c 0.2 rc 0) ID220537:+1*(3|0 ub None c 0.5 rc 0.505) ID220538:-1*(27|0 ub None c 0.5 rc 0.505) dual 1.16
+
+BOM 1008 coef [768.0, 480.0, 360.0]
+   w0 need X -0 LP -0 others ID222610:-1*(0|0 c 10000 ub None) dual 1165
+   w1 need X -0 LP -0 others ID222610:+1*(0|0 c 10000 ub None) ID222611:-1*(0|0 c 10000 ub None) dual 1165
+   w2 need X 7560 LP 7876.92 others ID66066:+1*(7560|7876.92 c 0.2 ub None) ID222611:+1*(0|0 c 10000 ub None) ID222612:-1*(0|0 c 10000 ub None) dual 117.1
+   w3 need X 391680 LP 391130 others ID66067:+1*(391680|391130 c 0.2 ub None) ID222612:+1*(0|0 c 10000 ub None) ID222613:-1*(0|0 c 10000 ub None) dual 117.6
+   w4 need X 217320 LP 230961 others ID66068:+1*(217320|230961 c 0.2 ub None) ID222613:+1*(0|0 c 10000 ub None) ID222614:-1*(0|0 c 10000 ub None) dual 118.1
+   w5 need X 303408 LP 290032 others ID66069:+1*(303408|290032 c 0.2 ub None) ID222614:+1*(0|0 c 10000 ub None) ID222615:-1*(0|0 c 10000 ub None) dual 118.6
+   w6 need X 459840 LP 460000 others ID66070:+1*(459840|460000 c 0.2 ub None) ID222615:+1*(0|0 c 10000 ub None) ID222616:-1*(0|0 c 10000 ub None) dual 6.686
+   w7 need X 460176 LP 460000 others ID66071:+1*(460176|460000 c 0.2 ub None) ID222616:+1*(0|0 c 10000 ub None) ID222617:-1*(0|0 c 10000 ub None) dual 5.354
+   w8 need X 460008 LP 460000 others ID66072:+1*(460008|460000 c 0.2 ub None) ID222617:+1*(0|0 c 10000 ub None) ID222618:-1*(0|0 c 10000 ub None) dual 4.023
+   w9 need X 459864 LP 460000 others ID66073:+1*(459864|460000 c 0.2 ub None) ID222618:+1*(0|0 c 10000 ub None) ID222619:-1*(0|0 c 10000 ub None) dual 2.691
+   w10 need X 431112 LP 431587 others ID66074:+1*(431112|431587 c 0.2 ub None) ID222619:+1*(0|0 c 10000 ub None) ID222620:-1*(0|0 c 10000 ub None) dual 1.36
+BOM 1009 coef [1440.0, 1155.0, 58.5]
+   w0 need X -0 LP -0 others ID222662:-1*(0|0 c 10000 ub None) dual -0
+   w1 need X -0 LP -0 others ID222662:+1*(0|0 c 10000 ub None) ID222663:-1*(0|0 c 10000 ub None) dual -0
+   w2 need X 1228.5 LP 1280 others ID66324:+1*(1228.5|1280 c 0.2 ub None) ID222663:+1*(0|0 c 10000 ub None) ID222664:-1*(0|0 c 10000 ub None) dual 786.1
+   w3 need X 330477 LP 330451 others ID66325:+1*(330477|330451 c 0.2 ub None) ID222664:+1*(0|0 c 10000 ub None) ID222665:-1*(0|0 c 10000 ub None) dual 14.07
+   w4 need X 309568 LP 309549 others ID66326:+1*(309568|309549 c 0.2 ub None) ID222665:+1*(0|0 c 10000 ub None) ID222666:-1*(0|0 c 10000 ub None) dual 14.57
+   w5 need X 447321 LP 448514 others ID66327:+1*(447321|448514 c 0.2 ub None) ID222666:+1*(0|0 c 10000 ub None) ID222667:-1*(0|0 c 10000 ub None) dual 3.802
+   w6 need X 643125 LP 644220 others ID66328:+1*(643125|644220 c 0.2 ub None) ID222667:+1*(0|0 c 10000 ub None) ID222668:-1*(0|0 c 10000 ub None) dual 4.302
+   w7 need X 608685 LP 596552 others ID66329:+1*(608685|596552 c 0.2 ub None) ID222668:+1*(0|0 c 10000 ub None) ID222669:-1*(0|0 c 10000 ub None) dual 4.802
+   w8 need X 546904 LP 545231 others ID66330:+1*(546904|545231 c 0.2 ub None) ID222669:+1*(0|0 c 10000 ub None) ID222670:-1*(0|0 c 10000 ub None) dual 5.302
+   w9 need X 486476 LP 486248 others ID66331:+1*(486476|486248 c 0.2 ub None) ID222670:+1*(0|0 c 10000 ub None) ID222671:-1*(0|0 c 10000 ub None) dual 5.802
+   w10 need X 467470 LP 479236 others ID66332:+1*(467470|479236 c 0.2 ub None) ID222671:+1*(0|0 c 10000 ub None) ID222672:-1*(0|0 c 10000 ub None) dual 6.302
+BOM 1010 coef [32.0, 18.0, 11.0]
+   w0 need X -0 LP -0 others ID222714:-1*(0|0 c 10000 ub None) dual 2.283e+04
+   w1 need X -0 LP -0 others ID222714:+1*(0|0 c 10000 ub None) ID222715:-1*(0|0 c 10000 ub None) dual 2.283e+04
+   w2 need X 16322 LP 16332.3 others ID66426:+1*(16322|16332.3 c 0.2 ub None) ID222715:+1*(0|0 c 10000 ub None) ID222716:-1*(0|0 c 10000 ub None) dual 1.4
+   w3 need X 25530 LP 25533 others ID66427:+1*(25530|25533 c 0.2 ub None) ID222716:+1*(0|0 c 10000 ub None) ID222717:-1*(0|0 c 10000 ub None) dual 1.395
+   w4 need X 41104 LP 41050.5 others ID66428:+1*(41104|41050.5 c 0.2 ub None) ID222717:+1*(0|0 c 10000 ub None) ID222718:-1*(0|0 c 10000 ub None) dual 1.895
+   w5 need X 41146 LP 41237.7 others ID66429:+1*(41146|41237.7 c 0.2 ub None) ID222718:+1*(0|0 c 10000 ub None) ID222719:-1*(0|0 c 10000 ub None) dual 2.395
+   w6 need X 33027 LP 32634.1 others ID66430:+1*(33027|32634.1 c 0.2 ub None) ID222719:+1*(0|0 c 10000 ub None) ID222720:-1*(0|0 c 10000 ub None) dual 2.895
+   w7 need X 35351 LP 35775.4 others ID66431:+1*(35351|35775.4 c 0.2 ub None) ID222720:+1*(0|0 c 10000 ub None) ID222721:-1*(0|0 c 10000 ub None) dual 1.375
+   w8 need X 36472 LP 36228 others ID66432:+1*(36472|36228 c 0.2 ub None) ID222721:+1*(0|0 c 10000 ub None) ID222722:-1*(0|0 c 10000 ub None) dual 1.37
+   w9 need X 39215 LP 38983.3 others ID66433:+1*(39215|38983.3 c 0.2 ub None) ID222722:+1*(0|0 c 10000 ub None) ID222723:-1*(0|0 c 10000 ub None) dual 1.365
+   w10 need X 39192 LP 39053.1 others ID66434:+1*(39192|39053.1 c 0.2 ub None) ID222723:+1*(0|0 c 10000 ub None) ID222724:-1*(0|0 c 10000 ub None) dual 1.36
+BOM 1011 coef [40.0, 37.5, 27.0, 12.0, 2.2]
+   w0 need X -0 LP -0 others ID222766:-1*(0|-0 c 10000 ub None) dual 3.347e+06
+   w1 need X -0 LP -0 others ID222766:+1*(0|-0 c 10000 ub None) ID222767:-1*(0|-0 c 10000 ub None) dual 3.357e+06
+   w2 need X -0 LP -0 others ID66528:+1*(0|-0 c 0.2 ub None) ID222767:+1*(0|-0 c 10000 ub None) ID222768:-1*(0|0 c 10000 ub None) dual 3.367e+06
+   w3 need X -0 LP -0 others ID66529:+1*(0|0 c 0.2 ub None) ID222768:+1*(0|0 c 10000 ub None) ID222769:-1*(0|0 c 10000 ub None) dual 1.73e+06
+   w4 need X 18607.3 LP 18710 others ID66530:+1*(18607.3|18710 c 0.2 ub None) ID222769:+1*(0|0 c 10000 ub None) ID222770:-1*(0|0 c 10000 ub None) dual 1.39
+   w5 need X 18094.8 LP 17998.6 others ID66531:+1*(18094.8|17998.6 c 0.2 ub None) ID222770:+1*(0|0 c 10000 ub None) ID222771:-1*(0|0 c 10000 ub None) dual 1.89
+   w6 need X 18525.5 LP 17977.2 others ID66532:+1*(18525.5|17977.2 c 0.2 ub None) ID222771:+1*(0|0 c 10000 ub None) ID222772:-1*(0|0 c 10000 ub None) dual 1.38
+   w7 need X 18642.1 LP 18676.7 others ID66533:+1*(18642.1|18676.7 c 0.2 ub None) ID222772:+1*(0|0 c 10000 ub None) ID222773:-1*(0|0 c 10000 ub None) dual 1.375
+   w8 need X 19143.9 LP 19486.4 others ID66534:+1*(19143.9|19486.4 c 0.2 ub None) ID222773:+1*(0|0 c 10000 ub None) ID222774:-1*(0|0 c 10000 ub None) dual 1.37
+   w9 need X 20484.8 LP 20142.4 others ID66535:+1*(20484.8|20142.4 c 0.2 ub None) ID222774:+1*(0|0 c 10000 ub None) ID222775:-1*(0|0 c 10000 ub None) dual 1.365
+   w10 need X 20988.3 LP 20735.1 others ID66536:+1*(20988.3|20735.1 c 0.2 ub None) ID222775:+1*(0|0 c 10000 ub None) ID222776:-1*(0|0 c 10000 ub None) dual 1.36
+BOM 1012 coef [3300.0, 1800.0, 22.0]
+   w0 need X -0 LP -0 others ID222818:-1*(0|0 c 10000 ub None) dual -0
+   w1 need X -0 LP -0 others ID222818:+1*(0|0 c 10000 ub None) ID222819:-1*(0|0 c 10000 ub None) dual -0
+   w2 need X -0 LP -0 others ID66786:+1*(0|0 c 0.2 ub None) ID222819:+1*(0|0 c 10000 ub None) ID222820:-1*(0|-0 c 10000 ub None) dual -2e+04
+   w3 need X -0 LP -0 others ID66787:+1*(0|0 c 0.2 ub None) ID222820:+1*(0|-0 c 10000 ub None) ID222821:-1*(0|-0 c 10000 ub None) dual -9998
+   w4 need X 203668 LP 201636 others ID66788:+1*(203668|201636 c 0.2 ub None) ID222821:+1*(0|-0 c 10000 ub None) ID222822:-1*(0|0 c 10000 ub None) dual 1.895
+   w5 need X 179968 LP 181641 others ID66789:+1*(179968|181641 c 0.2 ub None) ID222822:+1*(0|0 c 10000 ub None) ID222823:-1*(0|0 c 10000 ub None) dual 1.385
+   w6 need X 373270 LP 373498 others ID66790:+1*(373270|373498 c 0.2 ub None) ID222823:+1*(0|0 c 10000 ub None) ID222824:-1*(0|0 c 10000 ub None) dual 1.38
+   w7 need X 350646 LP 353816 others ID66791:+1*(350646|353816 c 0.2 ub None) ID222824:+1*(0|0 c 10000 ub None) ID222825:-1*(0|0 c 10000 ub None) dual 1.375
+   w8 need X 372114 LP 374176 others ID66792:+1*(372114|374176 c 0.2 ub None) ID222825:+1*(0|0 c 10000 ub None) ID222826:-1*(0|0 c 10000 ub None) dual 1.37
+   w9 need X 381568 LP 382252 others ID66793:+1*(381568|382252 c 0.2 ub None) ID222826:+1*(0|0 c 10000 ub None) ID222827:-1*(0|0 c 10000 ub None) dual 1.365
+   w10 need X 403468 LP 404068 others ID66794:+1*(403468|404068 c 0.2 ub None) ID222827:+1*(0|0 c 10000 ub None) ID222828:-1*(0|0 c 10000 ub None) dual 1.36
+BOM 1013 coef [240.0, 225.0, 33.0]
+   w0 need X -0 LP -0 others ID222870:-1*(0|0 c 10000 ub None) dual -0
+   w1 need X -0 LP -0 others ID222870:+1*(0|0 c 10000 ub None) ID222871:-1*(0|0 c 10000 ub None) dual -0
+   w2 need X -0 LP -0 others ID67044:+1*(0|0 c 0.2 ub None) ID222871:+1*(0|0 c 10000 ub None) ID222872:-1*(0|-0 c 10000 ub None) dual -2e+04
+   w3 need X -0 LP -0 others ID67045:+1*(0|0 c 0.2 ub None) ID222872:+1*(0|-0 c 10000 ub None) ID222873:-1*(0|-0 c 10000 ub None) dual -9998
+   w4 need X 26967 LP 26800.7 others ID67046:+1*(26967|26800.7 c 0.2 ub None) ID222873:+1*(0|-0 c 10000 ub None) ID222874:-1*(0|0 c 10000 ub None) dual 1.895
+   w5 need X 26172 LP 26323.1 others ID67047:+1*(26172|26323.1 c 0.2 ub None) ID222874:+1*(0|0 c 10000 ub None) ID222875:-1*(0|0 c 10000 ub None) dual 2.395
+   w6 need X 39420 LP 39947.7 others ID67048:+1*(39420|39947.7 c 0.2 ub None) ID222875:+1*(0|0 c 10000 ub None) ID222876:-1*(0|0 c 10000 ub None) dual 2.895
+   w7 need X 42234 LP 42452.7 others ID67049:+1*(42234|42452.7 c 0.2 ub None) ID222876:+1*(0|0 c 10000 ub None) ID222877:-1*(0|0 c 10000 ub None) dual 1.375
+   w8 need X 39756 LP 39861.5 others ID67050:+1*(39756|39861.5 c 0.2 ub None) ID222877:+1*(0|0 c 10000 ub None) ID222878:-1*(0|0 c 10000 ub None) dual 1.37
+   w9 need X 38862 LP 38833.5 others ID67051:+1*(38862|38833.5 c 0.2 ub None) ID222878:+1*(0|0 c 10000 ub None) ID222879:-1*(0|0 c 10000 ub None) dual 1.365
+   w10 need X 35547 LP 36057 others ID67052:+1*(35547|36057 c 0.2 ub None) ID222879:+1*(0|0 c 10000 ub None) ID222880:-1*(0|0 c 10000 ub None) dual 1.36
+BOM 1014 coef [24.0, 15.0]
+   w0 need X -0 LP -0 others ID222922:-1*(0|0 c 10000 ub None) dual -0
+   w1 need X -0 LP -0 others ID222922:+1*(0|0 c 10000 ub None) ID222923:-1*(0|0 c 10000 ub None) dual -0
+   w2 need X -0 LP -0 others ID67302:+1*(0|0 c 0.2 ub None) ID222923:+1*(0|0 c 10000 ub None) ID222924:-1*(0|-0 c 10000 ub None) dual -2e+04
+   w3 need X -0 LP -0 others ID67303:+1*(0|0 c 0.2 ub None) ID222924:+1*(0|-0 c 10000 ub None) ID222925:-1*(0|-0 c 10000 ub None) dual -9998
+   w4 need X 1629 LP 1616.02 others ID67304:+1*(1629|1616.02 c 0.2 ub None) ID222925:+1*(0|-0 c 10000 ub None) ID222926:-1*(0|0 c 10000 ub None) dual 2.4
+   w5 need X 1632 LP 1644.6 others ID67305:+1*(1632|1644.6 c 0.2 ub None) ID222926:+1*(0|0 c 10000 ub None) ID222927:-1*(0|0 c 10000 ub None) dual 1.385
+   w6 need X 2559 LP 2589.98 others ID67306:+1*(2559|2589.98 c 0.2 ub None) ID222927:+1*(0|0 c 10000 ub None) ID222928:-1*(0|0 c 10000 ub None) dual 1.38
+   w7 need X 3009 LP 3019.4 others ID67307:+1*(3009|3019.4 c 0.2 ub None) ID222928:+1*(0|0 c 10000 ub None) ID222929:-1*(0|0 c 10000 ub None) dual 1.375
+   w8 need X 2601 LP 2575.2 others ID67308:+1*(2601|2575.2 c 0.2 ub None) ID222929:+1*(0|0 c 10000 ub None) ID222930:-1*(0|0 c 10000 ub None) dual 1.37
+   w9 need X 2406 LP 2398.98 others ID67309:+1*(2406|2398.98 c 0.2 ub None) ID222930:+1*(0|0 c 10000 ub None) ID222931:-1*(0|0 c 10000 ub None) dual 1.365
+   w10 need X 1857 LP 1923 others ID67310:+1*(1857|1923 c 0.2 ub None) ID222931:+1*(0|0 c 10000 ub None) ID222932:-1*(0|0 c 10000 ub None) dual 1.36
+BOM 1015 coef [40.0, 37.5, 27.0, 12.0, 2.2]
+   w0 need X -0 LP -0 others ID222974:-1*(0|0 c 10000 ub None) dual -0
+   w1 need X -0 LP -0 others ID222974:+1*(0|0 c 10000 ub None) ID222975:-1*(0|0 c 10000 ub None) dual -0
+   w2 need X 11167 LP 11178.8 others ID67404:+1*(11167|11178.8 c 0.2 ub None) ID222975:+1*(0|0 c 10000 ub None) ID222976:-1*(0|0 c 10000 ub None) dual 1.4
+   w3 need X 12826.8 LP 12848.4 others ID67405:+1*(12826.8|12848.4 c 0.2 ub None) ID222976:+1*(0|0 c 10000 ub None) ID222977:-1*(0|0 c 10000 ub None) dual 1.9
+   w4 need X 11473.8 LP 11473.8 others ID67406:+1*(11473.8|11473.8 c 0.2 ub None) ID222977:+1*(0|0 c 10000 ub None) ID222978:-1*(0|0 c 10000 ub None) dual 2.4
+   w5 need X 13851.3 LP 13853.6 others ID67407:+1*(13851.3|13853.6 c 0.2 ub None) ID222978:+1*(0|0 c 10000 ub None) ID222979:-1*(0|0 c 10000 ub None) dual 1.385
+   w6 need X 9704.8 LP 9695.33 others ID67408:+1*(9704.8|9695.33 c 0.2 ub None) ID222979:+1*(0|0 c 10000 ub None) ID222980:-1*(0|0 c 10000 ub None) dual 1.885
+   w7 need X 13816.8 LP 13820.7 others ID67409:+1*(13816.8|13820.7 c 0.2 ub None) ID222980:+1*(0|0 c 10000 ub None) ID222981:-1*(0|0 c 10000 ub None) dual 1.375
+   w8 need X 14092.1 LP 13730.4 others ID67410:+1*(14092.1|13730.4 c 0.2 ub None) ID222981:+1*(0|0 c 10000 ub None) ID222982:-1*(0|0 c 10000 ub None) dual 1.37
+   w9 need X 14127.9 LP 13990.9 others ID67411:+1*(14127.9|13990.9 c 0.2 ub None) ID222982:+1*(0|0 c 10000 ub None) ID222983:-1*(0|0 c 10000 ub None) dual 1.365
+   w10 need X 13843.3 LP 13850.1 others ID67412:+1*(13843.3|13850.1 c 0.2 ub None) ID222983:+1*(0|0 c 10000 ub None) ID222984:-1*(0|0 c 10000 ub None) dual 1.36
+BOM 1016 coef [3300.0, 1800.0, 22.0]
+   w0 need X -0 LP -0 others ID223026:-1*(0|0 c 10000 ub None) dual -0
+   w1 need X -0 LP -0 others ID223026:+1*(0|0 c 10000 ub None) ID223027:-1*(0|0 c 10000 ub None) dual -0
+   w2 need X -0 LP -0 others ID67662:+1*(0|0 c 0.2 ub None) ID223027:+1*(0|0 c 10000 ub None) ID223028:-1*(0|-0 c 10000 ub None) dual -9999
+   w3 need X 17138 LP 17138 others ID67663:+1*(17138|17138 c 0.2 ub None) ID223028:+1*(0|-0 c 10000 ub None) ID223029:-1*(0|0 c 10000 ub None) dual 1.395
+   w4 need X 3938 LP 3938 others ID67664:+1*(3938|3938 c 0.2 ub None) ID223029:+1*(0|0 c 10000 ub None) ID223030:-1*(0|0 c 10000 ub None) dual 1.39
+   w5 need X 246638 LP 247294 others ID67665:+1*(246638|247294 c 0.2 ub None) ID223030:+1*(0|0 c 10000 ub None) ID223031:-1*(0|0 c 10000 ub None) dual 1.89
+   w6 need X 248738 LP 250935 others ID67666:+1*(248738|250935 c 0.2 ub None) ID223031:+1*(0|0 c 10000 ub None) ID223032:-1*(0|0 c 10000 ub None) dual 1.38
+   w7 need X 244538 LP 244702 others ID67667:+1*(244538|244702 c 0.2 ub None) ID223032:+1*(0|0 c 10000 ub None) ID223033:-1*(0|0 c 10000 ub None) dual 1.375
+   w8 need X 258016 LP 258109 others ID67668:+1*(258016|258109 c 0.2 ub None) ID223033:+1*(0|0 c 10000 ub None) ID223034:-1*(0|0 c 10000 ub None) dual 1.37
+   w9 need X 257884 LP 256552 others ID67669:+1*(257884|256552 c 0.2 ub None) ID223034:+1*(0|0 c 10000 ub None) ID223035:-1*(0|0 c 10000 ub None) dual 1.365
+   w10 need X 252638 LP 249386 others ID67670:+1*(252638|249386 c 0.2 ub None) ID223035:+1*(0|0 c 10000 ub None) ID223036:-1*(0|0 c 10000 ub None) dual 1.36
+BOM 1017 coef [240.0, 225.0, 33.0]
+   w0 need X -0 LP -0 others ID223078:-1*(0|-0 c 10000 ub None) dual 1.24e+05
+   w1 need X -0 LP -0 others ID223078:+1*(0|-0 c 10000 ub None) ID223079:-1*(0|-0 c 10000 ub None) dual 1.34e+05
+   w2 need X -0 LP -0 others ID67920:+1*(0|-0 c 0.2 ub None) ID223079:+1*(0|-0 c 10000 ub None) ID223080:-1*(0|0 c 10000 ub None) dual 1.44e+05
+   w3 need X 6807 LP 6807 others ID67921:+1*(6807|6807 c 0.2 ub None) ID223080:+1*(0|0 c 10000 ub None) ID223081:-1*(0|0 c 10000 ub None) dual 1.395
+   w4 need X 5907 LP 5907 others ID67922:+1*(5907|5907 c 0.2 ub None) ID223081:+1*(0|0 c 10000 ub None) ID223082:-1*(0|0 c 10000 ub None) dual 1.895
+   w5 need X 27732 LP 27847.8 others ID67923:+1*(27732|27847.8 c 0.2 ub None) ID223082:+1*(0|0 c 10000 ub None) ID223083:-1*(0|0 c 10000 ub None) dual 1.385
+   w6 need X 28227 LP 28281.8 others ID67924:+1*(28227|28281.8 c 0.2 ub None) ID223083:+1*(0|0 c 10000 ub None) ID223084:-1*(0|0 c 10000 ub None) dual 1.38
+   w7 need X 28527 LP 28509.7 others ID67925:+1*(28527|28509.7 c 0.2 ub None) ID223084:+1*(0|0 c 10000 ub None) ID223085:-1*(0|0 c 10000 ub None) dual 1.375
+   w8 need X 27069 LP 27094.5 others ID67926:+1*(27069|27094.5 c 0.2 ub None) ID223085:+1*(0|0 c 10000 ub None) ID223086:-1*(0|0 c 10000 ub None) dual 1.37
+   w9 need X 26871 LP 27258.9 others ID67927:+1*(26871|27258.9 c 0.2 ub None) ID223086:+1*(0|0 c 10000 ub None) ID223087:-1*(0|0 c 10000 ub None) dual 1.87
+   w10 need X 27672 LP 28015.3 others ID67928:+1*(27672|28015.3 c 0.2 ub None) ID223087:+1*(0|0 c 10000 ub None) ID223088:-1*(0|0 c 10000 ub None) dual 1.36
+BOM 1018 coef [24.0, 15.0]
+   w0 need X -0 LP -0 others ID223130:-1*(0|0 c 10000 ub None) dual -0
+   w1 need X -0 LP -0 others ID223130:+1*(0|0 c 10000 ub None) ID223131:-1*(0|0 c 10000 ub None) dual -0
+   w2 need X -0 LP -0 others ID68178:+1*(0|0 c 0.2 ub None) ID223131:+1*(0|0 c 10000 ub None) ID223132:-1*(0|-0 c 10000 ub None) dual 9342
+   w3 need X 60 LP 60 others ID68179:+1*(60|60 c 0.2 ub None) ID223132:+1*(0|-0 c 10000 ub None) ID223133:-1*(0|0 c 10000 ub None) dual 1.934e+04
+   w4 need X -0 LP -0 others ID68180:+1*(0|-0 c 0.2 ub None) ID223133:+1*(0|0 c 10000 ub None) ID223134:-1*(0|0 c 10000 ub None) dual 1.934e+04
+   w5 need X 1815 LP 1827.56 others ID68181:+1*(1815|1827.56 c 0.2 ub None) ID223134:+1*(0|0 c 10000 ub None) ID223135:-1*(0|0 c 10000 ub None) dual 1.385
+   w6 need X 1872 LP 1869.17 others ID68182:+1*(1872|1869.17 c 0.2 ub None) ID223135:+1*(0|0 c 10000 ub None) ID223136:-1*(0|0 c 10000 ub None) dual 1.885
+   w7 need X 1932 LP 1928.9 others ID68183:+1*(1932|1928.9 c 0.2 ub None) ID223136:+1*(0|0 c 10000 ub None) ID223137:-1*(0|0 c 10000 ub None) dual 1.375
+   w8 need X 1677 LP 1675.66 others ID68184:+1*(1677|1675.66 c 0.2 ub None) ID223137:+1*(0|0 c 10000 ub None) ID223138:-1*(0|0 c 10000 ub None) dual 1.37
+   w9 need X 1677 LP 1705.08 others ID68185:+1*(1677|1705.08 c 0.2 ub None) ID223138:+1*(0|0 c 10000 ub None) ID223139:-1*(0|0 c 10000 ub None) dual 1.365
+   w10 need X 1779 LP 1840.43 others ID68186:+1*(1779|1840.43 c 0.2 ub None) ID223139:+1*(0|0 c 10000 ub None) ID223140:-1*(0|0 c 10000 ub None) dual 1.36
+BOM 1019 coef [40.0, 37.5, 27.0, 12.0, 2.2]
+   w0 need X -0 LP -0 others ID223182:-1*(0|0 c 10000 ub None) dual -0
+   w1 need X -0 LP -0 others ID223182:+1*(0|0 c 10000 ub None) ID223183:-1*(0|0 c 10000 ub None) dual -0
+   w2 need X 8683.2 LP 8684 others ID68280:+1*(8683.2|8684 c 0.2 ub None) ID223183:+1*(0|0 c 10000 ub None) ID223184:-1*(0|0 c 10000 ub None) dual 1.4
+   w3 need X 11872.2 LP 11848 others ID68281:+1*(11872.2|11848 c 0.2 ub None) ID223184:+1*(0|0 c 10000 ub None) ID223185:-1*(0|0 c 10000 ub None) dual 1.395
+   w4 need X 10765.2 LP 10747.5 others ID68282:+1*(10765.2|10747.5 c 0.2 ub None) ID223185:+1*(0|0 c 10000 ub None) ID223186:-1*(0|0 c 10000 ub None) dual 1.39
+   w5 need X 10738.2 LP 10789.4 others ID68283:+1*(10738.2|10789.4 c 0.2 ub None) ID223186:+1*(0|0 c 10000 ub None) ID223187:-1*(0|0 c 10000 ub None) dual 1.385
+   w6 need X 10955.7 LP 10946 others ID68284:+1*(10955.7|10946 c 0.2 ub None) ID223187:+1*(0|0 c 10000 ub None) ID223188:-1*(0|0 c 10000 ub None) dual 1.38
+   w7 need X 7905.7 LP 8201.62 others ID68285:+1*(7905.7|8201.62 c 0.2 ub None) ID223188:+1*(0|0 c 10000 ub None) ID223189:-1*(0|0 c 10000 ub None) dual 1.88
+   w8 need X 9448.2 LP 9205.45 others ID68286:+1*(9448.2|9205.45 c 0.2 ub None) ID223189:+1*(0|0 c 10000 ub None) ID223190:-1*(0|0 c 10000 ub None) dual 1.37
+   w9 need X 11091.2 LP 11089.1 others ID68287:+1*(11091.2|11089.1 c 0.2 ub None) ID223190:+1*(0|0 c 10000 ub None) ID223191:-1*(0|0 c 10000 ub None) dual 1.365
+   w10 need X 11104.2 LP 11168.7 others ID68288:+1*(11104.2|11168.7 c 0.2 ub None) ID223191:+1*(0|0 c 10000 ub None) ID223192:-1*(0|0 c 10000 ub None) dual 1.36
+BOM 1020 coef [3300.0, 1800.0, 22.0]
+   w0 need X -0 LP -0 others ID223234:-1*(0|0 c 10000 ub None) dual -0
+   w1 need X -0 LP -0 others ID223234:+1*(0|0 c 10000 ub None) ID223235:-1*(0|0 c 10000 ub None) dual -0
+   w2 need X 1232 LP 1240 others ID68538:+1*(1232|1240 c 0.2 ub None) ID223235:+1*(0|0 c 10000 ub None) ID223236:-1*(0|0 c 10000 ub None) dual 1412
+   w3 need X 240102 LP 238099 others ID68539:+1*(240102|238099 c 0.2 ub None) ID223236:+1*(0|0 c 10000 ub None) ID223237:-1*(0|0 c 10000 ub None) dual 1.395
+   w4 need X 188502 LP 187682 others ID68540:+1*(188502|187682 c 0.2 ub None) ID223237:+1*(0|0 c 10000 ub None) ID223238:-1*(0|0 c 10000 ub None) dual 1.39
+   w5 need X 193902 LP 197324 others ID68541:+1*(193902|197324 c 0.2 ub None) ID223238:+1*(0|0 c 10000 ub None) ID223239:-1*(0|0 c 10000 ub None) dual 1.89
+   w6 need X 352602 LP 352987 others ID68542:+1*(352602|352987 c 0.2 ub None) ID223239:+1*(0|0 c 10000 ub None) ID223240:-1*(0|0 c 10000 ub None) dual 1.38
+   w7 need X 234402 LP 228782 others ID68543:+1*(234402|228782 c 0.2 ub None) ID223240:+1*(0|0 c 10000 ub None) ID223241:-1*(0|0 c 10000 ub None) dual 1.375
+   w8 need X 187302 LP 186059 others ID68544:+1*(187302|186059 c 0.2 ub None) ID223241:+1*(0|0 c 10000 ub None) ID223242:-1*(0|0 c 10000 ub None) dual 1.37
+   w9 need X 198102 LP 200248 others ID68545:+1*(198102|200248 c 0.2 ub None) ID223242:+1*(0|0 c 10000 ub None) ID223243:-1*(0|0 c 10000 ub None) dual 1.365
+   w10 need X 203502 LP 200961 others ID68546:+1*(203502|200961 c 0.2 ub None) ID223243:+1*(0|0 c 10000 ub None) ID223244:-1*(0|0 c 10000 ub None) dual 1.36
+BOM 1021 coef [240.0, 225.0, 33.0]
+   w0 need X -0 LP -0 others ID223286:-1*(0|0 c 10000 ub None) dual -0
+   w1 need X -0 LP -0 others ID223286:+1*(0|0 c 10000 ub None) ID223287:-1*(0|0 c 10000 ub None) dual -0
+   w2 need X 1848 LP 1860 others ID68796:+1*(1848|1860 c 0.2 ub None) ID223287:+1*(0|0 c 10000 ub None) ID223288:-1*(0|0 c 10000 ub None) dual 1.4
+   w3 need X 29373 LP 29194.6 others ID68797:+1*(29373|29194.6 c 0.2 ub None) ID223288:+1*(0|0 c 10000 ub None) ID223289:-1*(0|0 c 10000 ub None) dual 1.395
+   w4 need X 21633 LP 21646.4 others ID68798:+1*(21633|21646.4 c 0.2 ub None) ID223289:+1*(0|0 c 10000 ub None) ID223290:-1*(0|0 c 10000 ub None) dual 1.39
+   w5 need X 23643 LP 23892.3 others ID68799:+1*(23643|23892.3 c 0.2 ub None) ID223290:+1*(0|0 c 10000 ub None) ID223291:-1*(0|0 c 10000 ub None) dual 1.385
+   w6 need X 35988 LP 36080 others ID68800:+1*(35988|36080 c 0.2 ub None) ID223291:+1*(0|0 c 10000 ub None) ID223292:-1*(0|0 c 10000 ub None) dual 1.38
+   w7 need X 23238 LP 22711.8 others ID68801:+1*(23238|22711.8 c 0.2 ub None) ID223292:+1*(0|0 c 10000 ub None) ID223293:-1*(0|0 c 10000 ub None) dual 1.375
+   w8 need X 21903 LP 21890.9 others ID68802:+1*(21903|21890.9 c 0.2 ub None) ID223293:+1*(0|0 c 10000 ub None) ID223294:-1*(0|0 c 10000 ub None) dual 1.37
+   w9 need X 20763 LP 20528.2 others ID68803:+1*(20763|20528.2 c 0.2 ub None) ID223294:+1*(0|0 c 10000 ub None) ID223295:-1*(0|0 c 10000 ub None) dual 1.365
+   w10 need X 20193 LP 20463.6 others ID68804:+1*(20193|20463.6 c 0.2 ub None) ID223295:+1*(0|0 c 10000 ub None) ID223296:-1*(0|0 c 10000 ub None) dual 1.36
+BOM 1022 coef [24.0, 15.0]
+   w0 need X -0 LP -0 others ID223338:-1*(0|0 c 10000 ub None) dual -0
+   w1 need X -0 LP -0 others ID223338:+1*(0|0 c 10000 ub None) ID223339:-1*(0|0 c 10000 ub None) dual -0
+   w2 need X -0 LP -0 others ID69054:+1*(0|0 c 0.2 ub None) ID223339:+1*(0|0 c 10000 ub None) ID223340:-1*(0|0 c 10000 ub None) dual -0
+   w3 need X 2232 LP 2217.26 others ID69055:+1*(2232|2217.26 c 0.2 ub None) ID223340:+1*(0|0 c 10000 ub None) ID223341:-1*(0|0 c 10000 ub None) dual 1.395
+   w4 need X 1428 LP 1433.62 others ID69056:+1*(1428|1433.62 c 0.2 ub None) ID223341:+1*(0|0 c 10000 ub None) ID223342:-1*(0|0 c 10000 ub None) dual 1.39
+   w5 need X 1674 LP 1691.7 others ID69057:+1*(1674|1691.7 c 0.2 ub None) ID223342:+1*(0|0 c 10000 ub None) ID223343:-1*(0|0 c 10000 ub None) dual 1.385
+   w6 need X 2601 LP 2611.62 others ID69058:+1*(2601|2611.62 c 0.2 ub None) ID223343:+1*(0|0 c 10000 ub None) ID223344:-1*(0|0 c 10000 ub None) dual 1.38
+   w7 need X 1431 LP 1386.17 others ID69059:+1*(1431|1386.17 c 0.2 ub None) ID223344:+1*(0|0 c 10000 ub None) ID223345:-1*(0|0 c 10000 ub None) dual 1.375
+   w8 need X 1470 LP 1474.15 others ID69060:+1*(1470|1474.15 c 0.2 ub None) ID223345:+1*(0|0 c 10000 ub None) ID223346:-1*(0|0 c 10000 ub None) dual 1.37
+   w9 need X 1266 LP 1224.35 others ID69061:+1*(1266|1224.35 c 0.2 ub None) ID223346:+1*(0|0 c 10000 ub None) ID223347:-1*(0|0 c 10000 ub None) dual 1.365
+   w10 need X 1164 LP 1212.32 others ID69062:+1*(1164|1212.32 c 0.2 ub None) ID223347:+1*(0|0 c 10000 ub None) ID223348:-1*(0|0 c 10000 ub None) dual 1.36
+BOM 1023 coef [40.0, 37.5, 27.0, 12.0, 2.2]
+   w0 need X -0 LP -0 others ID223390:-1*(0|-0 c 10000 ub None) dual 1.62e+06
+   w1 need X -0 LP -0 others ID223390:+1*(0|-0 c 10000 ub None) ID223391:-1*(0|-0 c 10000 ub None) dual 1.63e+06
+   w2 need X -0 LP -0 others ID69156:+1*(0|-0 c 0.2 ub None) ID223391:+1*(0|-0 c 10000 ub None) ID223392:-1*(0|0 c 10000 ub None) dual 1.64e+06
+   w3 need X 10166.1 LP 10114 others ID69157:+1*(10166.1|10114 c 0.2 ub None) ID223392:+1*(0|0 c 10000 ub None) ID223393:-1*(0|0 c 10000 ub None) dual 1.395
+   w4 need X 8886.1 LP 8907.86 others ID69158:+1*(8886.1|8907.86 c 0.2 ub None) ID223393:+1*(0|0 c 10000 ub None) ID223394:-1*(0|0 c 10000 ub None) dual 1.39
+   w5 need X 8875.1 LP 8894.76 others ID69159:+1*(8875.1|8894.76 c 0.2 ub None) ID223394:+1*(0|0 c 10000 ub None) ID223395:-1*(0|0 c 10000 ub None) dual 1.385
+   w6 need X 8582.1 LP 8608.24 others ID69160:+1*(8582.1|8608.24 c 0.2 ub None) ID223395:+1*(0|0 c 10000 ub None) ID223396:-1*(0|0 c 10000 ub None) dual 1.38
+   w7 need X 8237.6 LP 8367.03 others ID69161:+1*(8237.6|8367.03 c 0.2 ub None) ID223396:+1*(0|0 c 10000 ub None) ID223397:-1*(0|0 c 10000 ub None) dual 1.375
+   w8 need X 9234.6 LP 9143.13 others ID69162:+1*(9234.6|9143.13 c 0.2 ub None) ID223397:+1*(0|0 c 10000 ub None) ID223398:-1*(0|0 c 10000 ub None) dual 1.37
+   w9 need X 8693.1 LP 8819.41 others ID69163:+1*(8693.1|8819.41 c 0.2 ub None) ID223398:+1*(0|0 c 10000 ub None) ID223399:-1*(0|0 c 10000 ub None) dual 1.365
+   w10 need X 8438.6 LP 8040.77 others ID69164:+1*(8438.6|8040.77 c 0.2 ub None) ID223399:+1*(0|0 c 10000 ub None) ID223400:-1*(0|0 c 10000 ub None) dual 1.36
+BOM 1024 coef [3300.0, 1800.0, 22.0]
+   w0 need X -0 LP -0 others ID223442:-1*(0|0 c 10000 ub None) dual -0
+   w1 need X -0 LP -0 others ID223442:+1*(0|0 c 10000 ub None) ID223443:-1*(0|0 c 10000 ub None) dual -0
+   w2 need X -0 LP -0 others ID69414:+1*(0|0 c 0.2 ub None) ID223443:+1*(0|0 c 10000 ub None) ID223444:-1*(0|-0 c 10000 ub None) dual -9999
+   w3 need X 280096 LP 278994 others ID69415:+1*(280096|278994 c 0.2 ub None) ID223444:+1*(0|-0 c 10000 ub None) ID223445:-1*(0|0 c 10000 ub None) dual 1.395
+   w4 need X 180496 LP 180733 others ID69416:+1*(180496|180733 c 0.2 ub None) ID223445:+1*(0|0 c 10000 ub None) ID223446:-1*(0|0 c 10000 ub None) dual 1.39
+   w5 need X 154696 LP 155007 others ID69417:+1*(154696|155007 c 0.2 ub None) ID223446:+1*(0|0 c 10000 ub None) ID223447:-1*(0|0 c 10000 ub None) dual 1.385
+   w6 need X 280096 LP 282024 others ID69418:+1*(280096|282024 c 0.2 ub None) ID223447:+1*(0|0 c 10000 ub None) ID223448:-1*(0|0 c 10000 ub None) dual 1.38
+   w7 need X 259396 LP 243230 others ID69419:+1*(259396|243230 c 0.2 ub None) ID223448:+1*(0|0 c 10000 ub None) ID223449:-1*(0|0 c 10000 ub None) dual 1.88
+   w8 need X 307396 LP 307290 others ID69420:+1*(307396|307290 c 0.2 ub None) ID223449:+1*(0|0 c 10000 ub None) ID223450:-1*(0|0 c 10000 ub None) dual 1.37
+   w9 need X 153496 LP 152676 others ID69421:+1*(153496|152676 c 0.2 ub None) ID223450:+1*(0|0 c 10000 ub None) ID223451:-1*(0|0 c 10000 ub None) dual 1.365
+   w10 need X 141196 LP 135594 others ID69422:+1*(141196|135594 c 0.2 ub None) ID223451:+1*(0|0 c 10000 ub None) ID223452:-1*(0|0 c 10000 ub None) dual 1.36
+BOM 1025 coef [240.0, 225.0, 33.0]
+   w0 need X -0 LP -0 others ID223494:-1*(0|0 c 10000 ub None) dual -0
+   w1 need X -0 LP -0 others ID223494:+1*(0|0 c 10000 ub None) ID223495:-1*(0|0 c 10000 ub None) dual -0
+   w2 need X -0 LP -0 others ID69672:+1*(0|0 c 0.2 ub None) ID223495:+1*(0|0 c 10000 ub None) ID223496:-1*(0|-0 c 10000 ub None) dual -9999
+   w3 need X 29499 LP 29639.2 others ID69673:+1*(29499|29639.2 c 0.2 ub None) ID223496:+1*(0|-0 c 10000 ub None) ID223497:-1*(0|0 c 10000 ub None) dual 1.395
+   w4 need X 20949 LP 20700.7 others ID69674:+1*(20949|20700.7 c 0.2 ub None) ID223497:+1*(0|0 c 10000 ub None) ID223498:-1*(0|0 c 10000 ub None) dual 1.895
+   w5 need X 20949 LP 21069.8 others ID69675:+1*(20949|21069.8 c 0.2 ub None) ID223498:+1*(0|0 c 10000 ub None) ID223499:-1*(0|0 c 10000 ub None) dual 1.385
+   w6 need X 29499 LP 29364.6 others ID69676:+1*(29499|29364.6 c 0.2 ub None) ID223499:+1*(0|0 c 10000 ub None) ID223500:-1*(0|0 c 10000 ub None) dual 1.38
+   w7 need X 31254 LP 29373.1 others ID69677:+1*(31254|29373.1 c 0.2 ub None) ID223500:+1*(0|0 c 10000 ub None) ID223501:-1*(0|0 c 10000 ub None) dual 1.375
+   w8 need X 26904 LP 26789.5 others ID69678:+1*(26904|26789.5 c 0.2 ub None) ID223501:+1*(0|0 c 10000 ub None) ID223502:-1*(0|0 c 10000 ub None) dual 1.37
+   w9 need X 17349 LP 17423.3 others ID69679:+1*(17349|17423.3 c 0.2 ub None) ID223502:+1*(0|0 c 10000 ub None) ID223503:-1*(0|0 c 10000 ub None) dual 1.365
+   w10 need X 18504 LP 19095.3 others ID69680:+1*(18504|19095.3 c 0.2 ub None) ID223503:+1*(0|0 c 10000 ub None) ID223504:-1*(0|0 c 10000 ub None) dual 1.36
+BOM 1026 coef [24.0, 15.0]
+   w0 need X -0 LP -0 others ID223546:-1*(0|0 c 10000 ub None) dual -0
+   w1 need X -0 LP -0 others ID223546:+1*(0|0 c 10000 ub None) ID223547:-1*(0|0 c 10000 ub None) dual -0
+   w2 need X -0 LP -0 others ID69930:+1*(0|0 c 0.2 ub None) ID223547:+1*(0|0 c 10000 ub None) ID223548:-1*(0|-0 c 10000 ub None) dual -9998
+   w3 need X 2163 LP 2187.04 others ID69931:+1*(2163|2187.04 c 0.2 ub None) ID223548:+1*(0|-0 c 10000 ub None) ID223549:-1*(0|0 c 10000 ub None) dual 1.9
+   w4 need X 1473 LP 1438.41 others ID69932:+1*(1473|1438.41 c 0.2 ub None) ID223549:+1*(0|0 c 10000 ub None) ID223550:-1*(0|0 c 10000 ub None) dual 1.39
+   w5 need X 1593 LP 1607.85 others ID69933:+1*(1593|1607.85 c 0.2 ub None) ID223550:+1*(0|0 c 10000 ub None) ID223551:-1*(0|0 c 10000 ub None) dual 1.89
+   w6 need X 2163 LP 2135.9 others ID69934:+1*(2163|2135.9 c 0.2 ub None) ID223551:+1*(0|0 c 10000 ub None) ID223552:-1*(0|0 c 10000 ub None) dual 2.39
+   w7 need X 2496 LP 2317.49 others ID69935:+1*(2496|2317.49 c 0.2 ub None) ID223552:+1*(0|0 c 10000 ub None) ID223553:-1*(0|0 c 10000 ub None) dual 1.375
+   w8 need X 1686 LP 1671.05 others ID69936:+1*(1686|1671.05 c 0.2 ub None) ID223553:+1*(0|0 c 10000 ub None) ID223554:-1*(0|0 c 10000 ub None) dual 1.37
+   w9 need X 1113 LP 1126.83 others ID69937:+1*(1113|1126.83 c 0.2 ub None) ID223554:+1*(0|0 c 10000 ub None) ID223555:-1*(0|0 c 10000 ub None) dual 1.365
+   w10 need X 1326 LP 1431.82 others ID69938:+1*(1326|1431.82 c 0.2 ub None) ID223555:+1*(0|0 c 10000 ub None) ID223556:-1*(0|0 c 10000 ub None) dual 1.36
+
+LINE tau-2 ID3075 X0 LP0 ub125 rc4.05e+07 ID3699 X0 LP0 ub90 rc1.25e+08 | ID343580 0|0 ID343582 800|800
+LINE tau-1 ID3079 X0 LP0 ub125 rc4.06e+07 ID3703 X0 LP0 ub90 rc1.26e+08 | ID343586 800|800 ID343584 0|0
+LINE tau0 ID3083 X0 LP-0 ub125 rc0 ID3707 X0 LP0 ub90 rc5.61e+07 | ID343588 0|0 ID343590 800|800
+LINE tau1 ID3087 X0 LP-0 ub125 rc0 ID3711 X0 LP0 ub90 rc2.93e+07 | ID343592 0|0 ID343594 800|800
+LINE tau2 ID3091 X46 LP45.76 ub125 rc0 ID3715 X15 LP15.17 ub90 rc0 | ID343596 0|0 ID343598 0.5|0.5
+LINE tau3 ID3095 X50 LP53.32 ub125 rc0 ID3719 X12 LP9.679 ub90 rc0 | ID343602 2|0.5 ID343600 0|0
+LINE tau4 ID3099 X54 LP52.95 ub125 rc0 ID3723 X9 LP9.946 ub90 rc0 | ID343604 0|0 ID343606 3.5|0.5
+LINE tau5 ID3103 X61 LP57 ub125 rc0 ID3727 X4 LP7 ub90 rc0 | ID343608 0|0 ID343610 2|0.5
+LINE tau6 ID3107 X57 LP51.82 ub125 rc0 ID3731 X7 LP10.77 ub90 rc0 | ID343612 0|0 ID343614 0.5|0.5
+LINE tau-2 ID3283 X0 LP0 ub125 rc4.05e+07 ID3907 X0 LP0 ub90 rc1.25e+08 | ID343786 0|0 ID343788 800|800
+LINE tau-1 ID3287 X0 LP0 ub125 rc4.06e+07 ID3911 X0 LP0 ub90 rc1.26e+08 | ID343790 0|0 ID343792 800|800
+LINE tau0 ID3291 X0 LP0 ub125 rc24 ID3915 X0 LP0 ub90 rc5.61e+07 | ID343794 0|0 ID343796 800|800
+LINE tau1 ID3295 X0 LP0 ub125 rc24 ID3919 X0 LP0 ub90 rc2.93e+07 | ID343798 0|0 ID343800 800|800
+LINE tau2 ID3299 X0 LP0 ub125 rc2.18 ID3923 X20 LP19.34 ub90 rc0 | ID343802 0|0 ID343804 470|480.87
+LINE tau3 ID3303 X3 LP0 ub125 rc2.18 ID3927 X12 LP14.66 ub90 rc0 | ID343806 0|0 ID343808 566|558.19
+LINE tau4 ID3307 X2 LP2 ub125 rc0 ID3931 X47 LP47 ub90 rc0 | ID343810 0|0 ID343812 0.5|0.5
+LINE tau5 ID3311 X28 LP30.75 ub125 rc0 ID3935 X28 LP26.09 ub90 rc0 | ID343814 0|0 ID343816 2|0.5
+LINE tau6 ID3315 X2 LP2 ub125 rc0 ID3939 X47 LP47 ub90 rc0 | ID343818 0|0 ID343820 0.5|0.5
+LINE tau-2 ID3491 X0 LP0 ub65 rc4.05e+07 ID4115 X0 LP0 ub47 rc1.25e+08 | ID343992 0|0 ID343994 416|416
+LINE tau-1 ID3495 X0 LP0 ub65 rc4.06e+07 ID4119 X0 LP0 ub47 rc1.26e+08 | ID343996 0|0 ID343998 416|416
+LINE tau0 ID3499 X0 LP0 ub65 rc48 ID4123 X0 LP0 ub47 rc5.61e+07 | ID344002 416|416 ID344000 0|0
+LINE tau1 ID3503 X0 LP0 ub65 rc48 ID4127 X0 LP0 ub47 rc2.93e+07 | ID344004 0|0 ID344006 416|416
+LINE tau2 ID3507 X0 LP0 ub65 rc26.2 ID4131 X0 LP0 ub47 rc30 | ID344008 0|0 ID344010 416|416
+LINE tau3 ID3511 X0 LP0 ub65 rc4.36 ID4135 X0 LP-0 ub47 rc0 | ID344012 0|0 ID344014 416|416
+LINE tau4 ID3515 X0 LP3 ub65 rc0 ID4139 X25 LP23 ub47 rc0 | ID344018 3.5|0.5 ID344016 0|0
+LINE tau5 ID3519 X2 LP3 ub65 rc0 ID4143 X23 LP23 ub47 rc0 | ID344020 0|0 ID344022 12.5|0.5
+LINE tau6 ID3523 X0 LP3 ub65 rc0 ID4147 X25 LP23 ub47 rc0 | ID344024 0|0 ID344026 3.5|0.5
+LINE tau-2 ID4323 X0 LP0 ub156 rc1.34e+08 ID4947 X0 LP0 ub256 rc9.1e+07 | ID344198 0|0 ID344200 800|800
+LINE tau-1 ID4327 X0 LP0 ub156 rc1.35e+08 ID4951 X0 LP0 ub256 rc9.13e+07 | ID344202 0|0 ID344204 800|800
+LINE tau0 ID4331 X0 LP0 ub156 rc1.35e+08 ID4955 X0 LP0 ub256 rc9.09e+07 | ID344206 0|0 ID344208 800|800
+LINE tau1 ID4335 X0 LP0 ub156 rc6.91e+07 ID4959 X0 LP0 ub256 rc4.67e+07 | ID344210 0|0 ID344212 800|800
+LINE tau2 ID4339 X155 LP155 ub156 rc0 ID4963 X2 LP2 ub256 rc0 | ID344214 499.7|499.7 ID344216 0|0
+LINE tau3 ID4343 X155 LP155 ub156 rc0 ID4967 X2 LP2 ub256 rc0 | ID344218 499.7|499.7 ID344220 0|0
+LINE tau4 ID4347 X155 LP155 ub156 rc0 ID4971 X2 LP2 ub256 rc0 | ID344222 499.7|499.7 ID344224 0|0
+LINE tau5 ID4351 X155 LP155 ub156 rc0 ID4975 X2 LP2 ub256 rc0 | ID344226 499.7|499.7 ID344228 0|0
+LINE tau6 ID4355 X155 LP155 ub156 rc0 ID4979 X2 LP2 ub256 rc0 | ID344230 499.7|499.7 ID344232 0|0
+LINE tau-2 ID4531 X0 LP0 ub156 rc1.34e+08 ID5155 X0 LP0 ub256 rc9.1e+07 | ID344404 0|0 ID344406 800|800
+LINE tau-1 ID4535 X0 LP0 ub156 rc1.35e+08 ID5159 X0 LP0 ub256 rc9.13e+07 | ID344408 0|0 ID344410 800|800
+LINE tau0 ID4539 X0 LP0 ub156 rc1.35e+08 ID5163 X0 LP0 ub256 rc9.09e+07 | ID344412 0|0 ID344414 800|800
+LINE tau1 ID4543 X0 LP0 ub156 rc6.91e+07 ID5167 X0 LP0 ub256 rc4.67e+07 | ID344418 800|800 ID344416 0|0
+LINE tau2 ID4547 X130 LP101.4 ub156 rc0 ID5171 X43 LP90.06 ub256 rc0 | ID344420 499.55|499.85 ID344422 0|0
+LINE tau3 ID4551 X155 LP155 ub156 rc0 ID5175 X2 LP2 ub256 rc0 | ID344424 499.7|499.7 ID344426 0|0
+LINE tau4 ID4555 X137 LP116.5 ub156 rc0 ID5179 X23 LP32.93 ub256 rc0 | ID344428 449.75|311.02 ID344430 0|0
+LINE tau5 ID4559 X125 LP146.6 ub156 rc0 ID5183 X51 LP15.77 ub256 rc0 | ID344434 0|0 ID344432 498.35|499.79
+LINE tau6 ID4563 X100 LP72.74 ub156 rc0 ID5187 X92 LP137 ub256 rc0 | ID344436 498.2|499.85 ID344438 0|0
+LINE tau-2 ID4739 X0 LP0 ub81 rc1.34e+08 ID5363 X0 LP0 ub133 rc9.1e+07 | ID344610 0|0 ID344612 416|416
+LINE tau-1 ID4743 X0 LP0 ub81 rc1.35e+08 ID5367 X0 LP0 ub133 rc9.13e+07 | ID344614 0|0 ID344616 416|416
+LINE tau0 ID4747 X0 LP0 ub81 rc1.35e+08 ID5371 X0 LP0 ub133 rc9.09e+07 | ID344618 0|0 ID344620 416|416
+LINE tau1 ID4751 X0 LP0 ub81 rc6.91e+07 ID5375 X0 LP0 ub133 rc4.67e+07 | ID344622 0|0 ID344624 416|416
+LINE tau2 ID4755 X0 LP2 ub81 rc0 ID5379 X133 LP130 ub133 rc0 | ID344626 258.05|259.7 ID344628 0|0
+LINE tau3 ID4759 X19 LP45.92 ub81 rc0 ID5383 X102 LP57.95 ub133 rc0 | ID344630 259.1|259.85 ID344632 0|0
+LINE tau4 ID4763 X0 LP0 ub81 rc0.1 ID5387 X72 LP72 ub133 rc0 | ID344634 0|0 ID344636 0|0
+LINE tau5 ID4767 X0 LP0 ub81 rc1.15 ID5391 X86 LP89 ub133 rc0 | ID344638 0|0.65 ID344640 0|0
+LINE tau6 ID4771 X0 LP0 ub81 rc1.23 ID5395 X82 LP88 ub133 rc0 | ID344642 0|0 ID344644 0|0
+LINE tau-2 ID5571 X0 LP0 ub97 rc7.16e+06 | ID344818 800|800 ID344816 0|0
+LINE tau-1 ID5575 X0 LP0 ub97 rc7.18e+06 | ID344820 0|0 ID344822 800|800
+LINE tau0 ID5579 X0 LP0 ub97 rc6.07e+06 | ID344824 0|0 ID344826 800|800
+LINE tau1 ID5583 X0 LP0 ub97 rc3.13e+06 | ID344828 0|0 ID344830 800|800
+LINE tau2 ID5587 X97 LP97 ub97 rc-1.31e+03 | ID344834 0|0 ID344832 493.8|493.8
+LINE tau3 ID5591 X97 LP97 ub97 rc-1.3e+03 | ID344836 493.8|493.8 ID344838 0|0
+LINE tau4 ID5595 X97 LP97 ub97 rc-62.3 | ID344840 493.8|493.8 ID344842 0|0
+LINE tau5 ID5599 X97 LP97 ub97 rc-76.7 | ID344844 493.8|493.8 ID344846 0|0
+LINE tau6 ID5603 X97 LP97 ub97 rc-69.1 | ID344850 0|0 ID344848 493.8|493.8
+LINE tau-2 ID5779 X0 LP0 ub97 rc7.16e+06 | ID345022 0|0 ID345024 800|800
+LINE tau-1 ID5783 X0 LP0 ub97 rc7.18e+06 | ID345026 0|0 ID345028 800|800
+LINE tau0 ID5787 X0 LP0 ub97 rc6.07e+06 | ID345030 0|0 ID345032 800|800
+LINE tau1 ID5791 X0 LP0 ub97 rc3.13e+06 | ID345034 0|0 ID345036 800|800
+LINE tau2 ID5795 X97 LP97 ub97 rc-1.29e+03 | ID345038 493.8|493.8 ID345040 0|0
+LINE tau3 ID5799 X97 LP97 ub97 rc-1.27e+03 | ID345042 493.8|493.8 ID345044 0|0
+LINE tau4 ID5803 X97 LP97 ub97 rc-40.3 | ID345046 493.8|493.8 ID345048 0|0
+LINE tau5 ID5807 X97 LP97 ub97 rc-54.7 | ID345050 493.8|493.8 ID345052 0|0
+LINE tau6 ID5811 X97 LP97 ub97 rc-47.1 | ID345054 493.8|493.8 ID345056 0|0
+LINE tau-2 ID5987 X0 LP0 ub50 rc7.16e+06 | ID345228 0|0 ID345230 416|416
+LINE tau-1 ID5991 X0 LP0 ub50 rc7.18e+06 | ID345234 416|416 ID345232 0|0
+LINE tau0 ID5995 X0 LP0 ub50 rc6.07e+06 | ID345236 0|0 ID345238 416|416
+LINE tau1 ID5999 X0 LP0 ub50 rc3.13e+06 | ID345240 0|0 ID345242 416|416
+LINE tau2 ID6003 X50 LP50 ub50 rc-1.26e+03 | ID345244 250|250 ID345246 0|0
+LINE tau3 ID6007 X50 LP50 ub50 rc-1.25e+03 | ID345250 0|0 ID345248 250|250
+LINE tau4 ID6011 X41 LP50 ub50 rc-18.3 | ID345252 111.4|250 ID345254 0|0
+LINE tau5 ID6015 X49 LP50 ub50 rc-32.7 | ID345256 234.6|250 ID345258 0|0
+LINE tau6 ID6019 X43 LP50 ub50 rc-25.1 | ID345260 142.2|250 ID345262 0|0
+LINE tau-2 ID6195 X0 LP0 ub83 rc2.97e+07 ID6819 X0 LP0 ub62 rc2.77e+07 | ID345434 0|0 ID345436 800|800
+LINE tau-1 ID6199 X0 LP0 ub83 rc3.21e+07 ID6823 X0 LP0 ub62 rc2.99e+07 | ID345438 0|0 ID345440 800|800
+LINE tau0 ID6203 X0 LP0 ub83 rc1.73e+07 ID6827 X0 LP-0 ub62 rc0 | ID345442 0|0 ID345444 800|800
+LINE tau1 ID6207 X0 LP-0 ub83 rc0 ID6831 X4 LP4 ub62 rc0 | ID345446 0|0 ID345448 704|704
+LINE tau2 ID6211 X0 LP0 ub83 rc2.45e+05 ID6835 X0 LP-0 ub62 rc0 | ID345450 0|0 ID345452 800|800
+LINE tau3 ID6215 X39 LP39 ub83 rc0 ID6839 X4 LP4 ub62 rc0 | ID345454 0|0 ID345456 2|2
+LINE tau4 ID6219 X42 LP42 ub83 rc0 ID6843 X2 LP2 ub62 rc0 | ID345458 0|0 ID345460 0|0
+LINE tau5 ID6223 X39 LP39 ub83 rc0 ID6847 X4 LP4 ub62 rc0 | ID345462 0|0 ID345464 2|2
+LINE tau6 ID6227 X27 LP26.89 ub83 rc0 ID6851 X13 LP13.08 ub62 rc0 | ID345466 0|0 ID345468 2|2
+LINE tau-2 ID6403 X0 LP0 ub83 rc2.97e+07 ID7027 X0 LP0 ub62 rc2.77e+07 | ID345640 0|0 ID345642 800|800
+LINE tau-1 ID6407 X0 LP0 ub83 rc3.21e+07 ID7031 X0 LP0 ub62 rc2.99e+07 | ID345644 0|0 ID345646 800|800
+LINE tau0 ID6411 X0 LP0 ub83 rc1.73e+07 ID7035 X0 LP0 ub62 rc30 | ID345650 800|800 ID345648 0|0
+LINE tau1 ID6415 X0 LP0 ub83 rc1.5 ID7039 X0 LP-0 ub62 rc0 | ID345652 0|0 ID345654 800|800
+LINE tau2 ID6419 X0 LP0 ub83 rc2.45e+05 ID7043 X0 LP-0 ub62 rc0 | ID345656 0|0 ID345658 800|800
+LINE tau3 ID6423 X3 LP6.606 ub83 rc0 ID7047 X31 LP28.3 ub62 rc0 | ID345660 0|0 ID345662 2|2
+LINE tau4 ID6427 X3 LP3.19 ub83 rc0 ID7051 X31 LP31.11 ub62 rc0 | ID345666 2|0 ID345664 0|0
+LINE tau5 ID6431 X11 LP10.76 ub83 rc0 ID7055 X25 LP25.18 ub62 rc0 | ID345668 0|0 ID345670 2|2
+LINE tau6 ID6435 X3 LP3 ub83 rc0 ID7059 X31 LP31 ub62 rc0 | ID345672 0|0 ID345674 2|2
+LINE tau-2 ID6611 X0 LP0 ub43 rc2.97e+07 ID7235 X0 LP0 ub32 rc2.77e+07 | ID345846 0|0 ID345848 416|416
+LINE tau-1 ID6615 X0 LP0 ub43 rc3.21e+07 ID7239 X0 LP0 ub32 rc2.99e+07 | ID345850 0|0 ID345852 416|416
+LINE tau0 ID6619 X0 LP0 ub43 rc1.73e+07 ID7243 X0 LP0 ub32 rc60 | ID345854 0|0 ID345856 416|416
+LINE tau1 ID6623 X0 LP0 ub43 rc3 ID7247 X0 LP-0 ub32 rc0 | ID345858 0|0 ID345860 416|416
+LINE tau2 ID6627 X0 LP0 ub43 rc2.45e+05 ID7251 X0 LP-0 ub32 rc0 | ID345862 0|0 ID345864 416|416
+LINE tau3 ID6631 X3 LP0 ub43 rc1.5 ID7255 X14 LP16.57 ub32 rc0 | ID345866 0|0 ID345868 26|18.256
+LINE tau4 ID6635 X3 LP2 ub43 rc0 ID7259 X15 LP16 ub32 rc0 | ID345870 0|0 ID345872 2|0
+LINE tau5 ID6639 X3 LP3 ub43 rc0 ID7263 X15 LP15 ub32 rc0 | ID345874 0|0 ID345876 2|2
+LINE tau6 ID6643 X3 LP3 ub43 rc0 ID7267 X15 LP15 ub32 rc0 | ID345878 0|0 ID345880 2|2
+LINE tau-2 ID7443 X0 LP0 ub110 rc5.56e+05 ID8067 X0 LP0 ub185 rc6.43e+05 | ID346052 0|0 ID346054 800|800
+LINE tau-1 ID7447 X0 LP0 ub110 rc5.56e+05 ID8071 X0 LP0 ub185 rc6.43e+05 | ID346056 0|0 ID346058 800|800
+LINE tau0 ID7451 X109 LP109 ub110 rc0 ID8075 X2 LP2 ub185 rc0 | ID346060 498.6|498.6 ID346062 0|0
+LINE tau1 ID7455 X40 LP21.84 ub110 rc0 ID8079 X118 LP148.5 ub185 rc0 | ID346066 0|0 ID346064 499.8|499.74
+LINE tau2 ID7459 X110 LP110 ub110 rc-251 ID8083 X0 LP-0 ub185 rc0 | ID346068 496|496 ID346070 0|0
+LINE tau3 ID7463 X110 LP110 ub110 rc-239 ID8087 X0 LP-0 ub185 rc0 | ID346072 496|496 ID346074 0|0
+LINE tau4 ID7467 X74 LP73 ub110 rc0 ID8091 X0 LP0 ub185 rc0.00952 | ID346076 6.4|0 ID346078 0|0
+LINE tau5 ID7471 X109 LP109 ub110 rc0 ID8095 X2 LP2 ub185 rc0 | ID346082 0|0 ID346080 498.6|498.6
+LINE tau6 ID7475 X109 LP109 ub110 rc0 ID8099 X2 LP2 ub185 rc0 | ID346084 498.6|498.6 ID346086 0|0
+LINE tau-2 ID7651 X0 LP0 ub110 rc5.56e+05 ID8275 X0 LP0 ub185 rc6.43e+05 | ID346258 0|0 ID346260 800|800
+LINE tau-1 ID7655 X0 LP0 ub110 rc5.56e+05 ID8279 X0 LP0 ub185 rc6.43e+05 | ID346262 0|0 ID346264 800|800
+LINE tau0 ID7659 X109 LP106.7 ub110 rc0 ID8283 X2 LP5.88 ub185 rc0 | ID346266 498.6|498.76 ID346268 0|0
+LINE tau1 ID7663 X12 LP12 ub110 rc0 ID8287 X165 LP165 ub185 rc0 | ID346270 499.7|499.7 ID346272 0|0
+LINE tau2 ID7667 X110 LP110 ub110 rc-253 ID8291 X0 LP-0 ub185 rc0 | ID346274 496|496 ID346276 0|0
+LINE tau3 ID7671 X110 LP110 ub110 rc-241 ID8295 X0 LP-0 ub185 rc0 | ID346278 496|496 ID346280 0|0
+LINE tau4 ID7675 X13 LP13.04 ub110 rc0 ID8299 X77 LP76.9 ub185 rc0 | ID346282 0|0 ID346284 0|0
+LINE tau5 ID7679 X0 LP-0 ub110 rc0 ID8303 X185 LP185 ub185 rc-0.0386 | ID346286 498.5|498.5 ID346288 0|0
+LINE tau6 ID7683 X9 LP17 ub110 rc0 ID8307 X170 LP156.6 ub185 rc0 | ID346290 499.4|499.72 ID346292 0|0
+LINE tau-2 ID7859 X0 LP0 ub57 rc5.56e+05 ID8483 X0 LP0 ub96 rc6.43e+05 | ID346466 416|416 ID346464 0|0
+LINE tau-1 ID7863 X0 LP0 ub57 rc5.56e+05 ID8487 X0 LP0 ub96 rc6.43e+05 | ID346468 0|0 ID346470 416|416
+LINE tau0 ID7867 X47 LP49 ub57 rc0 ID8491 X17 LP14 ub96 rc0 | ID346472 256.9|259.8 ID346474 0|0
+LINE tau1 ID7871 X6 LP21 ub57 rc0 ID8495 X86 LP61 ub96 rc0 | ID346476 258.2|259.7 ID346478 0|0
+LINE tau2 ID7875 X57 LP57 ub57 rc-255 ID8499 X0 LP-0 ub96 rc0 | ID346482 0|0 ID346480 255.2|255.2
+LINE tau3 ID7879 X57 LP57 ub57 rc-243 ID8503 X0 LP-0 ub96 rc0 | ID346484 255.2|255.2 ID346486 0|0
+LINE tau4 ID7883 X2 LP2 ub57 rc0 ID8507 X48 LP48 ub96 rc0 | ID346488 0|0 ID346490 0|0
+LINE tau5 ID7887 X0 LP0 ub57 rc0.758 ID8511 X64 LP64 ub96 rc0 | ID346492 0|0 ID346494 0|0
+LINE tau6 ID7891 X0 LP0 ub57 rc0.826 ID8515 X64 LP52 ub96 rc0 | ID346498 0|0 ID346496 0|0
+LINE tau-2 ID8691 X0 LP0 ub71 rc3.99e+06 | ID346670 0|0 ID346672 800|800
+LINE tau-1 ID8695 X0 LP0 ub71 rc4.32e+06 | ID346674 0|0 ID346676 800|800
+LINE tau0 ID8699 X0 LP0 ub71 rc4.4e+06 | ID346678 0|0 ID346680 800|800
+LINE tau1 ID8703 X71 LP71 ub71 rc-1.33e+03 | ID346682 483.9|483.9 ID346684 0|0
+LINE tau2 ID8707 X71 LP71 ub71 rc-1.31e+03 | ID346686 483.9|483.9 ID346688 0|0
+LINE tau3 ID8711 X71 LP71 ub71 rc-1.31e+03 | ID346690 483.9|483.9 ID346692 0|0
+LINE tau4 ID8715 X71 LP71 ub71 rc-106 | ID346694 483.9|483.9 ID346696 0|0
+LINE tau5 ID8719 X71 LP71 ub71 rc-71.2 | ID346698 483.9|483.9 ID346700 0|0
+LINE tau6 ID8723 X71 LP71 ub71 rc-63.6 | ID346702 483.9|483.9 ID346704 0|0
+LINE tau-2 ID8899 X0 LP0 ub71 rc3.99e+06 | ID346876 0|0 ID346878 800|800
+LINE tau-1 ID8903 X0 LP0 ub71 rc4.32e+06 | ID346882 800|800 ID346880 0|0
+LINE tau0 ID8907 X0 LP0 ub71 rc4.4e+06 | ID346884 0|0 ID346886 800|800
+LINE tau1 ID8911 X71 LP71 ub71 rc-1.31e+03 | ID346888 483.9|483.9 ID346890 0|0
+LINE tau2 ID8915 X71 LP71 ub71 rc-1.29e+03 | ID346892 483.9|483.9 ID346894 0|0
+LINE tau3 ID8919 X71 LP71 ub71 rc-1.29e+03 | ID346898 0|0 ID346896 483.9|483.9
+LINE tau4 ID8923 X71 LP71 ub71 rc-83.7 | ID346900 483.9|483.9 ID346902 0|0
+LINE tau5 ID8927 X71 LP71 ub71 rc-49.2 | ID346904 483.9|483.9 ID346906 0|0
+LINE tau6 ID8931 X71 LP71 ub71 rc-41.6 | ID346908 483.9|483.9 ID346910 0|0
+LINE tau-2 ID9107 X0 LP0 ub37 rc3.99e+06 | ID347082 0|0 ID347084 416|416
+LINE tau-1 ID9111 X0 LP0 ub37 rc4.32e+06 | ID347086 0|0 ID347088 416|416
+LINE tau0 ID9115 X0 LP0 ub37 rc4.4e+06 | ID347090 0|0 ID347092 416|416
+LINE tau1 ID9119 X37 LP37 ub37 rc-1.29e+03 | ID347094 253.3|253.3 ID347096 0|0
+LINE tau2 ID9123 X37 LP37 ub37 rc-1.27e+03 | ID347098 253.3|253.3 ID347100 0|0
+LINE tau3 ID9127 X37 LP37 ub37 rc-1.27e+03 | ID347102 253.3|253.3 ID347104 0|0
+LINE tau4 ID9131 X37 LP37 ub37 rc-61.7 | ID347106 253.3|253.3 ID347108 0|0
+LINE tau5 ID9135 X37 LP37 ub37 rc-27.2 | ID347110 253.3|253.3 ID347112 0|0
+LINE tau6 ID9139 X36 LP37 ub37 rc-19.6 | ID347114 232.4|253.3 ID347116 0|0
+LINE tau-2 ID9315 X0 LP0 ub62 rc3.97e+05 ID9939 X0 LP-0 ub47 rc0 | ID347288 0|0 ID347290 800|800
+LINE tau-1 ID9319 X0 LP0 ub62 rc3.97e+05 ID9943 X0 LP-0 ub47 rc0 | ID347292 0|0 ID347294 800|800
+LINE tau0 ID9323 X0 LP0 ub62 rc3.51e+06 ID9947 X0 LP0 ub47 rc5.37e+06 | ID347298 800|800 ID347296 0|0
+LINE tau1 ID9327 X56 LP55.09 ub62 rc0 ID9951 X0 LP0 ub47 rc1.5 | ID347300 344|322.24 ID347302 0|0
+LINE tau2 ID9331 X19 LP15 ub62 rc0 ID9955 X11 LP14 ub47 rc0 | ID347304 0|0 ID347306 0|0
+LINE tau3 ID9335 X33 LP40.89 ub62 rc0 ID9959 X5 LP0 ub47 rc1.2 | ID347308 0|0 ID347310 0|0
+LINE tau4 ID9339 X52 LP32.56 ub62 rc0 ID9963 X8 LP22.81 ub47 rc0 | ID347314 0|0 ID347312 500|500
+LINE tau5 ID9343 X21 LP19.78 ub62 rc0 ID9967 X16 LP16.7 ub47 rc0 | ID347316 8|0.69582 ID347318 0|0
+LINE tau6 ID9347 X31 LP22.62 ub62 rc0 ID9971 X2 LP8.285 ub47 rc0 | ID347320 0|0 ID347322 0|0
+LINE tau-2 ID9523 X0 LP0 ub62 rc3.97e+05 ID10147 X0 LP0 ub47 rc30 | ID347494 0|0 ID347496 800|800
+LINE tau-1 ID9527 X0 LP0 ub62 rc3.97e+05 ID10151 X0 LP0 ub47 rc30 | ID347498 0|0 ID347500 800|800
+LINE tau0 ID9531 X0 LP0 ub62 rc3.51e+06 ID10155 X0 LP0 ub47 rc5.37e+06 | ID347502 0|0 ID347504 800|800
+LINE tau1 ID9535 X14 LP14.55 ub62 rc0 ID10159 X21 LP20.59 ub47 rc0 | ID347506 0|0 ID347508 0|0
+LINE tau2 ID9539 X15 LP15 ub62 rc0 ID10163 X14 LP14 ub47 rc0 | ID347510 0|0 ID347512 0|0
+LINE tau3 ID9543 X15 LP7.248 ub62 rc0 ID10167 X14 LP19.96 ub47 rc0 | ID347514 0|0 ID347516 0|0
+LINE tau4 ID9547 X10 LP10 ub62 rc0 ID10171 X40 LP40 ub47 rc0 | ID347518 500|500 ID347520 0|0
+LINE tau5 ID9551 X0 LP0 ub62 rc1.15 ID10175 X30 LP28.27 ub47 rc0 | ID347522 0|0 ID347524 0|0
+LINE tau6 ID9555 X6 LP15 ub62 rc0 ID10179 X21 LP14 ub47 rc0 | ID347526 0|0 ID347528 0|0
+LINE tau-2 ID9731 X0 LP0 ub32 rc3.97e+05 ID10355 X0 LP0 ub24 rc60 | ID347700 0|0 ID347702 416|416
+LINE tau-1 ID9735 X0 LP0 ub32 rc3.97e+05 ID10359 X0 LP0 ub24 rc60 | ID347704 0|0 ID347706 416|416
+LINE tau0 ID9739 X0 LP0 ub32 rc3.51e+06 ID10363 X0 LP0 ub24 rc5.37e+06 | ID347708 0|0 ID347710 416|416
+LINE tau1 ID9743 X3 LP3 ub32 rc0 ID10367 X11 LP11 ub24 rc0 | ID347714 0|0 ID347712 0|0
+LINE tau2 ID9747 X3 LP7.591 ub32 rc0 ID10371 X11 LP7.429 ub24 rc0 | ID347716 0|0 ID347718 0|1.0202
+LINE tau3 ID9751 X3 LP3 ub32 rc0 ID10375 X11 LP11 ub24 rc0 | ID347720 0|0 ID347722 0|0
+LINE tau4 ID9755 X2 LP22 ub32 rc0 ID10379 X23 LP8 ub24 rc0 | ID347724 252.5|260 ID347726 0|0
+LINE tau5 ID9759 X3 LP3 ub32 rc0 ID10383 X11 LP11 ub24 rc0 | ID347730 0|0 ID347728 0|0
+LINE tau6 ID9763 X3 LP3 ub32 rc0 ID10387 X11 LP11 ub24 rc0 | ID347732 0|0 ID347734 0|0
+LINE tau-2 ID10563 X0 LP0 ub85 rc5.5e+05 ID11187 X0 LP0 ub144 rc6.41e+05 | ID347906 0|0 ID347908 800|800
+LINE tau-1 ID10567 X0 LP0 ub85 rc5.5e+05 ID11191 X0 LP0 ub144 rc6.41e+05 | ID347910 0|0 ID347912 800|800
+LINE tau0 ID10571 X85 LP85 ub85 rc0 ID11195 X0 LP-0 ub144 rc0 | ID347914 496|496 ID347916 0|0
+LINE tau1 ID10575 X47 LP47.75 ub85 rc0 ID11199 X65 LP63.73 ub144 rc0 | ID347918 499.95|499.95 ID347920 0|0
+LINE tau2 ID10579 X84 LP84 ub85 rc0 ID11203 X2 LP2 ub144 rc0 | ID347922 499.1|499.1 ID347924 0|0
+LINE tau3 ID10583 X84 LP84 ub85 rc0 ID11207 X2 LP2 ub144 rc0 | ID347926 499.1|499.1 ID347928 0|0
+LINE tau4 ID10587 X69 LP73.05 ub85 rc0 ID11211 X27 LP20.65 ub144 rc0 | ID347930 493.85|499.46 ID347932 0|0
+LINE tau5 ID10591 X57 LP57 ub85 rc0 ID11215 X0 LP0 ub144 rc0.73 | ID347934 3.2|3.2 ID347936 0|0
+LINE tau6 ID10595 X84 LP84 ub85 rc0 ID11219 X2 LP2 ub144 rc0 | ID347938 499.1|499.1 ID347940 0|0
+LINE tau-2 ID10771 X0 LP0 ub85 rc5.5e+05 ID11395 X0 LP0 ub144 rc6.41e+05 | ID348114 800|800 ID348112 0|0
+LINE tau-1 ID10775 X0 LP0 ub85 rc5.5e+05 ID11399 X0 LP0 ub144 rc6.41e+05 | ID348116 0|0 ID348118 800|800
+LINE tau0 ID10779 X85 LP85 ub85 rc-505 ID11403 X0 LP-0 ub144 rc0 | ID348120 496|496 ID348122 0|0
+LINE tau1 ID10783 X7 LP7 ub85 rc0 ID11407 X133 LP133 ub144 rc0 | ID348124 499.75|499.75 ID348126 0|0
+LINE tau2 ID10787 X84 LP79.56 ub85 rc0 ID11411 X2 LP9.563 ub144 rc0 | ID348130 0|0 ID348128 499.1|499.25
+LINE tau3 ID10791 X84 LP71.75 ub85 rc0 ID11415 X2 LP22.86 ub144 rc0 | ID348132 499.1|499.51 ID348134 0|0
+LINE tau4 ID10795 X0 LP0 ub85 rc0.148 ID11419 X97 LP97 ub144 rc0 | ID348136 3.95|3.95 ID348138 0|0
+LINE tau5 ID10799 X46 LP54.74 ub85 rc0 ID11423 X0 LP0 ub144 rc0.412 | ID348140 0|0 ID348142 0|0
+LINE tau6 ID10803 X0 LP0 ub85 rc0.357 ID11427 X97 LP97 ub144 rc0 | ID348146 0|0 ID348144 3.95|3.95
+LINE tau-2 ID10979 X0 LP0 ub44 rc5.5e+05 ID11603 X0 LP0 ub75 rc6.41e+05 | ID348318 0|0 ID348320 416|416
+LINE tau-1 ID10983 X0 LP0 ub44 rc5.5e+05 ID11607 X0 LP0 ub75 rc6.41e+05 | ID348322 0|0 ID348324 416|416
+LINE tau0 ID10987 X44 LP44 ub44 rc-507 ID11611 X0 LP-0 ub75 rc0 | ID348326 254.4|254.4 ID348328 0|0
+LINE tau1 ID10991 X9 LP9 ub44 rc0 ID11615 X60 LP60 ub75 rc0 | ID348330 259.4|259.4 ID348332 0|0
+LINE tau2 ID10995 X33 LP39 ub44 rc0 ID11619 X19 LP9 ub75 rc0 | ID348334 257.45|259.55 ID348336 0|0
+LINE tau3 ID10999 X27 LP39 ub44 rc0 ID11623 X29 LP9 ub75 rc0 | ID348338 255.35|259.55 ID348340 0|0
+LINE tau4 ID11003 X0 LP0 ub44 rc0.491 ID11627 X41 LP41 ub75 rc0 | ID348342 0|0 ID348344 0|0
+LINE tau5 ID11007 X6 LP6.033 ub44 rc0 ID11631 X30 LP29.94 ub75 rc0 | ID348346 0|0 ID348348 0|0
+LINE tau6 ID11011 X0 LP0 ub44 rc1.22 ID11635 X50 LP41.73 ub75 rc0 | ID348350 0|0 ID348352 0|0
+LINE tau-2 ID11811 X0 LP-0 ub56 rc0 | ID348524 0|0 ID348526 800|800
+LINE tau-1 ID11815 X0 LP-0 ub56 rc0 | ID348530 800|800 ID348528 0|0
+LINE tau0 ID11819 X30 LP30 ub56 rc0 | ID348532 0|0 ID348534 8|8
+LINE tau1 ID11823 X56 LP56 ub56 rc-1.33e+03 | ID348536 478.4|478.4 ID348538 0|0
+LINE tau2 ID11827 X56 LP56 ub56 rc-1.33e+03 | ID348540 478.4|478.4 ID348542 0|0
+LINE tau3 ID11831 X56 LP56 ub56 rc-1.31e+03 | ID348546 0|0 ID348544 478.4|478.4
+LINE tau4 ID11835 X56 LP56 ub56 rc-101 | ID348548 478.4|478.4 ID348550 0|0
+LINE tau5 ID11839 X56 LP56 ub56 rc-64.6 | ID348552 478.4|478.4 ID348554 0|0
+LINE tau6 ID11843 X56 LP56 ub56 rc-58.1 | ID348556 478.4|478.4 ID348558 0|0
+LINE tau-2 ID12019 X0 LP0 ub56 rc22 | ID348730 0|0 ID348732 800|800
+LINE tau-1 ID12023 X0 LP0 ub56 rc22 | ID348734 0|0 ID348736 800|800
+LINE tau0 ID12027 X26 LP26.36 ub56 rc0 | ID348738 0|0 ID348740 113.6|104
+LINE tau1 ID12031 X56 LP56 ub56 rc-1.31e+03 | ID348742 478.4|478.4 ID348744 0|0
+LINE tau2 ID12035 X56 LP56 ub56 rc-1.3e+03 | ID348746 478.4|478.4 ID348748 0|0
+LINE tau3 ID12039 X56 LP56 ub56 rc-1.29e+03 | ID348750 478.4|478.4 ID348752 0|0
+LINE tau4 ID12043 X56 LP56 ub56 rc-79.3 | ID348754 478.4|478.4 ID348756 0|0
+LINE tau5 ID12047 X56 LP56 ub56 rc-42.6 | ID348758 478.4|478.4 ID348760 0|0
+LINE tau6 ID12051 X56 LP56 ub56 rc-36.1 | ID348762 478.4|478.4 ID348764 0|0
+LINE tau-2 ID12227 X0 LP0 ub29 rc44 | ID348936 0|0 ID348938 416|416
+LINE tau-1 ID12231 X0 LP0 ub29 rc44 | ID348940 0|0 ID348942 416|416
+LINE tau0 ID12235 X0 LP-0 ub29 rc0 | ID348946 416|416 ID348944 0|0
+LINE tau1 ID12239 X29 LP29 ub29 rc-1.29e+03 | ID348948 245.6|245.6 ID348950 0|0
+LINE tau2 ID12243 X29 LP29 ub29 rc-1.28e+03 | ID348952 245.6|245.6 ID348954 0|0
+LINE tau3 ID12247 X29 LP29 ub29 rc-1.26e+03 | ID348956 245.6|245.6 ID348958 0|0
+LINE tau4 ID12251 X29 LP29 ub29 rc-57.3 | ID348962 0|0 ID348960 245.6|245.6
+LINE tau5 ID12255 X29 LP29 ub29 rc-20.6 | ID348964 245.6|245.6 ID348966 0|0
+LINE tau6 ID12259 X29 LP29 ub29 rc-14.1 | ID348968 245.6|245.6 ID348970 0|0
+LINE tau-2 ID12435 X0 LP0 ub50 rc1.98e+07 ID13059 X0 LP0 ub38 rc6.07e+07 | ID349142 0|0 ID349144 800|800
+LINE tau-1 ID12439 X0 LP0 ub50 rc1.99e+07 ID13063 X0 LP0 ub38 rc6.11e+07 | ID349146 0|0 ID349148 800|800
+LINE tau0 ID12443 X0 LP-0 ub50 rc0 ID13067 X0 LP0 ub38 rc2.68e+07 | ID349150 0|0 ID349152 800|800
+LINE tau1 ID12447 X50 LP47.84 ub50 rc0 ID13071 X0 LP1.664 ub38 rc0 | ID349154 500|500 ID349156 0|0
+LINE tau2 ID12451 X35 LP34.15 ub50 rc0 ID13075 X0 LP0 ub38 rc1 | ID349158 50|24.426 ID349160 0|0
+LINE tau3 ID12455 X34 LP34 ub50 rc0 ID13079 X0 LP0 ub38 rc-1.13e-11 | ID349162 20|20 ID349164 0|0
+LINE tau4 ID12459 X50 LP43.73 ub50 rc0 ID13083 X0 LP4.821 ub38 rc0 | ID349166 500|500 ID349168 0|0
+LINE tau5 ID12463 X50 LP50 ub50 rc-0.923 ID13087 X0 LP-0 ub38 rc0 | ID349170 500|500 ID349172 0|0
+LINE tau6 ID12467 X16 LP15.09 ub50 rc0 ID13091 X26 LP26.86 ub38 rc0 | ID349174 494|500 ID349176 0|0
+LINE tau-2 ID12643 X0 LP0 ub50 rc1.98e+07 ID13267 X0 LP0 ub38 rc6.07e+07 | ID349348 0|0 ID349350 800|800
+LINE tau-1 ID12647 X0 LP0 ub50 rc1.99e+07 ID13271 X0 LP0 ub38 rc6.11e+07 | ID349352 0|0 ID349354 800|800
+LINE tau0 ID12651 X0 LP0 ub50 rc24 ID13275 X0 LP0 ub38 rc2.68e+07 | ID349356 0|0 ID349358 800|800
+LINE tau1 ID12655 X7 LP11 ub50 rc0 ID13279 X33 LP30 ub38 rc0 | ID349362 0|0 ID349360 497|500
+LINE tau2 ID12659 X7 LP5.597 ub50 rc0 ID13283 X20 LP21.3 ub38 rc0 | ID349364 0|0 ID349366 0|0
+LINE tau3 ID12663 X23 LP13.85 ub50 rc0 ID13287 X4 LP11.63 ub38 rc0 | ID349368 0|0 ID349370 0|0
+LINE tau4 ID12667 X7 LP11 ub50 rc0 ID13291 X33 LP30 ub38 rc0 | ID349372 497|500 ID349374 0|0
+LINE tau5 ID12671 X34 LP24.36 ub50 rc0 ID13295 X12 LP19.72 ub38 rc0 | ID349378 0|0 ID349376 488|500
+LINE tau6 ID12675 X3 LP3 ub50 rc0 ID13299 X36 LP36 ub38 rc0 | ID349380 494|494 ID349382 0|0
+LINE tau-2 ID12851 X0 LP0 ub26 rc1.98e+07 ID13475 X0 LP0 ub20 rc6.07e+07 | ID349554 0|0 ID349556 416|416
+LINE tau-1 ID12855 X0 LP0 ub26 rc1.99e+07 ID13479 X0 LP0 ub20 rc6.11e+07 | ID349558 0|0 ID349560 416|416
+LINE tau0 ID12859 X0 LP0 ub26 rc48 ID13483 X0 LP0 ub20 rc2.68e+07 | ID349562 0|0 ID349564 416|416
+LINE tau1 ID12863 X0 LP-0 ub26 rc0 ID13487 X20 LP20 ub20 rc-2.4 | ID349566 260|260 ID349568 0|0
+LINE tau2 ID12867 X0 LP0 ub26 rc0.231 ID13491 X11 LP11 ub20 rc0 | ID349570 0|0 ID349572 0|0
+LINE tau3 ID12871 X0 LP10 ub26 rc0 ID13495 X11 LP3 ub20 rc0 | ID349574 0|0 ID349576 0|0
+LINE tau4 ID12875 X0 LP0 ub26 rc1.85 ID13499 X20 LP20 ub20 rc0 | ID349578 260|260 ID349580 0|0
+LINE tau5 ID12879 X0 LP3 ub26 rc0 ID13503 X20 LP11 ub20 rc0 | ID349582 260|0 ID349584 0|0
+LINE tau6 ID12883 X0 LP0 ub26 rc1.85 ID13507 X20 LP19.61 ub20 rc0 | ID349586 260|244.76 ID349588 0|0
+LINE tau-2 ID13683 X0 LP0 ub69 rc6.53e+07 ID14307 X0 LP0 ub119 rc4.44e+07 | ID349762 800|800 ID349760 0|0
+LINE tau-1 ID13687 X0 LP0 ub69 rc6.57e+07 ID14311 X0 LP0 ub119 rc4.47e+07 | ID349764 0|0 ID349766 800|800
+LINE tau0 ID13691 X0 LP0 ub69 rc6.55e+07 ID14315 X0 LP0 ub119 rc4.43e+07 | ID349768 0|0 ID349770 800|800
+LINE tau1 ID13695 X63 LP63 ub69 rc0 ID14319 X11 LP11 ub119 rc0 | ID349772 499.4|499.4 ID349774 0|0
+LINE tau2 ID13699 X69 LP69 ub69 rc-99.4 ID14323 X0 LP-0 ub119 rc0 | ID349778 0|0 ID349776 490.4|490.4
+LINE tau3 ID13703 X63 LP63 ub69 rc0 ID14327 X11 LP11 ub119 rc0 | ID349780 499.4|499.4 ID349782 0|0
+LINE tau4 ID13707 X69 LP69 ub69 rc9.24e-14 ID14331 X0 LP-0 ub119 rc0 | ID349784 490.4|490.4 ID349786 0|0
+LINE tau5 ID13711 X67 LP67 ub69 rc0 ID14335 X4 LP4 ub119 rc0 | ID349788 497.6|497.6 ID349790 0|0
+LINE tau6 ID13715 X67 LP67 ub69 rc0 ID14339 X4 LP4 ub119 rc0 | ID349794 0|0 ID349792 497.6|497.6
+LINE tau-2 ID13891 X0 LP0 ub69 rc6.53e+07 ID14515 X0 LP0 ub119 rc4.44e+07 | ID349966 0|0 ID349968 800|800
+LINE tau-1 ID13895 X0 LP0 ub69 rc6.57e+07 ID14519 X0 LP0 ub119 rc4.47e+07 | ID349970 0|0 ID349972 800|800
+LINE tau0 ID13899 X0 LP0 ub69 rc6.55e+07 ID14523 X0 LP0 ub119 rc4.43e+07 | ID349974 0|0 ID349976 800|800
+LINE tau1 ID13903 X63 LP63 ub69 rc0 ID14527 X11 LP11 ub119 rc0 | ID349978 499.4|499.4 ID349980 0|0
+LINE tau2 ID13907 X69 LP69 ub69 rc-101 ID14531 X0 LP-0 ub119 rc0 | ID349982 490.4|490.4 ID349984 0|0
+LINE tau3 ID13911 X49 LP44.97 ub69 rc0 ID14535 X35 LP41.9 ub119 rc0 | ID349986 499.4|499.4 ID349988 0|0
+LINE tau4 ID13915 X20 LP22.38 ub69 rc0 ID14539 X45 LP40.92 ub119 rc0 | ID349990 0|0 ID349992 0|0
+LINE tau5 ID13919 X30 LP2 ub69 rc0 ID14543 X28 LP76 ub119 rc0 | ID349994 0.8|0.8 ID349996 0|0
+LINE tau6 ID13923 X37 LP44 ub69 rc0 ID14547 X16 LP4 ub119 rc0 | ID349998 0.8|0.8 ID350000 0|0
+LINE tau-2 ID14099 X0 LP0 ub36 rc6.53e+07 ID14723 X0 LP0 ub61 rc4.44e+07 | ID350172 0|0 ID350174 416|416
+LINE tau-1 ID14103 X0 LP0 ub36 rc6.57e+07 ID14727 X0 LP0 ub61 rc4.47e+07 | ID350178 416|416 ID350176 0|0
+LINE tau0 ID14107 X0 LP0 ub36 rc6.55e+07 ID14731 X0 LP0 ub61 rc4.43e+07 | ID350180 0|0 ID350182 416|416
+LINE tau1 ID14111 X11 LP14.83 ub36 rc0 ID14735 X43 LP36.44 ub61 rc0 | ID350184 259.4|259.4 ID350186 0|0
+LINE tau2 ID14115 X36 LP36 ub36 rc-301 ID14739 X0 LP-0 ub61 rc0 | ID350188 257.6|257.6 ID350190 0|0
+LINE tau3 ID14119 X0 LP4 ub36 rc0 ID14743 X61 LP55 ub61 rc0 | ID350194 0|0 ID350192 248.6|259.4
+LINE tau4 ID14123 X3 LP3 ub36 rc0 ID14747 X28 LP28 ub61 rc0 | ID350196 0|0 ID350198 0|0
+LINE tau5 ID14127 X0 LP0 ub36 rc0.297 ID14751 X38 LP41 ub61 rc0 | ID350200 0|0 ID350202 0|0
+LINE tau6 ID14131 X0 LP0 ub36 rc0.22 ID14755 X36 LP34 ub61 rc0 | ID350204 0|0 ID350206 0|0
+LINE tau-2 ID14931 X0 LP0 ub47 rc3.45e+06 | ID350378 0|0 ID350380 800|800
+LINE tau-1 ID14935 X0 LP0 ub47 rc3.47e+06 | ID350382 0|0 ID350384 800|800
+LINE tau0 ID14939 X0 LP0 ub47 rc2.91e+06 | ID350386 0|0 ID350388 800|800
+LINE tau1 ID14943 X47 LP47 ub47 rc-1.32e+03 | ID350390 499.3|499.3 ID350392 0|0
+LINE tau2 ID14947 X47 LP47 ub47 rc-1.3e+03 | ID350394 499.3|499.3 ID350396 0|0
+LINE tau3 ID14951 X47 LP47 ub47 rc-1.31e+03 | ID350398 499.3|499.3 ID350400 0|0
+LINE tau4 ID14955 X47 LP47 ub47 rc-95.8 | ID350402 499.3|499.3 ID350404 0|0
+LINE tau5 ID14959 X47 LP47 ub47 rc-49.1 | ID350406 499.3|499.3 ID350408 0|0
+LINE tau6 ID14963 X47 LP47 ub47 rc-52.6 | ID350410 499.3|499.3 ID350412 0|0
+LINE tau-2 ID15139 X0 LP0 ub47 rc3.45e+06 | ID350584 0|0 ID350586 800|800
+LINE tau-1 ID15143 X0 LP0 ub47 rc3.47e+06 | ID350588 0|0 ID350590 800|800
+LINE tau0 ID15147 X0 LP0 ub47 rc2.92e+06 | ID350594 800|800 ID350592 0|0
+LINE tau1 ID15151 X47 LP47 ub47 rc-1.3e+03 | ID350596 499.3|499.3 ID350598 0|0
+LINE tau2 ID15155 X47 LP47 ub47 rc-1.28e+03 | ID350600 499.3|499.3 ID350602 0|0
+LINE tau3 ID15159 X47 LP47 ub47 rc-1.29e+03 | ID350604 499.3|499.3 ID350606 0|0
+LINE tau4 ID15163 X47 LP47 ub47 rc-73.8 | ID350610 0|0 ID350608 499.3|499.3
+LINE tau5 ID15167 X47 LP47 ub47 rc-27.1 | ID350612 499.3|499.3 ID350614 0|0
+LINE tau6 ID15171 X47 LP47 ub47 rc-30.6 | ID350616 499.3|499.3 ID350618 0|0
+LINE tau-2 ID15347 X0 LP0 ub24 rc3.45e+06 | ID350790 0|0 ID350792 416|416
+LINE tau-1 ID15351 X0 LP0 ub24 rc3.47e+06 | ID350794 0|0 ID350796 416|416
+LINE tau0 ID15355 X0 LP0 ub24 rc2.92e+06 | ID350798 0|0 ID350800 416|416
+LINE tau1 ID15359 X24 LP24 ub24 rc-1.28e+03 | ID350802 245.6|245.6 ID350804 0|0
+LINE tau2 ID15363 X24 LP24 ub24 rc-1.26e+03 | ID350806 245.6|245.6 ID350808 0|0
+LINE tau3 ID15367 X24 LP24 ub24 rc-1.27e+03 | ID350810 245.6|245.6 ID350812 0|0
+LINE tau4 ID15371 X24 LP24 ub24 rc-51.8 | ID350814 245.6|245.6 ID350816 0|0
+LINE tau5 ID15375 X24 LP24 ub24 rc-5.11 | ID350818 245.6|245.6 ID350820 0|0
+LINE tau6 ID15379 X24 LP24 ub24 rc-8.62 | ID350822 245.6|245.6 ID350824 0|0
+BIG ID343375 [0.0, 3400.0] X 0 LP 0 [('ID343374', np.float64(0.0), np.float64(0.0), 1.0, 1700.0)] dual -0
+BIG ID343377 [2720.0, 0.0] X 0 LP 0 [('ID343376', np.float64(2720.0), np.float64(2720.0), 1000.0, 2720.0)] dual 1000
+BIG ID343379 [0.0, 3400.0] X 0 LP 0 [('ID343378', np.float64(0.0), np.float64(0.0), 1.0, 1700.0)] dual -0
+BIG ID343381 [2720.0, 0.0] X 0 LP 0 [('ID343380', np.float64(2720.0), np.float64(2720.0), 1000.0, 2720.0)] dual 1000
+BIG ID343383 [0.0, 3400.0] X 608.695 LP 609.441 [('ID343382', np.float64(0.0), np.float64(0.0), 1.0, 1700.0)] dual -0
+BIG ID343385 [2720.0, 0.0] X 608.695 LP 609.441 [('ID343384', np.float64(2111.305), np.float64(2110.5591769547327), 1000.0, 2720.0)] dual 1000
+BIG ID343387 [0.0, 3400.0] X 1727.39 LP 1726.36 [('ID343386', np.float64(0.0), np.float64(0.0), 1.0, 1700.0)] dual -0
+BIG ID343389 [2720.0, 0.0] X 1727.39 LP 1726.36 [('ID343388', np.float64(992.6059999999999), np.float64(993.6397633217236), 1000.0, 2720.0)] dual 1000
+BIG ID343391 [0.0, 3400.0] X 2536.95 LP 2532.6 [('ID343390', np.float64(0.0), np.float64(0.0), 1.0, 1700.0)] dual -0
+BIG ID343393 [2720.0, 0.0] X 2536.95 LP 2532.6 [('ID343392', np.float64(183.04499999999985), np.float64(187.40233600172763), 1000.0, 2720.0)] dual 1000
+BIG ID343395 [0.0, 3400.0] X 2700.77 LP 2708.51 [('ID343394', np.float64(0.0), np.float64(0.0), 1.0, 1700.0)] dual -0
+BIG ID343397 [2720.0, 0.0] X 2700.77 LP 2708.51 [('ID343396', np.float64(19.22999999999984), np.float64(11.491850867518792), 1000.0, 2720.0)] dual 1000
+BIG ID343399 [0.0, 3400.0] X 2720.74 LP 2720 [('ID343398', np.float64(0.0), np.float64(0.0), 1.0, 1700.0)] dual -0
+BIG ID343401 [2720.0, 0.0] X 2720.74 LP 2720 [('ID343400', np.float64(0.0), np.float64(0.0), 1000.0, 2720.0)] dual 176.7
+BIG ID343403 [0.0, 3400.0] X 2720.2 LP 2720 [('ID343402', np.float64(0.0), np.float64(0.0), 1.0, 1700.0)] dual -0
+BIG ID343405 [2720.0, 0.0] X 2720.2 LP 2720 [('ID343404', np.float64(0.0), np.float64(0.0), 1000.0, 2720.0)] dual 141
+BIG ID343407 [0.0, 3400.0] X 2720.27 LP 2720 [('ID343406', np.float64(0.0), np.float64(0.0), 1.0, 1700.0)] dual -0
+BIG ID343409 [2720.0, 0.0] X 2720.27 LP 2720 [('ID343408', np.float64(0.0), np.float64(0.0), 1000.0, 2720.0)] dual 135.7
+BIG ID343411 [0.0, 3400.0] X 2720 LP 2720 [('ID343410', np.float64(0.0), np.float64(0.0), 1.0, 1700.0)] dual -0
+BIG ID343413 [2720.0, 0.0] X 2720 LP 2720 [('ID343412', np.float64(0.0009999999998198), np.float64(0.0), 1000.0, 2720.0)] dual 144.5
+
+FG 1027
+   w0 ID3075+12*(0|0 c24) ID3283+12*(0|0 c48) ID3491+12*(0|0 c72) ID69980-1*(0|-0 c0.1) ID221570-1*(0|-0 c0) cust out X 0 LP 0 dual 48488
+   w1 ID3079+12*(0|0 c24) ID3287+12*(0|0 c48) ID3495+12*(0|0 c72) ID69981-1*(0|0 c0.1) ID221570+1*(0|-0 c0) ID221571-1*(0|0 c0) cust out X 0 LP 0 dual 48488
+   w2 ID3083+12*(0|-0 c24) ID3291+12*(0|0 c48) ID3499+12*(0|0 c72) ID69982-1*(0|-0 c0.1) ID221571+1*(0|0 c0) ID221572-1*(0|0 c0) cust out X 0 LP 0 dual 28494
+   w3 ID3087+12*(0|-0 c24) ID3295+12*(0|0 c48) ID3503+12*(0|0 c72) ID69983-1*(0|-0 c0.1) ID221572+1*(0|0 c0) ID221573-1*(0|0 c0) cust out X 0 LP 0 dual 18498
+   w4 ID3091+12*(46|45.764 c24) ID3299+12*(0|0 c48) ID3507+12*(0|0 c72) ID69984-1*(552|549.16 c0.1) ID221573+1*(0|0 c0) ID221574-1*(0|0 c0) cust out X 0 LP 0 dual 8503.9
+   w5 ID3095+12*(50|53.316 c24) ID3303+12*(3|0 c48) ID3511+12*(0|0 c72) ID69985-1*(636|639.8 c0.1) ID221574+1*(0|0 c0) ID221575-1*(0|0 c0) cust out X 0 LP 0 dual 7175.9
+   w6 ID3099+12*(54|52.95 c24) ID3307+12*(2|2 c48) ID3515+12*(0|3 c72) ID69986-1*(672|695.4 c0.1) ID221575+1*(0|0 c0) ID221576-1*(0|0 c0) cust out X 0 LP 0 dual 544.04
+   w7 ID3103+12*(61|57 c24) ID3311+12*(28|30.753 c48) ID3519+12*(2|3 c72) ID69987-1*(1089|1089 c0.1) ID221576+1*(0|0 c0) ID221577-1*(2.9633|0 c0) cust out X 0 LP 0 dual 422.8
+   w8 ID3107+12*(57|51.821 c24) ID3315+12*(2|2 c48) ID3523+12*(0|3 c72) ID69988-1*(705.24|681.85 c0.1) ID221577+1*(2.9633|0 c0) ID221578-1*(5.7202|0 c0) cust out X 0 LP 0 dual 344.04
+   w9 ID3111+12*(39|38.36 c24) ID3319+12*(2|2 c48) ID3527+12*(3|3 c72) ID69989-1*(520.31|520.31 c0.1) ID221578+1*(5.7202|0 c0) ID221579-1*(13.406|0 c0) cust out X 0 LP 0 dual 322.65
+   w10 ID3115+12*(3|2 c24) ID3323+12*(0|2 c48) ID3531+12*(0|3 c72) ID69990-1*(49.406|84 c0.1) ID221579+1*(13.406|0 c0) ID221580-1*(0|0 c0) cust out X 0 LP 0 dual 293.92
+   w11 ID3119+12*(64|57 c24) ID3327+12*(9|16.248 c48) ID3535+12*(3|3 c72) ID69991-1*(912|914.98 c0.1) ID221580+1*(0|0 c0) ID221581-1*(0|0 c0) cust out X 0 LP 0 dual 135.82
+FG 1028
+   w0 ID3699+15*(0|0 c30) ID3907+15*(0|0 c60) ID4115+15*(0|0 c90) ID72274-1*(0|-0 c0.1) ID221622-1*(0|-0 c0) cust out X 0 LP 0 dual 44106
+   w1 ID3703+15*(0|0 c30) ID3911+15*(0|0 c60) ID4119+15*(0|0 c90) ID72275-1*(0|0 c0.1) ID221622+1*(0|-0 c0) ID221623-1*(0|0 c0) cust out X 0 LP 0 dual 44106
+   w2 ID3707+15*(0|0 c30) ID3915+15*(0|0 c60) ID4123+15*(0|0 c90) ID72276-1*(0|-0 c0.1) ID221623+1*(0|0 c0) ID221624-1*(0|0 c0) cust out X 0 LP 0 dual 24112
+   w3 ID3711+15*(0|0 c30) ID3919+15*(0|0 c60) ID4127+15*(0|0 c90) ID72277-1*(0|-0 c0.1) ID221624+1*(0|0 c0) ID221625-1*(0|0 c0) cust out X 0 LP 0 dual 14116
+   w4 ID3715+15*(15|15.172 c30) ID3923+15*(20|19.341 c60) ID4131+15*(0|0 c90) ID72278-1*(525|517.7 c0.1) ID221625+1*(0|0 c0) ID221626-1*(0|0 c0) cust out X 0 LP 0 dual 4121.7
+   w5 ID3719+15*(12|9.6791 c30) ID3927+15*(12|14.655 c60) ID4135+15*(0|-0 c90) ID72279-1*(360|365.01 c0.1) ID221626+1*(0|0 c0) ID221627-1*(0|0 c0) cust out X 0 LP 0 dual 3204.3
+   w6 ID3723+15*(9|9.9458 c30) ID3931+15*(47|47 c60) ID4139+15*(25|23 c90) ID72280-1*(1215|1199.2 c0.1) ID221627+1*(0|0 c0) ID221628-1*(0|0 c0) cust out X 0 LP 0 dual 163.17
+   w7 ID3727+15*(4|7 c30) ID3935+15*(28|26.089 c60) ID4143+15*(23|23 c90) ID72281-1*(823.23|841.33 c0.1) ID221628+1*(0|0 c0) ID221629-1*(1.7709|0 c0) cust out X 0 LP 0 dual 63.166
+   w8 ID3731+15*(7|10.767 c30) ID3939+15*(47|47 c60) ID4147+15*(25|23 c90) ID72282-1*(543.61|543.61 c0.1) ID221629+1*(1.7709|0 c0) ID221630-1*(643.16|667.89 c0) cust out X 0 LP 0 dual -0
+   w9 ID3735+15*(20|20.557 c30) ID3943+15*(47|47 c60) ID4151+15*(23|23 c90) ID72283-1*(727.38|727.38 c0.1) ID221630+1*(643.16|667.89 c0) ID221631-1*(1265.8|1298.9 c0) cust out X 0 LP 0 dual -0
+   w10 ID3739+15*(46|47 c30) ID3947+15*(48|47 c60) ID4155+15*(25|23 c90) ID72284-1*(519.56|519.56 c0.1) ID221631+1*(1265.8|1298.9 c0) ID221632-1*(2531.2|2534.3 c0) cust out X 0 LP 0 dual -0
+   w11 ID3743+15*(2|7 c30) ID3951+15*(42|36.638 c60) ID4159+15*(23|23 c90) ID72285-1*(398.88|398.88 c0.1) ID221632+1*(2531.2|2534.3 c0) ID221633-1*(3137.3|3135 c0) cust out X 0 LP 0 dual -0
+FG 1029
+   w0 ID4323+8*(0|0 c16) ID4531+8*(0|0 c32) ID4739+8*(0|0 c48) ID74775-1*(0|-0 c0.1) ID221674-1*(0|-0 c0) cust out X 0 LP 0 dual 39984
+   w1 ID4327+8*(0|0 c16) ID4535+8*(0|0 c32) ID4743+8*(0|0 c48) ID74776-1*(0|0 c0.1) ID221674+1*(0|-0 c0) ID221675-1*(0|0 c0) cust out X 0 LP 0 dual 39984
+   w2 ID4331+8*(0|0 c16) ID4539+8*(0|0 c32) ID4747+8*(0|0 c48) ID74777-1*(0|-0 c0.1) ID221675+1*(0|0 c0) ID221676-1*(0|0 c0) cust out X 0 LP 0 dual 19990
+   w3 ID4335+8*(0|0 c16) ID4543+8*(0|0 c32) ID4751+8*(0|0 c48) ID74778-1*(0|-0 c0.1) ID221676+1*(0|0 c0) ID221677-1*(0|0 c0) cust out X 0 LP 0 dual 9994.5
+   w4 ID4339+8*(155|155 c16) ID4547+8*(130|101.35 c32) ID4755+8*(0|2 c48) ID74779-1*(1526.7|1526.7 c0.1) ID221677+1*(0|0 c0) ID221678-1*(753.34|540.18 c0) cust out X 0 LP 0 dual -0
+   w5 ID4343+8*(155|155 c16) ID4551+8*(155|155 c32) ID4759+8*(19|45.924 c48) ID74780-1*(614.4|614.4 c0.1) ID221678+1*(753.34|540.18 c0) ID221679-1*(2770.9|2773.2 c0) cust out X 0 LP 0 dual -0
+   w6 ID4347+8*(155|155 c16) ID4555+8*(137|116.5 c32) ID4763+8*(0|0 c48) ID74781-1*(559.71|559.71 c0.1) ID221679+1*(2770.9|2773.2 c0) ID221680-1*(4547.2|4385.4 c0) cust out X 0 LP 0 dual -0
+   w7 ID4351+8*(155|155 c16) ID4559+8*(125|146.62 c32) ID4767+8*(0|0 c48) ID74782-1*(650.52|650.52 c0.1) ID221680+1*(4547.2|4385.4 c0) ID221681-1*(6136.7|6147.9 c0) cust out X 0 LP 0 dual -0
+   w8 ID4355+8*(155|155 c16) ID4563+8*(100|72.744 c32) ID4771+8*(0|0 c48) ID74783-1*(414.95|414.95 c0.1) ID221681+1*(6136.7|6147.9 c0) ID221682-1*(7761.8|7554.9 c0) cust out X 0 LP 0 dual -0
+   w9 ID4359+8*(155|155 c16) ID4567+8*(155|155 c32) ID4775+8*(0|-0 c48) ID74784-1*(612.78|612.78 c0.1) ID221682+1*(7761.8|7554.9 c0) ID221683-1*(9629|9422.1 c0) cust out X 0 LP 0 dual -0
+   w10 ID4363+8*(155|155 c16) ID4571+8*(150|155 c32) ID4779+8*(0|0 c48) ID74785-1*(322.63|322.63 c0.1) ID221683+1*(9629|9422.1 c0) ID221684-1*(11746|11579 c0) cust out X 0 LP 0 dual -0
+   w11 ID4367+8*(155|155 c16) ID4575+8*(138|138.95 c32) ID4783+8*(0|0 c48) ID74786-1*(497.5|497.5 c0.1) ID221684+1*(11746|11579 c0) ID221685-1*(13593|13434 c0) cust out X 0 LP 0 dual -0
+FG 1030
+   w0 ID4947+4.5*(0|0 c9) ID5155+4.5*(0|0 c18) ID5363+4.5*(0|0 c27) ID77425-1*(0|-0 c0.1) ID221726-1*(0|-0 c0) cust out X 0 LP 0 dual 49631
+   w1 ID4951+4.5*(0|0 c9) ID5159+4.5*(0|0 c18) ID5367+4.5*(0|0 c27) ID77426-1*(0|0 c0.1) ID221726+1*(0|-0 c0) ID221727-1*(0|0 c0) cust out X 0 LP 0 dual 49631
+   w2 ID4955+4.5*(0|0 c9) ID5163+4.5*(0|0 c18) ID5371+4.5*(0|0 c27) ID77427-1*(0|-0 c0.1) ID221727+1*(0|0 c0) ID221728-1*(0|0 c0) cust out X 0 LP 0 dual 29637
+   w3 ID4959+4.5*(0|0 c9) ID5167+4.5*(0|0 c18) ID5375+4.5*(0|0 c27) ID77428-1*(0|-0 c0.1) ID221728+1*(0|0 c0) ID221729-1*(0|0 c0) cust out X 0 LP 0 dual 19642
+   w4 ID4963+4.5*(2|2 c9) ID5171+4.5*(43|90.059 c18) ID5379+4.5*(133|130 c27) ID77429-1*(801|999.26 c0.1) ID221729+1*(0|0 c0) ID221730-1*(0|0 c0) cust out X 0 LP 0 dual 9647.4
+   w5 ID4967+4.5*(2|2 c9) ID5175+4.5*(2|2 c18) ID5383+4.5*(102|57.946 c27) ID77430-1*(477|278.76 c0.1) ID221730+1*(0|0 c0) ID221731-1*(0|0 c0) cust out X 0 LP 0 dual 9547.4
+   w6 ID4971+4.5*(2|2 c9) ID5179+4.5*(23|32.932 c18) ID5387+4.5*(72|72 c27) ID77431-1*(436.5|481.19 c0.1) ID221731+1*(0|0 c0) ID221732-1*(0|0 c0) cust out X 0 LP 0 dual 592.31
+   w7 ID4975+4.5*(2|2 c9) ID5183+4.5*(51|15.77 c18) ID5391+4.5*(86|89 c27) ID77432-1*(625.5|480.46 c0.1) ID221732+1*(0|0 c0) ID221733-1*(0|0 c0) cust out X 0 LP 0 dual 492.31
+   w8 ID4979+4.5*(2|2 c9) ID5187+4.5*(92|137.01 c18) ID5395+4.5*(82|88 c27) ID77433-1*(792|1021.5 c0.1) ID221733+1*(0|0 c0) ID221734-1*(0|0 c0) cust out X 0 LP 0 dual 392.31
+   w9 ID4983+4.5*(2|2 c9) ID5191+4.5*(2|2 c18) ID5399+4.5*(131|117.83 c27) ID77434-1*(607.5|548.23 c0.1) ID221734+1*(0|0 c0) ID221735-1*(0|0 c0) cust out X 0 LP 0 dual 292.31
+   w10 ID4987+4.5*(2|2 c9) ID5195+4.5*(10|2 c18) ID5403+4.5*(127|119.21 c27) ID77435-1*(624.39|554.46 c0.1) ID221735+1*(0|0 c0) ID221736-1*(1.1099|0 c0) cust out X 0 LP 0 dual 192.31
+   w11 ID4991+4.5*(2|2 c9) ID5199+4.5*(29|28.367 c18) ID5407+4.5*(72|72 c27) ID77436-1*(460.65|460.65 c0.1) ID221736+1*(1.1099|0 c0) ID221737-1*(3.9564|0 c0) cust out X 0 LP 0 dual 148.68
+FG 1031
+   w0 ID5571+11*(0|0 c22) ID5779+11*(0|0 c44) ID5987+11*(0|0 c66) ID80079-1*(0|-0 c0.1) ID221778-1*(0|-0 c0) cust out X 0 LP 0 dual 39984
+   w1 ID5575+11*(0|0 c22) ID5783+11*(0|0 c44) ID5991+11*(0|0 c66) ID80080-1*(0|0 c0.1) ID221778+1*(0|-0 c0) ID221779-1*(0|0 c0) cust out X 0 LP 0 dual 39984
+   w2 ID5579+11*(0|0 c22) ID5787+11*(0|0 c44) ID5995+11*(0|0 c66) ID80081-1*(0|-0 c0.1) ID221779+1*(0|0 c0) ID221780-1*(0|0 c0) cust out X 0 LP 0 dual 19990
+   w3 ID5583+11*(0|0 c22) ID5791+11*(0|0 c44) ID5999+11*(0|0 c66) ID80082-1*(0|-0 c0.1) ID221780+1*(0|0 c0) ID221781-1*(0|0 c0) cust out X 0 LP 0 dual 9994.5
+   w4 ID5587+11*(97|97 c22) ID5795+11*(97|97 c44) ID6003+11*(50|50 c66) ID80083-1*(1465.3|1465.3 c0.1) ID221781+1*(0|0 c0) ID221782-1*(1218.7|1218.7 c0) cust out X 0 LP 0 dual -0
+   w5 ID5591+11*(97|97 c22) ID5799+11*(97|97 c44) ID6007+11*(50|50 c66) ID80084-1*(584.78|584.78 c0.1) ID221782+1*(1218.7|1218.7 c0) ID221783-1*(3317.9|3317.9 c0) cust out X 0 LP 0 dual -0
+   w6 ID5595+11*(97|97 c22) ID5803+11*(97|97 c44) ID6011+11*(41|50 c66) ID80085-1*(653.3|653.3 c0.1) ID221783+1*(3317.9|3317.9 c0) ID221784-1*(5249.6|5348.6 c0) cust out X 0 LP 0 dual -0
+   w7 ID5599+11*(97|97 c22) ID5807+11*(97|97 c44) ID6015+11*(49|50 c66) ID80086-1*(215.74|215.74 c0.1) ID221784+1*(5249.6|5348.6 c0) ID221785-1*(7706.9|7816.9 c0) cust out X 0 LP 0 dual -0
+   w8 ID5603+11*(97|97 c22) ID5811+11*(97|97 c44) ID6019+11*(43|50 c66) ID80087-1*(474.86|474.86 c0.1) ID221785+1*(7706.9|7816.9 c0) ID221786-1*(9839|10026 c0) cust out X 0 LP 0 dual -0
+   w9 ID5607+11*(97|97 c22) ID5815+11*(97|97 c44) ID6023+11*(50|50 c66) ID80088-1*(280.37|280.37 c0.1) ID221786+1*(9839|10026 c0) ID221787-1*(12243|12430 c0) cust out X 0 LP 0 dual -0
+   w10 ID5611+11*(97|97 c22) ID5819+11*(97|97 c44) ID6027+11*(50|50 c66) ID80089-1*(411.74|411.74 c0.1) ID221787+1*(12243|12430 c0) ID221788-1*(14515|14702 c0) cust out X 0 LP 0 dual -0
+   w11 ID5615+11*(97|97 c22) ID5823+11*(97|97 c44) ID6031+11*(50|50 c66) ID80090-1*(541.67|541.67 c0.1) ID221788+1*(14515|14702 c0) ID221789-1*(16657|16844 c0) cust out X 0 LP 0 dual -0
+FG 1032
+   w0 ID6195+12*(0|0 c24) ID6403+12*(0|0 c48) ID6611+12*(0|0 c72) ID82524-1*(0|-0 c0.1) ID221830-1*(0|-0 c0) cust out X 0 LP 0 dual 76495
+   w1 ID6199+12*(0|0 c24) ID6407+12*(0|0 c48) ID6615+12*(0|0 c72) ID82525-1*(0|0 c0.1) ID221830+1*(0|-0 c0) ID221831-1*(0|0 c0) cust out X 0 LP 0 dual 76495
+   w2 ID6203+12*(0|0 c24) ID6411+12*(0|0 c48) ID6619+12*(0|0 c72) ID82526-1*(0|-0 c0.1) ID221831+1*(0|0 c0) ID221832-1*(0|0 c0) cust out X 0 LP 0 dual 56501
+   w3 ID6207+12*(0|-0 c24) ID6415+12*(0|0 c48) ID6623+12*(0|0 c72) ID82527-1*(0|-0 c0.1) ID221832+1*(0|0 c0) ID221833-1*(0|0 c0) cust out X 0 LP 0 dual 46506
+   w4 ID6211+12*(0|0 c24) ID6419+12*(0|0 c48) ID6627+12*(0|0 c72) ID82528-1*(0|-0 c0.1) ID221833+1*(0|0 c0) ID221834-1*(0|0 c0) cust out X 0 LP 0 dual 16727
+   w5 ID6215+12*(39|39 c24) ID6423+12*(3|6.6059 c48) ID6631+12*(3|0 c72) ID82529-1*(540|547.27 c0.1) ID221834+1*(0|0 c0) ID221835-1*(0|0 c0) cust out X 0 LP 0 dual 6733.1
+   w6 ID6219+12*(42|42 c24) ID6427+12*(3|3.1897 c48) ID6635+12*(3|2 c72) ID82530-1*(576|566.28 c0.1) ID221835+1*(0|0 c0) ID221836-1*(0|0 c0) cust out X 0 LP 0 dual 720.73
+   w7 ID6223+12*(39|39 c24) ID6431+12*(11|10.757 c48) ID6639+12*(3|3 c72) ID82531-1*(636|633.09 c0.1) ID221836+1*(0|0 c0) ID221837-1*(0|0 c0) cust out X 0 LP 0 dual 606.27
+   w8 ID6227+12*(27|26.895 c24) ID6435+12*(3|3 c48) ID6643+12*(3|3 c72) ID82532-1*(396|394.74 c0.1) ID221837+1*(0|0 c0) ID221838-1*(0|0 c0) cust out X 0 LP 0 dual 491.36
+   w9 ID6231+12*(27|29.202 c24) ID6439+12*(3|3 c48) ID6647+12*(3|3 c72) ID82533-1*(396|422.42 c0.1) ID221838+1*(0|0 c0) ID221839-1*(0|0 c0) cust out X 0 LP 0 dual 379.41
+   w10 ID6235+12*(35|39 c24) ID6443+12*(3|3.8177 c48) ID6651+12*(3|3 c72) ID82534-1*(492|549.81 c0.1) ID221839+1*(0|0 c0) ID221840-1*(0|0 c0) cust out X 0 LP 0 dual 279.41
+   w11 ID6239+12*(42|39 c24) ID6447+12*(39|39 c48) ID6655+12*(19|21.83 c72) ID82535-1*(1198|1198 c0.1) ID221840+1*(0|0 c0) ID221841-1*(2.0358|0 c0) cust out X 0 LP 0 dual 121.03
+FG 1033
+   w0 ID6819+15*(0|0 c30) ID7027+15*(0|0 c60) ID7235+15*(0|0 c90) ID85173-1*(0|-0 c0.1) ID221882-1*(0|-0 c0) cust out X 0 LP 0 dual 52778
+   w1 ID6823+15*(0|0 c30) ID7031+15*(0|0 c60) ID7239+15*(0|0 c90) ID85174-1*(0|0 c0.1) ID221882+1*(0|-0 c0) ID221883-1*(0|0 c0) cust out X 0 LP 0 dual 52778
+   w2 ID6827+15*(0|-0 c30) ID7035+15*(0|0 c60) ID7243+15*(0|0 c90) ID85175-1*(0|-0 c0.1) ID221883+1*(0|0 c0) ID221884-1*(0|0 c0) cust out X 0 LP 0 dual 32784
+   w3 ID6831+15*(4|4 c30) ID7039+15*(0|-0 c60) ID7247+15*(0|-0 c90) ID85176-1*(60|60 c0.1) ID221884+1*(0|0 c0) ID221885-1*(0|0 c0) cust out X 0 LP 0 dual 22789
+   w4 ID6835+15*(0|-0 c30) ID7043+15*(0|-0 c60) ID7251+15*(0|-0 c90) ID85177-1*(0|-0 c0.1) ID221885+1*(0|0 c0) ID221886-1*(0|0 c0) cust out X 0 LP 0 dual 12794
+   w5 ID6839+15*(4|4 c30) ID7047+15*(31|28.296 c60) ID7255+15*(14|16.573 c90) ID85178-1*(735|733.02 c0.1) ID221886+1*(0|0 c0) ID221887-1*(0|0 c0) cust out X 0 LP 0 dual 2801
+   w6 ID6843+15*(2|2 c30) ID7051+15*(31|31.108 c60) ID7259+15*(15|16 c90) ID85179-1*(720|736.62 c0.1) ID221887+1*(0|0 c0) ID221888-1*(0|0 c0) cust out X 0 LP 0 dual 382.83
+   w7 ID6847+15*(4|4 c30) ID7055+15*(25|25.182 c60) ID7263+15*(15|15 c90) ID85180-1*(660|662.73 c0.1) ID221888+1*(0|0 c0) ID221889-1*(0|0 c0) cust out X 0 LP 0 dual 282.83
+   w8 ID6851+15*(13|13.079 c30) ID7059+15*(31|31 c60) ID7267+15*(15|15 c90) ID85181-1*(885|886.18 c0.1) ID221889+1*(0|0 c0) ID221890-1*(0|0 c0) cust out X 0 LP 0 dual 182.83
+   w9 ID6855+15*(13|11.348 c30) ID7063+15*(31|31 c60) ID7271+15*(15|15 c90) ID85182-1*(880.76|860.23 c0.1) ID221890+1*(0|0 c0) ID221891-1*(4.2409|0 c0) cust out X 0 LP 0 dual 82.833
+   w10 ID6859+15*(7|4 c30) ID7067+15*(31|30.387 c60) ID7275+15*(15|15 c90) ID85183-1*(476.85|478.83 c0.1) ID221891+1*(4.2409|0 c0) ID221892-1*(322.39|261.97 c0) cust out X 0 LP 0 dual 1.7364
+   w11 ID6863+15*(2|4 c30) ID7071+15*(4|4 c60) ID7279+15*(3|0.87723 c90) ID85184-1*(395.13|395.13 c0.1) ID221892+1*(322.39|261.97 c0) ID221893-1*(62.258|0 c0) cust out X 0 LP 0 dual 1.7364
+FG 1034
+   w0 ID7443+8*(0|0 c16) ID7651+8*(0|0 c32) ID7859+8*(0|0 c48) ID87573-1*(0|-0 c0.1) ID221934-1*(0|-0 c0) cust out X 0 LP 0 dual 19994
+   w1 ID7447+8*(0|0 c16) ID7655+8*(0|0 c32) ID7863+8*(0|0 c48) ID87574-1*(0|0 c0.1) ID221934+1*(0|-0 c0) ID221935-1*(0|0 c0) cust out X 0 LP 0 dual 19994
+   w2 ID7451+8*(109|109 c16) ID7659+8*(109|106.7 c32) ID7867+8*(47|49 c48) ID87575-1*(1270.5|1270.5 c0.1) ID221935+1*(0|0 c0) ID221936-1*(849.45|847.06 c0) cust out X 0 LP 0 dual -0
+   w3 ID7455+8*(40|21.844 c16) ID7663+8*(12|12 c32) ID7871+8*(6|21 c48) ID87576-1*(944.63|944.63 c0.1) ID221936+1*(849.45|847.06 c0) ID221937-1*(368.83|341.19 c0) cust out X 0 LP 0 dual -0
+   w4 ID7459+8*(110|110 c16) ID7667+8*(110|110 c32) ID7875+8*(57|57 c48) ID87577-1*(544.52|544.52 c0.1) ID221937+1*(368.83|341.19 c0) ID221938-1*(2040.3|2012.7 c0) cust out X 0 LP 0 dual -0
+   w5 ID7463+8*(110|110 c16) ID7671+8*(110|110 c32) ID7879+8*(57|57 c48) ID87578-1*(505.91|505.91 c0.1) ID221938+1*(2040.3|2012.7 c0) ID221939-1*(3750.4|3722.8 c0) cust out X 0 LP 0 dual -0
+   w6 ID7467+8*(74|73 c16) ID7675+8*(13|13.038 c32) ID7883+8*(2|2 c48) ID87579-1*(489.92|489.92 c0.1) ID221939+1*(3750.4|3722.8 c0) ID221940-1*(3972.5|3937.1 c0) cust out X 0 LP 0 dual -0
+   w7 ID7471+8*(109|109 c16) ID7679+8*(0|-0 c32) ID7887+8*(0|0 c48) ID87580-1*(216.27|216.27 c0.1) ID221940+1*(3972.5|3937.1 c0) ID221941-1*(4628.2|4592.9 c0) cust out X 0 LP 0 dual -0
+   w8 ID7475+8*(109|109 c16) ID7683+8*(9|16.996 c32) ID7891+8*(0|0 c48) ID87581-1*(302.79|302.79 c0.1) ID221941+1*(4628.2|4592.9 c0) ID221942-1*(5269.4|5298 c0) cust out X 0 LP 0 dual -0
+   w9 ID7479+8*(109|109 c16) ID7687+8*(19|21.938 c32) ID7895+8*(0|0 c48) ID87582-1*(587|587 c0.1) ID221942+1*(5269.4|5298 c0) ID221943-1*(5706.4|5758.5 c0) cust out X 0 LP 0 dual -0
+   w10 ID7483+8*(109|109 c16) ID7691+8*(37|16.227 c32) ID7899+8*(0|0 c48) ID87583-1*(384.31|384.31 c0.1) ID221943+1*(5706.4|5758.5 c0) ID221944-1*(6490.1|6376.1 c0) cust out X 0 LP 0 dual -0
+   w11 ID7487+8*(109|109 c16) ID7695+8*(97|88.86 c32) ID7903+8*(0|1.3846 c48) ID87584-1*(403.59|403.59 c0.1) ID221944+1*(6490.1|6376.1 c0) ID221945-1*(7734.5|7566.4 c0) cust out X 0 LP 0 dual -0
+FG 1035
+   w0 ID8067+4.5*(0|0 c9) ID8275+4.5*(0|0 c18) ID8483+4.5*(0|0 c27) ID90174-1*(0|-0 c0.1) ID221986-1*(0|-0 c0) cust out X 0 LP 0 dual 39588
+   w1 ID8071+4.5*(0|0 c9) ID8279+4.5*(0|0 c18) ID8487+4.5*(0|0 c27) ID90175-1*(0|0 c0.1) ID221986+1*(0|-0 c0) ID221987-1*(0|0 c0) cust out X 0 LP 0 dual 39588
+   w2 ID8075+4.5*(2|2 c9) ID8283+4.5*(2|5.8803 c18) ID8491+4.5*(17|14 c27) ID90176-1*(94.5|98.462 c0.1) ID221987+1*(0|0 c0) ID221988-1*(0|0 c0) cust out X 0 LP 0 dual 19594
+   w3 ID8079+4.5*(118|148.48 c9) ID8287+4.5*(165|165 c18) ID8495+4.5*(86|61 c27) ID90177-1*(1444.3|1440.3 c0.1) ID221988+1*(0|0 c0) ID221989-1*(216.22|244.82 c0) cust out X 0 LP 0 dual 9598.7
+   w4 ID8083+4.5*(0|-0 c9) ID8291+4.5*(0|-0 c18) ID8499+4.5*(0|-0 c27) ID90178-1*(216.22|244.82 c0.1) ID221989+1*(216.22|244.82 c0) ID221990-1*(0|0 c0) cust out X 0 LP 0 dual 9598.7
+   w5 ID8087+4.5*(0|-0 c9) ID8295+4.5*(0|-0 c18) ID8503+4.5*(0|-0 c27) ID90179-1*(0|-0 c0.1) ID221990+1*(0|0 c0) ID221991-1*(0|0 c0) cust out X 0 LP 0 dual 9498.7
+   w6 ID8091+4.5*(0|0 c9) ID8299+4.5*(77|76.897 c18) ID8507+4.5*(48|48 c27) ID90180-1*(562.5|562.04 c0.1) ID221991+1*(0|0 c0) ID221992-1*(0|0 c0) cust out X 0 LP 0 dual 592.64
+   w7 ID8095+4.5*(2|2 c9) ID8303+4.5*(185|185 c18) ID8511+4.5*(64|64 c27) ID90181-1*(1129.5|1129.5 c0.1) ID221992+1*(0|0 c0) ID221993-1*(0|0 c0) cust out X 0 LP 0 dual 492.26
+   w8 ID8099+4.5*(2|2 c9) ID8307+4.5*(170|156.61 c18) ID8515+4.5*(64|52 c27) ID90182-1*(1062|947.76 c0.1) ID221993+1*(0|0 c0) ID221994-1*(0|0 c0) cust out X 0 LP 0 dual 392.26
+   w9 ID8103+4.5*(2|2 c9) ID8311+4.5*(153|148.32 c18) ID8519+4.5*(68|64 c27) ID90183-1*(1003.5|964.43 c0.1) ID221994+1*(0|0 c0) ID221995-1*(0|0 c0) cust out X 0 LP 0 dual 292.26
+   w10 ID8107+4.5*(2|2 c9) ID8315+4.5*(123|157.9 c18) ID8523+4.5*(65|64 c27) ID90184-1*(853.8|1007.6 c0.1) ID221995+1*(0|0 c0) ID221996-1*(1.1971|0 c0) cust out X 0 LP 0 dual 192.26
+   w11 ID8111+4.5*(2|2 c9) ID8319+4.5*(0|0 c18) ID8527+4.5*(52|49.231 c27) ID90185-1*(230.54|230.54 c0.1) ID221996+1*(1.1971|0 c0) ID221997-1*(13.659|0 c0) cust out X 0 LP 0 dual 148.57
+FG 1036
+   w0 ID8691+11*(0|0 c22) ID8899+11*(0|0 c44) ID9107+11*(0|0 c66) ID92876-1*(0|-0 c0.1) ID222038-1*(0|-0 c0) cust out X 0 LP 0 dual 29990
+   w1 ID8695+11*(0|0 c22) ID8903+11*(0|0 c44) ID9111+11*(0|0 c66) ID92877-1*(0|0 c0.1) ID222038+1*(0|-0 c0) ID222039-1*(0|0 c0) cust out X 0 LP 0 dual 29990
+   w2 ID8699+11*(0|0 c22) ID8907+11*(0|0 c44) ID9115+11*(0|0 c66) ID92878-1*(0|-0 c0.1) ID222039+1*(0|0 c0) ID222040-1*(0|0 c0) cust out X 0 LP 0 dual 9995.5
+   w3 ID8703+11*(71|71 c22) ID8911+11*(71|71 c44) ID9119+11*(37|37 c66) ID92879-1*(1661.1|1661.1 c0.1) ID222040+1*(0|0 c0) ID222041-1*(307.95|307.95 c0) cust out X 0 LP 0 dual -0
+   w4 ID8707+11*(71|71 c22) ID8915+11*(71|71 c44) ID9123+11*(37|37 c66) ID92880-1*(867.39|867.39 c0.1) ID222041+1*(307.95|307.95 c0) ID222042-1*(1409.6|1409.6 c0) cust out X 0 LP 0 dual -0
+   w5 ID8711+11*(71|71 c22) ID8919+11*(71|71 c44) ID9127+11*(37|37 c66) ID92881-1*(476.61|476.61 c0.1) ID222042+1*(1409.6|1409.6 c0) ID222043-1*(2901.9|2901.9 c0) cust out X 0 LP 0 dual -0
+   w6 ID8715+11*(71|71 c22) ID8923+11*(71|71 c44) ID9131+11*(37|37 c66) ID92882-1*(541.69|541.69 c0.1) ID222043+1*(2901.9|2901.9 c0) ID222044-1*(4329.3|4329.3 c0) cust out X 0 LP 0 dual -0
+   w7 ID8719+11*(71|71 c22) ID8927+11*(71|71 c44) ID9135+11*(37|37 c66) ID92883-1*(760.94|760.94 c0.1) ID222044+1*(4329.3|4329.3 c0) ID222045-1*(5537.3|5537.3 c0) cust out X 0 LP 0 dual -0
+   w8 ID8723+11*(71|71 c22) ID8931+11*(71|71 c44) ID9139+11*(36|37 c66) ID92884-1*(452.38|452.38 c0.1) ID222045+1*(5537.3|5537.3 c0) ID222046-1*(7042.9|7053.9 c0) cust out X 0 LP 0 dual -0
+   w9 ID8727+11*(71|71 c22) ID8935+11*(71|71 c44) ID9143+11*(30|37 c66) ID92885-1*(479.73|479.73 c0.1) ID222046+1*(7042.9|7053.9 c0) ID222047-1*(8455.2|8543.2 c0) cust out X 0 LP 0 dual -0
+   w10 ID8731+11*(71|71 c22) ID8939+11*(71|71 c44) ID9147+11*(37|37 c66) ID92886-1*(459.36|459.36 c0.1) ID222047+1*(8455.2|8543.2 c0) ID222048-1*(9964.9|10053 c0) cust out X 0 LP 0 dual -0
+   w11 ID8735+11*(71|71 c22) ID8943+11*(71|71 c44) ID9151+11*(37|37 c66) ID92887-1*(592.08|592.08 c0.1) ID222048+1*(9964.9|10053 c0) ID222049-1*(11342|11430 c0) cust out X 0 LP 0 dual -0
+FG 1037
+   w0 ID9315+12*(0|0 c24) ID9523+12*(0|0 c48) ID9731+12*(0|0 c72) ID95474-1*(0|-0 c0.1) ID222090-1*(0|-0 c0) cust out X 0 LP 0 dual 39315
+   w1 ID9319+12*(0|0 c24) ID9527+12*(0|0 c48) ID9735+12*(0|0 c72) ID95475-1*(0|0 c0.1) ID222090+1*(0|-0 c0) ID222091-1*(0|0 c0) cust out X 0 LP 0 dual 39315
+   w2 ID9323+12*(0|0 c24) ID9531+12*(0|0 c48) ID9739+12*(0|0 c72) ID95476-1*(0|-0 c0.1) ID222091+1*(0|0 c0) ID222092-1*(0|0 c0) cust out X 0 LP 0 dual 19321
+   w3 ID9327+12*(56|55.093 c24) ID9535+12*(14|14.55 c48) ID9743+12*(3|3 c72) ID95477-1*(876|871.73 c0.1) ID222092+1*(0|0 c0) ID222093-1*(0|0 c0) cust out X 0 LP 0 dual 9325.1
+   w4 ID9331+12*(19|15 c24) ID9539+12*(15|15 c48) ID9747+12*(3|7.5911 c72) ID95478-1*(444|451.09 c0.1) ID222093+1*(0|0 c0) ID222094-1*(0|0 c0) cust out X 0 LP 0 dual 8846.4
+   w5 ID9335+12*(33|40.888 c24) ID9543+12*(15|7.2483 c48) ID9751+12*(3|3 c72) ID95479-1*(612|613.63 c0.1) ID222094+1*(0|0 c0) ID222095-1*(0|0 c0) cust out X 0 LP 0 dual 8229.2
+   w6 ID9339+12*(52|32.56 c24) ID9547+12*(10|10 c48) ID9755+12*(2|22 c72) ID95480-1*(768|774.73 c0.1) ID222095+1*(0|0 c0) ID222096-1*(0|0 c0) cust out X 0 LP 0 dual 1242.2
+   w7 ID9343+12*(21|19.781 c24) ID9551+12*(0|0 c48) ID9759+12*(3|3 c72) ID95481-1*(288|273.37 c0.1) ID222096+1*(0|0 c0) ID222097-1*(0|0 c0) cust out X 0 LP 0 dual 1142.2
+   w8 ID9347+12*(31|22.62 c24) ID9555+12*(6|15 c48) ID9763+12*(3|3 c72) ID95482-1*(480|487.44 c0.1) ID222097+1*(0|0 c0) ID222098-1*(0|0 c0) cust out X 0 LP 0 dual 1028.1
+   w9 ID9351+12*(19|15 c24) ID9559+12*(2|2.7501 c48) ID9767+12*(3|3 c72) ID95483-1*(288|249 c0.1) ID222098+1*(0|0 c0) ID222099-1*(0|0 c0) cust out X 0 LP 0 dual 908.76
+   w10 ID9355+12*(11|14.785 c24) ID9563+12*(2|2 c48) ID9771+12*(3|3 c72) ID95484-1*(192|237.42 c0.1) ID222099+1*(0|0 c0) ID222100-1*(0|0 c0) cust out X 0 LP 0 dual 808.76
+   w11 ID9359+12*(40|43.592 c24) ID9567+12*(34|34 c48) ID9775+12*(18|18 c72) ID95485-1*(1104|1147.1 c0.1) ID222100+1*(0|0 c0) ID222101-1*(0|0 c0) cust out X 0 LP 0 dual 666.21
+FG 1038
+   w0 ID9939+15*(0|-0 c30) ID10147+15*(0|0 c60) ID10355+15*(0|0 c90) ID98026-1*(0|-0 c0.1) ID222142-1*(0|-0 c0) cust out X 0 LP 0 dual 35038
+   w1 ID9943+15*(0|-0 c30) ID10151+15*(0|0 c60) ID10359+15*(0|0 c90) ID98027-1*(0|0 c0.1) ID222142+1*(0|-0 c0) ID222143-1*(0|0 c0) cust out X 0 LP 0 dual 35038
+   w2 ID9947+15*(0|0 c30) ID10155+15*(0|0 c60) ID10363+15*(0|0 c90) ID98028-1*(0|-0 c0.1) ID222143+1*(0|0 c0) ID222144-1*(0|0 c0) cust out X 0 LP 0 dual 15044
+   w3 ID9951+15*(0|0 c30) ID10159+15*(21|20.587 c60) ID10367+15*(11|11 c90) ID98029-1*(480|473.81 c0.1) ID222144+1*(0|0 c0) ID222145-1*(0|0 c0) cust out X 0 LP 0 dual 5048.7
+   w4 ID9955+15*(11|14 c30) ID10163+15*(14|14 c60) ID10371+15*(11|7.4291 c90) ID98030-1*(540|531.44 c0.1) ID222145+1*(0|0 c0) ID222146-1*(0|0 c0) cust out X 0 LP 0 dual 4496.9
+   w5 ID9959+15*(5|0 c30) ID10167+15*(14|19.963 c60) ID10375+15*(11|11 c90) ID98031-1*(450|464.44 c0.1) ID222146+1*(0|0 c0) ID222147-1*(0|0 c0) cust out X 0 LP 0 dual 4396.9
+   w6 ID9963+15*(8|22.811 c30) ID10171+15*(40|40 c60) ID10379+15*(23|8 c90) ID98032-1*(1062.2|1062.2 c0.1) ID222147+1*(0|0 c0) ID222148-1*(2.8342|0 c0) cust out X 0 LP 0 dual 937.74
+   w7 ID9967+15*(16|16.697 c30) ID10175+15*(30|28.265 c60) ID10383+15*(11|11 c90) ID98033-1*(857.83|839.43 c0.1) ID222148+1*(2.8342|0 c0) ID222149-1*(0|0 c0) cust out X 0 LP 0 dual 855.36
+   w8 ID9971+15*(2|8.2851 c30) ID10179+15*(21|14 c60) ID10387+15*(11|11 c90) ID98034-1*(510|499.28 c0.1) ID222149+1*(0|0 c0) ID222150-1*(0|0 c0) cust out X 0 LP 0 dual 755.36
+   w9 ID9975+15*(11|14 c30) ID10183+15*(24|23.423 c60) ID10391+15*(11|11 c90) ID98035-1*(690|726.34 c0.1) ID222150+1*(0|0 c0) ID222151-1*(0|0 c0) cust out X 0 LP 0 dual 655.36
+   w10 ID9979+15*(17|14.166 c30) ID10187+15*(24|24 c60) ID10395+15*(11|11 c90) ID98036-1*(367.53|360.62 c0.1) ID222151+1*(0|0 c0) ID222152-1*(412.47|376.86 c0) cust out X 0 LP 0 dual 573.25
+   w11 ID9983+15*(0|0 c30) ID10191+15*(0|0 c60) ID10399+15*(0|0 c90) ID98037-1*(376.86|376.86 c0.1) ID222152+1*(412.47|376.86 c0) ID222153-1*(35.608|0 c0) cust out X 0 LP 0 dual 573.25
+FG 1039
+   w0 ID10563+8*(0|0 c16) ID10771+8*(0|0 c32) ID10979+8*(0|0 c48) ID100678-1*(0|-0 c0.1) ID222194-1*(0|-0 c0) cust out X 0 LP 0 dual 20194
+   w1 ID10567+8*(0|0 c16) ID10775+8*(0|0 c32) ID10983+8*(0|0 c48) ID100679-1*(0|0 c0.1) ID222194+1*(0|-0 c0) ID222195-1*(0|0 c0) cust out X 0 LP 0 dual 20194
+   w2 ID10571+8*(85|85 c16) ID10779+8*(85|85 c32) ID10987+8*(44|44 c48) ID100680-1*(1712|1712 c0.1) ID222195+1*(0|0 c0) ID222196-1*(0|0 c0) cust out X 0 LP 0 dual 200
+   w3 ID10575+8*(47|47.748 c16) ID10783+8*(7|7 c32) ID10991+8*(9|9 c48) ID100681-1*(504|509.98 c0.1) ID222196+1*(0|0 c0) ID222197-1*(0|0 c0) cust out X 0 LP 0 dual 100
+   w4 ID10579+8*(84|84 c16) ID10787+8*(84|79.561 c32) ID10995+8*(33|39 c48) ID100682-1*(1399.7|1393.7 c0.1) ID222197+1*(0|0 c0) ID222198-1*(208.28|226.76 c0) cust out X 0 LP 0 dual -0
+   w5 ID10583+8*(84|84 c16) ID10791+8*(84|71.754 c32) ID10999+8*(27|39 c48) ID100683-1*(643.44|643.44 c0.1) ID222198+1*(208.28|226.76 c0) ID222199-1*(1124.8|1141.3 c0) cust out X 0 LP 0 dual -0
+   w6 ID10587+8*(69|73.051 c16) ID10795+8*(0|0 c32) ID11003+8*(0|0 c48) ID100684-1*(379.26|379.26 c0.1) ID222199+1*(1124.8|1141.3 c0) ID222200-1*(1297.6|1346.5 c0) cust out X 0 LP 0 dual -0
+   w7 ID10591+8*(57|57 c16) ID10799+8*(46|54.742 c32) ID11007+8*(6|6.0327 c48) ID100685-1*(464.25|464.25 c0.1) ID222200+1*(1297.6|1346.5 c0) ID222201-1*(1705.3|1824.4 c0) cust out X 0 LP 0 dual -0
+   w8 ID10595+8*(84|84 c16) ID10803+8*(0|0 c32) ID11011+8*(0|0 c48) ID100686-1*(527.81|527.81 c0.1) ID222201+1*(1705.3|1824.4 c0) ID222202-1*(1849.5|1968.6 c0) cust out X 0 LP 0 dual -0
+   w9 ID10599+8*(64|73.321 c16) ID10807+8*(4|4 c32) ID11015+8*(0|0 c48) ID100687-1*(826.42|826.42 c0.1) ID222202+1*(1849.5|1968.6 c0) ID222203-1*(1567.1|1760.8 c0) cust out X 0 LP 0 dual -0
+   w10 ID10603+8*(84|62.768 c16) ID10811+8*(0|4 c32) ID11019+8*(0|0 c48) ID100688-1*(563.76|563.76 c0.1) ID222203+1*(1567.1|1760.8 c0) ID222204-1*(1675.3|1731.2 c0) cust out X 0 LP 0 dual -0
+   w11 ID10607+8*(85|84 c16) ID10815+8*(18|22.679 c32) ID11023+8*(2|0 c48) ID100689-1*(497.12|497.12 c0.1) ID222204+1*(1675.3|1731.2 c0) ID222205-1*(2018.2|2087.5 c0) cust out X 0 LP 0 dual -0
+FG 1040
+   w0 ID11187+4.5*(0|0 c9) ID11395+4.5*(0|0 c18) ID11603+4.5*(0|0 c27) ID103178-1*(0|-0 c0.1) ID222246-1*(0|-0 c0) cust out X 0 LP 0 dual 39691
+   w1 ID11191+4.5*(0|0 c9) ID11399+4.5*(0|0 c18) ID11607+4.5*(0|0 c27) ID103179-1*(0|0 c0.1) ID222246+1*(0|-0 c0) ID222247-1*(0|0 c0) cust out X 0 LP 0 dual 39691
+   w2 ID11195+4.5*(0|-0 c9) ID11403+4.5*(0|-0 c18) ID11611+4.5*(0|-0 c27) ID103180-1*(0|-0 c0.1) ID222247+1*(0|0 c0) ID222248-1*(0|0 c0) cust out X 0 LP 0 dual 19697
+   w3 ID11199+4.5*(65|63.728 c9) ID11407+4.5*(133|133 c18) ID11615+4.5*(60|60 c27) ID103181-1*(1161|1155.3 c0.1) ID222248+1*(0|0 c0) ID222249-1*(0|0 c0) cust out X 0 LP 0 dual 9701.3
+   w4 ID11203+4.5*(2|2 c9) ID11411+4.5*(2|9.5626 c18) ID11619+4.5*(19|9 c27) ID103182-1*(103.5|92.532 c0.1) ID222249+1*(0|0 c0) ID222250-1*(0|0 c0) cust out X 0 LP 0 dual 9642.8
+   w5 ID11207+4.5*(2|2 c9) ID11415+4.5*(2|22.864 c18) ID11623+4.5*(29|9 c27) ID103183-1*(148.5|152.39 c0.1) ID222250+1*(0|0 c0) ID222251-1*(0|0 c0) cust out X 0 LP 0 dual 9542.8
+   w6 ID11211+4.5*(27|20.655 c9) ID11419+4.5*(97|97 c18) ID11627+4.5*(41|41 c27) ID103184-1*(742.5|713.95 c0.1) ID222251+1*(0|0 c0) ID222252-1*(0|0 c0) cust out X 0 LP 0 dual 592.35
+   w7 ID11215+4.5*(0|0 c9) ID11423+4.5*(0|0 c18) ID11631+4.5*(30|29.944 c27) ID103185-1*(135|134.75 c0.1) ID222252+1*(0|0 c0) ID222253-1*(0|0 c0) cust out X 0 LP 0 dual 492.51
+   w8 ID11219+4.5*(2|2 c9) ID11427+4.5*(97|97 c18) ID11635+4.5*(50|41.727 c27) ID103186-1*(670.5|633.27 c0.1) ID222253+1*(0|0 c0) ID222254-1*(0|0 c0) cust out X 0 LP 0 dual 392.31
+   w9 ID11223+4.5*(36|20.193 c9) ID11431+4.5*(138|138 c18) ID11639+4.5*(50|50 c27) ID103187-1*(1008|936.87 c0.1) ID222254+1*(0|0 c0) ID222255-1*(0|0 c0) cust out X 0 LP 0 dual 292.31
+   w10 ID11227+4.5*(2|38.173 c9) ID11435+4.5*(144|138 c18) ID11643+4.5*(50|50 c27) ID103188-1*(880.61|1017.8 c0.1) ID222255+1*(0|0 c0) ID222256-1*(1.3862|0 c0) cust out X 0 LP 0 dual 192.31
+   w11 ID11231+4.5*(0|2 c9) ID11439+4.5*(66|58.045 c18) ID11647+4.5*(37|41 c27) ID103189-1*(454.7|454.7 c0.1) ID222256+1*(1.3862|0 c0) ID222257-1*(10.182|0 c0) cust out X 0 LP 0 dual 148.61
+FG 1041
+   w0 ID11811+11*(0|-0 c22) ID12019+11*(0|0 c44) ID12227+11*(0|0 c66) ID105777-1*(0|-0 c0.1) ID222298-1*(0|-0 c0) cust out X 0 LP 0 dual 20294
+   w1 ID11815+11*(0|-0 c22) ID12023+11*(0|0 c44) ID12231+11*(0|0 c66) ID105778-1*(0|0 c0.1) ID222298+1*(0|-0 c0) ID222299-1*(0|0 c0) cust out X 0 LP 0 dual 20294
+   w2 ID11819+11*(30|30 c22) ID12027+11*(26|26.364 c44) ID12235+11*(0|-0 c66) ID105779-1*(616|620 c0.1) ID222299+1*(0|0 c0) ID222300-1*(0|0 c0) cust out X 0 LP 0 dual 300
+   w3 ID11823+11*(56|56 c22) ID12031+11*(56|56 c44) ID12239+11*(29|29 c66) ID105780-1*(1204|1204 c0.1) ID222300+1*(0|0 c0) ID222301-1*(347.04|347.04 c0) cust out X 0 LP 0 dual -0
+   w4 ID11827+11*(56|56 c22) ID12035+11*(56|56 c44) ID12243+11*(29|29 c66) ID105781-1*(724.13|724.13 c0.1) ID222301+1*(347.04|347.04 c0) ID222302-1*(1173.9|1173.9 c0) cust out X 0 LP 0 dual -0
+   w5 ID11831+11*(56|56 c22) ID12039+11*(56|56 c44) ID12247+11*(29|29 c66) ID105782-1*(541.46|537.46 c0.1) ID222302+1*(1173.9|1173.9 c0) ID222303-1*(2183.4|2187.4 c0) cust out X 0 LP 0 dual -0
+   w6 ID11835+11*(56|56 c22) ID12043+11*(56|56 c44) ID12251+11*(29|29 c66) ID105783-1*(381.33|381.33 c0.1) ID222303+1*(2183.4|2187.4 c0) ID222304-1*(3353.1|3357.1 c0) cust out X 0 LP 0 dual -0
+   w7 ID11839+11*(56|56 c22) ID12047+11*(56|56 c44) ID12255+11*(29|29 c66) ID105784-1*(655.05|655.05 c0.1) ID222304+1*(3353.1|3357.1 c0) ID222305-1*(4249.1|4253.1 c0) cust out X 0 LP 0 dual -0
+   w8 ID11843+11*(56|56 c22) ID12051+11*(56|56 c44) ID12259+11*(29|29 c66) ID105785-1*(326.5|326.5 c0.1) ID222305+1*(4249.1|4253.1 c0) ID222306-1*(5473.6|5477.6 c0) cust out X 0 LP 0 dual -0
+   w9 ID11847+11*(56|56 c22) ID12055+11*(56|56 c44) ID12263+11*(29|29 c66) ID105786-1*(573.76|573.76 c0.1) ID222306+1*(5473.6|5477.6 c0) ID222307-1*(6450.8|6454.8 c0) cust out X 0 LP 0 dual -0
+   w10 ID11851+11*(56|56 c22) ID12059+11*(56|56 c44) ID12267+11*(29|29 c66) ID105787-1*(412.44|412.44 c0.1) ID222307+1*(6450.8|6454.8 c0) ID222308-1*(7589.4|7593.4 c0) cust out X 0 LP 0 dual -0
+   w11 ID11855+11*(56|56 c22) ID12063+11*(56|56 c44) ID12271+11*(28|29 c66) ID105788-1*(447.9|447.9 c0.1) ID222308+1*(7589.4|7593.4 c0) ID222309-1*(8681.5|8696.5 c0) cust out X 0 LP 0 dual -0
+FG 1042
+   w0 ID12435+12*(0|0 c24) ID12643+12*(0|0 c48) ID12851+12*(0|0 c72) ID108274-1*(0|-0 c0.1) ID222350-1*(0|-0 c0) cust out X 0 LP 0 dual 39516
+   w1 ID12439+12*(0|0 c24) ID12647+12*(0|0 c48) ID12855+12*(0|0 c72) ID108275-1*(0|0 c0.1) ID222350+1*(0|-0 c0) ID222351-1*(0|0 c0) cust out X 0 LP 0 dual 39516
+   w2 ID12443+12*(0|-0 c24) ID12651+12*(0|0 c48) ID12859+12*(0|0 c72) ID108276-1*(0|-0 c0.1) ID222351+1*(0|0 c0) ID222352-1*(0|0 c0) cust out X 0 LP 0 dual 19522
+   w3 ID12447+12*(50|47.836 c24) ID12655+12*(7|11 c48) ID12863+12*(0|-0 c72) ID108277-1*(684|706.03 c0.1) ID222352+1*(0|0 c0) ID222353-1*(0|0 c0) cust out X 0 LP 0 dual 9526.8
+   w4 ID12451+12*(35|34.148 c24) ID12659+12*(7|5.5972 c48) ID12867+12*(0|0 c72) ID108278-1*(504|476.94 c0.1) ID222353+1*(0|0 c0) ID222354-1*(0|0 c0) cust out X 0 LP 0 dual 9426.8
+   w5 ID12455+12*(34|34 c24) ID12663+12*(23|13.849 c48) ID12871+12*(0|10 c72) ID108279-1*(684|694.19 c0.1) ID222354+1*(0|0 c0) ID222355-1*(0|0 c0) cust out X 0 LP 0 dual 8156.4
+   w6 ID12459+12*(50|43.732 c24) ID12667+12*(7|11 c48) ID12875+12*(0|0 c72) ID108280-1*(684|656.79 c0.1) ID222355+1*(0|0 c0) ID222356-1*(0|0 c0) cust out X 0 LP 0 dual 1369.9
+   w7 ID12463+12*(50|50 c24) ID12671+12*(34|24.361 c48) ID12879+12*(0|3 c72) ID108281-1*(1008|928.33 c0.1) ID222356+1*(0|0 c0) ID222357-1*(0|0 c0) cust out X 0 LP 0 dual 1220.9
+   w8 ID12467+12*(16|15.085 c24) ID12675+12*(3|3 c48) ID12883+12*(0|0 c72) ID108282-1*(228|217.02 c0.1) ID222357+1*(0|0 c0) ID222358-1*(0|0 c0) cust out X 0 LP 0 dual 1120.9
+   w9 ID12471+12*(15|15 c24) ID12679+12*(2|3.11 c48) ID12887+12*(10|10 c72) ID108283-1*(324|337.32 c0.1) ID222358+1*(0|0 c0) ID222359-1*(0|0 c0) cust out X 0 LP 0 dual 1020.9
+   w10 ID12475+12*(19|27 c24) ID12683+12*(15|15.299 c48) ID12891+12*(10|10 c72) ID108284-1*(528|627.59 c0.1) ID222359+1*(0|0 c0) ID222360-1*(0|0 c0) cust out X 0 LP 0 dual 920.88
+   w11 ID12479+12*(50|50 c24) ID12687+12*(25|17.042 c48) ID12895+12*(3|3 c72) ID108285-1*(936|840.5 c0.1) ID222360+1*(0|0 c0) ID222361-1*(0|0 c0) cust out X 0 LP 0 dual 668.71
+FG 1043
+   w0 ID13059+15*(0|0 c30) ID13267+15*(0|0 c60) ID13475+15*(0|0 c90) ID110876-1*(0|-0 c0.1) ID222402-1*(0|-0 c0) cust out X 0 LP 0 dual 35248
+   w1 ID13063+15*(0|0 c30) ID13271+15*(0|0 c60) ID13479+15*(0|0 c90) ID110877-1*(0|0 c0.1) ID222402+1*(0|-0 c0) ID222403-1*(0|0 c0) cust out X 0 LP 0 dual 35248
+   w2 ID13067+15*(0|0 c30) ID13275+15*(0|0 c60) ID13483+15*(0|0 c90) ID110878-1*(0|-0 c0.1) ID222403+1*(0|0 c0) ID222404-1*(0|0 c0) cust out X 0 LP 0 dual 15254
+   w3 ID13071+15*(0|1.6645 c30) ID13279+15*(33|30 c60) ID13487+15*(20|20 c90) ID110879-1*(795|774.97 c0.1) ID222404+1*(0|0 c0) ID222405-1*(0|0 c0) cust out X 0 LP 0 dual 5258.1
+   w4 ID13075+15*(0|0 c30) ID13283+15*(20|21.302 c60) ID13491+15*(11|11 c90) ID110880-1*(465|484.53 c0.1) ID222405+1*(0|0 c0) ID222406-1*(0|0 c0) cust out X 0 LP 0 dual 5110.1
+   w5 ID13079+15*(0|0 c30) ID13287+15*(4|11.631 c60) ID13495+15*(11|3 c90) ID110881-1*(225|219.46 c0.1) ID222406+1*(0|0 c0) ID222407-1*(0|0 c0) cust out X 0 LP 0 dual 4288.4
+   w6 ID13083+15*(0|4.8212 c30) ID13291+15*(33|30 c60) ID13499+15*(20|20 c90) ID110882-1*(795|822.32 c0.1) ID222407+1*(0|0 c0) ID222408-1*(0|0 c0) cust out X 0 LP 0 dual 1068.6
+   w7 ID13087+15*(0|-0 c30) ID13295+15*(12|19.723 c60) ID13503+15*(20|11 c90) ID110883-1*(480|460.84 c0.1) ID222408+1*(0|0 c0) ID222409-1*(0|0 c0) cust out X 0 LP 0 dual 968.63
+   w8 ID13091+15*(26|26.858 c30) ID13299+15*(36|36 c60) ID13507+15*(20|19.609 c90) ID110884-1*(1230|1237 c0.1) ID222409+1*(0|0 c0) ID222410-1*(0|0 c0) cust out X 0 LP 0 dual 854.15
+   w9 ID13095+15*(9|9 c30) ID13303+15*(19|18.146 c60) ID13511+15*(3|3 c90) ID110885-1*(461.32|452.19 c0.1) ID222410+1*(0|0 c0) ID222411-1*(3.6826|0 c0) cust out X 0 LP 0 dual 771.96
+   w10 ID13099+15*(6|0 c30) ID13307+15*(9|8.7754 c60) ID13515+15*(3|3 c90) ID110886-1*(273.68|176.63 c0.1) ID222411+1*(3.6826|0 c0) ID222412-1*(0|0 c0) cust out X 0 LP 0 dual 685.98
+   w11 ID13103+15*(0|-0 c30) ID13311+15*(19|25.352 c60) ID13519+15*(11|11 c90) ID110887-1*(448.23|545.28 c0.1) ID222412+1*(0|0 c0) ID222413-1*(1.7672|0 c0) cust out X 0 LP 0 dual 585.98
+FG 1044
+   w0 ID13683+8*(0|0 c16) ID13891+8*(0|0 c32) ID14099+8*(0|0 c48) ID113273-1*(0|-0 c0.1) ID222454-1*(0|-0 c0) cust out X 0 LP 0 dual 30190
+   w1 ID13687+8*(0|0 c16) ID13895+8*(0|0 c32) ID14103+8*(0|0 c48) ID113274-1*(0|0 c0.1) ID222454+1*(0|-0 c0) ID222455-1*(0|0 c0) cust out X 0 LP 0 dual 30190
+   w2 ID13691+8*(0|0 c16) ID13899+8*(0|0 c32) ID14107+8*(0|0 c48) ID113275-1*(0|-0 c0.1) ID222455+1*(0|0 c0) ID222456-1*(0|0 c0) cust out X 0 LP 0 dual 10196
+   w3 ID13695+8*(63|63 c16) ID13903+8*(63|63 c32) ID14111+8*(11|14.826 c48) ID113276-1*(1096|1126.6 c0.1) ID222456+1*(0|0 c0) ID222457-1*(0|0 c0) cust out X 0 LP 0 dual 200
+   w4 ID13699+8*(69|69 c16) ID13907+8*(69|69 c32) ID14115+8*(36|36 c48) ID113277-1*(1392|1392 c0.1) ID222457+1*(0|0 c0) ID222458-1*(0|0 c0) cust out X 0 LP 0 dual 100
+   w5 ID13703+8*(63|63 c16) ID13911+8*(49|44.973 c32) ID14119+8*(0|4 c48) ID113278-1*(705.29|674.68 c0.1) ID222458+1*(0|0 c0) ID222459-1*(190.71|221.1 c0) cust out X 0 LP 0 dual -0
+   w6 ID13707+8*(69|69 c16) ID13915+8*(20|22.377 c32) ID14123+8*(3|3 c48) ID113279-1*(444.02|444.02 c0.1) ID222459+1*(190.71|221.1 c0) ID222460-1*(482.69|532.1 c0) cust out X 0 LP 0 dual -0
+   w7 ID13711+8*(67|67 c16) ID13919+8*(30|2 c32) ID14127+8*(0|0 c48) ID113280-1*(427.95|427.95 c0.1) ID222460+1*(482.69|532.1 c0) ID222461-1*(830.75|656.15 c0) cust out X 0 LP 0 dual -0
+   w8 ID13715+8*(67|67 c16) ID13923+8*(37|44 c32) ID14131+8*(0|0 c48) ID113281-1*(356.71|356.71 c0.1) ID222461+1*(830.75|656.15 c0) ID222462-1*(1306|1187.4 c0) cust out X 0 LP 0 dual -0
+   w9 ID13719+8*(67|67 c16) ID13927+8*(25|2.5441 c32) ID14135+8*(0|0 c48) ID113282-1*(370.19|370.19 c0.1) ID222462+1*(1306|1187.4 c0) ID222463-1*(1671.8|1373.6 c0) cust out X 0 LP 0 dual -0
+   w10 ID13723+8*(67|67 c16) ID13931+8*(21|63 c32) ID14139+8*(0|-0 c48) ID113283-1*(628.89|628.89 c0.1) ID222463+1*(1671.8|1373.6 c0) ID222464-1*(1747|1784.7 c0) cust out X 0 LP 0 dual -0
+   w11 ID13727+8*(69|67 c16) ID13935+8*(23|30.297 c32) ID14143+8*(3|0 c48) ID113284-1*(528.35|528.35 c0.1) ID222464+1*(1747|1784.7 c0) ID222465-1*(1978.6|2034.7 c0) cust out X 0 LP 0 dual -0
+FG 1045
+   w0 ID14307+4.5*(0|0 c9) ID14515+4.5*(0|0 c18) ID14723+4.5*(0|0 c27) ID115823-1*(0|-0 c0.1) ID222506-1*(0|-0 c0) cust out X 0 LP 0 dual 39792
+   w1 ID14311+4.5*(0|0 c9) ID14519+4.5*(0|0 c18) ID14727+4.5*(0|0 c27) ID115824-1*(0|0 c0.1) ID222506+1*(0|-0 c0) ID222507-1*(0|0 c0) cust out X 0 LP 0 dual 39792
+   w2 ID14315+4.5*(0|0 c9) ID14523+4.5*(0|0 c18) ID14731+4.5*(0|0 c27) ID115825-1*(0|-0 c0.1) ID222507+1*(0|0 c0) ID222508-1*(0|0 c0) cust out X 0 LP 0 dual 19798
+   w3 ID14319+4.5*(11|11 c9) ID14527+4.5*(11|11 c18) ID14735+4.5*(43|36.441 c27) ID115826-1*(292.5|262.99 c0.1) ID222508+1*(0|0 c0) ID222509-1*(0|0 c0) cust out X 0 LP 0 dual 9803
+   w4 ID14323+4.5*(0|-0 c9) ID14531+4.5*(0|-0 c18) ID14739+4.5*(0|-0 c27) ID115827-1*(0|-0 c0.1) ID222509+1*(0|0 c0) ID222510-1*(0|0 c0) cust out X 0 LP 0 dual 9703
+   w5 ID14327+4.5*(11|11 c9) ID14535+4.5*(35|41.904 c18) ID14743+4.5*(61|55 c27) ID115828-1*(481.5|485.57 c0.1) ID222510+1*(0|0 c0) ID222511-1*(0|0 c0) cust out X 0 LP 0 dual 9542
+   w6 ID14331+4.5*(0|-0 c9) ID14539+4.5*(45|40.925 c18) ID14747+4.5*(28|28 c27) ID115829-1*(328.5|310.16 c0.1) ID222511+1*(0|0 c0) ID222512-1*(0|0 c0) cust out X 0 LP 0 dual 592.25
+   w7 ID14335+4.5*(4|4 c9) ID14543+4.5*(28|76 c18) ID14751+4.5*(38|41 c27) ID115830-1*(315|544.5 c0.1) ID222512+1*(0|0 c0) ID222513-1*(0|0 c0) cust out X 0 LP 0 dual 492.2
+   w8 ID14339+4.5*(4|4 c9) ID14547+4.5*(16|4 c18) ID14755+4.5*(36|34 c27) ID115831-1*(252|189 c0.1) ID222513+1*(0|0 c0) ID222514-1*(0|0 c0) cust out X 0 LP 0 dual 392.2
+   w9 ID14343+4.5*(4|4 c9) ID14551+4.5*(76|114.64 c18) ID14759+4.5*(41|41 c27) ID115832-1*(544.5|718.37 c0.1) ID222514+1*(0|0 c0) ID222515-1*(0|0 c0) cust out X 0 LP 0 dual 292.2
+   w10 ID14347+4.5*(4|4 c9) ID14555+4.5*(83|11 c18) ID14763+4.5*(41|41 c27) ID115833-1*(574.04|252 c0.1) ID222515+1*(0|0 c0) ID222516-1*(1.9643|0 c0) cust out X 0 LP 0 dual 192.2
+   w11 ID14351+4.5*(0|4 c9) ID14559+4.5*(40|27.492 c18) ID14767+4.5*(28|34 c27) ID115834-1*(294.71|294.71 c0.1) ID222516+1*(1.9643|0 c0) ID222517-1*(13.252|0 c0) cust out X 0 LP 0 dual 148.6
+FG 1046
+   w0 ID14931+11*(0|0 c22) ID15139+11*(0|0 c44) ID15347+11*(0|0 c66) ID117967-1*(0|-0 c0.1) ID222558-1*(0|-0 c0) cust out X 0 LP 0 dual 29990
+   w1 ID14935+11*(0|0 c22) ID15143+11*(0|0 c44) ID15351+11*(0|0 c66) ID117968-1*(0|0 c0.1) ID222558+1*(0|-0 c0) ID222559-1*(0|0 c0) cust out X 0 LP 0 dual 29990
+   w2 ID14939+11*(0|0 c22) ID15147+11*(0|0 c44) ID15355+11*(0|0 c66) ID117969-1*(0|-0 c0.1) ID222559+1*(0|0 c0) ID222560-1*(0|0 c0) cust out X 0 LP 0 dual 9995.5
+   w3 ID14943+11*(47|47 c22) ID15151+11*(47|47 c44) ID15359+11*(24|24 c66) ID117970-1*(1286.4|1286.4 c0.1) ID222560+1*(0|0 c0) ID222561-1*(11.577|11.577 c0) cust out X 0 LP 0 dual -0
+   w4 ID14947+11*(47|47 c22) ID15155+11*(47|47 c44) ID15363+11*(24|24 c66) ID117971-1*(593.95|593.95 c0.1) ID222561+1*(11.577|11.577 c0) ID222562-1*(715.62|715.62 c0) cust out X 0 LP 0 dual -0
+   w5 ID14951+11*(47|47 c22) ID15159+11*(47|47 c44) ID15367+11*(24|24 c66) ID117972-1*(610.88|610.88 c0.1) ID222562+1*(715.62|715.62 c0) ID222563-1*(1402.7|1402.7 c0) cust out X 0 LP 0 dual -0
+   w6 ID14955+11*(47|47 c22) ID15163+11*(47|47 c44) ID15371+11*(24|24 c66) ID117973-1*(536.14|536.14 c0.1) ID222563+1*(1402.7|1402.7 c0) ID222564-1*(2164.6|2164.6 c0) cust out X 0 LP 0 dual -0
+   w7 ID14959+11*(47|47 c22) ID15167+11*(47|47 c44) ID15375+11*(24|24 c66) ID117974-1*(408.9|408.9 c0.1) ID222564+1*(2164.6|2164.6 c0) ID222565-1*(3053.7|3053.7 c0) cust out X 0 LP 0 dual -0
+   w8 ID14963+11*(47|47 c22) ID15171+11*(47|47 c44) ID15379+11*(24|24 c66) ID117975-1*(347.25|347.25 c0.1) ID222565+1*(3053.7|3053.7 c0) ID222566-1*(4004.5|4004.5 c0) cust out X 0 LP 0 dual -0
+   w9 ID14967+11*(47|47 c22) ID15175+11*(47|47 c44) ID15383+11*(24|24 c66) ID117976-1*(345.96|345.96 c0.1) ID222566+1*(4004.5|4004.5 c0) ID222567-1*(4956.5|4956.5 c0) cust out X 0 LP 0 dual -0
+   w10 ID14971+11*(47|47 c22) ID15179+11*(47|47 c44) ID15387+11*(24|24 c66) ID117977-1*(501.59|501.59 c0.1) ID222567+1*(4956.5|4956.5 c0) ID222568-1*(5752.9|5752.9 c0) cust out X 0 LP 0 dual -0
+   w11 ID14975+11*(47|47 c22) ID15183+11*(47|47 c44) ID15391+11*(24|24 c66) ID117978-1*(416.31|416.31 c0.1) ID222568+1*(5752.9|5752.9 c0) ID222569-1*(6634.6|6634.6 c0) cust out X 0 LP 0 dual -0
+DC 1047
+   w0 ID223598-1*(0|-0 c0) cust out X 0 LP 0 dual 58487
+   w1 ID69980+1*(0|-0 c0.1) ID223598+1*(0|-0 c0) ID223601-1*(0|-0 c0) cust out X 0 LP 0 dual 48488
+   w2 ID69981+1*(0|0 c0.1) ID223601+1*(0|-0 c0) ID223604-1*(0|-0 c0) cust out X 0 LP 0 dual 38491
+   w3 ID69982+1*(0|-0 c0.1) ID223604+1*(0|-0 c0) ID223607-1*(0|-0 c0) cust out X 0 LP 0 dual 28494
+   w4 ID69983+1*(0|-0 c0.1) ID223607+1*(0|-0 c0) ID223610-1*(0|-0 c0) cust out X 0 LP 0 dual 18499
+   w5 ID69984+1*(552|549.16 c0.1) ID223610+1*(0|-0 c0) ID223613-1*(150|150 c0) cust out X 402 LP 399.16 dual 8504
+   w6 ID69985+1*(636|639.8 c0.1) ID223613+1*(150|150 c0) ID223616-1*(150|150 c0) cust out X 636 LP 639.8 dual 7176
+   w7 ID69986+1*(672|695.4 c0.1) ID223616+1*(150|150 c0) ID223619-1*(150|150 c0) cust out X 672 LP 695.4 dual 544.14
+   w8 ID69987+1*(1089|1089 c0.1) ID223619+1*(150|150 c0) ID223622-1*(150|150 c0) cust out X 1089 LP 1089 dual 422.9
+   w9 ID69988+1*(705.24|681.85 c0.1) ID223622+1*(150|150 c0) ID223625-1*(150|150 c0) cust out X 705.24 LP 681.85 dual 344.14
+   w10 ID69989+1*(520.31|520.31 c0.1) ID223625+1*(150|150 c0) ID223628-1*(150|150 c0) cust out X 520.31 LP 520.31 dual 322.75
+   w11 ID69990+1*(49.406|84 c0.1) ID223628+1*(150|150 c0) ID223631-1*(150|150 c0) cust out X 49.406 LP 84 dual 294.02
+DC 1048
+   w0 ID223752-1*(0|-0 c0) cust out X 0 LP 0 dual 54104
+   w1 ID72274+1*(0|-0 c0.1) ID223752+1*(0|-0 c0) ID223755-1*(0|-0 c0) cust out X 0 LP 0 dual 44106
+   w2 ID72275+1*(0|0 c0.1) ID223755+1*(0|-0 c0) ID223758-1*(0|-0 c0) cust out X 0 LP 0 dual 34108
+   w3 ID72276+1*(0|-0 c0.1) ID223758+1*(0|-0 c0) ID223761-1*(0|-0 c0) cust out X 0 LP 0 dual 24112
+   w4 ID72277+1*(0|-0 c0.1) ID223761+1*(0|-0 c0) ID223764-1*(0|-0 c0) cust out X 0 LP 0 dual 14116
+   w5 ID72278+1*(525|517.7 c0.1) ID223764+1*(0|-0 c0) ID223767-1*(150|150 c0) cust out X 375 LP 367.7 dual 4121.8
+   w6 ID72279+1*(360|365.01 c0.1) ID223767+1*(150|150 c0) ID223770-1*(150|150 c0) cust out X 360 LP 365.01 dual 3204.4
+   w7 ID72280+1*(1215|1199.2 c0.1) ID223770+1*(150|150 c0) ID223773-1*(150|150 c0) cust out X 1215 LP 1199.2 dual 163.27
+   w8 ID72281+1*(823.23|841.33 c0.1) ID223773+1*(150|150 c0) ID223776-1*(150|150 c0) cust out X 823.23 LP 841.33 dual 63.266
+   w9 ID72282+1*(543.61|543.61 c0.1) ID223776+1*(150|150 c0) ID223779-1*(150|150 c0) cust out X 543.61 LP 543.61 dual 0.1
+   w10 ID72283+1*(727.38|727.38 c0.1) ID223779+1*(150|150 c0) ID223782-1*(150|150 c0) cust out X 727.38 LP 727.38 dual 0.1
+   w11 ID72284+1*(519.56|519.56 c0.1) ID223782+1*(150|150 c0) ID223785-1*(150|150 c0) cust out X 519.56 LP 519.56 dual 0.1
+DC 1049
+   w0 ID223906-1*(0|-0 c0) cust out X 0 LP 0 dual 49983
+   w1 ID74775+1*(0|-0 c0.1) ID223906+1*(0|-0 c0) ID223909-1*(0|-0 c0) cust out X 0 LP 0 dual 39984
+   w2 ID74776+1*(0|0 c0.1) ID223909+1*(0|-0 c0) ID223912-1*(0|-0 c0) cust out X 0 LP 0 dual 29987
+   w3 ID74777+1*(0|-0 c0.1) ID223912+1*(0|-0 c0) ID223915-1*(0|-0 c0) cust out X 0 LP 0 dual 19990
+   w4 ID74778+1*(0|-0 c0.1) ID223915+1*(0|-0 c0) ID223918-1*(0|-0 c0) cust out X 0 LP 0 dual 9994.6
+   w5 ID74779+1*(1526.7|1526.7 c0.1) ID223918+1*(0|-0 c0) ID223921-1*(150|150 c0) cust out X 1376.7 LP 1376.7 dual 0.1
+   w6 ID74780+1*(614.4|614.4 c0.1) ID223921+1*(150|150 c0) ID223924-1*(150|150 c0) cust out X 614.4 LP 614.4 dual 0.1
+   w7 ID74781+1*(559.71|559.71 c0.1) ID223924+1*(150|150 c0) ID223927-1*(150|150 c0) cust out X 559.71 LP 559.71 dual 0.1
+   w8 ID74782+1*(650.52|650.52 c0.1) ID223927+1*(150|150 c0) ID223930-1*(150|150 c0) cust out X 650.52 LP 650.52 dual 0.1
+   w9 ID74783+1*(414.95|414.95 c0.1) ID223930+1*(150|150 c0) ID223933-1*(150|150 c0) cust out X 414.95 LP 414.95 dual 0.1
+   w10 ID74784+1*(612.78|612.78 c0.1) ID223933+1*(150|150 c0) ID223936-1*(150|150 c0) cust out X 612.78 LP 612.78 dual 0.1
+   w11 ID74785+1*(322.63|322.63 c0.1) ID223936+1*(150|150 c0) ID223939-1*(150|150 c0) cust out X 322.63 LP 322.63 dual 0.1
+DC 1050
+   w0 ID224060-1*(0|-0 c0) cust out X 0 LP 0 dual 59630
+   w1 ID77425+1*(0|-0 c0.1) ID224060+1*(0|-0 c0) ID224063-1*(0|-0 c0) cust out X 0 LP 0 dual 49632
+   w2 ID77426+1*(0|0 c0.1) ID224063+1*(0|-0 c0) ID224066-1*(0|-0 c0) cust out X 0 LP 0 dual 39634
+   w3 ID77427+1*(0|-0 c0.1) ID224066+1*(0|-0 c0) ID224069-1*(0|-0 c0) cust out X 0 LP 0 dual 29638
+   w4 ID77428+1*(0|-0 c0.1) ID224069+1*(0|-0 c0) ID224072-1*(0|-0 c0) cust out X 0 LP 0 dual 19642
+   w5 ID77429+1*(801|999.26 c0.1) ID224072+1*(0|-0 c0) ID224075-1*(150|150 c0) cust out X 651 LP 849.26 dual 9647.5
+   w6 ID77430+1*(477|278.76 c0.1) ID224075+1*(150|150 c0) ID224078-1*(150|150 c0) cust out X 477 LP 278.76 dual 9547.5
+   w7 ID77431+1*(436.5|481.19 c0.1) ID224078+1*(150|150 c0) ID224081-1*(150|150 c0) cust out X 436.5 LP 481.19 dual 592.41
+   w8 ID77432+1*(625.5|480.46 c0.1) ID224081+1*(150|150 c0) ID224084-1*(150|150 c0) cust out X 625.5 LP 480.46 dual 492.41
+   w9 ID77433+1*(792|1021.5 c0.1) ID224084+1*(150|150 c0) ID224087-1*(150|150 c0) cust out X 792 LP 1021.5 dual 392.41
+   w10 ID77434+1*(607.5|548.23 c0.1) ID224087+1*(150|150 c0) ID224090-1*(150|150 c0) cust out X 607.5 LP 548.23 dual 292.41
+   w11 ID77435+1*(624.39|554.46 c0.1) ID224090+1*(150|150 c0) ID224093-1*(150|150 c0) cust out X 624.39 LP 554.46 dual 192.41
+DC 1051
+   w0 ID224214-1*(0|-0 c0) cust out X 0 LP 0 dual 49983
+   w1 ID80079+1*(0|-0 c0.1) ID224214+1*(0|-0 c0) ID224217-1*(0|-0 c0) cust out X 0 LP 0 dual 39984
+   w2 ID80080+1*(0|0 c0.1) ID224217+1*(0|-0 c0) ID224220-1*(0|-0 c0) cust out X 0 LP 0 dual 29987
+   w3 ID80081+1*(0|-0 c0.1) ID224220+1*(0|-0 c0) ID224223-1*(0|-0 c0) cust out X 0 LP 0 dual 19990
+   w4 ID80082+1*(0|-0 c0.1) ID224223+1*(0|-0 c0) ID224226-1*(0|-0 c0) cust out X 0 LP 0 dual 9994.6
+   w5 ID80083+1*(1465.3|1465.3 c0.1) ID224226+1*(0|-0 c0) ID224229-1*(150|150 c0) cust out X 1315.3 LP 1315.3 dual 0.1
+   w6 ID80084+1*(584.78|584.78 c0.1) ID224229+1*(150|150 c0) ID224232-1*(150|150 c0) cust out X 584.78 LP 584.78 dual 0.1
+   w7 ID80085+1*(653.3|653.3 c0.1) ID224232+1*(150|150 c0) ID224235-1*(150|150 c0) cust out X 653.3 LP 653.3 dual 0.1
+   w8 ID80086+1*(215.74|215.74 c0.1) ID224235+1*(150|150 c0) ID224238-1*(150|150 c0) cust out X 215.74 LP 215.74 dual 0.1
+   w9 ID80087+1*(474.86|474.86 c0.1) ID224238+1*(150|150 c0) ID224241-1*(150|150 c0) cust out X 474.86 LP 474.86 dual 0.1
+   w10 ID80088+1*(280.37|280.37 c0.1) ID224241+1*(150|150 c0) ID224244-1*(150|150 c0) cust out X 280.37 LP 280.37 dual 0.1
+   w11 ID80089+1*(411.74|411.74 c0.1) ID224244+1*(150|150 c0) ID224247-1*(150|150 c0) cust out X 411.74 LP 411.74 dual 0.1
+DC 1052
+   w0 ID224368-1*(0|-0 c0) cust out X 0 LP 0 dual 86494
+   w1 ID82524+1*(0|-0 c0.1) ID224368+1*(0|-0 c0) ID224371-1*(0|-0 c0) cust out X 0 LP 0 dual 76495
+   w2 ID82525+1*(0|0 c0.1) ID224371+1*(0|-0 c0) ID224374-1*(0|-0 c0) cust out X 0 LP 0 dual 66498
+   w3 ID82526+1*(0|-0 c0.1) ID224374+1*(0|-0 c0) ID224377-1*(0|-0 c0) cust out X 0 LP 0 dual 56501
+   w4 ID82527+1*(0|-0 c0.1) ID224377+1*(0|-0 c0) ID224380-1*(0|-0 c0) cust out X 0 LP 0 dual 46506
+   w5 ID82528+1*(0|-0 c0.1) ID224380+1*(0|-0 c0) ID224383-1*(0|-0 c0) cust out X 0 LP 0 dual 16727
+   w6 ID82529+1*(540|547.27 c0.1) ID224383+1*(0|-0 c0) ID224386-1*(150|150 c0) cust out X 390 LP 397.27 dual 6733.2
+   w7 ID82530+1*(576|566.28 c0.1) ID224386+1*(150|150 c0) ID224389-1*(150|150 c0) cust out X 576 LP 566.28 dual 720.83
+   w8 ID82531+1*(636|633.09 c0.1) ID224389+1*(150|150 c0) ID224392-1*(150|150 c0) cust out X 636 LP 633.09 dual 606.37
+   w9 ID82532+1*(396|394.74 c0.1) ID224392+1*(150|150 c0) ID224395-1*(150|150 c0) cust out X 396 LP 394.74 dual 491.46
+   w10 ID82533+1*(396|422.42 c0.1) ID224395+1*(150|150 c0) ID224398-1*(150|150 c0) cust out X 396 LP 422.42 dual 379.51
+   w11 ID82534+1*(492|549.81 c0.1) ID224398+1*(150|150 c0) ID224401-1*(150|150 c0) cust out X 492 LP 549.81 dual 279.51
+DC 1053
+   w0 ID224522-1*(0|-0 c0) cust out X 0 LP 0 dual 62777
+   w1 ID85173+1*(0|-0 c0.1) ID224522+1*(0|-0 c0) ID224525-1*(0|-0 c0) cust out X 0 LP 0 dual 52779
+   w2 ID85174+1*(0|0 c0.1) ID224525+1*(0|-0 c0) ID224528-1*(0|-0 c0) cust out X 0 LP 0 dual 42781
+   w3 ID85175+1*(0|-0 c0.1) ID224528+1*(0|-0 c0) ID224531-1*(0|-0 c0) cust out X 0 LP 0 dual 32785
+   w4 ID85176+1*(60|60 c0.1) ID224531+1*(0|-0 c0) ID224534-1*(60|60 c0) cust out X 0 LP 0 dual 22789
+   w5 ID85177+1*(0|-0 c0.1) ID224534+1*(60|60 c0) ID224537-1*(60|60 c0) cust out X 0 LP 0 dual 12795
+   w6 ID85178+1*(735|733.02 c0.1) ID224537+1*(60|60 c0) ID224540-1*(150|150 c0) cust out X 645 LP 643.02 dual 2801.1
+   w7 ID85179+1*(720|736.62 c0.1) ID224540+1*(150|150 c0) ID224543-1*(150|150 c0) cust out X 720 LP 736.62 dual 382.93
+   w8 ID85180+1*(660|662.73 c0.1) ID224543+1*(150|150 c0) ID224546-1*(150|150 c0) cust out X 660 LP 662.73 dual 282.93
+   w9 ID85181+1*(885|886.18 c0.1) ID224546+1*(150|150 c0) ID224549-1*(150|150 c0) cust out X 885 LP 886.18 dual 182.93
+   w10 ID85182+1*(880.76|860.23 c0.1) ID224549+1*(150|150 c0) ID224552-1*(150|150 c0) cust out X 880.76 LP 860.23 dual 82.933
+   w11 ID85183+1*(476.85|478.83 c0.1) ID224552+1*(150|150 c0) ID224555-1*(150|150 c0) cust out X 476.85 LP 478.83 dual 1.8364
+DC 1054
+   w0 ID224676-1*(0|-0 c0) cust out X 0 LP 0 dual 29993
+   w1 ID87573+1*(0|-0 c0.1) ID224676+1*(0|-0 c0) ID224679-1*(0|-0 c0) cust out X 0 LP 0 dual 19994
+   w2 ID87574+1*(0|0 c0.1) ID224679+1*(0|-0 c0) ID224682-1*(0|-0 c0) cust out X 0 LP 0 dual 9996.6
+   w3 ID87575+1*(1270.5|1270.5 c0.1) ID224682+1*(0|-0 c0) ID224685-1*(150|150 c0) cust out X 1120.5 LP 1120.5 dual 0.1
+   w4 ID87576+1*(944.63|944.63 c0.1) ID224685+1*(150|150 c0) ID224688-1*(150|150 c0) cust out X 944.63 LP 944.63 dual 0.1
+   w5 ID87577+1*(544.52|544.52 c0.1) ID224688+1*(150|150 c0) ID224691-1*(150|150 c0) cust out X 544.52 LP 544.52 dual 0.1
+   w6 ID87578+1*(505.91|505.91 c0.1) ID224691+1*(150|150 c0) ID224694-1*(150|150 c0) cust out X 505.91 LP 505.91 dual 0.1
+   w7 ID87579+1*(489.92|489.92 c0.1) ID224694+1*(150|150 c0) ID224697-1*(150|150 c0) cust out X 489.92 LP 489.92 dual 0.1
+   w8 ID87580+1*(216.27|216.27 c0.1) ID224697+1*(150|150 c0) ID224700-1*(150|150 c0) cust out X 216.27 LP 216.27 dual 0.1
+   w9 ID87581+1*(302.79|302.79 c0.1) ID224700+1*(150|150 c0) ID224703-1*(150|150 c0) cust out X 302.79 LP 302.79 dual 0.1
+   w10 ID87582+1*(587|587 c0.1) ID224703+1*(150|150 c0) ID224706-1*(150|150 c0) cust out X 587 LP 587 dual 0.1
+   w11 ID87583+1*(384.31|384.31 c0.1) ID224706+1*(150|150 c0) ID224709-1*(150|150 c0) cust out X 384.31 LP 384.31 dual 0.1
+DC 1055
+   w0 ID224830-1*(0|-0 c0) cust out X 0 LP 0 dual 49587
+   w1 ID90174+1*(0|-0 c0.1) ID224830+1*(0|-0 c0) ID224833-1*(0|-0 c0) cust out X 0 LP 0 dual 39588
+   w2 ID90175+1*(0|0 c0.1) ID224833+1*(0|-0 c0) ID224836-1*(0|-0 c0) cust out X 0 LP 0 dual 29591
+   w3 ID90176+1*(94.5|98.462 c0.1) ID224836+1*(0|-0 c0) ID224839-1*(94.5|98.462 c0) cust out X 0 LP 0 dual 19594
+   w4 ID90177+1*(1444.3|1440.3 c0.1) ID224839+1*(94.5|98.462 c0) ID224842-1*(150|150 c0) cust out X 1388.8 LP 1388.8 dual 9598.8
+   w5 ID90178+1*(216.22|244.82 c0.1) ID224842+1*(150|150 c0) ID224845-1*(150|150 c0) cust out X 216.22 LP 244.82 dual 9598.8
+   w6 ID90179+1*(0|-0 c0.1) ID224845+1*(150|150 c0) ID224848-1*(150|150 c0) cust out X 0 LP 0 dual 9498.8
+   w7 ID90180+1*(562.5|562.04 c0.1) ID224848+1*(150|150 c0) ID224851-1*(150|150 c0) cust out X 562.5 LP 562.04 dual 592.74
+   w8 ID90181+1*(1129.5|1129.5 c0.1) ID224851+1*(150|150 c0) ID224854-1*(150|150 c0) cust out X 1129.5 LP 1129.5 dual 492.36
+   w9 ID90182+1*(1062|947.76 c0.1) ID224854+1*(150|150 c0) ID224857-1*(150|150 c0) cust out X 1062 LP 947.76 dual 392.36
+   w10 ID90183+1*(1003.5|964.43 c0.1) ID224857+1*(150|150 c0) ID224860-1*(150|150 c0) cust out X 1003.5 LP 964.43 dual 292.36
+   w11 ID90184+1*(853.8|1007.6 c0.1) ID224860+1*(150|150 c0) ID224863-1*(150|150 c0) cust out X 853.8 LP 1007.6 dual 192.36
+DC 1056
+   w0 ID224984-1*(0|-0 c0) cust out X 0 LP 0 dual 39988
+   w1 ID92876+1*(0|-0 c0.1) ID224984+1*(0|-0 c0) ID224987-1*(0|-0 c0) cust out X 0 LP 0 dual 29990
+   w2 ID92877+1*(0|0 c0.1) ID224987+1*(0|-0 c0) ID224990-1*(0|-0 c0) cust out X 0 LP 0 dual 19992
+   w3 ID92878+1*(0|-0 c0.1) ID224990+1*(0|-0 c0) ID224993-1*(0|-0 c0) cust out X 0 LP 0 dual 9995.6
+   w4 ID92879+1*(1661.1|1661.1 c0.1) ID224993+1*(0|-0 c0) ID224996-1*(150|150 c0) cust out X 1511.1 LP 1511.1 dual 0.1
+   w5 ID92880+1*(867.39|867.39 c0.1) ID224996+1*(150|150 c0) ID224999-1*(150|150 c0) cust out X 867.39 LP 867.39 dual 0.1
+   w6 ID92881+1*(476.61|476.61 c0.1) ID224999+1*(150|150 c0) ID225002-1*(150|150 c0) cust out X 476.61 LP 476.61 dual 0.1
+   w7 ID92882+1*(541.69|541.69 c0.1) ID225002+1*(150|150 c0) ID225005-1*(150|150 c0) cust out X 541.69 LP 541.69 dual 0.1
+   w8 ID92883+1*(760.94|760.94 c0.1) ID225005+1*(150|150 c0) ID225008-1*(150|150 c0) cust out X 760.94 LP 760.94 dual 0.1
+   w9 ID92884+1*(452.38|452.38 c0.1) ID225008+1*(150|150 c0) ID225011-1*(150|150 c0) cust out X 452.38 LP 452.38 dual 0.1
+   w10 ID92885+1*(479.73|479.73 c0.1) ID225011+1*(150|150 c0) ID225014-1*(150|150 c0) cust out X 479.73 LP 479.73 dual 0.1
+   w11 ID92886+1*(459.36|459.36 c0.1) ID225014+1*(150|150 c0) ID225017-1*(150|150 c0) cust out X 459.36 LP 459.36 dual 0.1
+DC 1057
+   w0 ID225138-1*(0|-0 c0) cust out X 0 LP 0 dual 49313
+   w1 ID95474+1*(0|-0 c0.1) ID225138+1*(0|-0 c0) ID225141-1*(0|-0 c0) cust out X 0 LP 0 dual 39315
+   w2 ID95475+1*(0|0 c0.1) ID225141+1*(0|-0 c0) ID225144-1*(0|-0 c0) cust out X 0 LP 0 dual 29317
+   w3 ID95476+1*(0|-0 c0.1) ID225144+1*(0|-0 c0) ID225147-1*(0|-0 c0) cust out X 0 LP 0 dual 19321
+   w4 ID95477+1*(876|871.73 c0.1) ID225147+1*(0|-0 c0) ID225150-1*(150|150 c0) cust out X 726 LP 721.73 dual 9325.2
+   w5 ID95478+1*(444|451.09 c0.1) ID225150+1*(150|150 c0) ID225153-1*(150|150 c0) cust out X 444 LP 451.09 dual 8846.5
+   w6 ID95479+1*(612|613.63 c0.1) ID225153+1*(150|150 c0) ID225156-1*(150|150 c0) cust out X 612 LP 613.63 dual 8229.3
+   w7 ID95480+1*(768|774.73 c0.1) ID225156+1*(150|150 c0) ID225159-1*(150|150 c0) cust out X 768 LP 774.73 dual 1242.3
+   w8 ID95481+1*(288|273.37 c0.1) ID225159+1*(150|150 c0) ID225162-1*(150|150 c0) cust out X 288 LP 273.37 dual 1142.3
+   w9 ID95482+1*(480|487.44 c0.1) ID225162+1*(150|150 c0) ID225165-1*(150|150 c0) cust out X 480 LP 487.44 dual 1028.2
+   w10 ID95483+1*(288|249 c0.1) ID225165+1*(150|150 c0) ID225168-1*(150|150 c0) cust out X 288 LP 249 dual 908.86
+   w11 ID95484+1*(192|237.42 c0.1) ID225168+1*(150|150 c0) ID225171-1*(150|150 c0) cust out X 192 LP 237.42 dual 808.86
+DC 1058
+   w0 ID225292-1*(0|-0 c0) cust out X 0 LP 0 dual 45037
+   w1 ID98026+1*(0|-0 c0.1) ID225292+1*(0|-0 c0) ID225295-1*(0|-0 c0) cust out X 0 LP 0 dual 35038
+   w2 ID98027+1*(0|0 c0.1) ID225295+1*(0|-0 c0) ID225298-1*(0|-0 c0) cust out X 0 LP 0 dual 25041
+   w3 ID98028+1*(0|-0 c0.1) ID225298+1*(0|-0 c0) ID225301-1*(0|-0 c0) cust out X 0 LP 0 dual 15044
+   w4 ID98029+1*(480|473.81 c0.1) ID225301+1*(0|-0 c0) ID225304-1*(150|150 c0) cust out X 330 LP 323.81 dual 5048.8
+   w5 ID98030+1*(540|531.44 c0.1) ID225304+1*(150|150 c0) ID225307-1*(150|150 c0) cust out X 540 LP 531.44 dual 4497
+   w6 ID98031+1*(450|464.44 c0.1) ID225307+1*(150|150 c0) ID225310-1*(150|150 c0) cust out X 450 LP 464.44 dual 4397
+   w7 ID98032+1*(1062.2|1062.2 c0.1) ID225310+1*(150|150 c0) ID225313-1*(150|150 c0) cust out X 1062.2 LP 1062.2 dual 937.84
+   w8 ID98033+1*(857.83|839.43 c0.1) ID225313+1*(150|150 c0) ID225316-1*(150|150 c0) cust out X 857.83 LP 839.43 dual 855.46
+   w9 ID98034+1*(510|499.28 c0.1) ID225316+1*(150|150 c0) ID225319-1*(150|150 c0) cust out X 510 LP 499.28 dual 755.46
+   w10 ID98035+1*(690|726.34 c0.1) ID225319+1*(150|150 c0) ID225322-1*(150|150 c0) cust out X 690 LP 726.34 dual 655.46
+   w11 ID98036+1*(367.53|360.62 c0.1) ID225322+1*(150|150 c0) ID225325-1*(150|150 c0) cust out X 367.53 LP 360.62 dual 573.35
+DC 1059
+   w0 ID225446-1*(0|-0 c0) cust out X 0 LP 0 dual 30193
+   w1 ID100678+1*(0|-0 c0.1) ID225446+1*(0|-0 c0) ID225449-1*(0|-0 c0) cust out X 0 LP 0 dual 20194
+   w2 ID100679+1*(0|0 c0.1) ID225449+1*(0|-0 c0) ID225452-1*(0|-0 c0) cust out X 0 LP 0 dual 10197
+   w3 ID100680+1*(1712|1712 c0.1) ID225452+1*(0|-0 c0) ID225455-1*(150|150 c0) cust out X 1562 LP 1562 dual 200.1
+   w4 ID100681+1*(504|509.98 c0.1) ID225455+1*(150|150 c0) ID225458-1*(150|150 c0) cust out X 504 LP 509.98 dual 100.1
+   w5 ID100682+1*(1399.7|1393.7 c0.1) ID225458+1*(150|150 c0) ID225461-1*(150|150 c0) cust out X 1399.7 LP 1393.7 dual 0.1
+   w6 ID100683+1*(643.44|643.44 c0.1) ID225461+1*(150|150 c0) ID225464-1*(150|150 c0) cust out X 643.44 LP 643.44 dual 0.1
+   w7 ID100684+1*(379.26|379.26 c0.1) ID225464+1*(150|150 c0) ID225467-1*(150|150 c0) cust out X 379.26 LP 379.26 dual 0.1
+   w8 ID100685+1*(464.25|464.25 c0.1) ID225467+1*(150|150 c0) ID225470-1*(150|150 c0) cust out X 464.25 LP 464.25 dual 0.1
+   w9 ID100686+1*(527.81|527.81 c0.1) ID225470+1*(150|150 c0) ID225473-1*(150|150 c0) cust out X 527.81 LP 527.81 dual 0.1
+   w10 ID100687+1*(826.42|826.42 c0.1) ID225473+1*(150|150 c0) ID225476-1*(150|150 c0) cust out X 826.42 LP 826.42 dual 0.1
+   w11 ID100688+1*(563.76|563.76 c0.1) ID225476+1*(150|150 c0) ID225479-1*(150|150 c0) cust out X 563.76 LP 563.76 dual 0.1
+DC 1060
+   w0 ID225600-1*(0|-0 c0) cust out X 0 LP 0 dual 49689
+   w1 ID103178+1*(0|-0 c0.1) ID225600+1*(0|-0 c0) ID225603-1*(0|-0 c0) cust out X 0 LP 0 dual 39691
+   w2 ID103179+1*(0|0 c0.1) ID225603+1*(0|-0 c0) ID225606-1*(0|-0 c0) cust out X 0 LP 0 dual 29693
+   w3 ID103180+1*(0|-0 c0.1) ID225606+1*(0|-0 c0) ID225609-1*(0|-0 c0) cust out X 0 LP 0 dual 19697
+   w4 ID103181+1*(1161|1155.3 c0.1) ID225609+1*(0|-0 c0) ID225612-1*(150|150 c0) cust out X 1011 LP 1005.3 dual 9701.4
+   w5 ID103182+1*(103.5|92.532 c0.1) ID225612+1*(150|150 c0) ID225615-1*(150|150 c0) cust out X 103.5 LP 92.532 dual 9642.9
+   w6 ID103183+1*(148.5|152.39 c0.1) ID225615+1*(150|150 c0) ID225618-1*(150|150 c0) cust out X 148.5 LP 152.39 dual 9542.9
+   w7 ID103184+1*(742.5|713.95 c0.1) ID225618+1*(150|150 c0) ID225621-1*(150|150 c0) cust out X 742.5 LP 713.95 dual 592.45
+   w8 ID103185+1*(135|134.75 c0.1) ID225621+1*(150|150 c0) ID225624-1*(150|150 c0) cust out X 135 LP 134.75 dual 492.61
+   w9 ID103186+1*(670.5|633.27 c0.1) ID225624+1*(150|150 c0) ID225627-1*(150|150 c0) cust out X 670.5 LP 633.27 dual 392.41
+   w10 ID103187+1*(1008|936.87 c0.1) ID225627+1*(150|150 c0) ID225630-1*(150|150 c0) cust out X 1008 LP 936.87 dual 292.41
+   w11 ID103188+1*(880.61|1017.8 c0.1) ID225630+1*(150|150 c0) ID225633-1*(150|150 c0) cust out X 880.61 LP 1017.8 dual 192.41
+DC 1061
+   w0 ID225754-1*(0|-0 c0) cust out X 0 LP 0 dual 30293
+   w1 ID105777+1*(0|-0 c0.1) ID225754+1*(0|-0 c0) ID225757-1*(0|-0 c0) cust out X 0 LP 0 dual 20294
+   w2 ID105778+1*(0|0 c0.1) ID225757+1*(0|-0 c0) ID225760-1*(0|-0 c0) cust out X 0 LP 0 dual 10297
+   w3 ID105779+1*(616|620 c0.1) ID225760+1*(0|-0 c0) ID225763-1*(150|150 c0) cust out X 466 LP 470 dual 300.1
+   w4 ID105780+1*(1204|1204 c0.1) ID225763+1*(150|150 c0) ID225766-1*(150|150 c0) cust out X 1204 LP 1204 dual 0.1
+   w5 ID105781+1*(724.13|724.13 c0.1) ID225766+1*(150|150 c0) ID225769-1*(150|150 c0) cust out X 724.13 LP 724.13 dual 0.1
+   w6 ID105782+1*(541.46|537.46 c0.1) ID225769+1*(150|150 c0) ID225772-1*(150|150 c0) cust out X 541.46 LP 537.46 dual 0.1
+   w7 ID105783+1*(381.33|381.33 c0.1) ID225772+1*(150|150 c0) ID225775-1*(150|150 c0) cust out X 381.33 LP 381.33 dual 0.1
+   w8 ID105784+1*(655.05|655.05 c0.1) ID225775+1*(150|150 c0) ID225778-1*(150|150 c0) cust out X 655.05 LP 655.05 dual 0.1
+   w9 ID105785+1*(326.5|326.5 c0.1) ID225778+1*(150|150 c0) ID225781-1*(150|150 c0) cust out X 326.5 LP 326.5 dual 0.1
+   w10 ID105786+1*(573.76|573.76 c0.1) ID225781+1*(150|150 c0) ID225784-1*(150|150 c0) cust out X 573.76 LP 573.76 dual 0.1
+   w11 ID105787+1*(412.44|412.44 c0.1) ID225784+1*(150|150 c0) ID225787-1*(150|150 c0) cust out X 412.44 LP 412.44 dual 0.1
+DC 1062
+   w0 ID225908-1*(0|-0 c0) cust out X 0 LP 0 dual 49515
+   w1 ID108274+1*(0|-0 c0.1) ID225908+1*(0|-0 c0) ID225911-1*(0|-0 c0) cust out X 0 LP 0 dual 39516
+   w2 ID108275+1*(0|0 c0.1) ID225911+1*(0|-0 c0) ID225914-1*(0|-0 c0) cust out X 0 LP 0 dual 29519
+   w3 ID108276+1*(0|-0 c0.1) ID225914+1*(0|-0 c0) ID225917-1*(0|-0 c0) cust out X 0 LP 0 dual 19522
+   w4 ID108277+1*(684|706.03 c0.1) ID225917+1*(0|-0 c0) ID225920-1*(150|150 c0) cust out X 534 LP 556.03 dual 9526.9
+   w5 ID108278+1*(504|476.94 c0.1) ID225920+1*(150|150 c0) ID225923-1*(150|150 c0) cust out X 504 LP 476.94 dual 9426.9
+   w6 ID108279+1*(684|694.19 c0.1) ID225923+1*(150|150 c0) ID225926-1*(150|150 c0) cust out X 684 LP 694.19 dual 8156.5
+   w7 ID108280+1*(684|656.79 c0.1) ID225926+1*(150|150 c0) ID225929-1*(150|150 c0) cust out X 684 LP 656.79 dual 1370
+   w8 ID108281+1*(1008|928.33 c0.1) ID225929+1*(150|150 c0) ID225932-1*(150|150 c0) cust out X 1008 LP 928.33 dual 1221
+   w9 ID108282+1*(228|217.02 c0.1) ID225932+1*(150|150 c0) ID225935-1*(150|150 c0) cust out X 228 LP 217.02 dual 1121
+   w10 ID108283+1*(324|337.32 c0.1) ID225935+1*(150|150 c0) ID225938-1*(150|150 c0) cust out X 324 LP 337.32 dual 1021
+   w11 ID108284+1*(528|627.59 c0.1) ID225938+1*(150|150 c0) ID225941-1*(150|150 c0) cust out X 528 LP 627.59 dual 920.98
+DC 1063
+   w0 ID226062-1*(0|-0 c0) cust out X 0 LP 0 dual 45246
+   w1 ID110876+1*(0|-0 c0.1) ID226062+1*(0|-0 c0) ID226065-1*(0|-0 c0) cust out X 0 LP 0 dual 35248
+   w2 ID110877+1*(0|0 c0.1) ID226065+1*(0|-0 c0) ID226068-1*(0|-0 c0) cust out X 0 LP 0 dual 25250
+   w3 ID110878+1*(0|-0 c0.1) ID226068+1*(0|-0 c0) ID226071-1*(0|-0 c0) cust out X 0 LP 0 dual 15254
+   w4 ID110879+1*(795|774.97 c0.1) ID226071+1*(0|-0 c0) ID226074-1*(150|150 c0) cust out X 645 LP 624.97 dual 5258.2
+   w5 ID110880+1*(465|484.53 c0.1) ID226074+1*(150|150 c0) ID226077-1*(150|150 c0) cust out X 465 LP 484.53 dual 5110.2
+   w6 ID110881+1*(225|219.46 c0.1) ID226077+1*(150|150 c0) ID226080-1*(150|150 c0) cust out X 225 LP 219.46 dual 4288.5
+   w7 ID110882+1*(795|822.32 c0.1) ID226080+1*(150|150 c0) ID226083-1*(150|150 c0) cust out X 795 LP 822.32 dual 1068.7
+   w8 ID110883+1*(480|460.84 c0.1) ID226083+1*(150|150 c0) ID226086-1*(150|150 c0) cust out X 480 LP 460.84 dual 968.73
+   w9 ID110884+1*(1230|1237 c0.1) ID226086+1*(150|150 c0) ID226089-1*(150|150 c0) cust out X 1230 LP 1237 dual 854.25
+   w10 ID110885+1*(461.32|452.19 c0.1) ID226089+1*(150|150 c0) ID226092-1*(150|150 c0) cust out X 461.32 LP 452.19 dual 772.06
+   w11 ID110886+1*(273.68|176.63 c0.1) ID226092+1*(150|150 c0) ID226095-1*(150|150 c0) cust out X 273.68 LP 176.63 dual 686.08
+DC 1064
+   w0 ID226216-1*(0|-0 c0) cust out X 0 LP 0 dual 40188
+   w1 ID113273+1*(0|-0 c0.1) ID226216+1*(0|-0 c0) ID226219-1*(0|-0 c0) cust out X 0 LP 0 dual 30190
+   w2 ID113274+1*(0|0 c0.1) ID226219+1*(0|-0 c0) ID226222-1*(0|-0 c0) cust out X 0 LP 0 dual 20192
+   w3 ID113275+1*(0|-0 c0.1) ID226222+1*(0|-0 c0) ID226225-1*(0|-0 c0) cust out X 0 LP 0 dual 10196
+   w4 ID113276+1*(1096|1126.6 c0.1) ID226225+1*(0|-0 c0) ID226228-1*(150|150 c0) cust out X 946 LP 976.61 dual 200.1
+   w5 ID113277+1*(1392|1392 c0.1) ID226228+1*(150|150 c0) ID226231-1*(150|150 c0) cust out X 1392 LP 1392 dual 100.1
+   w6 ID113278+1*(705.29|674.68 c0.1) ID226231+1*(150|150 c0) ID226234-1*(150|150 c0) cust out X 705.29 LP 674.68 dual 0.1
+   w7 ID113279+1*(444.02|444.02 c0.1) ID226234+1*(150|150 c0) ID226237-1*(150|150 c0) cust out X 444.02 LP 444.02 dual 0.1
+   w8 ID113280+1*(427.95|427.95 c0.1) ID226237+1*(150|150 c0) ID226240-1*(150|150 c0) cust out X 427.95 LP 427.95 dual 0.1
+   w9 ID113281+1*(356.71|356.71 c0.1) ID226240+1*(150|150 c0) ID226243-1*(150|150 c0) cust out X 356.71 LP 356.71 dual 0.1
+   w10 ID113282+1*(370.19|370.19 c0.1) ID226243+1*(150|150 c0) ID226246-1*(150|150 c0) cust out X 370.19 LP 370.19 dual 0.1
+   w11 ID113283+1*(628.89|628.89 c0.1) ID226246+1*(150|150 c0) ID226249-1*(150|150 c0) cust out X 628.89 LP 628.89 dual 0.1
+DC 1065
+   w0 ID226370-1*(0|-0 c0) cust out X 0 LP 0 dual 49791
+   w1 ID115823+1*(0|-0 c0.1) ID226370+1*(0|-0 c0) ID226373-1*(0|-0 c0) cust out X 0 LP 0 dual 39793
+   w2 ID115824+1*(0|0 c0.1) ID226373+1*(0|-0 c0) ID226376-1*(0|-0 c0) cust out X 0 LP 0 dual 29795
+   w3 ID115825+1*(0|-0 c0.1) ID226376+1*(0|-0 c0) ID226379-1*(0|-0 c0) cust out X 0 LP 0 dual 19799
+   w4 ID115826+1*(292.5|262.99 c0.1) ID226379+1*(0|-0 c0) ID226382-1*(150|150 c0) cust out X 142.5 LP 112.99 dual 9803.1
+   w5 ID115827+1*(0|-0 c0.1) ID226382+1*(150|150 c0) ID226385-1*(150|150 c0) cust out X 0 LP 0 dual 9703.1
+   w6 ID115828+1*(481.5|485.57 c0.1) ID226385+1*(150|150 c0) ID226388-1*(150|150 c0) cust out X 481.5 LP 485.57 dual 9542.1
+   w7 ID115829+1*(328.5|310.16 c0.1) ID226388+1*(150|150 c0) ID226391-1*(150|150 c0) cust out X 328.5 LP 310.16 dual 592.35
+   w8 ID115830+1*(315|544.5 c0.1) ID226391+1*(150|150 c0) ID226394-1*(150|150 c0) cust out X 315 LP 544.5 dual 492.3
+   w9 ID115831+1*(252|189 c0.1) ID226394+1*(150|150 c0) ID226397-1*(150|150 c0) cust out X 252 LP 189 dual 392.3
+   w10 ID115832+1*(544.5|718.37 c0.1) ID226397+1*(150|150 c0) ID226400-1*(150|150 c0) cust out X 544.5 LP 718.37 dual 292.3
+   w11 ID115833+1*(574.04|252 c0.1) ID226400+1*(150|150 c0) ID226403-1*(150|150 c0) cust out X 574.04 LP 252 dual 192.3
+DC 1066
+   w0 ID226524-1*(0|-0 c0) cust out X 0 LP 0 dual 39988
+   w1 ID117967+1*(0|-0 c0.1) ID226524+1*(0|-0 c0) ID226527-1*(0|-0 c0) cust out X 0 LP 0 dual 29990
+   w2 ID117968+1*(0|0 c0.1) ID226527+1*(0|-0 c0) ID226530-1*(0|-0 c0) cust out X 0 LP 0 dual 19992
+   w3 ID117969+1*(0|-0 c0.1) ID226530+1*(0|-0 c0) ID226533-1*(0|-0 c0) cust out X 0 LP 0 dual 9995.6
+   w4 ID117970+1*(1286.4|1286.4 c0.1) ID226533+1*(0|-0 c0) ID226536-1*(150|150 c0) cust out X 1136.4 LP 1136.4 dual 0.1
+   w5 ID117971+1*(593.95|593.95 c0.1) ID226536+1*(150|150 c0) ID226539-1*(150|150 c0) cust out X 593.95 LP 593.95 dual 0.1
+   w6 ID117972+1*(610.88|610.88 c0.1) ID226539+1*(150|150 c0) ID226542-1*(150|150 c0) cust out X 610.88 LP 610.88 dual 0.1
+   w7 ID117973+1*(536.14|536.14 c0.1) ID226542+1*(150|150 c0) ID226545-1*(150|150 c0) cust out X 536.14 LP 536.14 dual 0.1
+   w8 ID117974+1*(408.9|408.9 c0.1) ID226545+1*(150|150 c0) ID226548-1*(150|150 c0) cust out X 408.9 LP 408.9 dual 0.1
+   w9 ID117975+1*(347.25|347.25 c0.1) ID226548+1*(150|150 c0) ID226551-1*(150|150 c0) cust out X 347.25 LP 347.25 dual 0.1
+   w10 ID117976+1*(345.96|345.96 c0.1) ID226551+1*(150|150 c0) ID226554-1*(150|150 c0) cust out X 345.96 LP 345.96 dual 0.1
+   w11 ID117977+1*(501.59|501.59 c0.1) ID226554+1*(150|150 c0) ID226557-1*(150|150 c0) cust out X 501.59 LP 501.59 dual 0.1
+SAFETY [('ID342354', [('ID223598', np.float64(0.0), np.float64(-0.0)), ('ID223599', np.float64(150.0), np.float64(150.0)), ('ID223600', np.float64(0.0), np.float64(0.0))]), ('ID342355', [('ID223601', np.float64(0.0), np.float64(-0.0)), ('ID223602', np.float64(150.0), np.float64(150.0)), ('ID223603', np.float64(0.0), np.float64(0.0))]), ('ID342356', [('ID223604', np.float64(0.0), np.float64(-0.0)), ('ID223605', np.float64(150.0), np.float64(150.0)), ('ID223606', np.float64(0.0), np.float64(0.0))]), ('ID342357', [('ID223607', np.float64(0.0), np.float64(-0.0)), ('ID223608', np.float64(150.0), np.float64(150.0)), ('ID223609', np.float64(0.0), np.float64(0.0))]), ('ID342358', [('ID223610', np.float64(0.0), np.float64(-0.0)), ('ID223611', np.float64(150.0), np.float64(150.0)), ('ID223612', np.float64(0.0), np.float64(0.0))]), ('ID342359', [('ID223613', np.float64(150.0), np.float64(150.0)), ('ID223614', np.float64(0.0), np.float64(0.0)), ('ID223615', np.float64(0.0), np.float64(0.0))]), ('ID342360', [('ID223616', np.float64(150.0), np.float64(150.0)), ('ID223617', np.float64(0.0), np.float64(0.0)), ('ID223618', np.float64(0.0), np.float64(0.0))]), ('ID342361', [('ID223619', np.float64(150.0), np.float64(150.0)), ('ID223620', np.float64(0.0), np.float64(0.0)), ('ID223621', np.float64(0.0), np.float64(0.0))]), ('ID342362', [('ID223622', np.float64(150.0), np.float64(150.0)), ('ID223623', np.float64(0.0), np.float64(0.0)), ('ID223624', np.float64(0.0), np.float64(0.0))]), ('ID342363', [('ID223625', np.float64(150.0), np.float64(150.0)), ('ID223626', np.float64(0.0), np.float64(0.0)), ('ID223627', np.float64(0.0), np.float64(0.0))]), ('ID342364', [('ID223628', np.float64(150.0), np.float64(150.0)), ('ID223629', np.float64(0.0), np.float64(0.0)), ('ID223630', np.float64(0.0), np.float64(0.0))]), ('ID342365', [('ID223631', np.float64(150.0), np.float64(150.0)), ('ID223632', np.float64(0.0), np.float64(0.0)), ('ID223633', np.float64(0.0), np.float64(0.0))])]
