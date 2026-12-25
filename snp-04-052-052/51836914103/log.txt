@@ -1,0 +1,144 @@
+SUP 989 lot 460 cont []
+SUP 990 lot 640 cont [('ID201', 640.0, 2.067802343517542, 704.0, [('ID203', 2.067802343517542), ('ID338350', 0.0)])]
+SUP 993 lot 620 cont [('ID498', 620.0, 2.806000548414886, 682.0, [('ID500', 2.806000548414886), ('ID338506', 0.0)])]
+SUP 994 lot 56 cont []
+SUP 995 lot 30 cont [('ID905', 30.0, 2.6495382161810994, 32.85000000000001, [('ID907', 2.6495382161810994), ('ID338611', 0.0)]), ('ID908', 30.0, 1.148950601927936, 32.7, [('ID910', 1.148950601927936), ('ID338612', 0.0)])]
+SUP 997 lot 620 cont [('ID1156', 620.0, 2.7697795033454895, 682.0, [('ID1158', 2.7697795033454895), ('ID338714', 0.0)])]
+SUP 998 lot 56 cont []
+SUP 999 lot 30 cont [('ID1555', 30.0, 2.388879672624171, 33.0, [('ID1557', 2.388879672624171), ('ID338818', 0.0)]), ('ID1562', 30.0, 1.3020833199843764, 32.400000000000006, [('ID1564', 1.3020833199843764), ('ID338822', 0.0)])]
+SUP 1001 lot 620 cont [('ID1804', 620.0, 2.393272178247571, 682.0, [('ID1806', 2.393272178247571), ('ID338922', 0.0)])]
+SUP 1002 lot 56 cont []
+SUP 1003 lot 30 cont []
+SUP 1005 lot 620 cont [('ID2466', 620.0, 2.28700677677989, 682.0, [('ID2468', 2.28700677677989), ('ID339130', 0.0)])]
+SUP 1006 lot 56 cont []
+SUP 1007 lot 30 cont [('ID2877', 30.0, 2.0097701214253902, 32.85000000000001, [('ID2879', 2.0097701214253902), ('ID339235', 0.0)]), ('ID2884', 30.0, 2.707945743575692, 32.550000000000004, [('ID2886', 2.707945743575692), ('ID339237', 0.0)])]
+supplier cuts 414
+line sets 1872 Counter({('G', 'L'): 1836, ('L',): 36})
+hull [12.0, 16.5] 1000.0 [125, 90] [2, 2] pts 5582 facets 23 5s
+hull [12.0, 16.5] 1000.0 [125, 90] [2, 2] pts 5582 facets 15 5s
+hull [12.0, 16.5] 520.0 [65, 47] [2, 2] pts 1486 facets 24 6s
+hull [12.0, 16.5] 520.0 [65, 47] [2, 2] pts 1486 facets 16 6s
+hull [9.6, 5.8500000000000005] 1000.0 [156, 256] [2, 2] pts 19827 facets 33 10s
+hull [9.6, 5.8500000000000005] 1000.0 [156, 256] [2, 2] pts 19827 facets 20 12s
+hull [9.6, 5.8500000000000005] 520.0 [81, 133] [2, 2] pts 5312 facets 30 13s
+hull [9.6, 5.8500000000000005] 520.0 [81, 133] [2, 2] pts 5312 facets 20 13s
+hull [15.399999999999999] 1000.0 [97] [2] pts 97 facets 6 13s
+hull [15.399999999999999] 1000.0 [97] [2] pts 97 facets 4 13s
+hull [15.399999999999999] 520.0 [50] [2] pts 50 facets 6 13s
+hull [15.399999999999999] 520.0 [50] [2] pts 50 facets 4 13s
+hull [18.0, 24.0] 1000.0 [83, 62] [2, 2] pts 2544 facets 20 14s
+hull [18.0, 24.0] 1000.0 [83, 62] [2, 2] pts 2544 facets 14 14s
+hull [18.0, 24.0] 520.0 [43, 32] [2, 2] pts 674 facets 18 14s
+hull [18.0, 24.0] 520.0 [43, 32] [2, 2] pts 674 facets 13 14s
+hull [13.600000000000001, 8.1] 1000.0 [110, 185] [2, 2] pts 10067 facets 24 16s
+hull [13.600000000000001, 8.1] 1000.0 [110, 185] [2, 2] pts 10067 facets 17 17s
+hull [13.600000000000001, 8.1] 520.0 [57, 96] [2, 2] pts 2687 facets 23 17s
+hull [13.600000000000001, 8.1] 520.0 [57, 96] [2, 2] pts 2687 facets 17 17s
+hull [20.9] 1000.0 [71] [2] pts 71 facets 6 17s
+hull [20.9] 1000.0 [71] [2] pts 71 facets 4 17s
+hull [20.9] 520.0 [37] [2] pts 37 facets 6 17s
+hull [20.9] 520.0 [37] [2] pts 37 facets 4 17s
+hull [24.0, 31.5] 1000.0 [62, 47] [2, 2] pts 1437 facets 26 17s
+hull [24.0, 31.5] 1000.0 [62, 47] [2, 2] pts 1437 facets 17 18s
+hull [24.0, 31.5] 520.0 [32, 24] [2, 2] pts 376 facets 20 18s
+hull [24.0, 31.5] 520.0 [32, 24] [2, 2] pts 376 facets 14 18s
+hull [17.6, 10.35] 1000.0 [85, 144] [2, 2] pts 6065 facets 29 18s
+hull [17.6, 10.35] 1000.0 [85, 144] [2, 2] pts 6065 facets 19 19s
+hull [17.6, 10.35] 520.0 [44, 75] [2, 2] pts 1613 facets 28 19s
+hull [17.6, 10.35] 520.0 [44, 75] [2, 2] pts 1613 facets 18 19s
+hull [26.400000000000006] 1000.0 [56] [2] pts 56 facets 6 19s
+hull [26.400000000000006] 1000.0 [56] [2] pts 56 facets 4 19s
+hull [26.400000000000006] 520.0 [29] [2] pts 29 facets 6 19s
+hull [26.400000000000006] 520.0 [29] [2] pts 29 facets 4 19s
+hull [30.0, 39.0] 1000.0 [50, 38] [2, 2] pts 922 facets 24 20s
+hull [30.0, 39.0] 1000.0 [50, 38] [2, 2] pts 922 facets 17 20s
+hull [30.0, 39.0] 520.0 [26, 20] [2, 2] pts 241 facets 21 20s
+hull [30.0, 39.0] 520.0 [26, 20] [2, 2] pts 241 facets 14 20s
+hull [21.6, 12.6] 1000.0 [69, 119] [2, 2] pts 4044 facets 21 20s
+hull [21.6, 12.6] 1000.0 [69, 119] [2, 2] pts 4044 facets 15 21s
+hull [21.6, 12.6] 520.0 [36, 61] [2, 2] pts 1072 facets 21 21s
+hull [21.6, 12.6] 520.0 [36, 61] [2, 2] pts 1072 facets 15 21s
+hull [31.900000000000006] 1000.0 [47] [2] pts 47 facets 6 21s
+hull [31.900000000000006] 1000.0 [47] [2] pts 47 facets 4 21s
+hull [31.900000000000006] 520.0 [24] [2] pts 24 facets 6 21s
+hull [31.900000000000006] 520.0 [24] [2] pts 24 facets 4 21s
+warehouse->plant lag {2: 700}
+core ready: supplier cuts 414, hull pool 33950, 21s
+Running HiGHS 1.16.1 (git hash: ae2dc9e): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+strengthened root LP 879843798.6121 rows added 3559
+full root 879843798.6120721 6.2s
+agg stats {'lag2': 328, 'demands': 9861, 'd>cap': 3885, 'd>2cap': 0, 'overlap demands': 9737, 'lag0': 321, 'lag1': 321} groups 121 individual 9737 dropped volume rows 52 model 70924 cols 56987 rows 196116 nnz
+aggregated LP keep=True 879843798.6120735 1.27s 26732
+agg stats {'lag2': 328, 'demands': 9861, 'd>cap': 3885, 'd>2cap': 0, 'lag0': 321, 'lag1': 321} groups 1161 individual 0 dropped volume rows 52 model 28060 cols 20139 rows 81027 nnz
+aggregated LP keep=False 876578227.006071 0.66s 16900
+agg stats {'lag2': 328, 'demands': 9861, 'd>cap': 3885, 'd>2cap': 0, 'overlap demands': 9737, 'lag0': 321, 'lag1': 321} groups 121 individual 9737 dropped volume rows 52 model 70924 cols 56987 rows 196116 nnz
+MIP has 60546 rows; 70924 cols; 228130 nonzeros; 9092 integer variables (4546 binary)
+Coefficient ranges:
+  Matrix  [4e-01, 4e+04]
+  Cost    [1e-01, 1e+08]
+  Bound   [1e+00, 3e+03] (continuous)
+  Bound   [1e+00, 1e+03] (non-continuous)
+  RHS     [1e+00, 7e+05]
+WARNING: Problem has some excessively large costs
+WARNING:    Consider scaling the objective by 1e-3, or setting the user_objective_scale option to -7
+WARNING: Problem has excessively large ratio (1e+15) between max objective coefficient (1e+08) and dual feasibility tolerance (1e-07)
+WARNING:    Improve scaling and/or increase tolerance
+WARNING: Problem is badly scaled, particularly relative to tolerances, which may compromise the speed, accuracy and reliability of solvers in HiGHS
+Presolving model
+60546 rows, 70924 cols, 228130 nonzeros 0s
+38337 rows, 68032 cols, 198753 nonzeros 0s
+36660 rows, 65544 cols, 193706 nonzeros 0s
+Presolve reductions: rows 36660(-23886); columns 65544(-5380); nonzeros 193706(-34424) 
+
+Solving MIP model with:
+   36660 rows
+   65544 cols (4364 binary, 4356 integer, 407 implied int., 56417 continuous, 0 domain fixed)
+   193706 nonzeros
+   Thread count: 2 available cores, 4 logical processors, using up to 4 workers across 4 threads.
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   -5762515742.842 inf                  inf        0      0      0         0     1.3s
+         0       0         0   0.00%   879843798.6121  inf                  inf        0      0      1     26269     2.7s
+ C       0       0         0   0.00%   880121782.1886  1.06653276e+12    99.92%    12028   2056     50     28623     9.7s
+         0       0         0   0.00%   880122731.1158  1.06653276e+12    99.92%     6453   3019     50     29656    15.6s
+         0       0         0   0.00%   880231324.5007  1.06653276e+12    99.92%     6884   3008     50     30152    21.6s
+ L       0       0         0   0.00%   880231330.5067  73397845624.85    98.80%     6961   2462     50     30311   660.1s
+         0       0         0   0.00%   880231330.5067  73397845624.85    98.80%     6961   2462     50     48764   660.1s
+
+Solving report
+  Status            Time limit reached
+  Primal bound      73397845624.8
+  Dual bound        880231330.507
+  Gap               98.8% (tolerance: 1e-05%)
+  P-D integral      659.58
+  Solution status   feasible
+                    73397845624.8 (objective)
+                    2.22044604925e-15 (integrality violation)
+  Timing            660.12
+                    2.92 (Presolve)
+                        MIP    time [calls] = 0.89 [1]
+                        subMIP time [calls] = 2.03 [6]
+                    657.19 (Solve)
+                        MIP    time [calls] = 135.86 [1]
+                        subMIP time [calls] = 521.33 [4]
+                    0.00 (Postsolve)
+                        MIP    time [calls] = 0.00 [1]
+                        subMIP time [calls] = 0.00 [6]
+  Max sub-MIP depth 8
+  Nodes             0
+  Repair LPs        0
+  LP iterations     48764
+                    0 (strong br.)
+                    4042 (separation)
+                    18453 (heuristics)
+aggregated value at incumbent integers 880645913.9779229
+agg MIP dual 880231330.5066965 primal 73397845624.84656
+exact rebuild obj 73397845519.846558 violations 0 []
