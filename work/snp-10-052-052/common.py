@@ -26,7 +26,7 @@ def highs(c, lb, ub, A, lo, hi, integ=None, offset=0.0, **opt):
     if integ is not None and np.any(integ): lp.integrality_ = [highspy.HighsVarType.kInteger if v else highspy.HighsVarType.kContinuous for v in integ]
     h.passModel(lp); return h
 
-def exact_fixed(m, xint, log=print):
+def exact_fixed(m, xint, log=lambda *a: print(*a, flush=True)):
     """Fix integer columns at the integral values xint {j: int}; solve the LP; rebuild the basic solution over Q. Returns full Fraction vector or None."""
     fl = Fl(m); n, k = fl.n, fl.k; t0 = time.time()
     lb = fl.lb.copy(); ub = fl.ub.copy()
@@ -69,30 +69,41 @@ def exact_fixed(m, xint, log=print):
         if len(R[i]) != 1: continue
         (j, a), = R[i].items(); setx(j, (eq[i] - val[i]) / a)
     log('unknown basics', left, 'after peeling', len(unk), time.time() - t0)
-    if unk:                                         # small kernel: sparse exact elimination
-        rows = [[dict(R[i]), eq[i] - val[i]] for i in eq if R[i]]; piv = []
+    if unk:
+        # columns with a single live tight row are determined last; then min-degree elimination on what is left
+        colrows = {j: {i for i, _ in m.col[j] if R[i] is not None and j in R[i]} for j in unk}
+        rows = {i: [dict(R[i]), eq[i] - val[i]] for i in eq if R[i]}; post = []; st = [j for j in unk if len(colrows[j]) == 1]
+        while st:
+            j = st.pop()
+            if j not in colrows or len(colrows[j]) != 1: continue
+            i = next(iter(colrows[j])); d, b = rows.pop(i); post.append((j, d, b)); del colrows[j]
+            for jj in d:
+                if jj in colrows:
+                    colrows[jj].discard(i)
+                    if len(colrows[jj]) == 1: st.append(jj)
+        log('kernel after column peeling', len(colrows), 'rows', len(rows), time.time() - t0)
         import heapq
-        colrows = collections.defaultdict(set)
-        for r, (d, _) in enumerate(rows):
-            for j in d: colrows[j].add(r)
-        done = set()
-        for j in sorted(unk, key=lambda j: len(colrows[j])):
-            cand = [r for r in colrows[j] if r not in done]
-            if not cand: log('singular at', m.cname[j]); continue
-            r = min(cand, key=lambda r: len(rows[r][0])); done.add(r); d, b = rows[r]; a = d[j]
-            for r2 in cand:
-                if r2 == r: continue
-                d2 = rows[r2][0]; f = d2[j] / a
+        hp = [(len(r), j) for j, r in colrows.items()]; heapq.heapify(hp); cnt = 0
+        while hp:
+            dg, j = heapq.heappop(hp)
+            if j not in colrows: continue
+            if dg != len(colrows[j]): heapq.heappush(hp, (len(colrows[j]), j)); continue
+            rs = colrows.pop(j)
+            if not rs: x[j] = F(0); log('undetermined', m.cname[j]); continue
+            i = min(rs, key=lambda i: len(rows[i][0])); d, b = rows.pop(i); a = d[j]; post.append((j, d, b))
+            for jj in d:
+                if jj in colrows: colrows[jj].discard(i)
+            for i2 in rs:
+                if i2 == i: continue
+                d2 = rows[i2][0]; f = d2[j] / a
                 for jj, v in d.items():
                     w = d2.get(jj, 0) - f * v
-                    if w: d2[jj] = w; colrows[jj].add(r2)
-                    else: d2.pop(jj, None); colrows[jj].discard(r2)
-                rows[r2][1] -= f * b
-            piv.append((j, r))
-        for j, r in reversed(piv):
-            d, b = rows[r]; x[j] = (b - sum(v * x[jj] for jj, v in d.items() if jj != j)) / d[j]
-        for j in range(n):
-            if x[j] is None: x[j] = F(0)
+                    if w: d2[jj] = w; colrows.get(jj, set()).add(i2)
+                    else: d2.pop(jj, None); colrows.get(jj, set()).discard(i2)
+                rows[i2][1] -= f * b
+            cnt += 1
+            if cnt % 2000 == 0: log('eliminated', cnt, 'left', len(colrows), time.time() - t0)
+        for j, d, b in reversed(post): x[j] = (b - sum(v * x[jj] for jj, v in d.items() if jj != j)) / d[j]
     log('exact basics done', time.time() - t0)
     return x
 
