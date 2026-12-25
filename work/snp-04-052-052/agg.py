@@ -34,7 +34,14 @@ def build(c, keep_overlap=True, verbose=True):
         used = collections.Counter(t for d in demands.values() for t, _, _ in d); over = any(v > 1 and caps[t][0] is not None for t, v in used.items())
         for i3, parts in demands.items():
             dropr.add(i3); d = m.lo[i3]; assert m.hi[i3] == d
-            pset = {p for _, _, p in parts}; lost = [j for j, _ in s.rows[i3] if j not in pset]; dropc |= set(lost); lc = m.cost[lost[0]]
+            pset = {p for _, _, p in parts}; lost = []
+            for j, _ in s.rows[i3]:
+                if j in pset: continue
+                dropc.add(j); oth = [i for i, _ in m.col[j] if i != i3]
+                if not oth: lost.append(j)
+                else:                                  # served in a week without a sales column: the split row forces it to zero
+                    assert len(oth) == 1 and all(v < 0 for _, v in s.rows[oth[0]]) and m.lo[oth[0]] == m.hi[oth[0]] == 0; dropr.add(oth[0])
+            lc = m.cost[lost[0]]
             reach = tuple(sorted((s.t[ship[t][1]], cp + caps[t][1] + m.cost[ship[t][0]]) for t, cp, _ in parts if t in ship)); capv = {caps[t][0] for t, _, _ in parts}
             assert len(lost) == 1 and len(capv) == 1; capv = capv.pop(); stat['demands'] += 1; stat['d>cap'] += d > capv; stat['d>2cap'] += d > 2 * capv
             if over and keep_overlap: ind.append((dc, k, reach, d, lc, capv)); stat['overlap demands'] += 1
