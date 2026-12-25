@@ -1,0 +1,10 @@
+start -1085085.0912269247
+centres 933
+1s sweep r=3.00 obj=-1085085.091227 done=0 opt=0
+18s sweep r=3.00 obj=-1085085.091227 done=931 opt=931
+42s sweep r=3.50 obj=-1085085.091227 done=932 opt=932
+99s sweep r=4.00 obj=-1085085.091227 done=933 opt=933
+291s sweep r=4.50 obj=-1085085.091227 done=933 opt=929
+613s sweep r=5.00 obj=-1085085.091227 done=933 opt=923
+1196s sweep r=5.50 obj=-1085085.091227 done=933 opt=913
+final -1085085.0912269247
