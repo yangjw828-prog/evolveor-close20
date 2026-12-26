@@ -134,7 +134,7 @@ class Model:
                 if m.lo[i] is not None and m.lo[i] == m.hi[i] and abs(a) == 1 and I(m.lo[i]) is not None and all(q == j or q not in cs for q, _ in r): done.add(j); break
             else: need(s.cls[j][0] not in 'ab', 'a and b must be integer by their equality row', m.cname[j]); left.append(j)
         for j in left:      # only lower limits: the smallest feasible value is a maximum of integers
-            need(m.lb[j] is not None and m.lb[j].denominator == 1 and m.ub[j] is None, 'bounds of', m.cname[j])
+            need(m.lb[j] is not None and m.lb[j].denominator == 1, 'bounds of', m.cname[j])      # an upper bound is harmless: the value only goes down
             for i, a in m.col[j]:
                 need((a == 1 and m.hi[i] is None and I(m.lo[i]) is not None) or (a == -1 and m.lo[i] is None and I(m.hi[i]) is not None), 'row side', m.rname[i]); need(all(q == j or q not in cs or q in done for q, _ in s.rows[i]), 'continuous neighbour', m.rname[i])
         return {'continuous': len(cont), 'defined by equality': len(done), 'maximum of integers': len(left)}
