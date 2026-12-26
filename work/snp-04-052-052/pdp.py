@@ -27,7 +27,7 @@ class Near:
         if key not in z.dem: z.dem[key] = dpu.Demand(z.e, z.b, p, k)
         if key not in z.cur or not np.array_equal(z.cur[key][0], a): z.cur[key] = (a, z.dem[key].curve(a)[1])
         D = z.dem[key]; out = z.cur[key][1]; g = [-v for v in dpu.GRID[::-1]] + [0] + dpu.GRID; yf = z.yf[p * 5 + k]; xs = np.arange(-half, half + 1); r = np.zeros((52, len(xs)))
-        for t in range(52): v = np.r_[out[t][:len(dpu.GRID)], 0, out[t][len(dpu.GRID):]]; r[t] = np.where(xs < g[0], 1e18, np.interp(xs, g, v)) - D.size * xs * (yf[t] - yf[t + 1])
+        for t in range(52): v = np.r_[out[t][:len(dpu.GRID)], 0, out[t][len(dpu.GRID):]]; r[t] = np.where(xs < g[0], 1e18, np.interp(xs, g, v)) + D.size * xs * (yf[t] - yf[t + 1])
         return r
     def cells(z, p, t, prods, tot):
         ls = [l for l in z.b.line[p, t] if l['prods'] == prods]; tb = []

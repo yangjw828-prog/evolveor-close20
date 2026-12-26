@@ -5,6 +5,10 @@ New cut types, each reduced to linear inequalities that are proved by explicit m
        r*sum(ints) + v + v0 >= r*k      (sum >= k: clear;  sum <= k-1: v + v0 >= u - a*sum = r + a(k-1-sum) >= r(k - sum))
   cg:  {"use":{int col:coef >= 0}, "R":r, "g":g, "cert":mult}   cert proves  sum use x <= r;  x >= 0 integer, hence sum floor(use/g) x <= floor(r/g)
   expr: {"expr":{int col:integer}}   free row, only used for branching
+  dp:  {"coef":{col:a}, "rhs":r, "first":t0, "lines":[[week, [int cols]]], "raws":[{"bom":[rows by week], "wh":[rows by week], "lag":k}]}
+       proves sum a x >= r for one plant. Line part: every integer point of a line pays its cheapest overtime / underload at the prices a. Component part: the sum of the
+       balance rows up to week t reads  stock = lot*N - usage(cumulative batches) - const, N integer, stock >= 0, so stock >= (-usage-const) mod lot.
+       The minimum over all integer sequences is found by a programme over the residues of the usage (start: zero in week 0, any residue if t0 > 0).
 Blocks: rows in the coupling set keep fixed multipliers. Every other row must have all its columns in a single block. Then
   minimum >= offset + sum_{coupling} y*side + sum_blocks min over the leaves of the block's branching tree of the leaf value."""
 import sys, os, math
@@ -37,11 +41,110 @@ class Checker(check_strong.Strong):
             if g <= 0 or any(x < 0 or not m.isint[j] or m.lb[j] is None or m.lb[j] < 0 for j, x in use.items()): raise Bad('cg shape')
             if s.lower({j: -x for j, x in use.items()}, q['cert']) < -R: raise Bad('cg base row not proved ' + c['name'])
             return s.push(c['name'], {j: F(-math.floor(x / g)) for j, x in use.items()}, F(-math.floor(R / g)))
+        if 'dp' in c:
+            q = c['dp']; a = {m.cid[n]: F(x) for n, x in q['coef'].items()}; r = F(q['rhs']); v = s.programme(a, q)
+            if v < r: raise Bad('programme value %s below the claimed %s in %s' % (float(v), float(r), c['name']))
+            return s.push(c['name'], a, r)
         if 'expr' in c:
             e = {m.cid[n]: F(x) for n, x in c['expr'].items()}
             if not all(m.isint[j] and x.denominator == 1 for j, x in e.items()): raise Bad('expression not integral')
             return s.push(c['name'], e, None)
         return super().add_cut(c)
+    def linepoints(s, ints, a):
+        """[(point, cheapest cost)] of one line in one week, all numbers exact"""
+        m = s.m; rows = [i for i in {i for j in ints for i, _ in m.col[j]} if set(ints) == {q for q in s.rows[i] if m.isint[q]} and len(s.rows[i]) == len(ints) + 1 and i < len(m.rname) and all(m.ub[q] != 1 for q in s.rows[i])]; side = []; rng = []; used = set(ints)
+        for i in rows:
+            (o, z), = [(q, z) for q, z in s.rows[i].items() if q not in ints]
+            if m.lb[o] != 0 or a.get(o, F(0)) < 0: raise Bad('line slack')
+            up = m.hi[i] is not None
+            if up == (m.lo[i] is not None) or (z < 0) != up: raise Bad('line row')
+            side.append((up, m.hi[i] if up else m.lo[i], [s.rows[i][j] for j in ints], abs(z), m.ub[o], a.get(o, F(0)))); used.add(o)
+        for j in ints:
+            if m.lb[j] != 0 or m.ub[j] is None: raise Bad('line bounds')
+            w = s.semicont(j); rng.append([v for v in range(int(m.ub[j]) + 1) if v == 0 or v >= w])
+        D = math.lcm(*[x.denominator for _, b, co, z, ub, c in side for x in co + [b, z, ub or F(0), c / z]], *[a.get(j, F(0)).denominator for j in ints]); I = lambda x: int(x * D); out = []; aj = [I(a.get(j, F(0))) * D for j in ints]; sd = [(up, I(b), [I(x) for x in co], None if ub is None else ub * z * D, I(c / z)) for up, b, co, z, ub, c in side]
+        for p in check_strong.itertools.product(*rng):
+            t = sum(x * y for x, y in zip(aj, p)); ok = True
+            for up, b, co, ub, c in sd:
+                act = sum(x * y for x, y in zip(co, p)); miss = max(0, act - b if up else b - act)
+                if ub is not None and miss > ub: ok = False; break
+                t += c * miss
+            if ok: out.append((p, t))
+        return out, D * D, used
+    def programme(s, a, q):
+        m = s.m; t0 = q['first']; lines = [(w, [m.cid[n] for n in I]) for w, I in q['lines']]; week = {}; paid = set(); SC = 10 ** 6; T1 = max(w for w, _ in lines) + 1; raws = []; fixed = {}; before = {}
+        for w, I in lines:
+            for j in I:
+                if j in week: raise Bad('batch column twice')
+                week[j] = w
+        def fix(j):
+            if j not in fixed: v = [m.lo[i] / z for i, z in m.col[j] if len(s.rows[i]) == 1 and m.lo[i] is not None and m.lo[i] == m.hi[i]]; fixed[j] = v[0] if v else m.lb[j] if m.lb[j] is not None and m.lb[j] == m.ub[j] else None
+            return fixed[j]
+        for r in q['raws']:
+            bom = [s.id[n] for n in r['bom']]; wh = [s.id[n] for n in r['wh']]; agg = {}; R = F(0); st = {}
+            if any(i >= len(m.rname) or m.lo[i] != m.hi[i] for i in bom + wh) or len(set(bom + wh)) != len(bom + wh): raise Bad('balance rows')
+            for t in range(T1):
+                for i in [bom[t]] + ([wh[t - r['lag']]] if t >= r['lag'] else []):
+                    R += m.lo[i]
+                    for j, z in s.rows[i].items(): agg[j] = agg.get(j, F(0)) + z
+                if t < t0: continue
+                lot = None; use = {}; stock = []; C = R
+                for j, z in agg.items():
+                    if not z: continue
+                    if fix(j) is not None: C -= z * fix(j)
+                    elif m.isint[j] and z > 0:
+                        if lot not in (None, z): raise Bad('two lot sizes')
+                        lot = z
+                    elif m.isint[j]:
+                        if j in week and week[j] <= t: use[j] = -z
+                        elif t0 == 0 or j in week: raise Bad('usage of a batch column outside the programme')
+                        elif t == T1 - 1: before.setdefault(j, {})[len(raws)] = -z
+                    elif z == -1 and m.lb[j] == 0: stock.append(j)
+                    else: raise Bad('unexpected column in the balance')
+                if any(j not in use for j in week if week[j] <= t and any(i in bom[:t + 1] for i, _ in m.col[j])): raise Bad('batch column lost')
+                if C.denominator != 1 or (lot is not None and lot.denominator != 1) or any(x.denominator != 1 for x in use.values()): raise Bad('fractional balance')
+                price = min(a.get(j, F(0)) for j in stock)
+                if price < 0: raise Bad('negative stock price')
+                if paid & set(stock) or set(stock) & set(week): raise Bad('stock column twice')
+                st[t] = (int(lot) if lot else None, int(C), math.floor(price * SC), use); paid |= set(stock)
+            raws.append(st)
+        lots = [next(x[0] for x in st.values() if x[0]) for st in raws]; usage = {j: tuple(int(next((x[3][j] for t, x in sorted(st.items()) if j in x[3]), 0)) for st in raws) for j in week}
+        for st, L, z in zip(raws, lots, range(9)):
+            if any(x[0] not in (None, L) or any(usage[j][z] != v for j, v in x[3].items()) for x in st.values()): raise Bad('changing usage')
+        gens = sorted(set(usage.values())); n = math.lcm(*[L // math.gcd(L, *[u[z] for u in gens]) for z, L in enumerate(lots)]); idx = {(0,) * len(lots): 0}; todo = [(0,) * len(lots)]      # all reachable residue vectors, long cycles of one generator stored contiguously
+        order = lambda u: math.lcm(*[L // math.gcd(L, x) for L, x in zip(lots, u)]); lead = max(gens, key=order); N = order(lead); step = lambda v, u, k=1: tuple((x + k * y) % L for x, y, L in zip(v, u, lots)); where = {}; reps = []; stack = [(0,) * len(lots)]
+        while stack:
+            v = stack.pop()
+            if v in where: continue
+            c = len(reps); reps.append(v); w = v
+            for k in range(N): where[w] = (c, k); w = step(w, lead)
+            stack += [step(v, u) for u in gens]
+        for j, x in before.items():                            # earlier batches: their usage must stay inside the listed residues
+            if any(v.denominator != 1 for v in x.values()) or tuple(int(x.get(z, 0)) % L for z, L in enumerate(lots)) not in where: raise Bad('earlier batch leaves the residue group')
+        res = np.zeros((len(reps), N, len(lots)), np.int64)
+        for v, (c, k) in where.items(): res[c, k] = v
+        BIG = 1 << 60; V = np.zeros((len(reps), N), np.int64); base = F(0); alla = set()
+        for t in range(T1 - 1, t0 - 1, -1):
+            for z, st in enumerate(raws):
+                L, C, price, use = st[t]; L = lots[z]; V += price * ((-res[:, :, z] - C) % L) if st[t][0] else 0          # before any lot can arrive no stock is claimed
+            for w, I in lines:
+                if w != t: continue
+                pts, D, used = s.linepoints(I, a)
+                if alla & used: raise Bad('line column twice')
+                alla |= used; mn = min(c for _, c in pts); base += F(mn, D); P = sorted((((c - mn) * SC) // D, p) for p, c in pts); lo = int(V.min()); B = np.full_like(V, BIG); top = BIG
+                for x, (c, p) in enumerate(P):
+                    if c + lo >= top: break
+                    sh = (0,) * len(lots)
+                    for j, k in zip(I, p): sh = step(sh, usage[j], k)
+                    for g, v in enumerate(reps):
+                        h, k = where[step(v, sh)]; A = V[h]; np.minimum(B[g, :N - k], A[k:] + c, out=B[g, :N - k])
+                        if k: np.minimum(B[g, N - k:], A[:k] + c, out=B[g, N - k:])
+                    if x % 16 == 15: top = int(B.max())
+                V = B
+        if set(a) - alla - paid: bad = [j for j in set(a) - alla - paid if a[j] < 0 or m.lb[j] is None or m.lb[j] < 0]; 
+        else: bad = []
+        if bad: raise Bad('coefficient on a foreign column')
+        return base + F(int(V[0, 0] if t0 == 0 else V.min()), SC)
     def blocks(s, coupling, y, blockof):
         """fix the multipliers y (row index -> fraction) on the coupling rows; blockof[j] = block of column j. Returns the constant part."""
         m = s.m; n = len(m.cname); coupling = set(coupling); s.of = blockof; base = m.offset; s.red = list(m.cost); s.rb = [-1] * len(s.rows)

@@ -33,6 +33,7 @@ def cutspec(e, ck, q):
         cols = {j for j in cols if not m.isint[j] or j in d}; a = certificate(m, ck, {**v, **{j: r['size'] for j in ints}}, cols); b = certificate(m, ck, v, {j for j in v} | {j2 for j in v for i, _ in m.col[j] for j2, _ in s.rows[i] if not m.isint[j2]})
         if a is None or b is None or a[0] + v0 < U or b[0] + v0 < 0: raise Bad('no certificate for %s: %s %s need %s %s' % (tag, a and float(a[0] + v0), b and float(b[0] + v0), float(U), 0))
         st = lambda z: {k: str(x) for k, x in z.items()}; return {'name': tag, 'mir': {'ints': [nm[j] for j in ints], 'size': str(r['size']), 'v': {nm[j]: str(x) for j, x in v.items()}, 'v0': str(v0), 'U': str(U), 'cert': st(a[1]), 'cert0': st(b[1])}}
+    if tag[0] == 'D': return dict(name=tag, dp=dpspec(e, d, lo, tag))
     if tag[0] == 'U':
         kb, t, g = tag[1:].split(','); kb = int(kb); t = int(t); g = F(g); r = next(r for r in usecut.info(c) if r['kb'] == kb); use = {j: x for w in r['use'] if w <= t for j, x in r['use'][w]}; R = r['lot'] * r['N'][t]; cols = set(use)
         for ch in (r['kb'], r['kw'], r['ks']):
@@ -41,6 +42,11 @@ def cutspec(e, ck, q):
         if a is None or a[0] < -R: raise Bad('no certificate for %s: %s need %s' % (tag, a and float(a[0]), float(-R)))
         return {'name': tag, 'cg': {'use': {nm[j]: str(x) for j, x in use.items()}, 'R': str(R), 'g': str(g), 'cert': {k: str(x) for k, x in a[1].items()}}}
     return {'name': 'HULL%d' % q, 'hull': {nm[j]: str(v) for j, v in d.items()}, 'lo': str(lo)}
+def dpspec(e, d, lo, tag):
+    m = e.m; s = e.c.s; p = int(tag[1:].split(',')[0])
+    if not hasattr(dpspec, 'b'): import blocks; dpspec.b = blocks.Blocks(e, False)
+    b = dpspec.b; ln = [(t, l) for t in range(52) for l in b.line[p, t] if l['prods'] != (2, 3) and any(j in d for j in l['ints'] + (l['o'],) + ((l['u'],) if l['u'] is not None else ()))]; w = [t for t, _ in ln]; t0 = min(w); t1 = max(w) + 1; ln = [(t, l) for t in range(t0, t1) for l in b.line[p, t] if l['prods'] != (2, 3)]
+    return {'coef': {m.cname[j]: str(v) for j, v in d.items()}, 'rhs': str(lo), 'first': t0, 'lines': [[t, [m.cname[j] for j in l['ints']]] for t, l in ln], 'raws': [{'bom': [m.rname[i] for i in s.chains[r['kb']]], 'wh': [m.rname[i] for i in s.chains[r['kw']]], 'lag': 2} for r in b.raw[p]]}
 def addall(e, ck, save=None):
     """all engine cuts and branching expressions; returns engine row -> checker row"""
     m = e.m; M = e.M; mp_ = {i: i for i in range(M)}; certificate.cut = collections.defaultdict(list); certificate.name = list(m.rname); T0 = time.time(); kinds = collections.Counter(); specs = []
