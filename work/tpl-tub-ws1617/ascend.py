@@ -9,7 +9,7 @@ class Master:
         if key in s.seen: return 0
         s.seen.add(key)
         if st: J = np.array(C.scols[k[1]])[list(x)] if len(x) else np.zeros(0, int); s.c.append(0.); s.x.append((J, np.ones(len(J))))
-        else: q = np.flatnonzero(x); J = C.cols[k]; s.c.append(float(C.cost[J] @ x)); s.x.append((J[q], x[q]))
+        else: q = np.flatnonzero(x); J = s.E.J[k]; s.c.append(float(C.cost[J] @ x)); s.x.append((J[q], x[q]))
         s.k.append(k); s.age.append(0); s.lam = np.r_[s.lam, 0.]; s.G = None; return 1
     def prune(s, amax):
         k = [i for i in range(len(s.k)) if s.age[i] < amax and (not isinstance(s.k[i], tuple) or s.k[i][1] in s.E.ep)]; s.k = [s.k[i] for i in k]; s.c = [s.c[i] for i in k]; s.x = [s.x[i] for i in k]; s.age = [s.age[i] for i in k]; s.lam = s.lam[k]; s.seen = set(); s.G = None
@@ -43,7 +43,7 @@ def ascend(C, E, y, say, left, t=.003, iters=10**6, target=np.inf, store=None, M
     """returns best y, value, master (its lam gives a convex primal point)"""
     f, o = E.ev(y); M = M or Master(C, E); val = {v: q[0] for v, q in o.items()}
     if not M.k:
-        for v in C.vs: M.add(v, C.inc[C.cols[v]])
+        for v in E.J: M.add(v, C.inc[E.J[v]])
         for h in E.hard: M.add(('s', h), [i for i, j in enumerate(C.scols[h]) if C.inc[j] > .5])
     for v, (m, p) in o.items(): [M.add(v, x) for _, x in p]
     yh, ph = y, f; null = 0; hist = [ph]; say('start %.4f' % ph, 'slow', sorted(((round(a, 1), v, E.nl[v]) for v, a in E.tim.items()), reverse=True)[:6])
@@ -61,7 +61,7 @@ def ascend(C, E, y, say, left, t=.003, iters=10**6, target=np.inf, store=None, M
         if it % harden == 0 or it == 1 and not E.hard:
             E.ev(yh); g, U = E.exact(yh); new = {h: U[h] for h, q in g.items() if q > 2e-3}; say('students with an integer gain', len(g), 'sum %.3f' % sum(g.values()), 'new', len(new))
             if new:
-                yh = rnd(E.harden(yh, new)); M.G = None; ph, o = E.ev(yh); val = {v: q[0] for v, q in o.items()}; say('hard students', len(E.hard), 'phi %.4f' % ph)
+                yh = rnd(E.harden(yh, new)); M.G = None; M.prune(10**9); ph, o = E.ev(yh); val = {v: q[0] for v, q in o.items()}; say('hard students', len(E.hard), 'phi %.4f' % ph)
                 for h in new: M.add(('s', h), [i for i, j in enumerate(C.scols[h]) if C.inc[j] > .5])
                 for v, (m, p) in o.items(): [M.add(v, x) for _, x in p]
                 continue

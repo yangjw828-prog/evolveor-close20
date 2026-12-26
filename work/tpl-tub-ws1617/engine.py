@@ -134,7 +134,7 @@ def worker(conn, C, vs, lb, ub):
 class Engine:
     """Coupling: room rows and cliques of ordinary students (multipliers <= 0); for hard students x_course = x_student (free multipliers)."""
     def __init__(s, C, lb, ub, nw=4, hard=()):
-        s.C = C; load = [0.] * nw; s.part = [[] for _ in range(nw)]; s.nw = nw; s.hard = []
+        s.C = C; s.J = C.cols; load = [0.] * nw; s.part = [[] for _ in range(nw)]; s.nw = nw; s.hard = []
         for v in sorted(C.vs, key=lambda v: -w8(C, v)): i = int(np.argmin(load)); s.part[i].append(v); load[i] += w8(C, v)
         s.p = []
         for vs in s.part: a, b = mp.Pipe(); q = mp.Process(target=worker, args=(b, C, vs, lb, ub), daemon=True); q.start(); s.p.append(a)
