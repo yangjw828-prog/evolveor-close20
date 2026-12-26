@@ -42,9 +42,12 @@ def proj(L, idx, n):
 def ascend(C, E, y, say, left, t=.003, iters=10**6, target=np.inf, store=None, M=None, stall=.03, harden=15):
     """returns best y, value, master (its lam gives a convex primal point)"""
     f, o = E.ev(y); M = M or Master(C, E); val = {v: q[0] for v, q in o.items()}
-    if not M.k:
-        for v in E.J: M.add(v, C.inc[E.J[v]])
-        for h in E.hard: M.add(('s', h), [i for i, j in enumerate(C.scols[h]) if C.inc[j] > .5])
+    E.M = M; lb0, ub0 = getattr(E, 'lb', C.lb), getattr(E, 'ub', C.ub); inn = (C.inc >= lb0) & (C.inc <= ub0)
+    def seed(ks):
+        for v in ks:
+            J = np.array(C.scols[v[1]]) if isinstance(v, tuple) else E.J[v]
+            if inn[J].all(): M.add(v, [i for i, j in enumerate(J) if C.inc[j] > .5] if isinstance(v, tuple) else C.inc[J])
+    if not M.k: seed(list(E.J) + [('s', h) for h in E.hard])
     for v, (m, p) in o.items(): [M.add(v, x) for _, x in p]
     yh, ph = y, f; null = 0; hist = [ph]; say('start %.4f' % ph, 'slow', sorted(((round(a, 1), v, E.nl[v]) for v, a in E.tim.items()), reverse=True)[:6])
     for it in range(1, iters + 1):
@@ -62,7 +65,7 @@ def ascend(C, E, y, say, left, t=.003, iters=10**6, target=np.inf, store=None, M
             E.ev(yh); g, U = E.exact(yh); new = {h: U[h] for h, q in g.items() if q > 2e-3}; say('students with an integer gain', len(g), 'sum %.3f' % sum(g.values()), 'new', len(new))
             if new:
                 yh = rnd(E.harden(yh, new)); M.G = None; M.prune(10**9); ph, o = E.ev(yh); val = {v: q[0] for v, q in o.items()}; say('hard students', len(E.hard), 'phi %.4f' % ph)
-                for h in new: M.add(('s', h), [i for i, j in enumerate(C.scols[h]) if C.inc[j] > .5])
+                seed([('s', h) for h in new])
                 for v, (m, p) in o.items(): [M.add(v, x) for _, x in p]
                 continue
         if store and it % 5 == 0: store(yh, ph, t)
@@ -70,6 +73,12 @@ def ascend(C, E, y, say, left, t=.003, iters=10**6, target=np.inf, store=None, M
         if ph >= target or pred < stall: break
     if store: store(yh, ph, t)
     return yh, ph, val, M, t
+def primal(C, M):
+    """convex combination of the atoms: course columns only"""
+    X = np.zeros(C.n)
+    for k, (j, x), l in zip(M.k, M.x, M.lam):
+        if l > 1e-9 and not isinstance(k, tuple): X[j] += l * x
+    return X
 def load_start(f, C, E):
     z = np.load(f); full = np.zeros(C.m); full[np.flatnonzero(C.coup)[z['i']]] = z['v']; E.setup([int(h) for h in z['hard']]); y = np.zeros(len(E.hi)); y[:E.nR] = full[E.R]; y[E.nR:] = z['u']; return y
 def save_start(f, C, E, y, **kw):

@@ -112,11 +112,11 @@ def load3(f, C, E):
     for h in hard: z[E.ep[h][0]:E.ep[h][1]] = U[h]
     return z
 if __name__ == '__main__':
-    ap = argparse.ArgumentParser(); ap.add_argument('model'); ap.add_argument('out'); ap.add_argument('--minutes', type=float); ap.add_argument('--resume'); ap.add_argument('--start', default='best_b.npz'); ap.add_argument('--sets', required=True); ap.add_argument('--t', type=float, default=.01); ap.add_argument('--tl', type=float, default=200); ap.add_argument('--tol', type=float, default=.03); ap.add_argument('--harden', type=int, default=12); ap.add_argument('--fix', default=''); ap.add_argument('--fmin', type=int, default=16000); ap.add_argument('--cut', type=float, default=0); ap.add_argument('--every', type=float, default=1500)
+    ap = argparse.ArgumentParser(); ap.add_argument('model'); ap.add_argument('out'); ap.add_argument('--minutes', type=float); ap.add_argument('--resume'); ap.add_argument('--start', default='best_b.npz'); ap.add_argument('--sets', required=True); ap.add_argument('--t', type=float, default=.01); ap.add_argument('--tl', type=float, default=200); ap.add_argument('--tol', type=float, default=.03); ap.add_argument('--harden', type=int, default=12); ap.add_argument('--fix', default=''); ap.add_argument('--fmin', type=int, default=16000); ap.add_argument('--cut', type=float, default=0); ap.add_argument('--every', type=float, default=1500); ap.add_argument('--t1', type=float, default=0)
     a = ap.parse_args(); t0 = time.time(); left = lambda: a.minutes * 60 - (time.time() - t0); say = lambda *z: print('%6.0fs' % (time.time() - t0), *z, flush=True); os.makedirs('out', exist_ok=True)
     C = core.slim(core.strengthen(core.get(a.model))); f = a.start
     if os.path.exists('prev/core.xz'): __import__('shutil').copy('prev/core.xz', 'out/core.xz')
-    if os.path.exists('prev/best_y.npz'): f = 'prev/best_y.npz'; a.t = float(np.load(f)['t'])
+    if os.path.exists('prev/best_y.npz'): f = 'prev/best_y.npz'; a.t = a.t1 or float(np.load(f)['t'])
     elif not os.path.exists(f): f = os.path.join(os.path.dirname(os.path.abspath(__file__)), f)
     lb, ub = C.lb.copy(), C.ub.copy()
     if a.fix:
@@ -124,7 +124,7 @@ if __name__ == '__main__':
     sets = [[int(q) for q in s.split(',')] for s in a.sets.split('/')] if a.sets != '-' else []; 
     if 'n0' in np.load(f).files: z = np.load(f); k = np.flatnonzero(C.typ == 'n'); lb[k] = np.maximum(lb[k], z['n0']); ub[k] = np.minimum(ub[k], z['n1']); q = C.links[ub[C.links[:, 1]] == 0]; ub[q[:, 0]] = 0
     E = Engine3(C, sets, lb, ub, os.cpu_count(), a.tl, a.tol, fmin=a.fmin); y = load3(f, C, E); say('rows', len(E.hi), 'hard students', len(E.hard), 'blocks', len(E.bl), 'parts', [len(p) for p in E.part])
-    def store(y, ph, t): k = C.typ == 'n'; ascend.save_start('out/best_y.npz', C, E, y, phi=ph, t=t, n0=E.lb[k], n1=E.ub[k]); json.dump({'best_float_bound': ph, 'U': C.U, 't': t, 'sets': sets, 'sec': {str(k): round(v, 1) for k, v in E.tim.items() if v > 10}}, open('out/progress.json', 'w'))
+    def store(y, ph, t): X = ascend.primal(C, E.M); q = np.flatnonzero(X > 1e-6); np.savez_compressed('out/primal.npz', j=q.astype(np.int32), x=X[q].astype(np.float32), phi=ph); k = C.typ == 'n'; ascend.save_start('out/best_y.npz', C, E, y, phi=ph, t=t, n0=E.lb[k], n1=E.ub[k]); json.dump({'best_float_bound': ph, 'U': C.U, 't': t, 'sets': sets, 'sec': {str(k): round(v, 1) for k, v in E.tim.items() if v > 10}}, open('out/progress.json', 'w'))
     sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'tools')); import mps
     json.dump({'model_sha256': mps.sha256(a.model), 'cuts': [], 'tree': {'mult': {}}}, open('out/out.json', 'w'))      # placeholder so that follow-up runs start
     M = None; t = a.t
