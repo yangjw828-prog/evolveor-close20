@@ -1,0 +1,18 @@
+    47s cliques 163996 with several options of one course 33534 rows 340960
+    48s U 121064.0 incumbent satisfies all clique rows
+    48s coupling rows Counter({'clq': 163996, 'room': 677})
+    49s links 345997
+   418s LP ipm HighsModelStatus.kOptimal 120779.0655 369s
+   419s round 1 LP 120779.0655
+   423s links added 1897
+   871s LP ipm HighsModelStatus.kOptimal 120882.4676 447s
+   871s round 2 LP 120882.4676
+   874s links added 1024
+  1275s LP ipm HighsModelStatus.kOptimal 120940.4967 402s
+  1275s round 3 LP 120940.4967
+  1277s links added 660
+  1722s LP ipm HighsModelStatus.kOptimal 120976.5414 445s
+  1722s round 4 LP 120976.5414
+  1723s links added 373
+  1772s LAGRANGE 121016.39 best 121016.39 U 121064.0 cuts 20
+   gain v:gain/unsolved gap/time 176:10.15/0.00/9 134:6.18/0.00/20 147:5.08/0.00/1 187:2.84/0.00/8 146:2.65/0.00/2 122:2.09/0.00/1 186:1.90/0.00/26 184:1.80/0.00/49 209:1.61/0.00/13 121:1.56/0.00/1 185:1.01/0.00/2 152:0.60/0.00/2 161:0.59/0.00/2 129:0.50/0.00/1 120:0.50/0.00/3 180:0.29/0.00/1 177:0.22/0.00/1 153:0.19/0.00/2 126:0.06/0.00/2 206:0.03/0.00/2
