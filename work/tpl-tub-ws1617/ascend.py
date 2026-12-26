@@ -78,7 +78,10 @@ def rnd(y): y = np.round(y * 2**20) / 2**20; y[np.abs(y) < 1e-7] = 0; return y
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(); ap.add_argument('model'); ap.add_argument('out'); ap.add_argument('--minutes', type=float); ap.add_argument('--resume'); ap.add_argument('--start', default='start1.npz'); ap.add_argument('--t', type=float, default=.003); ap.add_argument('--iters', type=int, default=10**6); ap.add_argument('--harden', type=int, default=15); ap.add_argument('--fixn', default='')
     a = ap.parse_args(); t0 = time.time(); left = lambda: a.minutes * 60 - (time.time() - t0); say = lambda *z: print('%6.0fs' % (time.time() - t0), *z, flush=True); os.makedirs('out', exist_ok=True)
-    C = core.slim(core.strengthen(core.get(a.model))); f = a.start if os.path.exists(a.start) else os.path.join(os.path.dirname(os.path.abspath(__file__)), a.start)
+    C = core.slim(core.strengthen(core.get(a.model)))
+    if os.path.exists('prev/core.xz'): __import__('shutil').copy('prev/core.xz', 'out/core.xz')
+    if os.path.exists('prev/best_y.npz'): a.start = 'prev/best_y.npz'; a.t = float(np.load(a.start)['t'])
+    f = a.start if os.path.exists(a.start) else os.path.join(os.path.dirname(os.path.abspath(__file__)), a.start)
     lb, ub = C.lb.copy(), C.ub.copy()
     if a.fixn:          # experiment: tutorial counts of some courses ('all' or a list) as in the incumbent
         k = (C.typ == 'n') & (np.ones(C.n, bool) if a.fixn == 'all' else np.isin(C.blk, [int(q) for q in a.fixn.split(',')])); lb[k] = ub[k] = C.inc[k]; q = C.links[ub[C.links[:, 1]] == 0]; ub[q[C.typ[q[:, 0]] == 'x', 0]] = 0

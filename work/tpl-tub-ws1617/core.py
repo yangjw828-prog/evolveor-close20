@@ -94,4 +94,10 @@ def slim(C):
     C.M = C.M[np.flatnonzero(keep)].tocsr(); C.rn = [n for n, k in zip(C.rn, keep) if k]; C.lo = C.lo[keep]; C.hi = C.hi[keep]
     for j, n in enumerate(C.cn):
         if n[0] == 'z' and n[1] in small: C.ub[j] = 0; C.inc[j] = 0
-    C.ub[C.typ == 'c'] = np.inf; return finish(C)
+    C.ub[C.typ == 'c'] = np.inf
+    for i, n in enumerate(C.rn):            # slots without any room column: no tutorial, no student
+        if n[0] in ('amt', 'cap'):
+            J = C.M.indices[C.M.indptr[i]:C.M.indptr[i + 1]]
+            if not any(C.typ[j] == 'w' for j in J): assert C.hi[i] == 0 or n[0] == 'cap'; C.ub[J] = 0
+        if n[0] == 'room': J = C.M.indices[C.M.indptr[i]:C.M.indptr[i + 1]]; assert C.hi[i] == 1; C.ub[J] = np.minimum(C.ub[J], 1)
+    return finish(C)
