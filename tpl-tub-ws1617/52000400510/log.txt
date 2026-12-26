@@ -1,0 +1,38 @@
+cc1plus: warning: ‘-mavx10.1’ is aliased to 512 bit since GCC14.3 and GCC15.1 while ‘-mavx10.1-256’ and ‘-mavx10.1-512’ will be deprecated in GCC 16 due to all machines 512 bit vector size supported
+cc1plus: warning: ‘-mavx10.1’ is aliased to 512 bit since GCC14.3 and GCC15.1 while ‘-mavx10.1-256’ and ‘-mavx10.1-512’ will be deprecated in GCC 16 due to all machines 512 bit vector size supported
+     9s free courses 0 rows [0, 931, 1407, 2084, 2084] components 7806 parts [[], [], [], []]
+    12s prices ready
+    14s start 121052.9691 components 1.0s slow []
+cc1plus: warning: ‘-mavx10.1’ is aliased to 512 bit since GCC14.3 and GCC15.1 while ‘-mavx10.1-256’ and ‘-mavx10.1-512’ will be deprecated in GCC 16 due to all machines 512 bit vector size supported
+cc1plus: warning: ‘-mavx10.1’ is aliased to 512 bit since GCC14.3 and GCC15.1 while ‘-mavx10.1-256’ and ‘-mavx10.1-512’ will be deprecated in GCC 16 due to all machines 512 bit vector size supported
+    15s it 1 phi 120919.221 best 121052.969 model 121059.719 - t 0.1 atoms 16575 new 4020 fista 560 gap 0.18 sec 0.7+0.9 (0.9)
+    17s it 2 phi 121048.115 best 121052.969 model 121058.549 - t 0.1 atoms 19357 new 2782 fista 1180 gap 0.16 sec 0.2+1.0 (1.0)
+    18s it 3 phi 121051.686 best 121052.969 model 121057.457 - t 0.1 atoms 21274 new 1917 fista 1400 gap 0.13 sec 0.3+1.0 (1.0)
+    19s it 4 phi 121053.072 best 121053.072 model 121056.895 - t 0.1 atoms 22905 new 1631 fista 2120 gap 0.12 sec 0.4+1.0 (1.0)
+    21s it 5 phi 121052.196 best 121053.072 model 121057.154 - t 0.1 atoms 24562 new 1657 fista 2180 gap 0.12 sec 0.5+1.0 (1.0)
+    22s it 6 phi 121053.476 best 121053.476 model 121056.779 S t 0.1 atoms 26102 new 1540 fista 2380 gap 0.11 sec 0.6+0.9 (0.9)
+    24s it 7 phi 121053.433 best 121053.476 model 121056.860 - t 0.1 atoms 27507 new 1405 fista 3320 gap 0.082 sec 0.8+0.9 (0.9)
+    26s it 8 phi 121054.300 best 121054.300 model 121056.686 S t 0.1 atoms 28547 new 1040 fista 2400 gap 0.095 sec 0.6+1.0 (1.0)
+    28s it 9 phi 121054.381 best 121054.381 model 121056.656 - t 0.1 atoms 29955 new 1710 fista 4000 gap 0.17 sec 1.1+1.0 (1.0)
+    30s it 10 phi 121054.853 best 121054.853 model 121056.801 S t 0.1 atoms 31498 new 1543 fista 2860 gap 0.069 sec 0.9+1.0 (1.0)
+    32s it 11 phi 121054.954 best 121054.954 model 121056.810 - t 0.1 atoms 32557 new 1059 fista 4000 gap 0.089 sec 1.2+1.0 (0.9)
+    34s it 12 phi 121055.551 best 121055.551 model 121056.876 S t 0.1 atoms 33257 new 700 fista 3620 gap 0.057 sec 1.2+0.9 (0.9)
+    37s it 13 phi 121055.731 best 121055.731 model 121056.931 S t 0.1 atoms 33683 new 719 fista 4000 gap 0.053 sec 1.3+1.0 (0.9)
+    39s it 14 phi 121056.151 best 121056.151 model 121057.004 S t 0.1 atoms 34107 new 424 fista 4000 gap 0.039 sec 1.3+1.0 (1.0)
+    41s it 15 phi 121056.284 best 121056.284 model 121057.065 S t 0.1 atoms 34600 new 493 fista 4000 gap 0.031 sec 1.3+1.0 (0.9)
+    54s it 20 phi 121056.927 best 121056.927 model 121057.334 S t 0.1 atoms 36980 new 449 fista 4000 gap 0.034 sec 1.4+1.0 (1.0)
+    79s it 30 phi 121057.555 best 121057.555 model 121057.793 - t 0.1 atoms 40766 new 340 fista 4000 gap 0.036 sec 1.8+1.0 (1.0)
+   107s it 40 phi 121057.812 best 121057.812 model 121057.969 S t 0.1 atoms 42287 new 152 fista 4000 gap 0.015 sec 2.0+0.9 (0.9)
+   134s it 50 phi 121057.909 best 121057.909 model 121058.011 S t 0.06 atoms 43528 new 188 fista 4000 gap 0.018 sec 1.8+0.9 (0.9)
+   161s it 60 phi 121058.023 best 121058.023 model 121058.055 - t 0.06 atoms 43892 new 106 fista 4000 gap 0.0076 sec 1.8+0.9 (0.9)
+   189s it 70 phi 121058.061 best 121058.061 model 121058.076 - t 0.06 atoms 43584 new 152 fista 4000 gap 0.0036 sec 1.7+0.9 (0.9)
+   216s it 80 phi 121058.079 best 121058.079 model 121058.087 S t 0.096 atoms 43720 new 88 fista 4000 gap 0.0032 sec 1.7+0.9 (0.9)
+   244s it 90 phi 121058.096 best 121058.096 model 121058.106 - t 0.096 atoms 42966 new 75 fista 4000 gap 0.0023 sec 1.7+0.9 (0.9)
+   266s it 100 phi 121058.124 best 121058.124 model 121058.129 S t 0.096 atoms 43292 new 275 fista 1600 gap 0.002 sec 0.7+0.9 (0.9)
+   290s it 110 phi 121058.153 best 121058.165 model 121058.180 - t 0.246 atoms 43601 new 35 fista 4000 gap 0.0038 sec 1.7+0.9 (0.9)
+   317s it 120 phi 121058.173 best 121058.173 model 121058.184 S t 0.246 atoms 44406 new 169 fista 4000 gap 0.0063 sec 1.8+0.9 (0.9)
+   344s it 130 phi 121058.189 best 121058.193 model 121058.205 - t 0.246 atoms 42067 new 84 fista 4000 gap 0.0052 sec 1.7+0.9 (0.9)
+   370s it 140 phi 121058.214 best 121058.214 model 121058.221 S t 0.393 atoms 41864 new 119 fista 4000 gap 0.0041 sec 1.6+0.9 (0.9)
+   396s it 150 phi 121058.222 best 121058.222 model 121058.231 - t 0.629 atoms 41681 new 214 fista 4000 gap 0.0058 sec 1.7+0.9 (0.9)
+   410s BEST 121058.22755146027 slow []
+   410s RESULT 121058.22755146027
