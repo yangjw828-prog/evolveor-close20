@@ -1,0 +1,12 @@
+data/lag10.out 1  Traceback (most recent call last):
+  File "/home/runner/work/evolveor-close20/evolveor-close20/work/supportcase39/certify.py", line 15, in <module>
+    L = open(lag).read().split('\n'); K = int(L[0].split()[0]); W = []
+        ^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/evolveor-close20/evolveor-close20/work/supportcase39/data/lag10.out'
+
+data/lag20.out 1  Traceback (most recent call last):
+  File "/home/runner/work/evolveor-close20/evolveor-close20/work/supportcase39/certify.py", line 15, in <module>
+    L = open(lag).read().split('\n'); K = int(L[0].split()[0]); W = []
+        ^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/evolveor-close20/evolveor-close20/work/supportcase39/data/lag20.out'
+
