@@ -1,0 +1,18 @@
+{
+ "accepted": true,
+ "model_sha256": "b1364d3147834de324008686b08508b915e702096141c469b952f9b659691c97",
+ "cutoff": 121063,
+ "closed": false,
+ "raw_bound": "1917181349/16384",
+ "raw_float": 117015.46319580078,
+ "lattice": {
+  "continuous": 33852,
+  "defined by equality": 29640,
+  "maximum of integers": 4212
+ },
+ "integer_bound": 117016,
+ "nodes": 1,
+ "rounds": 1,
+ "leaves": 857,
+ "rows used": 91320
+}
