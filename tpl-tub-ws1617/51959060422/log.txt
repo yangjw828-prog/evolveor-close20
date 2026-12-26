@@ -1,0 +1,1348 @@
+     5s rows 165799 hard students 33 blocks 86 parts [1, 1, 43, 41]
+     6s start 121057.1003 slow [(0.4, 209, 1), (0.4, 186, 1), (0.4, 184, 1), (0.1, 195, 1), (0.1, 166, 1), (0.1, 156, 1)]
+     7s it 1 phi 121052.738 best 121057.100 model 121060.381 - t 0.003 atoms 331 fista 100 gap 0.077 sec 0+1
+     9s it 2 phi 121054.629 best 121057.100 model 121058.505 - t 0.003 atoms 425 fista 175 gap 0.039 sec 0+1
+    10s it 3 phi 121055.668 best 121057.100 model 121057.951 - t 0.003 atoms 516 fista 200 gap 0.02 sec 0+1
+    11s it 4 phi 121056.188 best 121057.100 model 121057.725 - t 0.003 atoms 600 fista 225 gap 0.014 sec 1+1
+    13s it 5 phi 121056.280 best 121057.100 model 121057.621 - t 0.003 atoms 679 fista 275 gap 0.014 sec 1+1
+    14s it 6 phi 121056.636 best 121057.100 model 121057.536 - t 0.003 atoms 757 fista 250 gap 0.01 sec 1+1
+    16s it 7 phi 121056.851 best 121057.100 model 121057.493 - t 0.003 atoms 833 fista 250 gap 0.012 sec 1+1
+    17s it 8 phi 121056.982 best 121057.100 model 121057.472 - t 0.003 atoms 901 fista 225 gap 0.0099 sec 1+1
+    19s students with an integer gain 2766 sum 0.201 new 5
+    19s hard students 38 phi 121057.1251
+    21s it 9 phi 121057.019 best 121057.125 model 121057.504 - t 0.003 atoms 1131 fista 300 gap 0.011 sec 1+1
+    22s it 10 phi 121057.085 best 121057.125 model 121057.480 - t 0.003 atoms 1216 fista 325 gap 0.0097 sec 1+1
+    27s it 13 phi 121057.176 best 121057.176 model 121057.497 S t 0.0018 atoms 1450 fista 300 gap 0.0092 sec 1+1
+    31s it 15 phi 121057.220 best 121057.220 model 121057.520 S t 0.0018 atoms 1600 fista 300 gap 0.0089 sec 1+0
+    34s students with an integer gain 2661 sum 0.156 new 0
+    40s it 19 phi 121057.295 best 121057.295 model 121057.562 S t 0.0018 atoms 1967 fista 300 gap 0.0091 sec 1+0
+    42s it 20 phi 121057.288 best 121057.295 model 121057.588 - t 0.0018 atoms 2048 fista 375 gap 0.0071 sec 2+0
+    44s it 21 phi 121057.332 best 121057.332 model 121057.582 S t 0.0018 atoms 2117 fista 275 gap 0.0083 sec 1+0
+    52s students with an integer gain 2586 sum 0.136 new 0
+    59s it 27 phi 121057.405 best 121057.405 model 121057.631 S t 0.0018 atoms 2595 fista 350 gap 0.0058 sec 2+0
+    64s it 29 phi 121057.433 best 121057.433 model 121057.646 S t 0.0018 atoms 2748 fista 325 gap 0.0068 sec 2+0
+    66s it 30 phi 121057.422 best 121057.433 model 121057.665 - t 0.0018 atoms 2823 fista 400 gap 0.0066 sec 2+0
+    74s students with an integer gain 2588 sum 0.110 new 1
+    74s hard students 39 phi 121057.4531
+    88s it 37 phi 121057.514 best 121057.514 model 121057.710 S t 0.0018 atoms 3297 fista 425 gap 0.0046 sec 3+0
+   100s it 40 phi 121057.543 best 121057.543 model 121057.762 - t 0.0018 atoms 3523 fista 725 gap 0.005 sec 5+0
+   101s students with an integer gain 2629 sum 0.111 new 0
+   128s students with an integer gain 2602 sum 0.111 new 1
+   128s hard students 40 phi 121057.6611
+   133s it 50 phi 121057.700 best 121057.700 model 121057.903 - t 0.00108 atoms 4066 fista 275 gap 0.0027 sec 2+0
+   149s students with an integer gain 2563 sum 0.092 new 0
+   160s it 60 phi 121057.814 best 121057.814 model 121057.999 - t 0.00108 atoms 4568 fista 375 gap 0.0053 sec 3+0
+   170s students with an integer gain 2545 sum 0.081 new 1
+   170s hard students 41 phi 121057.8487
+   185s it 70 phi 121057.889 best 121057.889 model 121058.043 - t 0.000648 atoms 5150 fista 325 gap 0.0034 sec 3+0
+   193s students with an integer gain 2365 sum 0.060 new 0
+   210s it 80 phi 121057.915 best 121057.919 model 121058.063 - t 0.000389 atoms 5413 fista 225 gap -0.0032 sec 2+0
+   211s students with an integer gain 2328 sum 0.051 new 0
+   227s students with an integer gain 1982 sum 0.047 new 0
+   230s it 90 phi 121057.938 best 121057.938 model 121058.069 - t 0.000233 atoms 5214 fista 100 gap -0.0025 sec 1+0
+   238s students with an integer gain 2166 sum 0.047 new 0
+   242s it 100 phi 121057.945 best 121057.945 model 121058.073 - t 0.00014 atoms 5124 fista 50 gap -0.03 sec 1+0
+   246s students with an integer gain 1988 sum 0.045 new 0
+   252s it 110 phi 121057.949 best 121057.949 model 121058.075 - t 8.4e-05 atoms 5107 fista 25 gap -0.023 sec 1+0
+   255s students with an integer gain 2041 sum 0.045 new 0
+   262s it 120 phi 121057.954 best 121057.955 model 121058.081 - t 8.4e-05 atoms 4948 fista 25 gap -0.0044 sec 0+0
+   263s students with an integer gain 1974 sum 0.043 new 0
+   272s students with an integer gain 1969 sum 0.040 new 0
+   275s it 130 phi 121057.962 best 121057.962 model 121058.089 - t 5.04e-05 atoms 5062 fista 125 gap -0.021 sec 1+0
+   281s students with an integer gain 1959 sum 0.039 new 0
+   284s it 140 phi 121057.964 best 121057.964 model 121058.090 - t 3.02e-05 atoms 4870 fista 100 gap -0.064 sec 1+0
+   288s students with an integer gain 1884 sum 0.037 new 0
+   292s it 150 phi 121057.966 best 121057.967 model 121058.090 - t 1.81e-05 atoms 4644 fista 0 gap 0.0036 sec 0+0
+   294s students with an integer gain 1897 sum 0.037 new 0
+   297s it 160 phi 121057.966 best 121057.967 model 121058.090 - t 1.09e-05 atoms 4285 fista 0 gap 0.0036 sec 0+0
+   298s students with an integer gain 1897 sum 0.037 new 0
+   303s students with an integer gain 1897 sum 0.037 new 0
+   304s it 170 phi 121057.966 best 121057.967 model 121058.090 - t 6.53e-06 atoms 3891 fista 0 gap 0.0036 sec 0+0
+   308s students with an integer gain 1897 sum 0.037 new 0
+   310s it 180 phi 121057.966 best 121057.967 model 121058.090 - t 6.53e-06 atoms 3890 fista 0 gap 0.0036 sec 0+0
+   313s students with an integer gain 1897 sum 0.037 new 0
+   316s it 190 phi 121057.966 best 121057.967 model 121058.090 - t 3.92e-06 atoms 3889 fista 0 gap 0.0037 sec 0+0
+   317s students with an integer gain 1897 sum 0.037 new 0
+   321s it 200 phi 121057.967 best 121057.967 model 121058.090 - t 2.35e-06 atoms 3883 fista 0 gap 0.0037 sec 0+0
+   322s students with an integer gain 1898 sum 0.037 new 0
+   327s students with an integer gain 1897 sum 0.037 new 0
+   328s it 210 phi 121057.967 best 121057.967 model 121058.090 - t 1.41e-06 atoms 3881 fista 0 gap 0.0037 sec 0+0
+   332s students with an integer gain 1900 sum 0.037 new 0
+   333s it 220 phi 121057.967 best 121057.967 model 121058.090 - t 8.46e-07 atoms 3885 fista 0 gap 0.0037 sec 0+0
+   336s students with an integer gain 1900 sum 0.037 new 0
+   339s it 230 phi 121057.967 best 121057.967 model 121058.090 - t 5.08e-07 atoms 3884 fista 0 gap 0.0037 sec 0+0
+   341s students with an integer gain 1900 sum 0.037 new 0
+   344s it 240 phi 121057.967 best 121057.967 model 121058.090 - t 5.08e-07 atoms 3881 fista 0 gap 0.0037 sec 0+0
+   345s students with an integer gain 1900 sum 0.037 new 0
+   350s students with an integer gain 1900 sum 0.037 new 0
+   351s it 250 phi 121057.967 best 121057.967 model 121058.090 - t 3.05e-07 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   354s students with an integer gain 1900 sum 0.037 new 0
+   356s it 260 phi 121057.967 best 121057.967 model 121058.090 - t 1.83e-07 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   359s students with an integer gain 1900 sum 0.037 new 0
+   361s it 270 phi 121057.967 best 121057.967 model 121058.090 - t 1.1e-07 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   363s students with an integer gain 1900 sum 0.037 new 0
+   367s it 280 phi 121057.967 best 121057.967 model 121058.090 - t 6.58e-08 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   368s students with an integer gain 1900 sum 0.037 new 0
+   372s students with an integer gain 1900 sum 0.037 new 0
+   373s it 290 phi 121057.967 best 121057.967 model 121058.090 - t 3.95e-08 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   377s students with an integer gain 1900 sum 0.037 new 0
+   379s it 300 phi 121057.967 best 121057.967 model 121058.090 - t 3.95e-08 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   382s students with an integer gain 1900 sum 0.037 new 0
+   384s it 310 phi 121057.967 best 121057.967 model 121058.090 - t 2.37e-08 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   386s students with an integer gain 1900 sum 0.037 new 0
+   390s it 320 phi 121057.967 best 121057.967 model 121058.090 - t 1.42e-08 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   391s students with an integer gain 1900 sum 0.037 new 0
+   395s students with an integer gain 1900 sum 0.037 new 0
+   397s it 330 phi 121057.967 best 121057.967 model 121058.090 - t 8.53e-09 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   400s students with an integer gain 1900 sum 0.037 new 0
+   402s it 340 phi 121057.967 best 121057.967 model 121058.090 - t 5.12e-09 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   405s students with an integer gain 1900 sum 0.037 new 0
+   408s it 350 phi 121057.967 best 121057.967 model 121058.090 - t 3.07e-09 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   409s students with an integer gain 1900 sum 0.037 new 0
+   413s it 360 phi 121057.967 best 121057.967 model 121058.090 - t 3.07e-09 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   414s students with an integer gain 1900 sum 0.037 new 0
+   419s students with an integer gain 1900 sum 0.037 new 0
+   420s it 370 phi 121057.967 best 121057.967 model 121058.090 - t 1.84e-09 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   424s students with an integer gain 1900 sum 0.037 new 0
+   425s it 380 phi 121057.967 best 121057.967 model 121058.090 - t 1.11e-09 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   428s students with an integer gain 1900 sum 0.037 new 0
+   431s it 390 phi 121057.967 best 121057.967 model 121058.090 - t 6.63e-10 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   433s students with an integer gain 1900 sum 0.037 new 0
+   437s it 400 phi 121057.967 best 121057.967 model 121058.090 - t 3.98e-10 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   438s students with an integer gain 1900 sum 0.037 new 0
+   442s students with an integer gain 1900 sum 0.037 new 0
+   443s it 410 phi 121057.967 best 121057.967 model 121058.090 - t 2.39e-10 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   447s students with an integer gain 1900 sum 0.037 new 0
+   449s it 420 phi 121057.967 best 121057.967 model 121058.090 - t 2.39e-10 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   452s students with an integer gain 1900 sum 0.037 new 0
+   454s it 430 phi 121057.967 best 121057.967 model 121058.090 - t 1.43e-10 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   456s students with an integer gain 1900 sum 0.037 new 0
+   460s it 440 phi 121057.967 best 121057.967 model 121058.090 - t 8.6e-11 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   461s students with an integer gain 1900 sum 0.037 new 0
+   466s students with an integer gain 1900 sum 0.037 new 0
+   467s it 450 phi 121057.967 best 121057.967 model 121058.090 - t 5.16e-11 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   470s students with an integer gain 1900 sum 0.037 new 0
+   472s it 460 phi 121057.967 best 121057.967 model 121058.090 - t 3.09e-11 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   475s students with an integer gain 1900 sum 0.037 new 0
+   478s it 470 phi 121057.967 best 121057.967 model 121058.090 - t 1.86e-11 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   480s students with an integer gain 1900 sum 0.037 new 0
+   483s it 480 phi 121057.967 best 121057.967 model 121058.090 - t 1.86e-11 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   484s students with an integer gain 1900 sum 0.037 new 0
+   489s students with an integer gain 1900 sum 0.037 new 0
+   490s it 490 phi 121057.967 best 121057.967 model 121058.090 - t 1.11e-11 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   493s students with an integer gain 1900 sum 0.037 new 0
+   495s it 500 phi 121057.967 best 121057.967 model 121058.090 - t 6.68e-12 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   498s students with an integer gain 1900 sum 0.037 new 0
+   501s it 510 phi 121057.967 best 121057.967 model 121058.090 - t 4.01e-12 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   503s students with an integer gain 1900 sum 0.037 new 0
+   506s it 520 phi 121057.967 best 121057.967 model 121058.090 - t 2.41e-12 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   507s students with an integer gain 1900 sum 0.037 new 0
+   512s students with an integer gain 1900 sum 0.037 new 0
+   513s it 530 phi 121057.967 best 121057.967 model 121058.090 - t 1.44e-12 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   517s students with an integer gain 1900 sum 0.037 new 0
+   519s it 540 phi 121057.967 best 121057.967 model 121058.090 - t 1.44e-12 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   521s students with an integer gain 1900 sum 0.037 new 0
+   524s it 550 phi 121057.967 best 121057.967 model 121058.090 - t 8.66e-13 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   526s students with an integer gain 1900 sum 0.037 new 0
+   530s it 560 phi 121057.967 best 121057.967 model 121058.090 - t 5.2e-13 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   531s students with an integer gain 1900 sum 0.037 new 0
+   535s students with an integer gain 1900 sum 0.037 new 0
+   536s it 570 phi 121057.967 best 121057.967 model 121058.090 - t 3.12e-13 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   540s students with an integer gain 1900 sum 0.037 new 0
+   542s it 580 phi 121057.967 best 121057.967 model 121058.090 - t 1.87e-13 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   544s students with an integer gain 1900 sum 0.037 new 0
+   547s it 590 phi 121057.967 best 121057.967 model 121058.090 - t 1.12e-13 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   549s students with an integer gain 1900 sum 0.037 new 0
+   553s it 600 phi 121057.967 best 121057.967 model 121058.090 - t 1.12e-13 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   554s students with an integer gain 1900 sum 0.037 new 0
+   558s students with an integer gain 1900 sum 0.037 new 0
+   559s it 610 phi 121057.967 best 121057.967 model 121058.090 - t 6.74e-14 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   563s students with an integer gain 1900 sum 0.037 new 0
+   565s it 620 phi 121057.967 best 121057.967 model 121058.090 - t 4.04e-14 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   567s students with an integer gain 1900 sum 0.037 new 0
+   570s it 630 phi 121057.967 best 121057.967 model 121058.090 - t 2.42e-14 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   572s students with an integer gain 1900 sum 0.037 new 0
+   576s it 640 phi 121057.967 best 121057.967 model 121058.090 - t 1.45e-14 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   577s students with an integer gain 1900 sum 0.037 new 0
+   581s students with an integer gain 1900 sum 0.037 new 0
+   582s it 650 phi 121057.967 best 121057.967 model 121058.090 - t 8.73e-15 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   586s students with an integer gain 1900 sum 0.037 new 0
+   588s it 660 phi 121057.967 best 121057.967 model 121058.090 - t 8.73e-15 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   591s students with an integer gain 1900 sum 0.037 new 0
+   593s it 670 phi 121057.967 best 121057.967 model 121058.090 - t 5.24e-15 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   595s students with an integer gain 1900 sum 0.037 new 0
+   599s it 680 phi 121057.967 best 121057.967 model 121058.090 - t 3.14e-15 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   600s students with an integer gain 1900 sum 0.037 new 0
+   604s students with an integer gain 1900 sum 0.037 new 0
+   605s it 690 phi 121057.967 best 121057.967 model 121058.090 - t 1.89e-15 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   609s students with an integer gain 1900 sum 0.037 new 0
+   611s it 700 phi 121057.967 best 121057.967 model 121058.090 - t 1.13e-15 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   614s students with an integer gain 1900 sum 0.037 new 0
+   616s it 710 phi 121057.967 best 121057.967 model 121058.090 - t 6.79e-16 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   618s students with an integer gain 1900 sum 0.037 new 0
+   622s it 720 phi 121057.967 best 121057.967 model 121058.090 - t 6.79e-16 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   623s students with an integer gain 1900 sum 0.037 new 0
+   627s students with an integer gain 1900 sum 0.037 new 0
+   628s it 730 phi 121057.967 best 121057.967 model 121058.090 - t 4.07e-16 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   632s students with an integer gain 1900 sum 0.037 new 0
+   634s it 740 phi 121057.967 best 121057.967 model 121058.090 - t 2.44e-16 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   636s students with an integer gain 1900 sum 0.037 new 0
+   639s it 750 phi 121057.967 best 121057.967 model 121058.090 - t 1.47e-16 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   641s students with an integer gain 1900 sum 0.037 new 0
+   645s it 760 phi 121057.967 best 121057.967 model 121058.090 - t 8.8e-17 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   645s students with an integer gain 1900 sum 0.037 new 0
+   650s students with an integer gain 1900 sum 0.037 new 0
+   651s it 770 phi 121057.967 best 121057.967 model 121058.090 - t 5.28e-17 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   655s students with an integer gain 1900 sum 0.037 new 0
+   657s it 780 phi 121057.967 best 121057.967 model 121058.090 - t 5.28e-17 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   659s students with an integer gain 1900 sum 0.037 new 0
+   662s it 790 phi 121057.967 best 121057.967 model 121058.090 - t 3.17e-17 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   664s students with an integer gain 1900 sum 0.037 new 0
+   667s it 800 phi 121057.967 best 121057.967 model 121058.090 - t 1.9e-17 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   668s students with an integer gain 1900 sum 0.037 new 0
+   673s students with an integer gain 1900 sum 0.037 new 0
+   674s it 810 phi 121057.967 best 121057.967 model 121058.090 - t 1.14e-17 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   677s students with an integer gain 1900 sum 0.037 new 0
+   679s it 820 phi 121057.967 best 121057.967 model 121058.090 - t 6.84e-18 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   682s students with an integer gain 1900 sum 0.037 new 0
+   685s it 830 phi 121057.967 best 121057.967 model 121058.090 - t 4.1e-18 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   687s students with an integer gain 1900 sum 0.037 new 0
+   690s it 840 phi 121057.967 best 121057.967 model 121058.090 - t 4.1e-18 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   691s students with an integer gain 1900 sum 0.037 new 0
+   696s students with an integer gain 1900 sum 0.037 new 0
+   697s it 850 phi 121057.967 best 121057.967 model 121058.090 - t 2.46e-18 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   700s students with an integer gain 1900 sum 0.037 new 0
+   702s it 860 phi 121057.967 best 121057.967 model 121058.090 - t 1.48e-18 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   705s students with an integer gain 1900 sum 0.037 new 0
+   708s it 870 phi 121057.967 best 121057.967 model 121058.090 - t 8.87e-19 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   709s students with an integer gain 1900 sum 0.037 new 0
+   713s it 880 phi 121057.967 best 121057.967 model 121058.090 - t 5.32e-19 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   714s students with an integer gain 1900 sum 0.037 new 0
+   719s students with an integer gain 1900 sum 0.037 new 0
+   720s it 890 phi 121057.967 best 121057.967 model 121058.090 - t 3.19e-19 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   723s students with an integer gain 1900 sum 0.037 new 0
+   725s it 900 phi 121057.967 best 121057.967 model 121058.090 - t 3.19e-19 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   728s students with an integer gain 1900 sum 0.037 new 0
+   731s it 910 phi 121057.967 best 121057.967 model 121058.090 - t 1.91e-19 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   733s students with an integer gain 1900 sum 0.037 new 0
+   736s it 920 phi 121057.967 best 121057.967 model 121058.090 - t 1.15e-19 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   737s students with an integer gain 1900 sum 0.037 new 0
+   742s students with an integer gain 1900 sum 0.037 new 0
+   743s it 930 phi 121057.967 best 121057.967 model 121058.090 - t 6.89e-20 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   746s students with an integer gain 1900 sum 0.037 new 0
+   748s it 940 phi 121057.967 best 121057.967 model 121058.090 - t 4.14e-20 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   751s students with an integer gain 1900 sum 0.037 new 0
+   754s it 950 phi 121057.967 best 121057.967 model 121058.090 - t 2.48e-20 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   756s students with an integer gain 1900 sum 0.037 new 0
+   759s it 960 phi 121057.967 best 121057.967 model 121058.090 - t 2.48e-20 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   760s students with an integer gain 1900 sum 0.037 new 0
+   765s students with an integer gain 1900 sum 0.037 new 0
+   766s it 970 phi 121057.967 best 121057.967 model 121058.090 - t 1.49e-20 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   769s students with an integer gain 1900 sum 0.037 new 0
+   771s it 980 phi 121057.967 best 121057.967 model 121058.090 - t 8.93e-21 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   774s students with an integer gain 1900 sum 0.037 new 0
+   777s it 990 phi 121057.967 best 121057.967 model 121058.090 - t 5.36e-21 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   779s students with an integer gain 1900 sum 0.037 new 0
+   782s it 1000 phi 121057.967 best 121057.967 model 121058.090 - t 3.22e-21 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   783s students with an integer gain 1900 sum 0.037 new 0
+   788s students with an integer gain 1900 sum 0.037 new 0
+   789s it 1010 phi 121057.967 best 121057.967 model 121058.090 - t 1.93e-21 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   792s students with an integer gain 1900 sum 0.037 new 0
+   794s it 1020 phi 121057.967 best 121057.967 model 121058.090 - t 1.93e-21 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   797s students with an integer gain 1900 sum 0.037 new 0
+   800s it 1030 phi 121057.967 best 121057.967 model 121058.090 - t 1.16e-21 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   801s students with an integer gain 1900 sum 0.037 new 0
+   805s it 1040 phi 121057.967 best 121057.967 model 121058.090 - t 6.95e-22 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   806s students with an integer gain 1900 sum 0.037 new 0
+   810s students with an integer gain 1900 sum 0.037 new 0
+   812s it 1050 phi 121057.967 best 121057.967 model 121058.090 - t 4.17e-22 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   815s students with an integer gain 1900 sum 0.037 new 0
+   817s it 1060 phi 121057.967 best 121057.967 model 121058.090 - t 2.5e-22 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   820s students with an integer gain 1900 sum 0.037 new 0
+   822s it 1070 phi 121057.967 best 121057.967 model 121058.090 - t 1.5e-22 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   824s students with an integer gain 1900 sum 0.037 new 0
+   828s it 1080 phi 121057.967 best 121057.967 model 121058.090 - t 1.5e-22 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   829s students with an integer gain 1900 sum 0.037 new 0
+   834s students with an integer gain 1900 sum 0.037 new 0
+   835s it 1090 phi 121057.967 best 121057.967 model 121058.090 - t 9e-23 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   838s students with an integer gain 1900 sum 0.037 new 0
+   840s it 1100 phi 121057.967 best 121057.967 model 121058.090 - t 5.4e-23 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   843s students with an integer gain 1900 sum 0.037 new 0
+   846s it 1110 phi 121057.967 best 121057.967 model 121058.090 - t 3.24e-23 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   848s students with an integer gain 1900 sum 0.037 new 0
+   851s it 1120 phi 121057.967 best 121057.967 model 121058.090 - t 1.94e-23 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   852s students with an integer gain 1900 sum 0.037 new 0
+   857s students with an integer gain 1900 sum 0.037 new 0
+   858s it 1130 phi 121057.967 best 121057.967 model 121058.090 - t 1.17e-23 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   861s students with an integer gain 1900 sum 0.037 new 0
+   863s it 1140 phi 121057.967 best 121057.967 model 121058.090 - t 1.17e-23 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   866s students with an integer gain 1900 sum 0.037 new 0
+   869s it 1150 phi 121057.967 best 121057.967 model 121058.090 - t 7e-24 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   871s students with an integer gain 1900 sum 0.037 new 0
+   874s it 1160 phi 121057.967 best 121057.967 model 121058.090 - t 4.2e-24 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   875s students with an integer gain 1900 sum 0.037 new 0
+   880s students with an integer gain 1900 sum 0.037 new 0
+   881s it 1170 phi 121057.967 best 121057.967 model 121058.090 - t 2.52e-24 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   885s students with an integer gain 1900 sum 0.037 new 0
+   887s it 1180 phi 121057.967 best 121057.967 model 121058.090 - t 1.51e-24 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   889s students with an integer gain 1900 sum 0.037 new 0
+   892s it 1190 phi 121057.967 best 121057.967 model 121058.090 - t 9.07e-25 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   894s students with an integer gain 1900 sum 0.037 new 0
+   898s it 1200 phi 121057.967 best 121057.967 model 121058.090 - t 9.07e-25 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   899s students with an integer gain 1900 sum 0.037 new 0
+   903s students with an integer gain 1900 sum 0.037 new 0
+   905s it 1210 phi 121057.967 best 121057.967 model 121058.090 - t 5.44e-25 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   908s students with an integer gain 1900 sum 0.037 new 0
+   910s it 1220 phi 121057.967 best 121057.967 model 121058.090 - t 3.27e-25 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   913s students with an integer gain 1900 sum 0.037 new 0
+   916s it 1230 phi 121057.967 best 121057.967 model 121058.090 - t 1.96e-25 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   918s students with an integer gain 1900 sum 0.037 new 0
+   921s it 1240 phi 121057.967 best 121057.967 model 121058.090 - t 1.18e-25 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   922s students with an integer gain 1900 sum 0.037 new 0
+   927s students with an integer gain 1900 sum 0.037 new 0
+   928s it 1250 phi 121057.967 best 121057.967 model 121058.090 - t 7.06e-26 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   932s students with an integer gain 1900 sum 0.037 new 0
+   934s it 1260 phi 121057.967 best 121057.967 model 121058.090 - t 7.06e-26 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   936s students with an integer gain 1900 sum 0.037 new 0
+   939s it 1270 phi 121057.967 best 121057.967 model 121058.090 - t 4.23e-26 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   941s students with an integer gain 1900 sum 0.037 new 0
+   945s it 1280 phi 121057.967 best 121057.967 model 121058.090 - t 2.54e-26 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   945s students with an integer gain 1900 sum 0.037 new 0
+   950s students with an integer gain 1900 sum 0.037 new 0
+   951s it 1290 phi 121057.967 best 121057.967 model 121058.090 - t 1.52e-26 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   955s students with an integer gain 1900 sum 0.037 new 0
+   957s it 1300 phi 121057.967 best 121057.967 model 121058.090 - t 9.14e-27 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   959s students with an integer gain 1900 sum 0.037 new 0
+   962s it 1310 phi 121057.967 best 121057.967 model 121058.090 - t 5.49e-27 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   964s students with an integer gain 1900 sum 0.037 new 0
+   968s it 1320 phi 121057.967 best 121057.967 model 121058.090 - t 5.49e-27 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   969s students with an integer gain 1900 sum 0.037 new 0
+   973s students with an integer gain 1900 sum 0.037 new 0
+   974s it 1330 phi 121057.967 best 121057.967 model 121058.090 - t 3.29e-27 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   978s students with an integer gain 1900 sum 0.037 new 0
+   980s it 1340 phi 121057.967 best 121057.967 model 121058.090 - t 1.98e-27 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   983s students with an integer gain 1900 sum 0.037 new 0
+   986s it 1350 phi 121057.967 best 121057.967 model 121058.090 - t 1.19e-27 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   987s students with an integer gain 1900 sum 0.037 new 0
+   991s it 1360 phi 121057.967 best 121057.967 model 121058.090 - t 7.11e-28 atoms 3879 fista 0 gap 0.0037 sec 0+0
+   992s students with an integer gain 1900 sum 0.037 new 0
+   997s students with an integer gain 1900 sum 0.037 new 0
+   998s it 1370 phi 121057.967 best 121057.967 model 121058.090 - t 4.27e-28 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1001s students with an integer gain 1900 sum 0.037 new 0
+  1003s it 1380 phi 121057.967 best 121057.967 model 121058.090 - t 4.27e-28 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1006s students with an integer gain 1900 sum 0.037 new 0
+  1009s it 1390 phi 121057.967 best 121057.967 model 121058.090 - t 2.56e-28 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1011s students with an integer gain 1900 sum 0.037 new 0
+  1014s it 1400 phi 121057.967 best 121057.967 model 121058.090 - t 1.54e-28 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1015s students with an integer gain 1900 sum 0.037 new 0
+  1020s students with an integer gain 1900 sum 0.037 new 0
+  1021s it 1410 phi 121057.967 best 121057.967 model 121058.090 - t 9.22e-29 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1024s students with an integer gain 1900 sum 0.037 new 0
+  1026s it 1420 phi 121057.967 best 121057.967 model 121058.090 - t 5.53e-29 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1029s students with an integer gain 1900 sum 0.037 new 0
+  1032s it 1430 phi 121057.967 best 121057.967 model 121058.090 - t 3.32e-29 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1034s students with an integer gain 1900 sum 0.037 new 0
+  1037s it 1440 phi 121057.967 best 121057.967 model 121058.090 - t 3.32e-29 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1038s students with an integer gain 1900 sum 0.037 new 0
+  1043s students with an integer gain 1900 sum 0.037 new 0
+  1044s it 1450 phi 121057.967 best 121057.967 model 121058.090 - t 1.99e-29 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1047s students with an integer gain 1900 sum 0.037 new 0
+  1049s it 1460 phi 121057.967 best 121057.967 model 121058.090 - t 1.19e-29 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1052s students with an integer gain 1900 sum 0.037 new 0
+  1054s it 1470 phi 121057.967 best 121057.967 model 121058.090 - t 7.17e-30 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1056s students with an integer gain 1900 sum 0.037 new 0
+  1060s it 1480 phi 121057.967 best 121057.967 model 121058.090 - t 4.3e-30 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1061s students with an integer gain 1900 sum 0.037 new 0
+  1065s students with an integer gain 1900 sum 0.037 new 0
+  1066s it 1490 phi 121057.967 best 121057.967 model 121058.090 - t 2.58e-30 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1070s students with an integer gain 1900 sum 0.037 new 0
+  1072s it 1500 phi 121057.967 best 121057.967 model 121058.090 - t 2.58e-30 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1074s students with an integer gain 1900 sum 0.037 new 0
+  1077s it 1510 phi 121057.967 best 121057.967 model 121058.090 - t 1.55e-30 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1079s students with an integer gain 1900 sum 0.037 new 0
+  1082s it 1520 phi 121057.967 best 121057.967 model 121058.090 - t 9.29e-31 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1083s students with an integer gain 1900 sum 0.037 new 0
+  1088s students with an integer gain 1900 sum 0.037 new 0
+  1089s it 1530 phi 121057.967 best 121057.967 model 121058.090 - t 5.57e-31 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1093s students with an integer gain 1900 sum 0.037 new 0
+  1094s it 1540 phi 121057.967 best 121057.967 model 121058.090 - t 3.34e-31 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1097s students with an integer gain 1900 sum 0.037 new 0
+  1100s it 1550 phi 121057.967 best 121057.967 model 121058.090 - t 2.01e-31 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1102s students with an integer gain 1900 sum 0.037 new 0
+  1105s it 1560 phi 121057.967 best 121057.967 model 121058.090 - t 2.01e-31 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1106s students with an integer gain 1900 sum 0.037 new 0
+  1111s students with an integer gain 1900 sum 0.037 new 0
+  1112s it 1570 phi 121057.967 best 121057.967 model 121058.090 - t 1.2e-31 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1115s students with an integer gain 1900 sum 0.037 new 0
+  1117s it 1580 phi 121057.967 best 121057.967 model 121058.090 - t 7.22e-32 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1120s students with an integer gain 1900 sum 0.037 new 0
+  1122s it 1590 phi 121057.967 best 121057.967 model 121058.090 - t 4.33e-32 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1124s students with an integer gain 1900 sum 0.037 new 0
+  1128s it 1600 phi 121057.967 best 121057.967 model 121058.090 - t 2.6e-32 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1129s students with an integer gain 1900 sum 0.037 new 0
+  1133s students with an integer gain 1900 sum 0.037 new 0
+  1134s it 1610 phi 121057.967 best 121057.967 model 121058.090 - t 1.56e-32 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1138s students with an integer gain 1900 sum 0.037 new 0
+  1140s it 1620 phi 121057.967 best 121057.967 model 121058.090 - t 1.56e-32 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1142s students with an integer gain 1900 sum 0.037 new 0
+  1145s it 1630 phi 121057.967 best 121057.967 model 121058.090 - t 9.36e-33 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1147s students with an integer gain 1900 sum 0.037 new 0
+  1150s it 1640 phi 121057.967 best 121057.967 model 121058.090 - t 5.62e-33 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1151s students with an integer gain 1900 sum 0.037 new 0
+  1156s students with an integer gain 1900 sum 0.037 new 0
+  1157s it 1650 phi 121057.967 best 121057.967 model 121058.090 - t 3.37e-33 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1161s students with an integer gain 1900 sum 0.037 new 0
+  1162s it 1660 phi 121057.967 best 121057.967 model 121058.090 - t 2.02e-33 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1165s students with an integer gain 1900 sum 0.037 new 0
+  1168s it 1670 phi 121057.967 best 121057.967 model 121058.090 - t 1.21e-33 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1170s students with an integer gain 1900 sum 0.037 new 0
+  1173s it 1680 phi 121057.967 best 121057.967 model 121058.090 - t 1.21e-33 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1174s students with an integer gain 1900 sum 0.037 new 0
+  1179s students with an integer gain 1900 sum 0.037 new 0
+  1180s it 1690 phi 121057.967 best 121057.967 model 121058.090 - t 7.28e-34 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1183s students with an integer gain 1900 sum 0.037 new 0
+  1185s it 1700 phi 121057.967 best 121057.967 model 121058.090 - t 4.37e-34 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1188s students with an integer gain 1900 sum 0.037 new 0
+  1190s it 1710 phi 121057.967 best 121057.967 model 121058.090 - t 2.62e-34 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1192s students with an integer gain 1900 sum 0.037 new 0
+  1196s it 1720 phi 121057.967 best 121057.967 model 121058.090 - t 1.57e-34 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1196s students with an integer gain 1900 sum 0.037 new 0
+  1201s students with an integer gain 1900 sum 0.037 new 0
+  1202s it 1730 phi 121057.967 best 121057.967 model 121058.090 - t 9.43e-35 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1206s students with an integer gain 1900 sum 0.037 new 0
+  1207s it 1740 phi 121057.967 best 121057.967 model 121058.090 - t 9.43e-35 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1210s students with an integer gain 1900 sum 0.037 new 0
+  1213s it 1750 phi 121057.967 best 121057.967 model 121058.090 - t 5.66e-35 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1214s students with an integer gain 1900 sum 0.037 new 0
+  1218s it 1760 phi 121057.967 best 121057.967 model 121058.090 - t 3.4e-35 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1219s students with an integer gain 1900 sum 0.037 new 0
+  1223s students with an integer gain 1900 sum 0.037 new 0
+  1224s it 1770 phi 121057.967 best 121057.967 model 121058.090 - t 2.04e-35 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1228s students with an integer gain 1900 sum 0.037 new 0
+  1230s it 1780 phi 121057.967 best 121057.967 model 121058.090 - t 1.22e-35 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1232s students with an integer gain 1900 sum 0.037 new 0
+  1235s it 1790 phi 121057.967 best 121057.967 model 121058.090 - t 7.33e-36 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1237s students with an integer gain 1900 sum 0.037 new 0
+  1240s it 1800 phi 121057.967 best 121057.967 model 121058.090 - t 7.33e-36 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1241s students with an integer gain 1900 sum 0.037 new 0
+  1245s students with an integer gain 1900 sum 0.037 new 0
+  1246s it 1810 phi 121057.967 best 121057.967 model 121058.090 - t 4.4e-36 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1250s students with an integer gain 1900 sum 0.037 new 0
+  1252s it 1820 phi 121057.967 best 121057.967 model 121058.090 - t 2.64e-36 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1254s students with an integer gain 1900 sum 0.037 new 0
+  1257s it 1830 phi 121057.967 best 121057.967 model 121058.090 - t 1.58e-36 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1259s students with an integer gain 1900 sum 0.037 new 0
+  1262s it 1840 phi 121057.967 best 121057.967 model 121058.090 - t 9.51e-37 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1263s students with an integer gain 1900 sum 0.037 new 0
+  1268s students with an integer gain 1900 sum 0.037 new 0
+  1269s it 1850 phi 121057.967 best 121057.967 model 121058.090 - t 5.7e-37 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1272s students with an integer gain 1900 sum 0.037 new 0
+  1274s it 1860 phi 121057.967 best 121057.967 model 121058.090 - t 5.7e-37 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1276s students with an integer gain 1900 sum 0.037 new 0
+  1279s it 1870 phi 121057.967 best 121057.967 model 121058.090 - t 3.42e-37 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1281s students with an integer gain 1900 sum 0.037 new 0
+  1284s it 1880 phi 121057.967 best 121057.967 model 121058.090 - t 2.05e-37 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1285s students with an integer gain 1900 sum 0.037 new 0
+  1290s students with an integer gain 1900 sum 0.037 new 0
+  1291s it 1890 phi 121057.967 best 121057.967 model 121058.090 - t 1.23e-37 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1294s students with an integer gain 1900 sum 0.037 new 0
+  1296s it 1900 phi 121057.967 best 121057.967 model 121058.090 - t 7.39e-38 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1299s students with an integer gain 1900 sum 0.037 new 0
+  1301s it 1910 phi 121057.967 best 121057.967 model 121058.090 - t 4.43e-38 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1303s students with an integer gain 1900 sum 0.037 new 0
+  1306s it 1920 phi 121057.967 best 121057.967 model 121058.090 - t 4.43e-38 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1307s students with an integer gain 1900 sum 0.037 new 0
+  1312s students with an integer gain 1900 sum 0.037 new 0
+  1313s it 1930 phi 121057.967 best 121057.967 model 121058.090 - t 2.66e-38 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1316s students with an integer gain 1900 sum 0.037 new 0
+  1318s it 1940 phi 121057.967 best 121057.967 model 121058.090 - t 1.6e-38 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1321s students with an integer gain 1900 sum 0.037 new 0
+  1323s it 1950 phi 121057.967 best 121057.967 model 121058.090 - t 9.58e-39 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1325s students with an integer gain 1900 sum 0.037 new 0
+  1329s it 1960 phi 121057.967 best 121057.967 model 121058.090 - t 5.75e-39 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1330s students with an integer gain 1900 sum 0.037 new 0
+  1334s students with an integer gain 1900 sum 0.037 new 0
+  1335s it 1970 phi 121057.967 best 121057.967 model 121058.090 - t 3.45e-39 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1338s students with an integer gain 1900 sum 0.037 new 0
+  1340s it 1980 phi 121057.967 best 121057.967 model 121058.090 - t 3.45e-39 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1343s students with an integer gain 1900 sum 0.037 new 0
+  1346s it 1990 phi 121057.967 best 121057.967 model 121058.090 - t 2.07e-39 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1347s students with an integer gain 1900 sum 0.037 new 0
+  1351s it 2000 phi 121057.967 best 121057.967 model 121058.090 - t 1.24e-39 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1352s students with an integer gain 1900 sum 0.037 new 0
+  1356s students with an integer gain 1900 sum 0.037 new 0
+  1357s it 2010 phi 121057.967 best 121057.967 model 121058.090 - t 7.45e-40 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1360s students with an integer gain 1900 sum 0.037 new 0
+  1362s it 2020 phi 121057.967 best 121057.967 model 121058.090 - t 4.47e-40 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1365s students with an integer gain 1900 sum 0.037 new 0
+  1367s it 2030 phi 121057.967 best 121057.967 model 121058.090 - t 2.68e-40 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1369s students with an integer gain 1900 sum 0.037 new 0
+  1373s it 2040 phi 121057.967 best 121057.967 model 121058.090 - t 2.68e-40 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1374s students with an integer gain 1900 sum 0.037 new 0
+  1378s students with an integer gain 1900 sum 0.037 new 0
+  1379s it 2050 phi 121057.967 best 121057.967 model 121058.090 - t 1.61e-40 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1383s students with an integer gain 1900 sum 0.037 new 0
+  1384s it 2060 phi 121057.967 best 121057.967 model 121058.090 - t 9.65e-41 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1387s students with an integer gain 1900 sum 0.037 new 0
+  1389s it 2070 phi 121057.967 best 121057.967 model 121058.090 - t 5.79e-41 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1391s students with an integer gain 1900 sum 0.037 new 0
+  1395s it 2080 phi 121057.967 best 121057.967 model 121058.090 - t 3.48e-41 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1396s students with an integer gain 1900 sum 0.037 new 0
+  1400s students with an integer gain 1900 sum 0.037 new 0
+  1401s it 2090 phi 121057.967 best 121057.967 model 121058.090 - t 2.09e-41 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1404s students with an integer gain 1900 sum 0.037 new 0
+  1406s it 2100 phi 121057.967 best 121057.967 model 121058.090 - t 2.09e-41 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1409s students with an integer gain 1900 sum 0.037 new 0
+  1411s it 2110 phi 121057.967 best 121057.967 model 121058.090 - t 1.25e-41 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1413s students with an integer gain 1900 sum 0.037 new 0
+  1417s it 2120 phi 121057.967 best 121057.967 model 121058.090 - t 7.51e-42 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1418s students with an integer gain 1900 sum 0.037 new 0
+  1422s students with an integer gain 1900 sum 0.037 new 0
+  1423s it 2130 phi 121057.967 best 121057.967 model 121058.090 - t 4.5e-42 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1426s students with an integer gain 1900 sum 0.037 new 0
+  1428s it 2140 phi 121057.967 best 121057.967 model 121058.090 - t 2.7e-42 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1431s students with an integer gain 1900 sum 0.037 new 0
+  1434s it 2150 phi 121057.967 best 121057.967 model 121058.090 - t 1.62e-42 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1435s students with an integer gain 1900 sum 0.037 new 0
+  1439s it 2160 phi 121057.967 best 121057.967 model 121058.090 - t 1.62e-42 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1440s students with an integer gain 1900 sum 0.037 new 0
+  1444s students with an integer gain 1900 sum 0.037 new 0
+  1445s it 2170 phi 121057.967 best 121057.967 model 121058.090 - t 9.73e-43 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1449s students with an integer gain 1900 sum 0.037 new 0
+  1450s it 2180 phi 121057.967 best 121057.967 model 121058.090 - t 5.84e-43 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1453s students with an integer gain 1900 sum 0.037 new 0
+  1456s it 2190 phi 121057.967 best 121057.967 model 121058.090 - t 3.5e-43 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1457s students with an integer gain 1900 sum 0.037 new 0
+  1461s it 2200 phi 121057.967 best 121057.967 model 121058.090 - t 2.1e-43 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1462s students with an integer gain 1900 sum 0.037 new 0
+  1466s students with an integer gain 1900 sum 0.037 new 0
+  1467s it 2210 phi 121057.967 best 121057.967 model 121058.090 - t 1.26e-43 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1471s students with an integer gain 1900 sum 0.037 new 0
+  1473s it 2220 phi 121057.967 best 121057.967 model 121058.090 - t 1.26e-43 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1475s students with an integer gain 1900 sum 0.037 new 0
+  1478s it 2230 phi 121057.967 best 121057.967 model 121058.090 - t 7.56e-44 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1480s students with an integer gain 1900 sum 0.037 new 0
+  1483s it 2240 phi 121057.967 best 121057.967 model 121058.090 - t 4.54e-44 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1484s students with an integer gain 1900 sum 0.037 new 0
+  1489s students with an integer gain 1900 sum 0.037 new 0
+  1490s it 2250 phi 121057.967 best 121057.967 model 121058.090 - t 2.72e-44 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1493s students with an integer gain 1900 sum 0.037 new 0
+  1495s it 2260 phi 121057.967 best 121057.967 model 121058.090 - t 1.63e-44 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1497s students with an integer gain 1900 sum 0.037 new 0
+  1500s it 2270 phi 121057.967 best 121057.967 model 121058.090 - t 9.8e-45 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1502s students with an integer gain 1900 sum 0.037 new 0
+  1505s it 2280 phi 121057.967 best 121057.967 model 121058.090 - t 9.8e-45 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1506s students with an integer gain 1900 sum 0.037 new 0
+  1510s students with an integer gain 1900 sum 0.037 new 0
+  1511s it 2290 phi 121057.967 best 121057.967 model 121058.090 - t 5.88e-45 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1515s students with an integer gain 1900 sum 0.037 new 0
+  1517s it 2300 phi 121057.967 best 121057.967 model 121058.090 - t 3.53e-45 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1519s students with an integer gain 1900 sum 0.037 new 0
+  1522s it 2310 phi 121057.967 best 121057.967 model 121058.090 - t 2.12e-45 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1524s students with an integer gain 1900 sum 0.037 new 0
+  1527s it 2320 phi 121057.967 best 121057.967 model 121058.090 - t 1.27e-45 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1528s students with an integer gain 1900 sum 0.037 new 0
+  1532s students with an integer gain 1900 sum 0.037 new 0
+  1533s it 2330 phi 121057.967 best 121057.967 model 121058.090 - t 7.62e-46 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1537s students with an integer gain 1900 sum 0.037 new 0
+  1539s it 2340 phi 121057.967 best 121057.967 model 121058.090 - t 7.62e-46 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1541s students with an integer gain 1900 sum 0.037 new 0
+  1544s it 2350 phi 121057.967 best 121057.967 model 121058.090 - t 4.57e-46 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1546s students with an integer gain 1900 sum 0.037 new 0
+  1549s it 2360 phi 121057.967 best 121057.967 model 121058.090 - t 2.74e-46 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1550s students with an integer gain 1900 sum 0.037 new 0
+  1554s students with an integer gain 1900 sum 0.037 new 0
+  1555s it 2370 phi 121057.967 best 121057.967 model 121058.090 - t 1.65e-46 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1559s students with an integer gain 1900 sum 0.037 new 0
+  1561s it 2380 phi 121057.967 best 121057.967 model 121058.090 - t 9.88e-47 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1563s students with an integer gain 1900 sum 0.037 new 0
+  1566s it 2390 phi 121057.967 best 121057.967 model 121058.090 - t 5.93e-47 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1568s students with an integer gain 1900 sum 0.037 new 0
+  1571s it 2400 phi 121057.967 best 121057.967 model 121058.090 - t 5.93e-47 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1572s students with an integer gain 1900 sum 0.037 new 0
+  1576s students with an integer gain 1900 sum 0.037 new 0
+  1577s it 2410 phi 121057.967 best 121057.967 model 121058.090 - t 3.56e-47 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1581s students with an integer gain 1900 sum 0.037 new 0
+  1583s it 2420 phi 121057.967 best 121057.967 model 121058.090 - t 2.13e-47 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1585s students with an integer gain 1900 sum 0.037 new 0
+  1588s it 2430 phi 121057.967 best 121057.967 model 121058.090 - t 1.28e-47 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1590s students with an integer gain 1900 sum 0.037 new 0
+  1593s it 2440 phi 121057.967 best 121057.967 model 121058.090 - t 7.68e-48 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1594s students with an integer gain 1900 sum 0.037 new 0
+  1599s students with an integer gain 1900 sum 0.037 new 0
+  1600s it 2450 phi 121057.967 best 121057.967 model 121058.090 - t 4.61e-48 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1603s students with an integer gain 1900 sum 0.037 new 0
+  1605s it 2460 phi 121057.967 best 121057.967 model 121058.090 - t 4.61e-48 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1607s students with an integer gain 1900 sum 0.037 new 0
+  1610s it 2470 phi 121057.967 best 121057.967 model 121058.090 - t 2.77e-48 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1612s students with an integer gain 1900 sum 0.037 new 0
+  1615s it 2480 phi 121057.967 best 121057.967 model 121058.090 - t 1.66e-48 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1616s students with an integer gain 1900 sum 0.037 new 0
+  1621s students with an integer gain 1900 sum 0.037 new 0
+  1622s it 2490 phi 121057.967 best 121057.967 model 121058.090 - t 9.96e-49 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1625s students with an integer gain 1900 sum 0.037 new 0
+  1627s it 2500 phi 121057.967 best 121057.967 model 121058.090 - t 5.97e-49 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1629s students with an integer gain 1900 sum 0.037 new 0
+  1632s it 2510 phi 121057.967 best 121057.967 model 121058.090 - t 3.58e-49 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1634s students with an integer gain 1900 sum 0.037 new 0
+  1637s it 2520 phi 121057.967 best 121057.967 model 121058.090 - t 3.58e-49 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1638s students with an integer gain 1900 sum 0.037 new 0
+  1643s students with an integer gain 1900 sum 0.037 new 0
+  1644s it 2530 phi 121057.967 best 121057.967 model 121058.090 - t 2.15e-49 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1647s students with an integer gain 1900 sum 0.037 new 0
+  1649s it 2540 phi 121057.967 best 121057.967 model 121058.090 - t 1.29e-49 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1651s students with an integer gain 1900 sum 0.037 new 0
+  1654s it 2550 phi 121057.967 best 121057.967 model 121058.090 - t 7.74e-50 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1656s students with an integer gain 1900 sum 0.037 new 0
+  1659s it 2560 phi 121057.967 best 121057.967 model 121058.090 - t 4.65e-50 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1660s students with an integer gain 1900 sum 0.037 new 0
+  1665s students with an integer gain 1900 sum 0.037 new 0
+  1666s it 2570 phi 121057.967 best 121057.967 model 121058.090 - t 2.79e-50 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1669s students with an integer gain 1900 sum 0.037 new 0
+  1671s it 2580 phi 121057.967 best 121057.967 model 121058.090 - t 2.79e-50 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1673s students with an integer gain 1900 sum 0.037 new 0
+  1676s it 2590 phi 121057.967 best 121057.967 model 121058.090 - t 1.67e-50 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1678s students with an integer gain 1900 sum 0.037 new 0
+  1681s it 2600 phi 121057.967 best 121057.967 model 121058.090 - t 1e-50 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1682s students with an integer gain 1900 sum 0.037 new 0
+  1687s students with an integer gain 1900 sum 0.037 new 0
+  1688s it 2610 phi 121057.967 best 121057.967 model 121058.090 - t 6.02e-51 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1691s students with an integer gain 1900 sum 0.037 new 0
+  1693s it 2620 phi 121057.967 best 121057.967 model 121058.090 - t 3.61e-51 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1696s students with an integer gain 1900 sum 0.037 new 0
+  1698s it 2630 phi 121057.967 best 121057.967 model 121058.090 - t 2.17e-51 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1700s students with an integer gain 1900 sum 0.037 new 0
+  1703s it 2640 phi 121057.967 best 121057.967 model 121058.090 - t 2.17e-51 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1704s students with an integer gain 1900 sum 0.037 new 0
+  1709s students with an integer gain 1900 sum 0.037 new 0
+  1710s it 2650 phi 121057.967 best 121057.967 model 121058.090 - t 1.3e-51 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1713s students with an integer gain 1900 sum 0.037 new 0
+  1715s it 2660 phi 121057.967 best 121057.967 model 121058.090 - t 7.8e-52 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1718s students with an integer gain 1900 sum 0.037 new 0
+  1720s it 2670 phi 121057.967 best 121057.967 model 121058.090 - t 4.68e-52 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1722s students with an integer gain 1900 sum 0.037 new 0
+  1726s it 2680 phi 121057.967 best 121057.967 model 121058.090 - t 2.81e-52 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1727s students with an integer gain 1900 sum 0.037 new 0
+  1731s students with an integer gain 1900 sum 0.037 new 0
+  1732s it 2690 phi 121057.967 best 121057.967 model 121058.090 - t 1.69e-52 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1736s students with an integer gain 1900 sum 0.037 new 0
+  1737s it 2700 phi 121057.967 best 121057.967 model 121058.090 - t 1.69e-52 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1740s students with an integer gain 1900 sum 0.037 new 0
+  1743s it 2710 phi 121057.967 best 121057.967 model 121058.090 - t 1.01e-52 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1744s students with an integer gain 1900 sum 0.037 new 0
+  1748s it 2720 phi 121057.967 best 121057.967 model 121058.090 - t 6.07e-53 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1749s students with an integer gain 1900 sum 0.037 new 0
+  1753s students with an integer gain 1900 sum 0.037 new 0
+  1754s it 2730 phi 121057.967 best 121057.967 model 121058.090 - t 3.64e-53 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1758s students with an integer gain 1900 sum 0.037 new 0
+  1760s it 2740 phi 121057.967 best 121057.967 model 121058.090 - t 2.18e-53 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1762s students with an integer gain 1900 sum 0.037 new 0
+  1765s it 2750 phi 121057.967 best 121057.967 model 121058.090 - t 1.31e-53 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1767s students with an integer gain 1900 sum 0.037 new 0
+  1771s it 2760 phi 121057.967 best 121057.967 model 121058.090 - t 1.31e-53 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1772s students with an integer gain 1900 sum 0.037 new 0
+  1776s students with an integer gain 1900 sum 0.037 new 0
+  1777s it 2770 phi 121057.967 best 121057.967 model 121058.090 - t 7.86e-54 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1781s students with an integer gain 1900 sum 0.037 new 0
+  1783s it 2780 phi 121057.967 best 121057.967 model 121058.090 - t 4.72e-54 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1785s students with an integer gain 1900 sum 0.037 new 0
+  1788s it 2790 phi 121057.967 best 121057.967 model 121058.090 - t 2.83e-54 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1790s students with an integer gain 1900 sum 0.037 new 0
+  1793s it 2800 phi 121057.967 best 121057.967 model 121058.090 - t 1.7e-54 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1794s students with an integer gain 1900 sum 0.037 new 0
+  1799s students with an integer gain 1900 sum 0.037 new 0
+  1800s it 2810 phi 121057.967 best 121057.967 model 121058.090 - t 1.02e-54 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1803s students with an integer gain 1900 sum 0.037 new 0
+  1805s it 2820 phi 121057.967 best 121057.967 model 121058.090 - t 1.02e-54 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1807s students with an integer gain 1900 sum 0.037 new 0
+  1810s it 2830 phi 121057.967 best 121057.967 model 121058.090 - t 6.11e-55 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1812s students with an integer gain 1900 sum 0.037 new 0
+  1815s it 2840 phi 121057.967 best 121057.967 model 121058.090 - t 3.67e-55 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1816s students with an integer gain 1900 sum 0.037 new 0
+  1821s students with an integer gain 1900 sum 0.037 new 0
+  1822s it 2850 phi 121057.967 best 121057.967 model 121058.090 - t 2.2e-55 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1825s students with an integer gain 1900 sum 0.037 new 0
+  1827s it 2860 phi 121057.967 best 121057.967 model 121058.090 - t 1.32e-55 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1830s students with an integer gain 1900 sum 0.037 new 0
+  1832s it 2870 phi 121057.967 best 121057.967 model 121058.090 - t 7.92e-56 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1834s students with an integer gain 1900 sum 0.037 new 0
+  1838s it 2880 phi 121057.967 best 121057.967 model 121058.090 - t 7.92e-56 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1839s students with an integer gain 1900 sum 0.037 new 0
+  1843s students with an integer gain 1900 sum 0.037 new 0
+  1844s it 2890 phi 121057.967 best 121057.967 model 121058.090 - t 4.75e-56 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1848s students with an integer gain 1900 sum 0.037 new 0
+  1850s it 2900 phi 121057.967 best 121057.967 model 121058.090 - t 2.85e-56 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1852s students with an integer gain 1900 sum 0.037 new 0
+  1855s it 2910 phi 121057.967 best 121057.967 model 121058.090 - t 1.71e-56 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1857s students with an integer gain 1900 sum 0.037 new 0
+  1860s it 2920 phi 121057.967 best 121057.967 model 121058.090 - t 1.03e-56 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1861s students with an integer gain 1900 sum 0.037 new 0
+  1866s students with an integer gain 1900 sum 0.037 new 0
+  1867s it 2930 phi 121057.967 best 121057.967 model 121058.090 - t 6.16e-57 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1870s students with an integer gain 1900 sum 0.037 new 0
+  1872s it 2940 phi 121057.967 best 121057.967 model 121058.090 - t 6.16e-57 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1875s students with an integer gain 1900 sum 0.037 new 0
+  1877s it 2950 phi 121057.967 best 121057.967 model 121058.090 - t 3.7e-57 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1879s students with an integer gain 1900 sum 0.037 new 0
+  1883s it 2960 phi 121057.967 best 121057.967 model 121058.090 - t 2.22e-57 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1884s students with an integer gain 1900 sum 0.037 new 0
+  1888s students with an integer gain 1900 sum 0.037 new 0
+  1889s it 2970 phi 121057.967 best 121057.967 model 121058.090 - t 1.33e-57 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1893s students with an integer gain 1900 sum 0.037 new 0
+  1895s it 2980 phi 121057.967 best 121057.967 model 121058.090 - t 7.99e-58 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1897s students with an integer gain 1900 sum 0.037 new 0
+  1900s it 2990 phi 121057.967 best 121057.967 model 121058.090 - t 4.79e-58 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1902s students with an integer gain 1900 sum 0.037 new 0
+  1905s it 3000 phi 121057.967 best 121057.967 model 121058.090 - t 4.79e-58 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1906s students with an integer gain 1900 sum 0.037 new 0
+  1911s students with an integer gain 1900 sum 0.037 new 0
+  1912s it 3010 phi 121057.967 best 121057.967 model 121058.090 - t 2.87e-58 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1916s students with an integer gain 1900 sum 0.037 new 0
+  1917s it 3020 phi 121057.967 best 121057.967 model 121058.090 - t 1.72e-58 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1920s students with an integer gain 1900 sum 0.037 new 0
+  1923s it 3030 phi 121057.967 best 121057.967 model 121058.090 - t 1.03e-58 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1925s students with an integer gain 1900 sum 0.037 new 0
+  1928s it 3040 phi 121057.967 best 121057.967 model 121058.090 - t 6.21e-59 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1929s students with an integer gain 1900 sum 0.037 new 0
+  1934s students with an integer gain 1900 sum 0.037 new 0
+  1935s it 3050 phi 121057.967 best 121057.967 model 121058.090 - t 3.73e-59 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1938s students with an integer gain 1900 sum 0.037 new 0
+  1940s it 3060 phi 121057.967 best 121057.967 model 121058.090 - t 3.73e-59 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1943s students with an integer gain 1900 sum 0.037 new 0
+  1945s it 3070 phi 121057.967 best 121057.967 model 121058.090 - t 2.24e-59 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1947s students with an integer gain 1900 sum 0.037 new 0
+  1951s it 3080 phi 121057.967 best 121057.967 model 121058.090 - t 1.34e-59 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1952s students with an integer gain 1900 sum 0.037 new 0
+  1956s students with an integer gain 1900 sum 0.037 new 0
+  1957s it 3090 phi 121057.967 best 121057.967 model 121058.090 - t 8.05e-60 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1961s students with an integer gain 1900 sum 0.037 new 0
+  1963s it 3100 phi 121057.967 best 121057.967 model 121058.090 - t 4.83e-60 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1965s students with an integer gain 1900 sum 0.037 new 0
+  1968s it 3110 phi 121057.967 best 121057.967 model 121058.090 - t 2.9e-60 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1970s students with an integer gain 1900 sum 0.037 new 0
+  1973s it 3120 phi 121057.967 best 121057.967 model 121058.090 - t 2.9e-60 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1974s students with an integer gain 1900 sum 0.037 new 0
+  1979s students with an integer gain 1900 sum 0.037 new 0
+  1980s it 3130 phi 121057.967 best 121057.967 model 121058.090 - t 1.74e-60 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1983s students with an integer gain 1900 sum 0.037 new 0
+  1985s it 3140 phi 121057.967 best 121057.967 model 121058.090 - t 1.04e-60 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1988s students with an integer gain 1900 sum 0.037 new 0
+  1991s it 3150 phi 121057.967 best 121057.967 model 121058.090 - t 6.26e-61 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1992s students with an integer gain 1900 sum 0.037 new 0
+  1996s it 3160 phi 121057.967 best 121057.967 model 121058.090 - t 3.75e-61 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  1997s students with an integer gain 1900 sum 0.037 new 0
+  2001s students with an integer gain 1900 sum 0.037 new 0
+  2002s it 3170 phi 121057.967 best 121057.967 model 121058.090 - t 2.25e-61 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2006s students with an integer gain 1900 sum 0.037 new 0
+  2008s it 3180 phi 121057.967 best 121057.967 model 121058.090 - t 2.25e-61 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2010s students with an integer gain 1900 sum 0.037 new 0
+  2013s it 3190 phi 121057.967 best 121057.967 model 121058.090 - t 1.35e-61 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2015s students with an integer gain 1900 sum 0.037 new 0
+  2018s it 3200 phi 121057.967 best 121057.967 model 121058.090 - t 8.11e-62 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2019s students with an integer gain 1900 sum 0.037 new 0
+  2024s students with an integer gain 1900 sum 0.037 new 0
+  2025s it 3210 phi 121057.967 best 121057.967 model 121058.090 - t 4.87e-62 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2028s students with an integer gain 1900 sum 0.037 new 0
+  2030s it 3220 phi 121057.967 best 121057.967 model 121058.090 - t 2.92e-62 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2033s students with an integer gain 1900 sum 0.037 new 0
+  2036s it 3230 phi 121057.967 best 121057.967 model 121058.090 - t 1.75e-62 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2037s students with an integer gain 1900 sum 0.037 new 0
+  2041s it 3240 phi 121057.967 best 121057.967 model 121058.090 - t 1.75e-62 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2042s students with an integer gain 1900 sum 0.037 new 0
+  2046s students with an integer gain 1900 sum 0.037 new 0
+  2047s it 3250 phi 121057.967 best 121057.967 model 121058.090 - t 1.05e-62 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2051s students with an integer gain 1900 sum 0.037 new 0
+  2053s it 3260 phi 121057.967 best 121057.967 model 121058.090 - t 6.31e-63 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2055s students with an integer gain 1900 sum 0.037 new 0
+  2058s it 3270 phi 121057.967 best 121057.967 model 121058.090 - t 3.78e-63 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2060s students with an integer gain 1900 sum 0.037 new 0
+  2063s it 3280 phi 121057.967 best 121057.967 model 121058.090 - t 2.27e-63 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2064s students with an integer gain 1900 sum 0.037 new 0
+  2069s students with an integer gain 1900 sum 0.037 new 0
+  2070s it 3290 phi 121057.967 best 121057.967 model 121058.090 - t 1.36e-63 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2073s students with an integer gain 1900 sum 0.037 new 0
+  2075s it 3300 phi 121057.967 best 121057.967 model 121058.090 - t 1.36e-63 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2078s students with an integer gain 1900 sum 0.037 new 0
+  2080s it 3310 phi 121057.967 best 121057.967 model 121058.090 - t 8.17e-64 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2082s students with an integer gain 1900 sum 0.037 new 0
+  2086s it 3320 phi 121057.967 best 121057.967 model 121058.090 - t 4.9e-64 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2087s students with an integer gain 1900 sum 0.037 new 0
+  2091s students with an integer gain 1900 sum 0.037 new 0
+  2092s it 3330 phi 121057.967 best 121057.967 model 121058.090 - t 2.94e-64 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2096s students with an integer gain 1900 sum 0.037 new 0
+  2097s it 3340 phi 121057.967 best 121057.967 model 121058.090 - t 1.77e-64 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2100s students with an integer gain 1900 sum 0.037 new 0
+  2103s it 3350 phi 121057.967 best 121057.967 model 121058.090 - t 1.06e-64 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2104s students with an integer gain 1900 sum 0.037 new 0
+  2108s it 3360 phi 121057.967 best 121057.967 model 121058.090 - t 1.06e-64 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2109s students with an integer gain 1900 sum 0.037 new 0
+  2113s students with an integer gain 1900 sum 0.037 new 0
+  2114s it 3370 phi 121057.967 best 121057.967 model 121058.090 - t 6.36e-65 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2118s students with an integer gain 1900 sum 0.037 new 0
+  2119s it 3380 phi 121057.967 best 121057.967 model 121058.090 - t 3.81e-65 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2122s students with an integer gain 1900 sum 0.037 new 0
+  2125s it 3390 phi 121057.967 best 121057.967 model 121058.090 - t 2.29e-65 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2127s students with an integer gain 1900 sum 0.037 new 0
+  2130s it 3400 phi 121057.967 best 121057.967 model 121058.090 - t 1.37e-65 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2131s students with an integer gain 1900 sum 0.037 new 0
+  2135s students with an integer gain 1900 sum 0.037 new 0
+  2137s it 3410 phi 121057.967 best 121057.967 model 121058.090 - t 8.24e-66 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2140s students with an integer gain 1900 sum 0.037 new 0
+  2142s it 3420 phi 121057.967 best 121057.967 model 121058.090 - t 8.24e-66 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2144s students with an integer gain 1900 sum 0.037 new 0
+  2147s it 3430 phi 121057.967 best 121057.967 model 121058.090 - t 4.94e-66 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2149s students with an integer gain 1900 sum 0.037 new 0
+  2152s it 3440 phi 121057.967 best 121057.967 model 121058.090 - t 2.97e-66 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2153s students with an integer gain 1900 sum 0.037 new 0
+  2158s students with an integer gain 1900 sum 0.037 new 0
+  2159s it 3450 phi 121057.967 best 121057.967 model 121058.090 - t 1.78e-66 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2162s students with an integer gain 1900 sum 0.037 new 0
+  2164s it 3460 phi 121057.967 best 121057.967 model 121058.090 - t 1.07e-66 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2167s students with an integer gain 1900 sum 0.037 new 0
+  2169s it 3470 phi 121057.967 best 121057.967 model 121058.090 - t 6.41e-67 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2171s students with an integer gain 1900 sum 0.037 new 0
+  2175s it 3480 phi 121057.967 best 121057.967 model 121058.090 - t 6.41e-67 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2176s students with an integer gain 1900 sum 0.037 new 0
+  2180s students with an integer gain 1900 sum 0.037 new 0
+  2181s it 3490 phi 121057.967 best 121057.967 model 121058.090 - t 3.84e-67 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2185s students with an integer gain 1900 sum 0.037 new 0
+  2186s it 3500 phi 121057.967 best 121057.967 model 121058.090 - t 2.31e-67 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2189s students with an integer gain 1900 sum 0.037 new 0
+  2192s it 3510 phi 121057.967 best 121057.967 model 121058.090 - t 1.38e-67 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2194s students with an integer gain 1900 sum 0.037 new 0
+  2197s it 3520 phi 121057.967 best 121057.967 model 121058.090 - t 8.3e-68 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2198s students with an integer gain 1900 sum 0.037 new 0
+  2203s students with an integer gain 1900 sum 0.037 new 0
+  2204s it 3530 phi 121057.967 best 121057.967 model 121058.090 - t 4.98e-68 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2207s students with an integer gain 1900 sum 0.037 new 0
+  2209s it 3540 phi 121057.967 best 121057.967 model 121058.090 - t 4.98e-68 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2212s students with an integer gain 1900 sum 0.037 new 0
+  2214s it 3550 phi 121057.967 best 121057.967 model 121058.090 - t 2.99e-68 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2216s students with an integer gain 1900 sum 0.037 new 0
+  2220s it 3560 phi 121057.967 best 121057.967 model 121058.090 - t 1.79e-68 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2221s students with an integer gain 1900 sum 0.037 new 0
+  2225s students with an integer gain 1900 sum 0.037 new 0
+  2226s it 3570 phi 121057.967 best 121057.967 model 121058.090 - t 1.08e-68 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2230s students with an integer gain 1900 sum 0.037 new 0
+  2231s it 3580 phi 121057.967 best 121057.967 model 121058.090 - t 6.45e-69 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2234s students with an integer gain 1900 sum 0.037 new 0
+  2237s it 3590 phi 121057.967 best 121057.967 model 121058.090 - t 3.87e-69 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2239s students with an integer gain 1900 sum 0.037 new 0
+  2242s it 3600 phi 121057.967 best 121057.967 model 121058.090 - t 3.87e-69 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2243s students with an integer gain 1900 sum 0.037 new 0
+  2248s students with an integer gain 1900 sum 0.037 new 0
+  2249s it 3610 phi 121057.967 best 121057.967 model 121058.090 - t 2.32e-69 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2252s students with an integer gain 1900 sum 0.037 new 0
+  2254s it 3620 phi 121057.967 best 121057.967 model 121058.090 - t 1.39e-69 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2257s students with an integer gain 1900 sum 0.037 new 0
+  2259s it 3630 phi 121057.967 best 121057.967 model 121058.090 - t 8.37e-70 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2261s students with an integer gain 1900 sum 0.037 new 0
+  2265s it 3640 phi 121057.967 best 121057.967 model 121058.090 - t 5.02e-70 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2266s students with an integer gain 1900 sum 0.037 new 0
+  2270s students with an integer gain 1900 sum 0.037 new 0
+  2271s it 3650 phi 121057.967 best 121057.967 model 121058.090 - t 3.01e-70 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2275s students with an integer gain 1900 sum 0.037 new 0
+  2276s it 3660 phi 121057.967 best 121057.967 model 121058.090 - t 3.01e-70 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2279s students with an integer gain 1900 sum 0.037 new 0
+  2282s it 3670 phi 121057.967 best 121057.967 model 121058.090 - t 1.81e-70 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2284s students with an integer gain 1900 sum 0.037 new 0
+  2287s it 3680 phi 121057.967 best 121057.967 model 121058.090 - t 1.08e-70 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2288s students with an integer gain 1900 sum 0.037 new 0
+  2293s students with an integer gain 1900 sum 0.037 new 0
+  2294s it 3690 phi 121057.967 best 121057.967 model 121058.090 - t 6.51e-71 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2297s students with an integer gain 1900 sum 0.037 new 0
+  2299s it 3700 phi 121057.967 best 121057.967 model 121058.090 - t 3.9e-71 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2301s students with an integer gain 1900 sum 0.037 new 0
+  2304s it 3710 phi 121057.967 best 121057.967 model 121058.090 - t 2.34e-71 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2306s students with an integer gain 1900 sum 0.037 new 0
+  2310s it 3720 phi 121057.967 best 121057.967 model 121058.090 - t 2.34e-71 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2310s students with an integer gain 1900 sum 0.037 new 0
+  2315s students with an integer gain 1900 sum 0.037 new 0
+  2316s it 3730 phi 121057.967 best 121057.967 model 121058.090 - t 1.41e-71 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2320s students with an integer gain 1900 sum 0.037 new 0
+  2321s it 3740 phi 121057.967 best 121057.967 model 121058.090 - t 8.43e-72 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2324s students with an integer gain 1900 sum 0.037 new 0
+  2327s it 3750 phi 121057.967 best 121057.967 model 121058.090 - t 5.06e-72 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2329s students with an integer gain 1900 sum 0.037 new 0
+  2332s it 3760 phi 121057.967 best 121057.967 model 121058.090 - t 3.04e-72 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2333s students with an integer gain 1900 sum 0.037 new 0
+  2338s students with an integer gain 1900 sum 0.037 new 0
+  2339s it 3770 phi 121057.967 best 121057.967 model 121058.090 - t 1.82e-72 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2342s students with an integer gain 1900 sum 0.037 new 0
+  2344s it 3780 phi 121057.967 best 121057.967 model 121058.090 - t 1.82e-72 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2347s students with an integer gain 1900 sum 0.037 new 0
+  2349s it 3790 phi 121057.967 best 121057.967 model 121058.090 - t 1.09e-72 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2351s students with an integer gain 1900 sum 0.037 new 0
+  2355s it 3800 phi 121057.967 best 121057.967 model 121058.090 - t 6.56e-73 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2356s students with an integer gain 1900 sum 0.037 new 0
+  2360s students with an integer gain 1900 sum 0.037 new 0
+  2361s it 3810 phi 121057.967 best 121057.967 model 121058.090 - t 3.93e-73 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2365s students with an integer gain 1900 sum 0.037 new 0
+  2367s it 3820 phi 121057.967 best 121057.967 model 121058.090 - t 2.36e-73 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2369s students with an integer gain 1900 sum 0.037 new 0
+  2372s it 3830 phi 121057.967 best 121057.967 model 121058.090 - t 1.42e-73 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2374s students with an integer gain 1900 sum 0.037 new 0
+  2378s it 3840 phi 121057.967 best 121057.967 model 121058.090 - t 1.42e-73 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2378s students with an integer gain 1900 sum 0.037 new 0
+  2383s students with an integer gain 1900 sum 0.037 new 0
+  2384s it 3850 phi 121057.967 best 121057.967 model 121058.090 - t 8.5e-74 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2388s students with an integer gain 1900 sum 0.037 new 0
+  2389s it 3860 phi 121057.967 best 121057.967 model 121058.090 - t 5.1e-74 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2392s students with an integer gain 1900 sum 0.037 new 0
+  2395s it 3870 phi 121057.967 best 121057.967 model 121058.090 - t 3.06e-74 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2397s students with an integer gain 1900 sum 0.037 new 0
+  2400s it 3880 phi 121057.967 best 121057.967 model 121058.090 - t 1.84e-74 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2401s students with an integer gain 1900 sum 0.037 new 0
+  2406s students with an integer gain 1900 sum 0.037 new 0
+  2407s it 3890 phi 121057.967 best 121057.967 model 121058.090 - t 1.1e-74 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2410s students with an integer gain 1900 sum 0.037 new 0
+  2412s it 3900 phi 121057.967 best 121057.967 model 121058.090 - t 1.1e-74 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2415s students with an integer gain 1900 sum 0.037 new 0
+  2418s it 3910 phi 121057.967 best 121057.967 model 121058.090 - t 6.61e-75 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2419s students with an integer gain 1900 sum 0.037 new 0
+  2423s it 3920 phi 121057.967 best 121057.967 model 121058.090 - t 3.96e-75 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2424s students with an integer gain 1900 sum 0.037 new 0
+  2428s students with an integer gain 1900 sum 0.037 new 0
+  2429s it 3930 phi 121057.967 best 121057.967 model 121058.090 - t 2.38e-75 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2433s students with an integer gain 1900 sum 0.037 new 0
+  2435s it 3940 phi 121057.967 best 121057.967 model 121058.090 - t 1.43e-75 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2438s students with an integer gain 1900 sum 0.037 new 0
+  2440s it 3950 phi 121057.967 best 121057.967 model 121058.090 - t 8.56e-76 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2442s students with an integer gain 1900 sum 0.037 new 0
+  2446s it 3960 phi 121057.967 best 121057.967 model 121058.090 - t 8.56e-76 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2447s students with an integer gain 1900 sum 0.037 new 0
+  2451s students with an integer gain 1900 sum 0.037 new 0
+  2452s it 3970 phi 121057.967 best 121057.967 model 121058.090 - t 5.14e-76 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2456s students with an integer gain 1900 sum 0.037 new 0
+  2458s it 3980 phi 121057.967 best 121057.967 model 121058.090 - t 3.08e-76 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2460s students with an integer gain 1900 sum 0.037 new 0
+  2463s it 3990 phi 121057.967 best 121057.967 model 121058.090 - t 1.85e-76 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2465s students with an integer gain 1900 sum 0.037 new 0
+  2468s it 4000 phi 121057.967 best 121057.967 model 121058.090 - t 1.11e-76 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2469s students with an integer gain 1900 sum 0.037 new 0
+  2474s students with an integer gain 1900 sum 0.037 new 0
+  2475s it 4010 phi 121057.967 best 121057.967 model 121058.090 - t 6.66e-77 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2479s students with an integer gain 1900 sum 0.037 new 0
+  2480s it 4020 phi 121057.967 best 121057.967 model 121058.090 - t 6.66e-77 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2483s students with an integer gain 1900 sum 0.037 new 0
+  2486s it 4030 phi 121057.967 best 121057.967 model 121058.090 - t 3.99e-77 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2488s students with an integer gain 1900 sum 0.037 new 0
+  2491s it 4040 phi 121057.967 best 121057.967 model 121058.090 - t 2.4e-77 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2492s students with an integer gain 1900 sum 0.037 new 0
+  2497s students with an integer gain 1900 sum 0.037 new 0
+  2498s it 4050 phi 121057.967 best 121057.967 model 121058.090 - t 1.44e-77 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2501s students with an integer gain 1900 sum 0.037 new 0
+  2503s it 4060 phi 121057.967 best 121057.967 model 121058.090 - t 8.63e-78 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2506s students with an integer gain 1900 sum 0.037 new 0
+  2508s it 4070 phi 121057.967 best 121057.967 model 121058.090 - t 5.18e-78 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2510s students with an integer gain 1900 sum 0.037 new 0
+  2514s it 4080 phi 121057.967 best 121057.967 model 121058.090 - t 5.18e-78 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2515s students with an integer gain 1900 sum 0.037 new 0
+  2519s students with an integer gain 1900 sum 0.037 new 0
+  2520s it 4090 phi 121057.967 best 121057.967 model 121058.090 - t 3.11e-78 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2524s students with an integer gain 1900 sum 0.037 new 0
+  2526s it 4100 phi 121057.967 best 121057.967 model 121058.090 - t 1.86e-78 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2528s students with an integer gain 1900 sum 0.037 new 0
+  2531s it 4110 phi 121057.967 best 121057.967 model 121058.090 - t 1.12e-78 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2533s students with an integer gain 1900 sum 0.037 new 0
+  2536s it 4120 phi 121057.967 best 121057.967 model 121058.090 - t 6.71e-79 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2537s students with an integer gain 1900 sum 0.037 new 0
+  2542s students with an integer gain 1900 sum 0.037 new 0
+  2543s it 4130 phi 121057.967 best 121057.967 model 121058.090 - t 4.03e-79 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2546s students with an integer gain 1900 sum 0.037 new 0
+  2548s it 4140 phi 121057.967 best 121057.967 model 121058.090 - t 4.03e-79 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2551s students with an integer gain 1900 sum 0.037 new 0
+  2554s it 4150 phi 121057.967 best 121057.967 model 121058.090 - t 2.42e-79 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2555s students with an integer gain 1900 sum 0.037 new 0
+  2559s it 4160 phi 121057.967 best 121057.967 model 121058.090 - t 1.45e-79 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2560s students with an integer gain 1900 sum 0.037 new 0
+  2564s students with an integer gain 1900 sum 0.037 new 0
+  2565s it 4170 phi 121057.967 best 121057.967 model 121058.090 - t 8.7e-80 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2569s students with an integer gain 1900 sum 0.037 new 0
+  2571s it 4180 phi 121057.967 best 121057.967 model 121058.090 - t 5.22e-80 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2573s students with an integer gain 1900 sum 0.037 new 0
+  2576s it 4190 phi 121057.967 best 121057.967 model 121058.090 - t 3.13e-80 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2578s students with an integer gain 1900 sum 0.037 new 0
+  2582s it 4200 phi 121057.967 best 121057.967 model 121058.090 - t 3.13e-80 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2583s students with an integer gain 1900 sum 0.037 new 0
+  2587s students with an integer gain 1900 sum 0.037 new 0
+  2588s it 4210 phi 121057.967 best 121057.967 model 121058.090 - t 1.88e-80 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2592s students with an integer gain 1900 sum 0.037 new 0
+  2594s it 4220 phi 121057.967 best 121057.967 model 121058.090 - t 1.13e-80 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2596s students with an integer gain 1900 sum 0.037 new 0
+  2599s it 4230 phi 121057.967 best 121057.967 model 121058.090 - t 6.76e-81 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2601s students with an integer gain 1900 sum 0.037 new 0
+  2604s it 4240 phi 121057.967 best 121057.967 model 121058.090 - t 4.06e-81 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2605s students with an integer gain 1900 sum 0.037 new 0
+  2610s students with an integer gain 1900 sum 0.037 new 0
+  2611s it 4250 phi 121057.967 best 121057.967 model 121058.090 - t 2.43e-81 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2614s students with an integer gain 1900 sum 0.037 new 0
+  2616s it 4260 phi 121057.967 best 121057.967 model 121058.090 - t 2.43e-81 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2619s students with an integer gain 1900 sum 0.037 new 0
+  2622s it 4270 phi 121057.967 best 121057.967 model 121058.090 - t 1.46e-81 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2623s students with an integer gain 1900 sum 0.037 new 0
+  2627s it 4280 phi 121057.967 best 121057.967 model 121058.090 - t 8.76e-82 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2628s students with an integer gain 1900 sum 0.037 new 0
+  2632s students with an integer gain 1900 sum 0.037 new 0
+  2634s it 4290 phi 121057.967 best 121057.967 model 121058.090 - t 5.26e-82 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2637s students with an integer gain 1900 sum 0.037 new 0
+  2639s it 4300 phi 121057.967 best 121057.967 model 121058.090 - t 3.15e-82 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2641s students with an integer gain 1900 sum 0.037 new 0
+  2644s it 4310 phi 121057.967 best 121057.967 model 121058.090 - t 1.89e-82 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2646s students with an integer gain 1900 sum 0.037 new 0
+  2649s it 4320 phi 121057.967 best 121057.967 model 121058.090 - t 1.89e-82 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2650s students with an integer gain 1900 sum 0.037 new 0
+  2655s students with an integer gain 1900 sum 0.037 new 0
+  2656s it 4330 phi 121057.967 best 121057.967 model 121058.090 - t 1.14e-82 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2660s students with an integer gain 1900 sum 0.037 new 0
+  2661s it 4340 phi 121057.967 best 121057.967 model 121058.090 - t 6.81e-83 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2664s students with an integer gain 1900 sum 0.037 new 0
+  2667s it 4350 phi 121057.967 best 121057.967 model 121058.090 - t 4.09e-83 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2669s students with an integer gain 1900 sum 0.037 new 0
+  2672s it 4360 phi 121057.967 best 121057.967 model 121058.090 - t 2.45e-83 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2673s students with an integer gain 1900 sum 0.037 new 0
+  2677s students with an integer gain 1900 sum 0.037 new 0
+  2678s it 4370 phi 121057.967 best 121057.967 model 121058.090 - t 1.47e-83 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2682s students with an integer gain 1900 sum 0.037 new 0
+  2684s it 4380 phi 121057.967 best 121057.967 model 121058.090 - t 1.47e-83 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2686s students with an integer gain 1900 sum 0.037 new 0
+  2689s it 4390 phi 121057.967 best 121057.967 model 121058.090 - t 8.83e-84 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2691s students with an integer gain 1900 sum 0.037 new 0
+  2694s it 4400 phi 121057.967 best 121057.967 model 121058.090 - t 5.3e-84 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2695s students with an integer gain 1900 sum 0.037 new 0
+  2700s students with an integer gain 1900 sum 0.037 new 0
+  2701s it 4410 phi 121057.967 best 121057.967 model 121058.090 - t 3.18e-84 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2704s students with an integer gain 1900 sum 0.037 new 0
+  2706s it 4420 phi 121057.967 best 121057.967 model 121058.090 - t 1.91e-84 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2708s students with an integer gain 1900 sum 0.037 new 0
+  2711s it 4430 phi 121057.967 best 121057.967 model 121058.090 - t 1.14e-84 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2713s students with an integer gain 1900 sum 0.037 new 0
+  2716s it 4440 phi 121057.967 best 121057.967 model 121058.090 - t 1.14e-84 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2717s students with an integer gain 1900 sum 0.037 new 0
+  2722s students with an integer gain 1900 sum 0.037 new 0
+  2723s it 4450 phi 121057.967 best 121057.967 model 121058.090 - t 6.87e-85 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2726s students with an integer gain 1900 sum 0.037 new 0
+  2728s it 4460 phi 121057.967 best 121057.967 model 121058.090 - t 4.12e-85 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2730s students with an integer gain 1900 sum 0.037 new 0
+  2733s it 4470 phi 121057.967 best 121057.967 model 121058.090 - t 2.47e-85 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2735s students with an integer gain 1900 sum 0.037 new 0
+  2739s it 4480 phi 121057.967 best 121057.967 model 121058.090 - t 1.48e-85 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2739s students with an integer gain 1900 sum 0.037 new 0
+  2744s students with an integer gain 1900 sum 0.037 new 0
+  2745s it 4490 phi 121057.967 best 121057.967 model 121058.090 - t 8.9e-86 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2749s students with an integer gain 1900 sum 0.037 new 0
+  2750s it 4500 phi 121057.967 best 121057.967 model 121058.090 - t 8.9e-86 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2753s students with an integer gain 1900 sum 0.037 new 0
+  2756s it 4510 phi 121057.967 best 121057.967 model 121058.090 - t 5.34e-86 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2757s students with an integer gain 1900 sum 0.037 new 0
+  2761s it 4520 phi 121057.967 best 121057.967 model 121058.090 - t 3.2e-86 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2762s students with an integer gain 1900 sum 0.037 new 0
+  2766s students with an integer gain 1900 sum 0.037 new 0
+  2767s it 4530 phi 121057.967 best 121057.967 model 121058.090 - t 1.92e-86 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2771s students with an integer gain 1900 sum 0.037 new 0
+  2773s it 4540 phi 121057.967 best 121057.967 model 121058.090 - t 1.15e-86 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2775s students with an integer gain 1900 sum 0.037 new 0
+  2778s it 4550 phi 121057.967 best 121057.967 model 121058.090 - t 6.92e-87 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2780s students with an integer gain 1900 sum 0.037 new 0
+  2783s it 4560 phi 121057.967 best 121057.967 model 121058.090 - t 6.92e-87 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2784s students with an integer gain 1900 sum 0.037 new 0
+  2789s students with an integer gain 1900 sum 0.037 new 0
+  2790s it 4570 phi 121057.967 best 121057.967 model 121058.090 - t 4.15e-87 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2793s students with an integer gain 1900 sum 0.037 new 0
+  2795s it 4580 phi 121057.967 best 121057.967 model 121058.090 - t 2.49e-87 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2798s students with an integer gain 1900 sum 0.037 new 0
+  2801s it 4590 phi 121057.967 best 121057.967 model 121058.090 - t 1.49e-87 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2802s students with an integer gain 1900 sum 0.037 new 0
+  2806s it 4600 phi 121057.967 best 121057.967 model 121058.090 - t 8.97e-88 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2807s students with an integer gain 1900 sum 0.037 new 0
+  2811s students with an integer gain 1900 sum 0.037 new 0
+  2812s it 4610 phi 121057.967 best 121057.967 model 121058.090 - t 5.38e-88 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2816s students with an integer gain 1900 sum 0.037 new 0
+  2818s it 4620 phi 121057.967 best 121057.967 model 121058.090 - t 5.38e-88 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2821s students with an integer gain 1900 sum 0.037 new 0
+  2823s it 4630 phi 121057.967 best 121057.967 model 121058.090 - t 3.23e-88 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2825s students with an integer gain 1900 sum 0.037 new 0
+  2829s it 4640 phi 121057.967 best 121057.967 model 121058.090 - t 1.94e-88 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2830s students with an integer gain 1900 sum 0.037 new 0
+  2834s students with an integer gain 1900 sum 0.037 new 0
+  2835s it 4650 phi 121057.967 best 121057.967 model 121058.090 - t 1.16e-88 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2839s students with an integer gain 1900 sum 0.037 new 0
+  2841s it 4660 phi 121057.967 best 121057.967 model 121058.090 - t 6.97e-89 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2843s students with an integer gain 1900 sum 0.037 new 0
+  2846s it 4670 phi 121057.967 best 121057.967 model 121058.090 - t 4.18e-89 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2848s students with an integer gain 1900 sum 0.037 new 0
+  2851s it 4680 phi 121057.967 best 121057.967 model 121058.090 - t 4.18e-89 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2852s students with an integer gain 1900 sum 0.037 new 0
+  2857s students with an integer gain 1900 sum 0.037 new 0
+  2858s it 4690 phi 121057.967 best 121057.967 model 121058.090 - t 2.51e-89 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2862s students with an integer gain 1900 sum 0.037 new 0
+  2863s it 4700 phi 121057.967 best 121057.967 model 121058.090 - t 1.51e-89 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2866s students with an integer gain 1900 sum 0.037 new 0
+  2869s it 4710 phi 121057.967 best 121057.967 model 121058.090 - t 9.04e-90 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2871s students with an integer gain 1900 sum 0.037 new 0
+  2874s it 4720 phi 121057.967 best 121057.967 model 121058.090 - t 5.42e-90 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2875s students with an integer gain 1900 sum 0.037 new 0
+  2880s students with an integer gain 1900 sum 0.037 new 0
+  2881s it 4730 phi 121057.967 best 121057.967 model 121058.090 - t 3.25e-90 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2884s students with an integer gain 1900 sum 0.037 new 0
+  2886s it 4740 phi 121057.967 best 121057.967 model 121058.090 - t 3.25e-90 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2889s students with an integer gain 1900 sum 0.037 new 0
+  2892s it 4750 phi 121057.967 best 121057.967 model 121058.090 - t 1.95e-90 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2893s students with an integer gain 1900 sum 0.037 new 0
+  2897s it 4760 phi 121057.967 best 121057.967 model 121058.090 - t 1.17e-90 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2898s students with an integer gain 1900 sum 0.037 new 0
+  2903s students with an integer gain 1900 sum 0.037 new 0
+  2904s it 4770 phi 121057.967 best 121057.967 model 121058.090 - t 7.03e-91 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2907s students with an integer gain 1900 sum 0.037 new 0
+  2909s it 4780 phi 121057.967 best 121057.967 model 121058.090 - t 4.22e-91 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2912s students with an integer gain 1900 sum 0.037 new 0
+  2915s it 4790 phi 121057.967 best 121057.967 model 121058.090 - t 2.53e-91 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2917s students with an integer gain 1900 sum 0.037 new 0
+  2920s it 4800 phi 121057.967 best 121057.967 model 121058.090 - t 2.53e-91 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2921s students with an integer gain 1900 sum 0.037 new 0
+  2926s students with an integer gain 1900 sum 0.037 new 0
+  2927s it 4810 phi 121057.967 best 121057.967 model 121058.090 - t 1.52e-91 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2931s students with an integer gain 1900 sum 0.037 new 0
+  2932s it 4820 phi 121057.967 best 121057.967 model 121058.090 - t 9.11e-92 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2935s students with an integer gain 1900 sum 0.037 new 0
+  2938s it 4830 phi 121057.967 best 121057.967 model 121058.090 - t 5.47e-92 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2940s students with an integer gain 1900 sum 0.037 new 0
+  2943s it 4840 phi 121057.967 best 121057.967 model 121058.090 - t 3.28e-92 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2944s students with an integer gain 1900 sum 0.037 new 0
+  2949s students with an integer gain 1900 sum 0.037 new 0
+  2950s it 4850 phi 121057.967 best 121057.967 model 121058.090 - t 1.97e-92 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2954s students with an integer gain 1900 sum 0.037 new 0
+  2955s it 4860 phi 121057.967 best 121057.967 model 121058.090 - t 1.97e-92 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2958s students with an integer gain 1900 sum 0.037 new 0
+  2961s it 4870 phi 121057.967 best 121057.967 model 121058.090 - t 1.18e-92 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2963s students with an integer gain 1900 sum 0.037 new 0
+  2966s it 4880 phi 121057.967 best 121057.967 model 121058.090 - t 7.08e-93 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2967s students with an integer gain 1900 sum 0.037 new 0
+  2972s students with an integer gain 1900 sum 0.037 new 0
+  2973s it 4890 phi 121057.967 best 121057.967 model 121058.090 - t 4.25e-93 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2977s students with an integer gain 1900 sum 0.037 new 0
+  2978s it 4900 phi 121057.967 best 121057.967 model 121058.090 - t 2.55e-93 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2981s students with an integer gain 1900 sum 0.037 new 0
+  2984s it 4910 phi 121057.967 best 121057.967 model 121058.090 - t 1.53e-93 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2986s students with an integer gain 1900 sum 0.037 new 0
+  2989s it 4920 phi 121057.967 best 121057.967 model 121058.090 - t 1.53e-93 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2990s students with an integer gain 1900 sum 0.037 new 0
+  2995s students with an integer gain 1900 sum 0.037 new 0
+  2996s it 4930 phi 121057.967 best 121057.967 model 121058.090 - t 9.18e-94 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  2999s students with an integer gain 1900 sum 0.037 new 0
+  3001s it 4940 phi 121057.967 best 121057.967 model 121058.090 - t 5.51e-94 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3004s students with an integer gain 1900 sum 0.037 new 0
+  3007s it 4950 phi 121057.967 best 121057.967 model 121058.090 - t 3.3e-94 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3009s students with an integer gain 1900 sum 0.037 new 0
+  3012s it 4960 phi 121057.967 best 121057.967 model 121058.090 - t 1.98e-94 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3013s students with an integer gain 1900 sum 0.037 new 0
+  3018s students with an integer gain 1900 sum 0.037 new 0
+  3019s it 4970 phi 121057.967 best 121057.967 model 121058.090 - t 1.19e-94 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3022s students with an integer gain 1900 sum 0.037 new 0
+  3024s it 4980 phi 121057.967 best 121057.967 model 121058.090 - t 1.19e-94 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3027s students with an integer gain 1900 sum 0.037 new 0
+  3030s it 4990 phi 121057.967 best 121057.967 model 121058.090 - t 7.14e-95 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3032s students with an integer gain 1900 sum 0.037 new 0
+  3035s it 5000 phi 121057.967 best 121057.967 model 121058.090 - t 4.28e-95 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3036s students with an integer gain 1900 sum 0.037 new 0
+  3041s students with an integer gain 1900 sum 0.037 new 0
+  3042s it 5010 phi 121057.967 best 121057.967 model 121058.090 - t 2.57e-95 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3045s students with an integer gain 1900 sum 0.037 new 0
+  3047s it 5020 phi 121057.967 best 121057.967 model 121058.090 - t 1.54e-95 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3050s students with an integer gain 1900 sum 0.037 new 0
+  3052s it 5030 phi 121057.967 best 121057.967 model 121058.090 - t 9.25e-96 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3054s students with an integer gain 1900 sum 0.037 new 0
+  3058s it 5040 phi 121057.967 best 121057.967 model 121058.090 - t 9.25e-96 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3059s students with an integer gain 1900 sum 0.037 new 0
+  3063s students with an integer gain 1900 sum 0.037 new 0
+  3064s it 5050 phi 121057.967 best 121057.967 model 121058.090 - t 5.55e-96 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3068s students with an integer gain 1900 sum 0.037 new 0
+  3070s it 5060 phi 121057.967 best 121057.967 model 121058.090 - t 3.33e-96 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3072s students with an integer gain 1900 sum 0.037 new 0
+  3075s it 5070 phi 121057.967 best 121057.967 model 121058.090 - t 2e-96 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3077s students with an integer gain 1900 sum 0.037 new 0
+  3081s it 5080 phi 121057.967 best 121057.967 model 121058.090 - t 1.2e-96 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3081s students with an integer gain 1900 sum 0.037 new 0
+  3086s students with an integer gain 1900 sum 0.037 new 0
+  3087s it 5090 phi 121057.967 best 121057.967 model 121058.090 - t 7.19e-97 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3091s students with an integer gain 1900 sum 0.037 new 0
+  3092s it 5100 phi 121057.967 best 121057.967 model 121058.090 - t 7.19e-97 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3095s students with an integer gain 1900 sum 0.037 new 0
+  3098s it 5110 phi 121057.967 best 121057.967 model 121058.090 - t 4.32e-97 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3100s students with an integer gain 1900 sum 0.037 new 0
+  3103s it 5120 phi 121057.967 best 121057.967 model 121058.090 - t 2.59e-97 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3104s students with an integer gain 1900 sum 0.037 new 0
+  3109s students with an integer gain 1900 sum 0.037 new 0
+  3110s it 5130 phi 121057.967 best 121057.967 model 121058.090 - t 1.55e-97 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3113s students with an integer gain 1900 sum 0.037 new 0
+  3115s it 5140 phi 121057.967 best 121057.967 model 121058.090 - t 9.32e-98 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3118s students with an integer gain 1900 sum 0.037 new 0
+  3120s it 5150 phi 121057.967 best 121057.967 model 121058.090 - t 5.59e-98 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3122s students with an integer gain 1900 sum 0.037 new 0
+  3126s it 5160 phi 121057.967 best 121057.967 model 121058.090 - t 5.59e-98 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3127s students with an integer gain 1900 sum 0.037 new 0
+  3131s students with an integer gain 1900 sum 0.037 new 0
+  3132s it 5170 phi 121057.967 best 121057.967 model 121058.090 - t 3.36e-98 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3136s students with an integer gain 1900 sum 0.037 new 0
+  3138s it 5180 phi 121057.967 best 121057.967 model 121058.090 - t 2.01e-98 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3140s students with an integer gain 1900 sum 0.037 new 0
+  3143s it 5190 phi 121057.967 best 121057.967 model 121058.090 - t 1.21e-98 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3145s students with an integer gain 1900 sum 0.037 new 0
+  3148s it 5200 phi 121057.967 best 121057.967 model 121058.090 - t 7.25e-99 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3149s students with an integer gain 1900 sum 0.037 new 0
+  3154s students with an integer gain 1900 sum 0.037 new 0
+  3155s it 5210 phi 121057.967 best 121057.967 model 121058.090 - t 4.35e-99 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3158s students with an integer gain 1900 sum 0.037 new 0
+  3160s it 5220 phi 121057.967 best 121057.967 model 121058.090 - t 4.35e-99 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3163s students with an integer gain 1900 sum 0.037 new 0
+  3165s it 5230 phi 121057.967 best 121057.967 model 121058.090 - t 2.61e-99 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3167s students with an integer gain 1900 sum 0.037 new 0
+  3171s it 5240 phi 121057.967 best 121057.967 model 121058.090 - t 1.57e-99 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3172s students with an integer gain 1900 sum 0.037 new 0
+  3176s students with an integer gain 1900 sum 0.037 new 0
+  3177s it 5250 phi 121057.967 best 121057.967 model 121058.090 - t 9.4e-100 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3181s students with an integer gain 1900 sum 0.037 new 0
+  3183s it 5260 phi 121057.967 best 121057.967 model 121058.090 - t 5.64e-100 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3185s students with an integer gain 1900 sum 0.037 new 0
+  3188s it 5270 phi 121057.967 best 121057.967 model 121058.090 - t 3.38e-100 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3190s students with an integer gain 1900 sum 0.037 new 0
+  3193s it 5280 phi 121057.967 best 121057.967 model 121058.090 - t 3.38e-100 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3194s students with an integer gain 1900 sum 0.037 new 0
+  3199s students with an integer gain 1900 sum 0.037 new 0
+  3200s it 5290 phi 121057.967 best 121057.967 model 121058.090 - t 2.03e-100 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3203s students with an integer gain 1900 sum 0.037 new 0
+  3205s it 5300 phi 121057.967 best 121057.967 model 121058.090 - t 1.22e-100 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3208s students with an integer gain 1900 sum 0.037 new 0
+  3211s it 5310 phi 121057.967 best 121057.967 model 121058.090 - t 7.31e-101 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3213s students with an integer gain 1900 sum 0.037 new 0
+  3216s it 5320 phi 121057.967 best 121057.967 model 121058.090 - t 4.38e-101 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3217s students with an integer gain 1900 sum 0.037 new 0
+  3222s students with an integer gain 1900 sum 0.037 new 0
+  3223s it 5330 phi 121057.967 best 121057.967 model 121058.090 - t 2.63e-101 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3226s students with an integer gain 1900 sum 0.037 new 0
+  3228s it 5340 phi 121057.967 best 121057.967 model 121058.090 - t 2.63e-101 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3231s students with an integer gain 1900 sum 0.037 new 0
+  3234s it 5350 phi 121057.967 best 121057.967 model 121058.090 - t 1.58e-101 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3235s students with an integer gain 1900 sum 0.037 new 0
+  3239s it 5360 phi 121057.967 best 121057.967 model 121058.090 - t 9.47e-102 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3240s students with an integer gain 1900 sum 0.037 new 0
+  3245s students with an integer gain 1900 sum 0.037 new 0
+  3246s it 5370 phi 121057.967 best 121057.967 model 121058.090 - t 5.68e-102 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3249s students with an integer gain 1900 sum 0.037 new 0
+  3251s it 5380 phi 121057.967 best 121057.967 model 121058.090 - t 3.41e-102 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3254s students with an integer gain 1900 sum 0.037 new 0
+  3256s it 5390 phi 121057.967 best 121057.967 model 121058.090 - t 2.05e-102 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3258s students with an integer gain 1900 sum 0.037 new 0
+  3262s it 5400 phi 121057.967 best 121057.967 model 121058.090 - t 2.05e-102 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3263s students with an integer gain 1900 sum 0.037 new 0
+  3267s students with an integer gain 1900 sum 0.037 new 0
+  3268s it 5410 phi 121057.967 best 121057.967 model 121058.090 - t 1.23e-102 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3272s students with an integer gain 1900 sum 0.037 new 0
+  3274s it 5420 phi 121057.967 best 121057.967 model 121058.090 - t 7.36e-103 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3276s students with an integer gain 1900 sum 0.037 new 0
+  3279s it 5430 phi 121057.967 best 121057.967 model 121058.090 - t 4.42e-103 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3281s students with an integer gain 1900 sum 0.037 new 0
+  3285s it 5440 phi 121057.967 best 121057.967 model 121058.090 - t 2.65e-103 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3286s students with an integer gain 1900 sum 0.037 new 0
+  3290s students with an integer gain 1900 sum 0.037 new 0
+  3291s it 5450 phi 121057.967 best 121057.967 model 121058.090 - t 1.59e-103 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3295s students with an integer gain 1900 sum 0.037 new 0
+  3296s it 5460 phi 121057.967 best 121057.967 model 121058.090 - t 1.59e-103 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3299s students with an integer gain 1900 sum 0.037 new 0
+  3302s it 5470 phi 121057.967 best 121057.967 model 121058.090 - t 9.54e-104 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3303s students with an integer gain 1900 sum 0.037 new 0
+  3307s it 5480 phi 121057.967 best 121057.967 model 121058.090 - t 5.73e-104 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3308s students with an integer gain 1900 sum 0.037 new 0
+  3312s students with an integer gain 1900 sum 0.037 new 0
+  3313s it 5490 phi 121057.967 best 121057.967 model 121058.090 - t 3.44e-104 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3317s students with an integer gain 1900 sum 0.037 new 0
+  3319s it 5500 phi 121057.967 best 121057.967 model 121058.090 - t 2.06e-104 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3321s students with an integer gain 1900 sum 0.037 new 0
+  3324s it 5510 phi 121057.967 best 121057.967 model 121058.090 - t 1.24e-104 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3326s students with an integer gain 1900 sum 0.037 new 0
+  3329s it 5520 phi 121057.967 best 121057.967 model 121058.090 - t 1.24e-104 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3330s students with an integer gain 1900 sum 0.037 new 0
+  3335s students with an integer gain 1900 sum 0.037 new 0
+  3336s it 5530 phi 121057.967 best 121057.967 model 121058.090 - t 7.42e-105 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3339s students with an integer gain 1900 sum 0.037 new 0
+  3341s it 5540 phi 121057.967 best 121057.967 model 121058.090 - t 4.45e-105 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3344s students with an integer gain 1900 sum 0.037 new 0
+  3347s it 5550 phi 121057.967 best 121057.967 model 121058.090 - t 2.67e-105 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3348s students with an integer gain 1900 sum 0.037 new 0
+  3352s it 5560 phi 121057.967 best 121057.967 model 121058.090 - t 1.6e-105 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3353s students with an integer gain 1900 sum 0.037 new 0
+  3358s students with an integer gain 1900 sum 0.037 new 0
+  3359s it 5570 phi 121057.967 best 121057.967 model 121058.090 - t 9.62e-106 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3362s students with an integer gain 1900 sum 0.037 new 0
+  3364s it 5580 phi 121057.967 best 121057.967 model 121058.090 - t 9.62e-106 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3366s students with an integer gain 1900 sum 0.037 new 0
+  3369s it 5590 phi 121057.967 best 121057.967 model 121058.090 - t 5.77e-106 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3371s students with an integer gain 1900 sum 0.037 new 0
+  3375s it 5600 phi 121057.967 best 121057.967 model 121058.090 - t 3.46e-106 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3375s students with an integer gain 1900 sum 0.037 new 0
+  3380s students with an integer gain 1900 sum 0.037 new 0
+  3381s it 5610 phi 121057.967 best 121057.967 model 121058.090 - t 2.08e-106 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3385s students with an integer gain 1900 sum 0.037 new 0
+  3386s it 5620 phi 121057.967 best 121057.967 model 121058.090 - t 1.25e-106 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3389s students with an integer gain 1900 sum 0.037 new 0
+  3392s it 5630 phi 121057.967 best 121057.967 model 121058.090 - t 7.48e-107 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3394s students with an integer gain 1900 sum 0.037 new 0
+  3397s it 5640 phi 121057.967 best 121057.967 model 121058.090 - t 7.48e-107 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3398s students with an integer gain 1900 sum 0.037 new 0
+  3403s students with an integer gain 1900 sum 0.037 new 0
+  3404s it 5650 phi 121057.967 best 121057.967 model 121058.090 - t 4.49e-107 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3407s students with an integer gain 1900 sum 0.037 new 0
+  3409s it 5660 phi 121057.967 best 121057.967 model 121058.090 - t 2.69e-107 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3412s students with an integer gain 1900 sum 0.037 new 0
+  3415s it 5670 phi 121057.967 best 121057.967 model 121058.090 - t 1.62e-107 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3416s students with an integer gain 1900 sum 0.037 new 0
+  3420s it 5680 phi 121057.967 best 121057.967 model 121058.090 - t 9.69e-108 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3421s students with an integer gain 1900 sum 0.037 new 0
+  3426s students with an integer gain 1900 sum 0.037 new 0
+  3427s it 5690 phi 121057.967 best 121057.967 model 121058.090 - t 5.81e-108 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3430s students with an integer gain 1900 sum 0.037 new 0
+  3432s it 5700 phi 121057.967 best 121057.967 model 121058.090 - t 5.81e-108 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3435s students with an integer gain 1900 sum 0.037 new 0
+  3437s it 5710 phi 121057.967 best 121057.967 model 121058.090 - t 3.49e-108 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3439s students with an integer gain 1900 sum 0.037 new 0
+  3443s it 5720 phi 121057.967 best 121057.967 model 121058.090 - t 2.09e-108 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3444s students with an integer gain 1900 sum 0.037 new 0
+  3448s students with an integer gain 1900 sum 0.037 new 0
+  3449s it 5730 phi 121057.967 best 121057.967 model 121058.090 - t 1.26e-108 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3453s students with an integer gain 1900 sum 0.037 new 0
+  3455s it 5740 phi 121057.967 best 121057.967 model 121058.090 - t 7.54e-109 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3457s students with an integer gain 1900 sum 0.037 new 0
+  3460s it 5750 phi 121057.967 best 121057.967 model 121058.090 - t 4.52e-109 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3462s students with an integer gain 1900 sum 0.037 new 0
+  3466s it 5760 phi 121057.967 best 121057.967 model 121058.090 - t 4.52e-109 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3466s students with an integer gain 1900 sum 0.037 new 0
+  3471s students with an integer gain 1900 sum 0.037 new 0
+  3472s it 5770 phi 121057.967 best 121057.967 model 121058.090 - t 2.71e-109 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3475s students with an integer gain 1900 sum 0.037 new 0
+  3477s it 5780 phi 121057.967 best 121057.967 model 121058.090 - t 1.63e-109 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3480s students with an integer gain 1900 sum 0.037 new 0
+  3483s it 5790 phi 121057.967 best 121057.967 model 121058.090 - t 9.77e-110 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3484s students with an integer gain 1900 sum 0.037 new 0
+  3488s it 5800 phi 121057.967 best 121057.967 model 121058.090 - t 5.86e-110 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3489s students with an integer gain 1900 sum 0.037 new 0
+  3493s students with an integer gain 1900 sum 0.037 new 0
+  3494s it 5810 phi 121057.967 best 121057.967 model 121058.090 - t 3.52e-110 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3498s students with an integer gain 1900 sum 0.037 new 0
+  3500s it 5820 phi 121057.967 best 121057.967 model 121058.090 - t 3.52e-110 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3502s students with an integer gain 1900 sum 0.037 new 0
+  3505s it 5830 phi 121057.967 best 121057.967 model 121058.090 - t 2.11e-110 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3507s students with an integer gain 1900 sum 0.037 new 0
+  3511s it 5840 phi 121057.967 best 121057.967 model 121058.090 - t 1.27e-110 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3511s students with an integer gain 1900 sum 0.037 new 0
+  3516s students with an integer gain 1900 sum 0.037 new 0
+  3517s it 5850 phi 121057.967 best 121057.967 model 121058.090 - t 7.59e-111 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3521s students with an integer gain 1900 sum 0.037 new 0
+  3523s it 5860 phi 121057.967 best 121057.967 model 121058.090 - t 4.56e-111 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3525s students with an integer gain 1900 sum 0.037 new 0
+  3528s it 5870 phi 121057.967 best 121057.967 model 121058.090 - t 2.73e-111 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3530s students with an integer gain 1900 sum 0.037 new 0
+  3533s it 5880 phi 121057.967 best 121057.967 model 121058.090 - t 2.73e-111 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3534s students with an integer gain 1900 sum 0.037 new 0
+  3539s students with an integer gain 1900 sum 0.037 new 0
+  3540s it 5890 phi 121057.967 best 121057.967 model 121058.090 - t 1.64e-111 atoms 3879 fista 0 gap 0.0037 sec 0+0
+  3540s BEST 121057.96664683521 slow [(0.1, 184, 1), (0.0, 214, 1), (0.0, 213, 1), (0.0, 212, 1), (0.0, 211, 1), (0.0, 210, 1), (0.0, 209, 1), (0.0, 208, 1)]
