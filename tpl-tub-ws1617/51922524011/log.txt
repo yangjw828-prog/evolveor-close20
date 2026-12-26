@@ -1,0 +1,68 @@
+    32s course 135 min 1466.1241 incumbent excess 0.247
+    36s course 146 min 56866.8783 incumbent excess 0.015
+    36s course 166 min 6327.5839 incumbent excess 0.544
+    40s course 178 min 1084.7931 incumbent excess 0.006
+    41s course 156 min 12268.8375 incumbent excess 0.921
+    42s course 206 min 1009.7142 incumbent excess 0.504
+    46s course 158 min 658.9392 incumbent excess 0.014
+    47s course 189 min 1186.6004 incumbent excess 0.006
+    48s course 154 min 10632.2904 incumbent excess 0.068
+    49s course 145 min 1477.1631 incumbent excess 0.175
+    50s course 133 min 8935.7171 incumbent excess 0.819
+    52s course 210 min 430.1002 incumbent excess 0.011
+    62s course 152 min 2068.0855 incumbent excess 1.687
+    65s course 161 min 1722.5611 incumbent excess 2.873
+    68s course 186 min 12819.5749 incumbent excess 0.255
+    69s course 174 min 598.3779 incumbent excess 0.422
+    70s course 191 min 4116.4344 incumbent excess 0.008
+    71s course 147 min 13365.9705 incumbent excess 0.166
+    73s course 126 min 2032.7125 incumbent excess 0.079
+    74s course 212 min 599.7261 incumbent excess 0.161
+    75s course 211 min 464.6386 incumbent excess 0.039
+    77s course 179 min 712.0220 incumbent excess 0.019
+    77s course 129 min 1082.7421 incumbent excess 0.028
+    78s course 182 min 1575.3782 incumbent excess 0.176
+    79s course 134 min 984.3209 incumbent excess 0.723
+    80s course 165 min 703.3448 incumbent excess 0.903
+    80s course 180 min 1666.3978 incumbent excess 0.188
+    81s course 155 min 2376.6860 incumbent excess 0.001
+    81s course 160 min 813.4521 incumbent excess 0.004
+    81s course 168 min 964.3008 incumbent excess 0.001
+    82s course 196 min 5982.4724 incumbent excess 0.382
+    84s course 177 min 163.1047 incumbent excess 0.507
+    85s course 169 min 405.6962 incumbent excess 0.197
+    86s course 163 min 688.2433 incumbent excess 0.001
+    86s course 187 min 885.1964 incumbent excess 0.369
+    86s course 184 min 12892.3603 incumbent excess 0.420
+    87s course 159 min 3451.4969 incumbent excess 1.003
+    88s course 120 min 957.4264 incumbent excess 0.584
+    88s course 193 min 2888.9056 incumbent excess 0.002
+    88s course 136 min 2178.8856 incumbent excess 0.189
+    89s course 188 min 257.0278 incumbent excess 0.001
+    89s course 121 min 710.1931 incumbent excess 0.082
+    90s course 172 min 882.9718 incumbent excess 0.018
+    90s course 181 min 406.6141 incumbent excess 0.014
+    91s course 197 min 1775.4299 incumbent excess 0.003
+    91s course 130 min 285.1493 incumbent excess 0.002
+    91s course 131 min 181.5161 incumbent excess 0.003
+    91s course 185 min 721.6524 incumbent excess 0.715
+    91s course 122 min 148.5386 incumbent excess 0.000
+    92s course 192 min 4197.1154 incumbent excess 0.000
+    92s course 148 min 181.8412 incumbent excess 0.060
+    92s course 137 min 217.7689 incumbent excess 0.003
+    92s course 150 min 750.0476 incumbent excess 0.128
+    93s course 144 min 207.0987 incumbent excess 0.001
+    93s course 140 min 75.3503 incumbent excess 0.000
+    93s course 183 min 773.4484 incumbent excess 0.000
+    93s course 139 min 31.5791 incumbent excess 0.000
+    95s course 176 min 240.6393 incumbent excess 1.465
+   146s SET [154, 156, 133, 196, 197] cols 29483 rows 23913 separate 39594.747 | joint LP +0.070 bound +0.080 best +0.080 incumbent +2.196 lp 4s all 51s
+   194s SET [120, 121, 172, 187, 137, 140, 131, 139, 122] cols 16180 rows 6700 separate 4090.541 | joint LP -4.678 bound +0.853 best +0.853 incumbent +1.754 lp 3s all 99s
+   206s SET [161, 179, 174] cols 18911 rows 8919 separate 3032.961 | joint LP -1.831 bound +0.049 best +0.055 incumbent +3.392 lp 2s all 111s
+   225s SET [166, 178, 165, 181, 168, 147, 146, 191] cols 74528 rows 40067 separate 83835.920 | joint LP -0.326 bound +0.007 best +0.021 incumbent +1.658 lp 4s all 79s
+   233s SET [182, 159, 192, 193, 155, 136] cols 17165 rows 12830 separate 16668.468 | joint LP -0.008 bound +0.144 best +0.149 incumbent +1.372 lp 0s all 8s
+   243s SET [150, 148, 158, 189, 145] cols 25485 rows 7947 separate 4254.591 | joint LP -0.045 bound +0.001 best +0.001 incumbent +0.383 lp 1s all 10s
+   273s SET [152, 169, 211, 129, 206] cols 33165 rows 18398 separate 5030.877 | joint LP -0.910 bound +0.017 best +0.035 incumbent +2.522 lp 2s all 79s
+   777s SET [126, 180, 212, 134, 210, 130, 163, 160, 135] cols 53653 rows 25458 separate 8966.226 | joint LP -7.388 bound +0.174 best +0.180 incumbent +1.435 lp 4s all 572s
+  1064s SET [161, 174, 179, 177, 185, 188, 144, 176, 183] cols 29585 rows 13573 separate 5395.932 | joint LP -9.897 bound +3.159 best +3.179 incumbent +6.243 lp 5s all 969s
+  1357s SET [186, 184] cols 227196 rows 169669 separate 25711.935 | joint LP +0.157 bound +0.157 best +0.157 incumbent +0.676 lp 35s all 1114s
