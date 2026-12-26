@@ -146,8 +146,13 @@ class FastCourse:
                 f = np.minimum.reduce([Q[i] + jk, Q[i] + Q[j] + mk[:, None] + 2, Q[i] + Q[k] + mj[:, None] + 2, Q[i] + (pj + 2)[:, None], Q[i] + (mj + mk + 4)[:, None], Q[i] + (a[j] + mk + 2)[:, None], Q[i] + (a[k] + mj + 2)[:, None]]); fa = a[i] + np.minimum(pj, mj + mk) + 2; b = np.minimum(f.min(1), fa); F[i] = f - b[:, None]; Fa[i] = fa - b
         return F, Fa
     def redcost(s, c):
-        if s.leaves[0].lam is None: s.leaf(c, s.leaves[0], tol=s.tol)
-        F, Fa = s.forced(c, s.leaves[0]); r = np.zeros(len(s.J)); k = s.D.X >= 0; r[s.D.X[k]] = np.minimum(F[k], 1000.); r[s.D.ka] = np.minimum(Fa, 1000.); return r
+        """amounts r >= 0 that may be moved out of the course: for every leaf (its own prices) and every joint choice of a group the
+        extra cost is at least the sum of the members' amounts.  max of the members' forced costs >= their mean, hence F / group size."""
+        F = Fa = None
+        for l in s.leaves:
+            if l.lam is None and l is s.leaves[0]: s.leaf(c, l, tol=s.tol)
+            G, Ga = s.forced(c, l); F, Fa = (G, Ga) if F is None else (np.minimum(F, G), np.minimum(Fa, Ga))
+        D = s.D; z = np.ones(len(D.st)); z[D.two.ravel()] = 2; z[D.three.ravel()] = 3; F = np.clip(F / z[:, None], 0, 600.); Fa = np.clip(Fa / z, 0, 600.); r = np.zeros(len(s.J)); k = D.X >= 0; r[D.X[k]] = F[k]; r[D.ka] = Fa; return r
 class Leaf:
     __slots__ = ('n0', 'n1', 'mu', 'nu', 'dl', 'cuts', 'val', 'it', 'lam')
     def __init__(s, n0, n1, mu, nu, dl=1.): s.n0, s.n1, s.mu, s.nu, s.dl, s.cuts, s.val, s.it, s.lam = n0.copy(), n1.copy(), mu.copy(), nu.copy(), dl, [], -inf, 0, None
