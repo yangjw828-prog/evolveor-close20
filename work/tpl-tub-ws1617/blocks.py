@@ -44,23 +44,30 @@ class Block:
         rc = c - s.M.T @ y
         for (i, k), w in yl.items(): rc[i] += w; rc[k] -= w
         return h.getInfo().objective_function_value + const, x, rc, (y, yl)
-    def mip(s, c, lb, ub, tl=120, stop=None, links=True, gap=1e-4):
+    def mip(s, c, lb, ub, tl=120, stop=None, links=True, gap=1e-4, pool=False, hint=None):
         """returns dual bound, best value, solution. stop: threshold; stops once bound > stop or a solution <= stop is known"""
         free, need, R, lo, hi, bad = reduce(s.M, s.lo, s.hi, lb, ub)
-        if bad: return inf, inf, None
+        if bad: return (inf, inf, None) + (([],) if pool else ())
         const = float(c @ np.where(lb < ub, 0, lb)); K = R[need]; lo, hi = lo[need], hi[need]
         lk = s.lk[(ub[s.lk[:, 0]] > 0) & (lb[s.lk[:, 1]] < 1)] if len(s.lk) else s.lk
         if links and len(lk) and len(lk) < 20000:
             fx = np.where(lb < ub, 0, lb); q = len(lk); E = sp.csr_matrix((np.r_[-np.ones(q), np.ones(q)], (np.r_[np.arange(q), np.arange(q)], np.r_[lk[:, 0], lk[:, 1]])), shape=(q, len(lb)))
             K = sp.vstack([K, E[:, free]]).tocsr(); lo = np.r_[lo, -(E @ fx)]; hi = np.r_[hi, np.full(q, inf)]
         h = passlp(K, c[free], lo, hi, lb[free], ub[free], s.int[free], time_limit=float(tl), mip_rel_gap=0., mip_abs_gap=gap)
+        got = []
+        if pool: h.cbMipImprovingSolution.subscribe(lambda e: got.append(np.array(e.data_out.mip_solution)))
+        if hint is not None: z = highspy.HighsSolution(); z.col_value = list(hint[free]); h.setSolution(z)
         if stop is not None:
             def cb(e):
                 if e.data_out.mip_dual_bound + const > stop or e.data_out.mip_primal_bound + const <= stop: e.interrupt()
             h.cbMipInterrupt.subscribe(cb)
         h.run(); st = str(h.getModelStatus()); I = h.getInfo()
-        if 'kInfeasible' in st: return inf, inf, None
+        if 'kInfeasible' in st: return (inf, inf, None) + (([],) if pool else ())
         x = None; o = inf
         if I.primal_solution_status == 2: x = np.where(lb < ub, 0, lb); x[free] = np.array(h.getSolution().col_value); o = I.objective_function_value + const
         b = I.mip_dual_bound + const
-        return (b if abs(b) < 1e15 else -inf), o, x
+        b = b if abs(b) < 1e15 else -inf
+        if not pool: return b, o, x
+        res = [x] if x is not None else []; base = np.where(lb < ub, 0, lb)
+        for g in got[-4:]: z = base.copy(); z[free] = g; res.append(z)
+        return b, o, x, res
