@@ -34,7 +34,7 @@ class Model:
                 if q: break
             else: need(0, 'column name', nm)
             c = '|'.join((k,) + q.groups()); s.cls[j] = c; s.mem[c].append(j); need(s.cost.setdefault(c, I(m.cost[j])) == I(m.cost[j]), 'class cost', c)
-        for c, M in s.mem.items(): need(len(M) == 1 or all(m.isint[j] for j in M), 'class of continuous columns', c); need(c[0] in 'xnwzb' and all(m.isint[j] for j in M) or c[0] in 'acd', 'integrality', c)
+        for c, M in s.mem.items(): need(c[0] in 'xnwz' and all(m.isint[j] for j in M) or c[0] in 'ab' or c[0] in 'cd' and len(M) == 1, 'integrality', c)      # a, b: see lattice()
         rows = [[] for _ in m.rname]
         for j, c in enumerate(m.col):
             for i, a in c:
@@ -132,7 +132,7 @@ class Model:
             for i, a in m.col[j]:
                 r = s.rows[i]
                 if m.lo[i] is not None and m.lo[i] == m.hi[i] and abs(a) == 1 and I(m.lo[i]) is not None and all(q == j or q not in cs for q, _ in r): done.add(j); break
-            else: left.append(j)
+            else: need(s.cls[j][0] not in 'ab', 'a and b must be integer by their equality row', m.cname[j]); left.append(j)
         for j in left:      # only lower limits: the smallest feasible value is a maximum of integers
             need(m.lb[j] is not None and m.lb[j].denominator == 1 and m.ub[j] is None, 'bounds of', m.cname[j])
             for i, a in m.col[j]:
