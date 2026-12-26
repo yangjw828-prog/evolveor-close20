@@ -10,7 +10,7 @@ inf = float('inf'); BIG = 1e6
 
 class Data:
     """structure of course v (box independent)"""
-    def __init__(s, C, v):
+    def __init__(s, C, v, groups=True):
         J = s.J = C.cols[v]; cn = C.cn; s.v = v; pos = s.pos = {j: i for i, j in enumerate(J)}; s.P = [cn[j][2] for j in J if cn[j][0] == 'n' and C.ub[j] > 0]; pi = s.pi = {P: i for i, P in enumerate(s.P)}; nP = len(s.P)
         s.kn = np.array([pos[C.cid['n', v, P]] for P in s.P]); s.kd = np.array([pos[C.cid['d', v, P]] if ('d', v, P) in C.cid else -1 for P in s.P]); s.kb = pos[C.cid['b', v]]; s.T = C.T[v]
         s.st = sorted({cn[j][1] for j in J if cn[j][0] == 'a'}); si = {q: i for i, q in enumerate(s.st)}; s.X = -np.ones((len(s.st), nP), int); s.ka = np.array([pos[C.cid['a', q, v]] for q in s.st])
@@ -21,7 +21,7 @@ class Data:
             n = C.rn[i]
             if n[0] == 'gm': g.setdefault(n[1], set()).add(si[n[2]])
             elif n[0] == 'gall': g.setdefault(n[1], set())
-        s.g = {k: sorted(q) for k, q in g.items()}; assert all(len(q) in (1, 2, 3) for q in s.g.values()) and sum(map(len, s.g.values())) == len({q for m in s.g.values() for q in m}); L = [[(k, m) for k, m in s.g.items() if len(m) == z] for z in (1, 2, 3)]
+        s.g = {k: sorted(q) for k, q in g.items()}; assert all(len(q) in (1, 2, 3) for q in s.g.values()) and sum(map(len, s.g.values())) == len({q for m in s.g.values() for q in m}); s.g = s.g if groups else {}; L = [[(k, m) for k, m in s.g.items() if len(m) == z] for z in (1, 2, 3)]
         s.gid = [[pos[C.cid['c', k]] for k, _ in l] for l in L]; s.solo, s.two, s.three = [np.array([m for _, m in l], int).reshape(-1, z + 1) for z, l in enumerate(L)]; s.solo = s.solo.ravel(); used = {q for l in L[1:] for _, m in l for q in m}; s.one = np.array([i for i in range(len(s.st)) if i not in used], int)
         s.ts = sorted({t for P in s.P for t in C.slots[P]}); ti = {t: i for i, t in enumerate(s.ts)}; s.PT = np.zeros((nP, len(s.ts)))
         for P in s.P:
@@ -43,8 +43,8 @@ class Data:
         s.disj = bool((s.PT.sum(0) <= 1).all()); s.ns = nP if s.mn.any() else 0
 
 class FastCourse:
-    def __init__(s, C, v, lb, ub):
-        s.tol = .003; s.D = Data(C, v); s.J = s.D.J; s.v = v; s.C = C; s.typ = C.typ[s.J]; s.setbox(lb[s.J], ub[s.J])
+    def __init__(s, C, v, lb, ub, groups=True):
+        s.tol = .003; s.D = Data(C, v, groups); s.J = s.D.J; s.v = v; s.C = C; s.typ = C.typ[s.J]; s.setbox(lb[s.J], ub[s.J])
     def setbox(s, lb, ub):
         D = s.D; s.lb, s.ub = lb.copy(), ub.copy(); s.n0, s.n1 = lb[D.kn].astype(int), ub[D.kn].astype(int); s.xok = np.where(D.X >= 0, ub[D.X] > 0, False); s.aok = ub[D.ka] > 0; w = D.W >= 0; s.wl = np.where(w, lb[D.W], 0); s.wu = np.where(w, ub[D.W], 0)
         assert (s.wu <= 1).all(); s.x1 = np.argwhere(np.where(D.X >= 0, lb[D.X] > 0, False)); s.a0 = lb[D.ka] > 0; s.bad = bool((s.n0 > s.n1).any()); b = s.leaves[0] if hasattr(s, 'leaves') and s.leaves else None; s.leaves = [Leaf(s.n0, s.n1, b.mu if b else np.zeros(len(D.ts)), b.nu if b else np.zeros(len(D.P)))]
