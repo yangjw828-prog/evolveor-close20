@@ -1,0 +1,92 @@
+SUP 989 lot 460 cont []
+SUP 990 lot 640 cont [('ID201', 640.0, 2.067802343517542, 704.0, [('ID203', 2.067802343517542), ('ID338350', 0.0)])]
+SUP 993 lot 620 cont [('ID498', 620.0, 2.806000548414886, 682.0, [('ID500', 2.806000548414886), ('ID338506', 0.0)])]
+SUP 994 lot 56 cont []
+SUP 995 lot 30 cont [('ID905', 30.0, 2.6495382161810994, 32.85000000000001, [('ID907', 2.6495382161810994), ('ID338611', 0.0)]), ('ID908', 30.0, 1.148950601927936, 32.7, [('ID910', 1.148950601927936), ('ID338612', 0.0)])]
+SUP 997 lot 620 cont [('ID1156', 620.0, 2.7697795033454895, 682.0, [('ID1158', 2.7697795033454895), ('ID338714', 0.0)])]
+SUP 998 lot 56 cont []
+SUP 999 lot 30 cont [('ID1555', 30.0, 2.388879672624171, 33.0, [('ID1557', 2.388879672624171), ('ID338818', 0.0)]), ('ID1562', 30.0, 1.3020833199843764, 32.400000000000006, [('ID1564', 1.3020833199843764), ('ID338822', 0.0)])]
+SUP 1001 lot 620 cont [('ID1804', 620.0, 2.393272178247571, 682.0, [('ID1806', 2.393272178247571), ('ID338922', 0.0)])]
+SUP 1002 lot 56 cont []
+SUP 1003 lot 30 cont []
+SUP 1005 lot 620 cont [('ID2466', 620.0, 2.28700677677989, 682.0, [('ID2468', 2.28700677677989), ('ID339130', 0.0)])]
+SUP 1006 lot 56 cont []
+SUP 1007 lot 30 cont [('ID2877', 30.0, 2.0097701214253902, 32.85000000000001, [('ID2879', 2.0097701214253902), ('ID339235', 0.0)]), ('ID2884', 30.0, 2.707945743575692, 32.550000000000004, [('ID2886', 2.707945743575692), ('ID339237', 0.0)])]
+supplier cuts 414
+line sets 1872 Counter({('G', 'L'): 1836, ('L',): 36})
+hull [12.0, 16.5] 1000.0 [125, 90] [2, 2] pts 5582 facets 23 4s
+hull [12.0, 16.5] 1000.0 [125, 90] [2, 2] pts 5582 facets 15 4s
+hull [12.0, 16.5] 520.0 [65, 47] [2, 2] pts 1486 facets 24 4s
+hull [12.0, 16.5] 520.0 [65, 47] [2, 2] pts 1486 facets 16 4s
+hull [9.6, 5.8500000000000005] 1000.0 [156, 256] [2, 2] pts 19827 facets 33 7s
+hull [9.6, 5.8500000000000005] 1000.0 [156, 256] [2, 2] pts 19827 facets 20 8s
+hull [9.6, 5.8500000000000005] 520.0 [81, 133] [2, 2] pts 5312 facets 30 9s
+hull [9.6, 5.8500000000000005] 520.0 [81, 133] [2, 2] pts 5312 facets 20 9s
+hull [15.399999999999999] 1000.0 [97] [2] pts 97 facets 6 9s
+hull [15.399999999999999] 1000.0 [97] [2] pts 97 facets 4 9s
+hull [15.399999999999999] 520.0 [50] [2] pts 50 facets 6 9s
+hull [15.399999999999999] 520.0 [50] [2] pts 50 facets 4 9s
+hull [18.0, 24.0] 1000.0 [83, 62] [2, 2] pts 2544 facets 20 9s
+hull [18.0, 24.0] 1000.0 [83, 62] [2, 2] pts 2544 facets 14 9s
+hull [18.0, 24.0] 520.0 [43, 32] [2, 2] pts 674 facets 18 9s
+hull [18.0, 24.0] 520.0 [43, 32] [2, 2] pts 674 facets 13 9s
+hull [13.600000000000001, 8.1] 1000.0 [110, 185] [2, 2] pts 10067 facets 24 10s
+hull [13.600000000000001, 8.1] 1000.0 [110, 185] [2, 2] pts 10067 facets 17 11s
+hull [13.600000000000001, 8.1] 520.0 [57, 96] [2, 2] pts 2687 facets 23 11s
+hull [13.600000000000001, 8.1] 520.0 [57, 96] [2, 2] pts 2687 facets 17 11s
+hull [20.9] 1000.0 [71] [2] pts 71 facets 6 11s
+hull [20.9] 1000.0 [71] [2] pts 71 facets 4 11s
+hull [20.9] 520.0 [37] [2] pts 37 facets 6 11s
+hull [20.9] 520.0 [37] [2] pts 37 facets 4 11s
+hull [24.0, 31.5] 1000.0 [62, 47] [2, 2] pts 1437 facets 26 11s
+hull [24.0, 31.5] 1000.0 [62, 47] [2, 2] pts 1437 facets 17 11s
+hull [24.0, 31.5] 520.0 [32, 24] [2, 2] pts 376 facets 20 11s
+hull [24.0, 31.5] 520.0 [32, 24] [2, 2] pts 376 facets 14 11s
+hull [17.6, 10.35] 1000.0 [85, 144] [2, 2] pts 6065 facets 29 12s
+hull [17.6, 10.35] 1000.0 [85, 144] [2, 2] pts 6065 facets 19 12s
+hull [17.6, 10.35] 520.0 [44, 75] [2, 2] pts 1613 facets 28 13s
+hull [17.6, 10.35] 520.0 [44, 75] [2, 2] pts 1613 facets 18 13s
+hull [26.400000000000006] 1000.0 [56] [2] pts 56 facets 6 13s
+hull [26.400000000000006] 1000.0 [56] [2] pts 56 facets 4 13s
+hull [26.400000000000006] 520.0 [29] [2] pts 29 facets 6 13s
+hull [26.400000000000006] 520.0 [29] [2] pts 29 facets 4 13s
+hull [30.0, 39.0] 1000.0 [50, 38] [2, 2] pts 922 facets 24 13s
+hull [30.0, 39.0] 1000.0 [50, 38] [2, 2] pts 922 facets 17 13s
+hull [30.0, 39.0] 520.0 [26, 20] [2, 2] pts 241 facets 21 13s
+hull [30.0, 39.0] 520.0 [26, 20] [2, 2] pts 241 facets 14 13s
+hull [21.6, 12.6] 1000.0 [69, 119] [2, 2] pts 4044 facets 21 13s
+hull [21.6, 12.6] 1000.0 [69, 119] [2, 2] pts 4044 facets 15 13s
+hull [21.6, 12.6] 520.0 [36, 61] [2, 2] pts 1072 facets 21 13s
+hull [21.6, 12.6] 520.0 [36, 61] [2, 2] pts 1072 facets 15 13s
+hull [31.900000000000006] 1000.0 [47] [2] pts 47 facets 6 13s
+hull [31.900000000000006] 1000.0 [47] [2] pts 47 facets 4 13s
+hull [31.900000000000006] 520.0 [24] [2] pts 24 facets 6 13s
+hull [31.900000000000006] 520.0 [24] [2] pts 24 facets 4 13s
+warehouse->plant lag {2: 700}
+core ready: supplier cuts 414, hull pool 33950, 14s
+Running HiGHS 1.16.1 (git hash: ae2dc9e): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+strengthened root LP 879843798.6121 rows added 3559
+chain 989 lp 0.0 mip 0.0 0.0
+chain 990 lp 4339349.985122681 mip 4339349.985122681 4339349.985122681
+chain 993 lp 49972034.00172293 mip 49972034.00172293 49972034.00172293
+chain 994 lp 0.0 mip 0.0 0.0
+chain lemma 995 lp 2395466.454 value 2695466.300 tree nodes 5
+chain 997 lp 47726329.20742035 mip 47726329.20742035 47726329.20742035
+chain 998 lp 0.0 mip 0.0 0.0
+chain lemma 999 lp 2072888.978 value 2372888.800 tree nodes 5
+chain 1001 lp 24382875.0513494 mip 24382875.0513494 24382875.0513494
+chain 1002 lp 0.0 mip 0.0 0.0
+chain 1003 lp 0.0 mip 0.0 0.0
+chain 1005 lp 17794420.160353184 mip 17794420.160353184 17794420.160353184
+chain 1006 lp 0.0 mip 0.0 0.0
+chain 1007 lp 2153147.5950032473 mip 2153147.595003247 2153147.5950032473
+fixed demands 5662 of 9861 root 880443768.2799375
+agg stats {'lag2': 328, 'demands': 9861, 'd>cap': 3885, 'd>2cap': 0, 'overlap demands': 9861, 'lag0': 321, 'lag1': 321} groups 0 individual 4199 dropped volume rows 52 model 43047 cols 34325 rows 124270 nnz
+engine ready: ext rows 6335 exprs 2774 DA digits 18 DB digits 17 open columns 8606
+claimed 880534488.8017048
+Traceback (most recent call last):
+  File "/home/runner/work/evolveor-close20/evolveor-close20/work/snp-04-052-052/replay.py", line 13, in <module>
+    elif tag.startswith('LEM'): ck.add_cut({'name': tag, 'lemma': dict(x[1] for x in [(z[0][2], z[1]) for z in e.c.lemmas])[tag], 'lo': str(lo)}); nm[e.M + q] = tag
+                                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+KeyError: 'LEM995'
