@@ -9,7 +9,7 @@ Everything is evaluated in integers (micro cost units, rounded down)."""
 import ctypes, subprocess, tempfile
 from concurrent.futures import ThreadPoolExecutor
 from strong import *
-MU = 10 ** 6; BIG = 4 * 10 ** 18
+MU = 10 ** 6; SC = 2 * 10 ** 7; BIG = 4 * 10 ** 18
 def lib():
     if not hasattr(lib, 'L'):
         src = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'dp.cpp'); so = os.path.join(tempfile.mkdtemp(), 'dp.so')
@@ -98,10 +98,10 @@ class Blocks:
                 rg = []
                 for j, (y, w) in zip(q['ints'], q['bins']):
                     l, u = box.get(j, (m.lb[j], m.ub[j])); yl, yu = box.get(y, (0, 1)); v = np.arange(int(l), int(u) + 1); v = v[((v == 0) & (yl == 0)) | ((v >= w) & (yu == 1))]; rg.append(v)
-                a = np.array([int(2000 * x) for x in q['a']]); assert all(F(int(x), 2000) == z for x, z in zip(a, q['a']))      # loads in 1/2000 h
-                g = np.meshgrid(*rg, indexing='ij'); pts = [x.ravel() for x in g]; act = sum(int(k) * x for k, x in zip(a, pts)); cost = sum(mic(j) * x for j, x in zip(q['ints'], pts)); ok = np.ones(len(act), bool)
-                over = np.maximum(0, act - int(2000 * q['cap'])); co = mic(q['o']); assert co >= 0; cost = cost + over * co // 2000; ok &= over <= int(2000 * m.ub[q['o']]) if m.ub[q['o']] is not None else True
-                if q['low'] is not None: und = np.maximum(0, int(2000 * q['low']) - act); cu = mic(q['u']); assert cu >= 0; cost = cost + und * cu // 2000; ok &= und <= int(2000 * m.ub[q['u']]) if m.ub[q['u']] is not None else True
+                # loads in units of 1/SC hours: rounded down where overtime is paid, rounded up where underload is paid
+                g = np.meshgrid(*rg, indexing='ij'); pts = [x.ravel() for x in g]; alo = sum(math.floor(k * SC) * x for k, x in zip(q['a'], pts)); ahi = sum(math.ceil(k * SC) * x for k, x in zip(q['a'], pts)); cost = sum(mic(j) * x for j, x in zip(q['ints'], pts)); ok = np.ones(len(alo), bool)
+                over = np.maximum(0, alo - math.ceil(SC * q['cap'])); co = mic(q['o']); assert 0 <= co < 10 ** 8; cost = cost + over * co // SC; ok &= over <= math.ceil(SC * m.ub[q['o']]) if m.ub[q['o']] is not None else True
+                if q['low'] is not None: und = np.maximum(0, math.floor(SC * q['low']) - ahi); cu = mic(q['u']) // 1000; assert 0 <= cu < 10 ** 8; cost = cost + und * cu // (SC // 1000); ok &= und <= math.ceil(SC * m.ub[q['u']]) if m.ub[q['u']] is not None else True
                 if not ok.any(): return None
                 pts = [x[ok] for x in pts]; cost = cost[ok]; mn = int(cost.min()); keep = np.flatnonzero(cost - mn <= cap); keep = keep[np.argsort(cost[keep], kind='stable')]; out[q['ints']] = (mn, [x[keep] for x in pts], cost[keep] - mn)
         return out
