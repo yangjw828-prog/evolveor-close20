@@ -1,0 +1,108 @@
+    30s start 121042.7368 slow [(2.5, 186, 9), (1.7, 184, 2), (0.9, 135, 25), (0.7, 166, 10), (0.4, 134, 25), (0.3, 161, 19)]
+    45s it 1 phi 121027.723 best 121042.737 model 121057.407 - t 0.015 atoms 540 fista 175 gap 0.32 sec 0+14
+    61s it 2 phi 121028.887 best 121042.737 model 121050.915 - t 0.015 atoms 749 fista 275 gap 0.22 sec 1+15
+    76s it 3 phi 121035.510 best 121042.737 model 121047.565 - t 0.015 atoms 952 fista 325 gap 0.13 sec 1+14
+    88s it 4 phi 121038.738 best 121042.737 model 121046.319 - t 0.015 atoms 1150 fista 450 gap 0.097 sec 1+11
+   100s it 5 phi 121040.072 best 121042.737 model 121045.777 - t 0.015 atoms 1345 fista 450 gap 0.083 sec 1+10
+   112s it 6 phi 121041.278 best 121042.737 model 121045.441 - t 0.015 atoms 1545 fista 400 gap 0.079 sec 1+11
+   125s it 7 phi 121041.885 best 121042.737 model 121045.264 - t 0.015 atoms 1749 fista 425 gap 0.07 sec 1+11
+   138s it 8 phi 121042.214 best 121042.737 model 121045.132 - t 0.015 atoms 1948 fista 450 gap 0.068 sec 2+12
+   149s it 9 phi 121042.172 best 121042.737 model 121045.039 - t 0.015 atoms 2172 fista 450 gap 0.067 sec 2+10
+   161s it 10 phi 121042.405 best 121042.737 model 121044.961 - t 0.015 atoms 2370 fista 525 gap 0.066 sec 2+10
+   197s it 13 phi 121043.418 best 121043.418 model 121045.185 S t 0.009 atoms 2973 fista 425 gap 0.067 sec 2+11
+   221s it 15 phi 121043.625 best 121043.625 model 121045.390 S t 0.009 atoms 3359 fista 525 gap 0.058 sec 3+9
+   246s it 17 phi 121044.079 best 121044.079 model 121045.541 S t 0.009 atoms 3799 fista 550 gap 0.056 sec 3+11
+   289s it 20 phi 121043.581 best 121044.079 model 121045.443 - t 0.009 atoms 4413 fista 1175 gap 0.04 sec 7+8
+   299s students with an integer gain 1375 sum 0.561 new 21
+   304s hard students 55 phi 121043.8237
+   340s it 22 phi 121044.107 best 121044.107 model 121045.390 S t 0.009 atoms 5155 fista 1125 gap 0.047 sec 8+10
+   375s it 24 phi 121044.337 best 121044.337 model 121045.526 S t 0.009 atoms 5600 fista 950 gap 0.042 sec 7+10
+   409s it 26 phi 121044.786 best 121044.786 model 121045.674 S t 0.009 atoms 5860 fista 875 gap 0.038 sec 7+11
+   441s it 28 phi 121044.994 best 121044.994 model 121045.826 S t 0.009 atoms 6310 fista 875 gap 0.031 sec 8+8
+   477s it 30 phi 121045.090 best 121045.090 model 121046.138 - t 0.009 atoms 6760 fista 925 gap 0.032 sec 8+10
+   496s it 31 phi 121045.213 best 121045.213 model 121046.272 S t 0.009 atoms 6982 fista 875 gap 0.035 sec 8+11
+   574s it 35 phi 121045.346 best 121045.346 model 121046.288 S t 0.009 atoms 7410 fista 950 gap 0.032 sec 8+9
+   685s it 40 phi 121045.366 best 121045.366 model 121046.178 - t 0.009 atoms 8494 fista 1400 gap 0.024 sec 14+9
+   690s students with an integer gain 1317 sum 1.186 new 21
+   695s hard students 76 phi 121041.3243
+   753s it 42 phi 121041.652 best 121041.652 model 121042.581 S t 0.009 atoms 8530 fista 2450 gap 0.037 sec 23+9
+   807s it 44 phi 121041.998 best 121041.998 model 121042.707 S t 0.009 atoms 9017 fista 1500 gap 0.032 sec 16+10
+   862s it 46 phi 121042.166 best 121042.166 model 121042.844 S t 0.009 atoms 9490 fista 1575 gap 0.025 sec 17+7
+   889s it 47 phi 121042.262 best 121042.262 model 121043.002 S t 0.009 atoms 9726 fista 1600 gap 0.025 sec 18+9
+   922s it 48 phi 121042.417 best 121042.417 model 121043.137 S t 0.009 atoms 9958 fista 1950 gap 0.026 sec 24+9
+   945s it 49 phi 121042.546 best 121042.546 model 121043.270 S t 0.009 atoms 9439 fista 1225 gap 0.025 sec 13+10
+   971s it 50 phi 121042.551 best 121042.551 model 121043.393 - t 0.009 atoms 9686 fista 1675 gap 0.025 sec 18+8
+   992s it 51 phi 121042.684 best 121042.684 model 121043.510 S t 0.009 atoms 9931 fista 1100 gap 0.028 sec 12+9
+  1014s it 52 phi 121042.841 best 121042.841 model 121043.625 S t 0.009 atoms 10176 fista 1125 gap 0.028 sec 13+9
+  1037s it 53 phi 121043.055 best 121043.055 model 121043.739 S t 0.009 atoms 10414 fista 1025 gap 0.027 sec 13+10
+  1060s it 54 phi 121043.227 best 121043.227 model 121043.859 S t 0.009 atoms 10657 fista 975 gap 0.023 sec 13+11
+  1129s it 57 phi 121043.377 best 121043.377 model 121043.943 S t 0.009 atoms 10350 fista 925 gap 0.021 sec 11+9
+  1174s it 59 phi 121043.541 best 121043.541 model 121044.167 S t 0.009 atoms 10852 fista 1050 gap 0.022 sec 13+10
+  1198s it 60 phi 121043.349 best 121043.541 model 121044.271 - t 0.009 atoms 11088 fista 1100 gap 0.022 sec 14+9
+  1206s students with an integer gain 1339 sum 0.311 new 6
+  1210s hard students 82 phi 121043.4027
+  1268s it 62 phi 121043.634 best 121043.634 model 121044.223 S t 0.009 atoms 11898 fista 1525 gap 0.024 sec 22+9
+  1542s it 69 phi 121043.693 best 121043.693 model 121044.068 S t 0.009 atoms 12267 fista 2075 gap 0.013 sec 29+7
+  1578s it 70 phi 121043.715 best 121043.715 model 121044.251 - t 0.009 atoms 12517 fista 1825 gap 0.017 sec 27+9
+  1616s it 71 phi 121043.825 best 121043.825 model 121044.385 S t 0.009 atoms 12764 fista 1850 gap 0.02 sec 28+10
+  1649s it 72 phi 121043.918 best 121043.918 model 121044.490 S t 0.009 atoms 13004 fista 1525 gap 0.02 sec 23+10
+  1676s it 73 phi 121043.992 best 121043.992 model 121044.587 S t 0.009 atoms 12473 fista 1250 gap 0.02 sec 18+9
+  1703s it 74 phi 121044.120 best 121044.120 model 121044.676 S t 0.009 atoms 12741 fista 1300 gap 0.02 sec 19+8
+  1736s it 75 phi 121044.256 best 121044.256 model 121044.769 S t 0.009 atoms 13001 fista 1600 gap 0.019 sec 24+9
+  1767s it 76 phi 121044.387 best 121044.387 model 121044.858 S t 0.009 atoms 13245 fista 1475 gap 0.018 sec 23+9
+  1795s it 77 phi 121044.506 best 121044.506 model 121044.948 S t 0.009 atoms 13475 fista 1225 gap 0.017 sec 19+9
+  1822s it 78 phi 121044.595 best 121044.595 model 121045.037 S t 0.009 atoms 13722 fista 1200 gap 0.016 sec 19+8
+  1853s it 79 phi 121044.704 best 121044.704 model 121045.123 S t 0.009 atoms 13961 fista 1475 gap 0.016 sec 24+7
+  1882s it 80 phi 121044.802 best 121044.802 model 121045.207 S t 0.009 atoms 14187 fista 1275 gap 0.015 sec 21+8
+  1887s students with an integer gain 1303 sum 0.223 new 2
+  1891s hard students 84 phi 121044.8204
+  1952s it 82 phi 121044.934 best 121044.934 model 121045.284 S t 0.009 atoms 13972 fista 1525 gap 0.014 sec 24+7
+  2072s it 85 phi 121045.095 best 121045.095 model 121045.507 S t 0.009 atoms 14689 fista 1575 gap 0.015 sec 26+9
+  2112s it 86 phi 121045.154 best 121045.154 model 121045.580 S t 0.009 atoms 14914 fista 1875 gap 0.014 sec 32+8
+  2141s it 87 phi 121045.252 best 121045.252 model 121045.651 S t 0.009 atoms 15146 fista 1225 gap 0.015 sec 21+7
+  2171s it 88 phi 121045.357 best 121045.357 model 121045.724 S t 0.009 atoms 15369 fista 1250 gap 0.014 sec 23+8
+  2198s it 89 phi 121045.463 best 121045.463 model 121045.795 S t 0.009 atoms 14528 fista 1075 gap 0.013 sec 18+9
+  2227s it 90 phi 121045.552 best 121045.552 model 121045.867 S t 0.009 atoms 14785 fista 1075 gap 0.012 sec 18+10
+  2255s it 91 phi 121045.604 best 121045.604 model 121045.937 S t 0.009 atoms 15038 fista 1125 gap 0.012 sec 20+8
+  2283s it 92 phi 121045.665 best 121045.665 model 121046.005 S t 0.009 atoms 15281 fista 1175 gap 0.012 sec 21+7
+  2312s it 93 phi 121045.740 best 121045.740 model 121046.072 S t 0.009 atoms 15529 fista 1150 gap 0.012 sec 21+7
+  2343s it 94 phi 121045.815 best 121045.815 model 121046.140 S t 0.009 atoms 15774 fista 1225 gap 0.012 sec 23+8
+  2376s it 95 phi 121045.908 best 121045.908 model 121046.208 S t 0.009 atoms 16000 fista 1275 gap 0.011 sec 24+9
+  2444s it 97 phi 121046.016 best 121046.016 model 121046.341 S t 0.009 atoms 15534 fista 1750 gap 0.012 sec 30+7
+  2472s it 98 phi 121046.104 best 121046.104 model 121046.409 S t 0.009 atoms 15785 fista 1175 gap 0.012 sec 21+8
+  2499s it 99 phi 121046.175 best 121046.175 model 121046.477 S t 0.009 atoms 16034 fista 1050 gap 0.011 sec 19+8
+  2529s it 100 phi 121046.250 best 121046.250 model 121046.544 S t 0.009 atoms 16277 fista 1150 gap 0.011 sec 22+8
+  2535s students with an integer gain 1259 sum 0.167 new 3
+  2539s hard students 87 phi 121045.8487
+  2666s it 102 phi 121045.973 best 121045.973 model 121046.294 S t 0.009 atoms 17093 fista 2225 gap 0.013 sec 48+8
+  2736s it 103 phi 121046.047 best 121046.047 model 121046.386 S t 0.009 atoms 17340 fista 2875 gap 0.012 sec 61+9
+  2798s it 104 phi 121046.110 best 121046.110 model 121046.478 S t 0.009 atoms 17578 fista 2450 gap 0.013 sec 54+8
+  2844s it 105 phi 121046.222 best 121046.222 model 121046.571 S t 0.009 atoms 16937 fista 2000 gap 0.014 sec 39+8
+  2887s it 106 phi 121046.308 best 121046.308 model 121046.659 S t 0.009 atoms 17201 fista 1725 gap 0.013 sec 34+8
+  2929s it 107 phi 121046.372 best 121046.372 model 121046.741 S t 0.009 atoms 17453 fista 1700 gap 0.013 sec 34+9
+  2977s it 108 phi 121046.446 best 121046.446 model 121046.818 S t 0.009 atoms 17699 fista 1800 gap 0.013 sec 37+10
+  3054s it 110 phi 121046.549 best 121046.549 model 121046.969 S t 0.009 atoms 18185 fista 1575 gap 0.015 sec 34+7
+  3093s it 111 phi 121046.631 best 121046.631 model 121047.042 S t 0.009 atoms 18427 fista 1400 gap 0.015 sec 31+8
+  3149s it 112 phi 121046.717 best 121046.717 model 121047.114 S t 0.009 atoms 18657 fista 2100 gap 0.014 sec 47+9
+  3184s it 113 phi 121046.774 best 121046.774 model 121047.180 S t 0.009 atoms 18050 fista 1200 gap 0.014 sec 25+9
+  3226s it 114 phi 121046.824 best 121046.824 model 121047.246 S t 0.009 atoms 18308 fista 1600 gap 0.014 sec 34+8
+  3257s it 115 phi 121046.927 best 121046.927 model 121047.309 S t 0.009 atoms 18564 fista 1100 gap 0.015 sec 24+7
+  3291s it 116 phi 121046.998 best 121046.998 model 121047.372 S t 0.009 atoms 18813 fista 1150 gap 0.013 sec 26+8
+  3331s it 117 phi 121047.064 best 121047.064 model 121047.433 S t 0.009 atoms 19051 fista 1400 gap 0.013 sec 32+8
+  3459s it 120 phi 121047.114 best 121047.114 model 121047.481 S t 0.009 atoms 19737 fista 1575 gap 0.012 sec 36+7
+  3464s students with an integer gain 1129 sum 0.123 new 2
+  3468s hard students 89 phi 121047.1337
+  3619s it 124 phi 121047.274 best 121047.274 model 121047.666 S t 0.009 atoms 19725 fista 1250 gap 0.014 sec 29+7
+  3619s root 121047.27369398705
+  3685s tightened 204 free 308
+  3685s fractional counts 71 [('120:ts-11-1', 0, 1, 0.69), ('120:ts-3-1', 0, 2, 1.53), ('120:ts-31-1', 0, 2, 1.9), ('120:ts-32-1', 0, 1, 0.87), ('121:ts-18-1', 0, 1, 0.86), ('121:ts-3-1', 0, 2, 0.14), ('133:ts-11-1', 0, 3, 0.06), ('133:ts-5-1', 0, 3, 2.9), ('134:ts-1-1', 0, 2, 0.57), ('134:ts-11-1', 0, 2, 0.74), ('134:ts-16-1', 0, 2, 0.57), ('134:ts-18-1', 0, 2, 0.4), ('134:ts-19-1', 0, 2, 0.6), ('134:ts-3-1', 0, 2, 0.46), ('134:ts-4-1', 0, 1, 0.83), ('134:ts-5-1', 0, 2, 0.86), ('134:ts-8-1', 0, 2, 0.97), ('135:ts-12-1', 0, 2, 1.78), ('135:ts-16-1', 0, 2, 1.28), ('135:ts-17-1', 0, 2, 0.97), ('135:ts-18-1', 0, 2, 0.08), ('135:ts-19-1', 0, 2, 1.72), ('135:ts-5-1', 0, 2, 1.85), ('135:ts-8-1', 0, 2, 1.48), ('135:ts-9-1', 0, 2, 0.85), ('152:ts-10-1', 1, 3, 2.76), ('152:ts-11-1', 0, 3, 2.55), ('152:ts-2-1', 0, 3, 1.39), ('152:ts-3-1', 1, 3, 2.97), ('152:ts-4-1', 0, 3, 2.11), ('152:ts-9-1', 1, 3, 1.22), ('158:ts-18-1', 0, 2, 0.97), ('158:ts-24-1', 0, 1, 0.03), ('161:ts-11-1', 0, 2, 1.23), ('161:ts-15-1', 0, 1, 0.89), ('161:ts-16-1', 0, 2, 1.05), ('161:ts-2-1', 0, 2, 1.45), ('161:ts-9-1', 0, 2, 1.38), ('166:ts-1-1', 0, 2, 1.75), ('166:ts-11-1', 0, 3, 1.23), ('166:ts-24-1', 0, 2, 1.73), ('166:ts-29-1', 0, 2, 1.6), ('166:ts-30-1', 1, 4, 3.33), ('166:ts-8-1', 0, 3, 2.37), ('176:ts-15-1', 0, 1, 0.52), ('176:ts-19-1', 0, 1, 0.52), ('176:ts-30-1', 0, 1, 0.48), ('176:ts-8-1', 0, 1, 0.48), ('177:ts-12-1', 0, 1, 0.36), ('177:ts-15-1', 0, 1, 0.64), ('177:ts-17-1', 0, 1, 0.64), ('177:ts-29-1', 0, 1, 0.36), ('177:ts-3-1', 0, 1, 0.36), ('177:ts-5-1', 0, 1, 0.64), ('184:ts-10-1', 0, 5, 3.19), ('184:ts-16-1', 0, 4, 2.82), ('184:ts-18-1', 0, 3, 1.71), ('184:ts-9-1', 0, 5, 3.27), ('185:ts-16-1', 0, 2, 0.6), ('185:ts-17-1', 0, 2, 0.4), ('185:ts-19-1', 0, 2, 1.92), ('185:ts-24-1', 0, 2, 0.6), ('185:ts-25-1', 0, 2, 0.4), ('185:ts-32-1', 0, 2, 1.08), ('186:ts-11-1', 0, 4, 3.26), ('186:ts-24-1', 0, 4, 1.18), ('186:ts-4-1', 0, 4, 3.56), ('187:ts-18-1', 0, 2, 0.65), ('187:ts-19-1', 0, 1, 0.35), ('187:ts-22-1', 0, 1, 0.11), ('187:ts-25-1', 0, 1, 0.89)]
+  3691s fixed-price branching [('176:ts-19-1', 0, np.float64(0.0), np.float64(0.0)), ('176:ts-15-1', 0, np.float64(0.0), np.float64(0.0)), ('176:ts-8-1', 0, np.float64(0.0), np.float64(0.0)), ('176:ts-30-1', 0, np.float64(0.0), np.float64(0.0)), ('135:ts-8-1', 1, np.float64(0.0), np.float64(0.0)), ('120:ts-3-1', 1, np.float64(0.0), np.float64(0.0)), ('134:ts-3-1', 0, np.float64(0.0), np.float64(0.0)), ('152:ts-11-1', 2, np.float64(0.0), np.float64(0.0)), ('161:ts-2-1', 1, np.float64(0.0), np.float64(0.0)), ('186:ts-4-1', 3, np.float64(0.0), np.float64(0.0)), ('134:ts-16-1', 0, np.float64(0.0), np.float64(0.0)), ('134:ts-1-1', 0, np.float64(0.0), np.float64(0.0)), ('134:ts-18-1', 0, np.float64(0.0), np.float64(0.0)), ('134:ts-19-1', 0, np.float64(0.0), np.float64(0.0)), ('166:ts-29-1', 1, np.float64(0.0), np.float64(0.0)), ('185:ts-25-1', 0, np.float64(0.0), np.float64(0.0)), ('185:ts-17-1', 0, np.float64(0.0), np.float64(0.0)), ('185:ts-24-1', 0, np.float64(0.0), np.float64(0.0)), ('185:ts-16-1', 0, np.float64(0.0), np.float64(0.0)), ('152:ts-2-1', 1, np.float64(0.0), np.float64(0.0)), ('161:ts-9-1', 1, np.float64(0.0), np.float64(0.0)), ('166:ts-8-1', 2, np.float64(0.0), np.float64(0.0)), ('177:ts-17-1', 0, np.float64(0.0), np.float64(0.0)), ('177:ts-3-1', 0, np.float64(0.0), np.float64(0.0)), ('177:ts-29-1', 0, np.float64(0.0), np.float64(0.0)), ('177:ts-12-1', 0, np.float64(0.0), np.float64(0.0)), ('177:ts-5-1', 0, np.float64(0.0), np.float64(0.0)), ('177:ts-15-1', 0, np.float64(0.0), np.float64(0.0)), ('187:ts-18-1', 0, np.float64(0.0), np.float64(0.0)), ('187:ts-19-1', 0, np.float64(0.0), np.float64(0.0)), ('166:ts-30-1', 3, np.float64(0.0), np.float64(0.0)), ('120:ts-11-1', 0, np.float64(0.0), np.float64(0.0)), ('184:ts-18-1', 1, np.float64(0.0), np.float64(0.0)), ('135:ts-19-1', 1, np.float64(0.0), np.float64(0.0)), ('135:ts-16-1', 1, np.float64(0.0), np.float64(0.0)), ('184:ts-9-1', 3, np.float64(0.0), np.float64(0.0)), ('166:ts-24-1', 1, np.float64(0.0), np.float64(0.0)), ('134:ts-11-1', 0, np.float64(0.0), np.float64(0.0)), ('186:ts-11-1', 3, np.float64(0.0), np.float64(0.0)), ('166:ts-1-1', 1, np.float64(0.0), np.float64(0.0))]
+  4320s branch 176:ts-19-1 0 x 0.52 inc 0 fixed price 0.00 0.00 after re-pricing [np.float64(-1.008), 327, np.float64(-0.759), 301]
+  4950s branch 176:ts-15-1 0 x 0.52 inc 1 fixed price 0.00 0.00 after re-pricing [np.float64(-0.724), 301, np.float64(-0.666), 328]
+  5583s branch 176:ts-8-1 0 x 0.48 inc 0 fixed price 0.00 0.00 after re-pricing [np.float64(-0.431), 314, np.float64(-0.377), 317]
+  6208s branch 176:ts-30-1 0 x 0.48 inc 1 fixed price 0.00 0.00 after re-pricing [np.float64(-0.342), 304, np.float64(-0.261), 321]
+  6841s branch 135:ts-8-1 1 x 1.48 inc 2 fixed price 0.00 0.00 after re-pricing [np.float64(-0.741), 313, np.float64(-0.663), 319]
+  7521s branch 120:ts-3-1 1 x 1.53 inc 1 fixed price 0.00 0.00 after re-pricing [np.float64(-0.418), 346, np.float64(-0.374), 332]
+  8190s branch 134:ts-3-1 0 x 0.46 inc 1 fixed price 0.00 0.00 after re-pricing [np.float64(-0.905), 345, np.float64(-0.783), 323]
+  8920s branch 152:ts-11-1 2 x 2.55 inc 2 fixed price 0.00 0.00 after re-pricing [np.float64(-0.504), 347, np.float64(-0.488), 382]
+  9757s branch 161:ts-2-1 1 x 1.45 inc 2 fixed price 0.00 0.00 after re-pricing [np.float64(-0.348), 406, np.float64(-0.33), 429]
