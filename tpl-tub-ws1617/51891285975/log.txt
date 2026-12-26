@@ -1,0 +1,7 @@
+     2s group columns 624240 478086
+     2s n_lp cols 569980 rows 448128 links 0
+     2s nw_lp cols 562743 rows 446833 links 0
+     2s full_lp cols 623173 rows 788078 links 310748
+   451s n_lp LP 121043.6781 HighsModelStatus.kOptimal time 448 fractional {'x': 78628, 'z': 7811, 'a': 263, 'w': 2784, 'c': 58, 'n': 0, 'd': 0, 'b': 0}
+   470s nw_lp LP 121046.3333 HighsModelStatus.kOptimal time 468 fractional {'x': 79054, 'z': 7829, 'a': 263, 'w': 0, 'c': 61, 'n': 0, 'd': 0, 'b': 0}
+  1336s full_lp LP 121010.6137 HighsModelStatus.kOptimal time 1333 fractional {'x': 80106, 'z': 7829, 'a': 167, 'w': 3268, 'c': 60, 'n': 109, 'd': 0, 'b': 0}
