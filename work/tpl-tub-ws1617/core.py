@@ -48,6 +48,12 @@ def finish(C):
     first = b[M.indptr[:-1].clip(max=len(b) - 1)]; C.coup = np.zeros(C.m, bool); C.coup[rows[b != first[rows]]] = True; C.rblk = np.where(C.coup, -1, first)
     assert all(C.rn[i][0] in ('clq', 'room') for i in np.flatnonzero(C.coup))
     C.vs = sorted(C.T); C.cols = {v: np.flatnonzero(C.blk == v) for v in C.vs}; C.own = {v: np.flatnonzero(C.rblk == v) for v in C.vs}
+    C.scols = dd(list); C.srows = dd(list)
+    for j, n in enumerate(C.cn):
+        if n[0] == 'x': C.scols[n[1]].append(j)
+    for i, n in enumerate(C.rn):
+        if n[0] == 'clq': C.srows[n[1]].append(i)
+    C.scols = dict(C.scols); C.srows = dict(C.srows)
     lk = []
     for j, n in enumerate(C.cn):
         k = cid.get(('n', n[2], n[3])) if n[0] == 'x' else cid.get(('n', C.gv[n[1]], n[2])) if n[0] == 'z' else None
@@ -78,3 +84,14 @@ def strengthen(C):
     k, q = len(cn), len(rn); E = sp.csr_matrix((rv, (np.array(ri) - m0, rj)), shape=(q, n0 + k)); C.M = sp.vstack([sp.hstack([C.M, sp.csr_matrix((m0, k))]).tocsr(), E]).tocsr()
     C.cn += cn; C.rn += rn; C.lo = np.r_[C.lo, lo]; C.hi = np.r_[C.hi, np.full(q, inf)]; C.cost = np.r_[C.cost, np.zeros(k)]; C.lb = np.r_[C.lb, np.zeros(k)]; C.ub = np.r_[C.ub, np.ones(k)]; C.isint = np.r_[C.isint, np.zeros(k, bool)]; C.inc = np.r_[C.inc, inc]
     return finish(C)
+
+def slim(C):
+    """For groups of at most two members the rows grp/gone/gpen are implied by gm/gall: drop them (and the z columns)."""
+    size = collections.Counter(); seen = set()
+    for n in C.rn:
+        if n[0] == 'grp' and (n[1], n[2]) not in seen: seen.add((n[1], n[2])); size[n[1]] += 1
+    small = {g for g, k in size.items() if k <= 2}; keep = np.array([not (n[0] in ('grp', 'gone', 'gpen') and n[1] in small) for n in C.rn])
+    C.M = C.M[np.flatnonzero(keep)].tocsr(); C.rn = [n for n, k in zip(C.rn, keep) if k]; C.lo = C.lo[keep]; C.hi = C.hi[keep]
+    for j, n in enumerate(C.cn):
+        if n[0] == 'z' and n[1] in small: C.ub[j] = 0; C.inc[j] = 0
+    C.ub[C.typ == 'c'] = np.inf; return finish(C)
