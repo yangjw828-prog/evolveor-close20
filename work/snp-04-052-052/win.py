@@ -58,13 +58,13 @@ def job(a):
 def fixbox(e, X, t0):
     own = {y: j for j, y in e.c.bin.items()}; return {int(j): (X[j], X[j]) for j in e.ints if e.c.tau.get(own.get(j, j), 99) < t0} if t0 > -5 else {}
 def main():
-    a = argparse.ArgumentParser(); a.add_argument('model'); a.add_argument('out'); a.add_argument('--minutes', type=float); a.add_argument('--resume'); a.add_argument('--fix', type=int, default=4); a.add_argument('--tl', type=float, default=150); a.add_argument('--jobs', default='24:26,24:28,24:32,34:40,10:14,14:20'); a = a.parse_args(); T0 = time.time()
+    a = argparse.ArgumentParser(); a.add_argument('model'); a.add_argument('out'); a.add_argument('--minutes', type=float); a.add_argument('--resume'); a.add_argument('--fix', type=int, default=4); a.add_argument('--tl', type=float, default=150); a.add_argument('--jobs', default='24:26,24:28,24:32,34:40,10:14,14:20'); a.add_argument('--plants', default='0,1,2,3'); a = a.parse_args(); T0 = time.time()
     e = Engine(a.model); b = Blocks(e, False); X = e.c.sol(); w = Win(e, b); e.start(); box = fixbox(e, X, a.fix); st, v, z, y = e.solve(box); val, d = b.prices(y, box); tab = b.tables(d, box, 10 ** 15); base = val + F(sum(t[0] for t in tab.values()), MU); print('base', float(base), '%.0fs' % (time.time() - T0), flush=True)
     un = collections.Counter()
     for j in range(e.n):
         if j not in w.col and d[j] and X[j]: un[tuple(sorted({e.c.s.kind[e.c.s.chain[i]] if i in e.c.s.chain else 'n%d' % len(e.c.s.rows[i]) for i, _ in e.m.col[j]}))] += float(d[j] / (Q * e.DA)) * float(X[j])
     print('reduced cost outside the windows', un.most_common(8)); job.ctx = (w, d, tab, X); e.g = None
-    jobs = [(p, *map(int, r.split(':')), a.tl) for r in a.jobs.split(',') for p in range(4)]
+    jobs = [(p, *map(int, r.split(':')), a.tl) for r in a.jobs.split(',') for p in map(int, a.plants.split(','))]
     with mp.Pool(4) as P:
         for r in P.imap(job, jobs): print('plant %d weeks %d-%d  best solution pays %.1f  MIP %.1f  bound %.1f  nodes %d  %.0fs  (%d cols %d rows %d ints)' % (r[0], r[1], r[2] - 1, *r[3:]), flush=True)
     json.dump({'x': 1}, open('out/diag.json', 'w'))

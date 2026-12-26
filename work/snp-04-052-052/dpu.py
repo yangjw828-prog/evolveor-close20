@@ -77,6 +77,27 @@ class Prop:
         for q, j in enumerate(cl):
             if m.isint[j]: x[j] = F(int(round(v[q])))
         return x
+    def complete_late(z, X, new):
+        """keep every early lot; from the first changed week on, cumulative shipped lots = smallest cover of the cumulative usage"""
+        x = list(X); w0 = 99
+        for j, v in new.items():
+            if x[j] != v: x[j] = F(v); w0 = min(w0, z.b.bw[j])
+        cu = np.cumsum(z.cum(x), 2); co = np.cumsum(z.cum(X), 2)
+        for r, _ in z.raws:
+            S_, B_ = z.lots[r['kw']]; N = No = 0; ts = sorted(S_)
+            for t in ts:
+                so = int(X[S_[t]]); No += so; w = min(51, t + 2)
+                if w < w0: N = No; continue
+                u = sum(a * int(cu[p, k, w]) for (p, k), a in r['use'].items()); uo = sum(a * int(co[p, k, w]) for (p, k), a in r['use'].items()); J = r['weeks'][w]['J0']
+                need = math.ceil((u - J) / r['lot']); old = math.ceil((uo - J) / r['lot']); goal = No if u == uo else need + (No - old if N == No and No - so > old else 0)
+                q = max(0, goal - N); arr = so - (int(X[B_[t]]) if B_[t] is not None else 0)
+                if B_[t] is None and q != so: z.why = ('no purchase', r['kw'], t); return None
+                if B_[t] is not None:
+                    while not ((q == 0 or q >= 2) and (q - arr == 0 or q - arr >= 2)): q += 1
+                    x[S_[t]] = F(q); x[B_[t]] = F(q - arr)
+                N += q
+                if N < need: z.why = ('short', r['kw'], t); return None
+        z.why = 'late'; return x
     def complete_rule(z, X, new):
         """new batches -> component lots by the smallest cumulative number of lots, purchases follow"""
         x = list(X)
@@ -132,21 +153,21 @@ class Prop:
                 for j, u in zip(q['ints'], pts): new[j] = int(u[i])
         return g / MU, inc / MU, new, sum(map(len, cost))
 def main():
-    a = argparse.ArgumentParser(); a.add_argument('model'); a.add_argument('out'); a.add_argument('--minutes', type=float); a.add_argument('--resume'); a.add_argument('--t0', default='12,8,6,20'); a.add_argument('--cap', default='300,1500'); a = a.parse_args(); T0 = time.time()
+    a = argparse.ArgumentParser(); a.add_argument('model'); a.add_argument('out'); a.add_argument('--minutes', type=float); a.add_argument('--resume'); a.add_argument('--t0', default='12,8,6,20'); a.add_argument('--cap', default='300,1500'); a.add_argument('--box', default='24,24,10,40,40'); a = a.parse_args(); T0 = time.time(); B = list(map(int, a.box.split(',')))
     e = Engine(a.model); m = e.m; c = e.c; b = Blocks(e, False); st = 'prev/best.sol'; X = c.sol(st if os.path.exists(st) else None); U = check_primal.check(m, X)[0]; U0 = U; exactfix.write(c, X, 'out/best.sol'); e.start(); z = Prop(e, b, X); own = {y: j for j, y in c.bin.items()}
     def prices(t): box = {int(j): (X[j], X[j]) for j in e.ints if c.tau.get(own.get(j, j), 99) < t}; _, v, _, y = e.solve(box); val, d = b.prices(y, box); return y, d, b.tables(d, box, 10 ** 15)
     curves.ctx = (e, b, {}); y, d, tab = prices(4); keepg = e.g; e.g = None; PL = mp.Pool(4); e.g = keepg; bins = {j: y_ for j, y_ in c.bin.items()}
     def evalV(keys): cu = z.cum(X); return dict(PL.map(curves, [(p, k, cu[p, k].astype(float)) for p, k in keys], 1))
-    x2 = z.complete(X, {}); same = sum(x2[j] != X[j] for j in range(len(X))) if x2 else None; r = c.exact(np.array([float(v) for v in x2])) if x2 else None; print('smallest lots: changed', same, getattr(z, 'why', None), 'value', r and float(r[0] - U), flush=True)
+    x2 = z.complete_late(X, {}); same = sum(x2[j] != X[j] for j in range(len(X))) if x2 else None; r = c.exact(np.array([float(v) for v in x2])) if x2 else None; print('smallest lots: changed', same, getattr(z, 'why', None), 'value', r and float(r[0] - U), flush=True)
     if r and r[0] < U: U, X = r; exactfix.write(c, X, 'out/best.sol'); print('NEW U %.6f' % float(U))
     V = evalV([(p, k) for p in range(4) for k in range(5)]); print('customer curves %.0fs' % (time.time() - T0), 'V0', round(sum(v[0] for v in V.values()), 1), flush=True); fails = 0; it = 0; combos = [(p, dims, int(t0), float(cp)) for cp in a.cap.split(',') for t0 in a.t0.split(',') for p in range(4) for dims in ((0, 1, 4), (2, 3, None))]
     while time.time() - T0 < a.minutes * 60 - 200 and fails < len(combos):
-        p, dims, t0, cp = combos[it % len(combos)]; it += 1; R = (24, 24, 10) if dims[2] is not None else (40, 40, 0); g, inc, new, npt = z.dp(p, dims, X, y, d, tab, V, t0, R, cp); fails += 1
+        p, dims, t0, cp = combos[it % len(combos)]; it += 1; R = tuple(B[:3]) if dims[2] is not None else (B[3], B[4], 0); g, inc, new, npt = z.dp(p, dims, X, y, d, tab, V, t0, R, cp); fails += 1
         if g > inc - 1: print('it %d plant %d dims %s t0 %d cap %g no predicted gain (%.1f vs %.1f)' % (it, p, dims, t0, cp, g, inc), flush=True); continue
-        x = z.complete(X, new); r = None
+        x = z.complete_late(X, new); r = None
         if x is not None:
             r = c.exact(np.array([float(v) for v in x]))
-        if it < 9: print('   component model', z.why)
+        if x is None: print('   lots', z.why)
         print('it %d plant %d dims %s t0 %d cap %g pts %d predicted %.1f real %s changed %d %.0fs' % (it, p, dims, t0, cp, npt, inc - g, None if not r else round(float(U - r[0]), 2), sum(int(X[j]) != v for j, v in new.items()), time.time() - T0), flush=True)
         if r and r[0] < U: U, X = r; fails = 0; exactfix.write(c, X, 'out/best.sol'); print('NEW U %.6f  total gain %.2f' % (float(U), float(U0 - U)), flush=True); V.update(evalV([(p, k) for k in dims if k is not None])); it -= 1
     print('END U %.6f total gain %.2f' % (float(U), float(U0 - U)))

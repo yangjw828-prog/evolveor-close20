@@ -1,6 +1,6 @@
 """LP engine: aggregated strengthened LP -> dual vector on the ORIGINAL rows (plus proved cuts and integer expressions),
 and an exact integer-arithmetic evaluation of the resulting Lagrangian bound."""
-import agg
+import agg, usecut
 from core import *
 THREADS[0] = 1                       # single-threaded HiGHS so that worker processes can be forked safely
 INF = highspy.kHighsInf; Q = 10 * 2 ** 32
@@ -45,7 +45,7 @@ def lemmas(c):
     return out
 class Engine:
     def __init__(e, path, eps=2e-8, thin=0):
-        e.c = c = Core(path); e.m = m = c.m; s = c.s; e.eps = eps; c.root(); c.lemmas = lemmas(c); c.active = c.cuts + [q[0] for q in c.lemmas] + c.active[len(c.cuts):]; e.A = A = agg.build(c, all_ind=True) if not thin else e.thin(c, thin); e.n = s.n; e.M = s.M
+        e.c = c = Core(path); e.m = m = c.m; s = c.s; e.eps = eps; c.root(); c.lemmas = lemmas(c); c.active = c.cuts + [q[0] for q in c.lemmas] + c.active[len(c.cuts):]; usecut.separate(c); e.A = A = agg.build(c, all_ind=True) if not thin else e.thin(c, thin); e.n = s.n; e.M = s.M
         # extended rows: cuts (sup, hull) then integer expressions
         e.ext = [(d, lo, None, tag) for d, lo, tag in c.active]; e.ncut = len(e.ext)
         for k, ch in enumerate(s.chains):
