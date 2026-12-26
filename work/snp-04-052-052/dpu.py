@@ -58,15 +58,20 @@ class Prop:
         for j, v in new.items(): x[j] = F(v)
         old = np.cumsum(z.cum(X), 2); cu = np.cumsum(z.cum(x), 2)
         for r, _ in z.raws:
-            S_, B_ = z.lots[r['kw']]; N = 0
-            for t in range(52):
-                if t not in S_: continue
-                so = int(X[S_[t]]); w = min(51, t + 2); u = sum(a * int(cu[p, k, w]) for (p, k), a in r['use'].items()); need = math.ceil((u - r['weeks'][w]['J0']) / r['lot'])
+            S_, B_ = z.lots[r['kw']]; N = 0; need = {}
+            for t in S_: w = min(51, t + 2); u = sum(a * int(cu[p, k, w]) for (p, k), a in r['use'].items()); need[t] = math.ceil((u - r['weeks'][w]['J0']) / r['lot'])
+            ts = sorted(S_)
+            for n_, t in enumerate(ts):
+                so = int(X[S_[t]])
                 if B_[t] is None:                                  # only opening orders can be shipped: keep them
                     N += so
-                    if N < need: z.why = ('opening', r['kw'], t, N, need); return None
+                    if N < need[t]: z.why = ('opening', r['kw'], t, N, need[t], [(q, int(X[S_[q]]), B_[q] is not None, need[q]) for q in ts[:6]]); return None
                     continue
-                arr = so - int(X[B_[t]]); q = max(need - N, 0, arr); ok = lambda v: v == 0 or v >= 2
+                target = need[t]; later = 0
+                for t2 in ts[n_ + 1:]:                             # weeks without a purchase must be covered in advance
+                    if B_[t2] is not None: break
+                    later += int(X[S_[t2]]); target = max(target, need[t2] - later)
+                arr = so - int(X[B_[t]]); q = max(target - N, 0, arr); ok = lambda v: v == 0 or v >= 2
                 while not (ok(q) and ok(q - arr)): q += 1
                 x[S_[t]] = F(q); x[B_[t]] = F(q - arr); N += q
         return x
@@ -116,7 +121,7 @@ def main():
         x = z.complete(X, new); r = None
         if x is not None:
             r = c.exact(np.array([float(v) for v in x]))
-        else: print('   cannot complete', z.why)
+        elif it < 3: print('   cannot complete', z.why)
         print('it %d plant %d dims %s t0 %d cap %g pts %d predicted %.1f real %s changed %d %.0fs' % (it, p, dims, t0, cp, npt, inc - g, None if not r else round(float(U - r[0]), 2), sum(int(X[j]) != v for j, v in new.items()), time.time() - T0), flush=True)
         if r and r[0] < U: U, X = r; fails = 0; exactfix.write(c, X, 'out/best.sol'); print('NEW U %.6f  total gain %.2f' % (float(U), float(U0 - U)), flush=True); V.update(evalV([(p, k) for k in dims if k is not None])); it -= 1
     print('END U %.6f total gain %.2f' % (float(U), float(U0 - U)))
