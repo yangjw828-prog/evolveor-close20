@@ -1,0 +1,156 @@
+SUP 989 lot 460 cont []
+SUP 990 lot 640 cont [('ID201', 640.0, 2.067802343517542, 704.0, [('ID203', 2.067802343517542), ('ID338350', 0.0)])]
+SUP 993 lot 620 cont [('ID498', 620.0, 2.806000548414886, 682.0, [('ID500', 2.806000548414886), ('ID338506', 0.0)])]
+SUP 994 lot 56 cont []
+SUP 995 lot 30 cont [('ID905', 30.0, 2.6495382161810994, 32.85000000000001, [('ID907', 2.6495382161810994), ('ID338611', 0.0)]), ('ID908', 30.0, 1.148950601927936, 32.7, [('ID910', 1.148950601927936), ('ID338612', 0.0)])]
+SUP 997 lot 620 cont [('ID1156', 620.0, 2.7697795033454895, 682.0, [('ID1158', 2.7697795033454895), ('ID338714', 0.0)])]
+SUP 998 lot 56 cont []
+SUP 999 lot 30 cont [('ID1555', 30.0, 2.388879672624171, 33.0, [('ID1557', 2.388879672624171), ('ID338818', 0.0)]), ('ID1562', 30.0, 1.3020833199843764, 32.400000000000006, [('ID1564', 1.3020833199843764), ('ID338822', 0.0)])]
+SUP 1001 lot 620 cont [('ID1804', 620.0, 2.393272178247571, 682.0, [('ID1806', 2.393272178247571), ('ID338922', 0.0)])]
+SUP 1002 lot 56 cont []
+SUP 1003 lot 30 cont []
+SUP 1005 lot 620 cont [('ID2466', 620.0, 2.28700677677989, 682.0, [('ID2468', 2.28700677677989), ('ID339130', 0.0)])]
+SUP 1006 lot 56 cont []
+SUP 1007 lot 30 cont [('ID2877', 30.0, 2.0097701214253902, 32.85000000000001, [('ID2879', 2.0097701214253902), ('ID339235', 0.0)]), ('ID2884', 30.0, 2.707945743575692, 32.550000000000004, [('ID2886', 2.707945743575692), ('ID339237', 0.0)])]
+supplier cuts 414
+line sets 1872 Counter({('G', 'L'): 1836, ('L',): 36})
+hull [12.0, 16.5] 1000.0 [125, 90] [2, 2] pts 5582 facets 23 4s
+hull [12.0, 16.5] 1000.0 [125, 90] [2, 2] pts 5582 facets 15 4s
+hull [12.0, 16.5] 520.0 [65, 47] [2, 2] pts 1486 facets 24 5s
+hull [12.0, 16.5] 520.0 [65, 47] [2, 2] pts 1486 facets 16 5s
+hull [9.6, 5.8500000000000005] 1000.0 [156, 256] [2, 2] pts 19827 facets 33 8s
+hull [9.6, 5.8500000000000005] 1000.0 [156, 256] [2, 2] pts 19827 facets 20 9s
+hull [9.6, 5.8500000000000005] 520.0 [81, 133] [2, 2] pts 5312 facets 30 10s
+hull [9.6, 5.8500000000000005] 520.0 [81, 133] [2, 2] pts 5312 facets 20 10s
+hull [15.399999999999999] 1000.0 [97] [2] pts 97 facets 6 10s
+hull [15.399999999999999] 1000.0 [97] [2] pts 97 facets 4 10s
+hull [15.399999999999999] 520.0 [50] [2] pts 50 facets 6 10s
+hull [15.399999999999999] 520.0 [50] [2] pts 50 facets 4 10s
+hull [18.0, 24.0] 1000.0 [83, 62] [2, 2] pts 2544 facets 20 11s
+hull [18.0, 24.0] 1000.0 [83, 62] [2, 2] pts 2544 facets 14 11s
+hull [18.0, 24.0] 520.0 [43, 32] [2, 2] pts 674 facets 18 11s
+hull [18.0, 24.0] 520.0 [43, 32] [2, 2] pts 674 facets 13 11s
+hull [13.600000000000001, 8.1] 1000.0 [110, 185] [2, 2] pts 10067 facets 24 12s
+hull [13.600000000000001, 8.1] 1000.0 [110, 185] [2, 2] pts 10067 facets 17 13s
+hull [13.600000000000001, 8.1] 520.0 [57, 96] [2, 2] pts 2687 facets 23 13s
+hull [13.600000000000001, 8.1] 520.0 [57, 96] [2, 2] pts 2687 facets 17 13s
+hull [20.9] 1000.0 [71] [2] pts 71 facets 6 13s
+hull [20.9] 1000.0 [71] [2] pts 71 facets 4 13s
+hull [20.9] 520.0 [37] [2] pts 37 facets 6 13s
+hull [20.9] 520.0 [37] [2] pts 37 facets 4 13s
+hull [24.0, 31.5] 1000.0 [62, 47] [2, 2] pts 1437 facets 26 13s
+hull [24.0, 31.5] 1000.0 [62, 47] [2, 2] pts 1437 facets 17 14s
+hull [24.0, 31.5] 520.0 [32, 24] [2, 2] pts 376 facets 20 14s
+hull [24.0, 31.5] 520.0 [32, 24] [2, 2] pts 376 facets 14 14s
+hull [17.6, 10.35] 1000.0 [85, 144] [2, 2] pts 6065 facets 29 14s
+hull [17.6, 10.35] 1000.0 [85, 144] [2, 2] pts 6065 facets 19 15s
+hull [17.6, 10.35] 520.0 [44, 75] [2, 2] pts 1613 facets 28 15s
+hull [17.6, 10.35] 520.0 [44, 75] [2, 2] pts 1613 facets 18 15s
+hull [26.400000000000006] 1000.0 [56] [2] pts 56 facets 6 15s
+hull [26.400000000000006] 1000.0 [56] [2] pts 56 facets 4 15s
+hull [26.400000000000006] 520.0 [29] [2] pts 29 facets 6 15s
+hull [26.400000000000006] 520.0 [29] [2] pts 29 facets 4 15s
+hull [30.0, 39.0] 1000.0 [50, 38] [2, 2] pts 922 facets 24 15s
+hull [30.0, 39.0] 1000.0 [50, 38] [2, 2] pts 922 facets 17 15s
+hull [30.0, 39.0] 520.0 [26, 20] [2, 2] pts 241 facets 21 15s
+hull [30.0, 39.0] 520.0 [26, 20] [2, 2] pts 241 facets 14 15s
+hull [21.6, 12.6] 1000.0 [69, 119] [2, 2] pts 4044 facets 21 16s
+hull [21.6, 12.6] 1000.0 [69, 119] [2, 2] pts 4044 facets 15 16s
+hull [21.6, 12.6] 520.0 [36, 61] [2, 2] pts 1072 facets 21 16s
+hull [21.6, 12.6] 520.0 [36, 61] [2, 2] pts 1072 facets 15 16s
+hull [31.900000000000006] 1000.0 [47] [2] pts 47 facets 6 16s
+hull [31.900000000000006] 1000.0 [47] [2] pts 47 facets 4 16s
+hull [31.900000000000006] 520.0 [24] [2] pts 24 facets 6 16s
+hull [31.900000000000006] 520.0 [24] [2] pts 24 facets 4 16s
+warehouse->plant lag {2: 700}
+core ready: supplier cuts 414, hull pool 33950, 16s
+Running HiGHS 1.16.1 (git hash: ae2dc9e): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+strengthened root LP 879843798.6121 rows added 3559
+chain 989 lp 0.0 mip 0.0 0.0
+chain 990 lp 4339349.985122681 mip 4339349.985122681 4339349.985122681
+chain 993 lp 49972034.00172293 mip 49972034.00172293 49972034.00172293
+chain 994 lp 0.0 mip 0.0 0.0
+chain lemma 995 lp 2395466.454 value 2695466.300 tree nodes 5
+chain 997 lp 47726329.20742035 mip 47726329.20742035 47726329.20742035
+chain 998 lp 0.0 mip 0.0 0.0
+chain lemma 999 lp 2072888.978 value 2372888.800 tree nodes 5
+chain 1001 lp 24382875.0513494 mip 24382875.0513494 24382875.0513494
+chain 1002 lp 0.0 mip 0.0 0.0
+chain 1003 lp 0.0 mip 0.0 0.0
+chain 1005 lp 17794420.160353184 mip 17794420.160353184 17794420.160353184
+chain 1006 lp 0.0 mip 0.0 0.0
+chain 1007 lp 2153147.5950032473 mip 2153147.595003247 2153147.5950032473
+agg stats {'lag2': 328, 'demands': 9861, 'd>cap': 3885, 'd>2cap': 0, 'overlap demands': 9861, 'lag0': 321, 'lag1': 321} groups 0 individual 9861 dropped volume rows 52 model 70939 cols 57469 rows 196622 nnz
+engine ready: ext rows 6335 exprs 2774 DA digits 18 DB digits 17 open columns 8606
+batches 3120 finished week - component week {0: 3120} without component row 0
+line blocks 1872 per plant week Counter({9: 208}) [(4,), (4,), (4,), (0, 1), (0, 1), (0, 1), (2, 3), (2, 3), (2, 3)]
+blocks ready 9948 block columns
+minimum shipment Counter({2: 728}) minimum purchase Counter({2: 698})
+smallest lots: changed 18 None value None
+customer curves 62s V0 404650097.8
+it 1 plant 0 dims (0, 1, 4) t0 12 cap 300 pts 2162 predicted 55.0 real None changed 5 63s
+it 2 plant 0 dims (2, 3, None) t0 12 cap 300 pts 463709 predicted 146.3 real None changed 53 69s
+it 3 plant 1 dims (0, 1, 4) t0 12 cap 300 pts 2199 predicted 52.4 real None changed 4 69s
+it 4 plant 1 dims (2, 3, None) t0 12 cap 300 pts 370075 predicted 170.8 real None changed 42 74s
+it 5 plant 2 dims (0, 1, 4) t0 12 cap 300 pts 17994 predicted 111.9 real None changed 20 75s
+it 6 plant 2 dims (2, 3, None) t0 12 cap 300 pts 278329 predicted 93.9 real None changed 31 80s
+it 7 plant 3 dims (0, 1, 4) t0 12 cap 300 pts 37611 predicted 440.0 real None changed 86 81s
+it 8 plant 3 dims (2, 3, None) t0 12 cap 300 pts 216934 predicted 183.8 real None changed 36 85s
+it 9 plant 0 dims (0, 1, 4) t0 8 cap 300 pts 2282 predicted 64.6 real None changed 6 85s
+it 10 plant 0 dims (2, 3, None) t0 8 cap 300 pts 519114 predicted 407.4 real None changed 63 91s
+it 11 plant 1 dims (0, 1, 4) t0 8 cap 300 pts 2409 predicted 141.4 real None changed 6 92s
+it 12 plant 1 dims (2, 3, None) t0 8 cap 300 pts 409429 predicted 438.0 real None changed 52 98s
+it 13 plant 2 dims (0, 1, 4) t0 8 cap 300 pts 18167 predicted 411.2 real None changed 25 98s
+it 14 plant 2 dims (2, 3, None) t0 8 cap 300 pts 308110 predicted 348.0 real None changed 44 103s
+it 15 plant 3 dims (0, 1, 4) t0 8 cap 300 pts 39411 predicted 656.3 real None changed 88 104s
+it 16 plant 3 dims (2, 3, None) t0 8 cap 300 pts 239845 predicted 440.0 real None changed 49 109s
+it 17 plant 0 dims (0, 1, 4) t0 6 cap 300 pts 2369 predicted 327.8 real None changed 93 109s
+it 18 plant 0 dims (2, 3, None) t0 6 cap 300 pts 548996 predicted 770.6 real None changed 69 116s
+it 19 plant 1 dims (0, 1, 4) t0 6 cap 300 pts 2538 predicted 141.4 real None changed 6 116s
+it 20 plant 1 dims (2, 3, None) t0 6 cap 300 pts 430362 predicted 745.9 real None changed 56 123s
+it 21 plant 2 dims (0, 1, 4) t0 6 cap 300 pts 20022 predicted 948.7 real None changed 36 123s
+it 22 plant 2 dims (2, 3, None) t0 6 cap 300 pts 324110 predicted 668.4 real None changed 51 129s
+it 23 plant 3 dims (0, 1, 4) t0 6 cap 300 pts 40348 predicted 656.3 real None changed 88 130s
+it 24 plant 3 dims (2, 3, None) t0 6 cap 300 pts 251690 predicted 779.5 real None changed 63 134s
+it 25 plant 0 dims (0, 1, 4) t0 20 cap 300 no predicted gain (20006.0 vs 20006.7)
+it 26 plant 0 dims (2, 3, None) t0 20 cap 300 pts 348349 predicted 141.5 real None changed 39 139s
+it 27 plant 1 dims (0, 1, 4) t0 20 cap 300 no predicted gain (8883.5 vs 8883.5)
+it 28 plant 1 dims (2, 3, None) t0 20 cap 300 pts 285228 predicted 165.6 real None changed 36 143s
+it 29 plant 2 dims (0, 1, 4) t0 20 cap 300 pts 7485 predicted 111.9 real None changed 12 144s
+it 30 plant 2 dims (2, 3, None) t0 20 cap 300 pts 216320 predicted 88.6 real None changed 24 147s
+it 31 plant 3 dims (0, 1, 4) t0 20 cap 300 pts 28976 predicted 360.4 real None changed 68 148s
+it 32 plant 3 dims (2, 3, None) t0 20 cap 300 pts 169767 predicted 129.0 real None changed 31 151s
+it 33 plant 0 dims (0, 1, 4) t0 12 cap 1500 pts 8033 predicted 55.0 real None changed 5 151s
+it 34 plant 0 dims (2, 3, None) t0 12 cap 1500 pts 1122766 predicted 146.3 real None changed 53 164s
+it 35 plant 1 dims (0, 1, 4) t0 12 cap 1500 pts 6911 predicted 52.4 real None changed 4 164s
+it 36 plant 1 dims (2, 3, None) t0 12 cap 1500 pts 638654 predicted 170.8 real None changed 42 173s
+it 37 plant 2 dims (0, 1, 4) t0 12 cap 1500 pts 44203 predicted 111.9 real None changed 20 174s
+it 38 plant 2 dims (2, 3, None) t0 12 cap 1500 pts 384209 predicted 93.9 real None changed 31 180s
+it 39 plant 3 dims (0, 1, 4) t0 12 cap 1500 pts 55350 predicted 440.0 real None changed 86 181s
+it 40 plant 3 dims (2, 3, None) t0 12 cap 1500 pts 264404 predicted 183.8 real None changed 36 186s
+it 41 plant 0 dims (0, 1, 4) t0 8 cap 1500 pts 8567 predicted 64.6 real None changed 6 186s
+it 42 plant 0 dims (2, 3, None) t0 8 cap 1500 pts 1241130 predicted 407.4 real None changed 63 200s
+it 43 plant 1 dims (0, 1, 4) t0 8 cap 1500 pts 7390 predicted 141.4 real None changed 6 200s
+it 44 plant 1 dims (2, 3, None) t0 8 cap 1500 pts 703833 predicted 438.0 real None changed 52 209s
+it 45 plant 2 dims (0, 1, 4) t0 8 cap 1500 pts 45201 predicted 411.2 real None changed 25 210s
+it 46 plant 2 dims (2, 3, None) t0 8 cap 1500 pts 423838 predicted 348.0 real None changed 44 217s
+it 47 plant 3 dims (0, 1, 4) t0 8 cap 1500 pts 58716 predicted 656.3 real None changed 88 218s
+it 48 plant 3 dims (2, 3, None) t0 8 cap 1500 pts 290864 predicted 440.0 real None changed 49 224s
+it 49 plant 0 dims (0, 1, 4) t0 6 cap 1500 pts 8870 predicted 645.5 real None changed 66 224s
+it 50 plant 0 dims (2, 3, None) t0 6 cap 1500 pts 1301500 predicted 770.6 real None changed 69 238s
+it 51 plant 1 dims (0, 1, 4) t0 6 cap 1500 pts 7602 predicted 141.4 real None changed 6 239s
+it 52 plant 1 dims (2, 3, None) t0 6 cap 1500 pts 736710 predicted 745.9 real None changed 56 248s
+it 53 plant 2 dims (0, 1, 4) t0 6 cap 1500 pts 47841 predicted 1130.0 real None changed 41 250s
+it 54 plant 2 dims (2, 3, None) t0 6 cap 1500 pts 443656 predicted 668.4 real None changed 51 257s
+it 55 plant 3 dims (0, 1, 4) t0 6 cap 1500 pts 60388 predicted 656.3 real None changed 88 258s
+it 56 plant 3 dims (2, 3, None) t0 6 cap 1500 pts 304100 predicted 779.5 real None changed 63 263s
+it 57 plant 0 dims (0, 1, 4) t0 20 cap 1500 no predicted gain (20006.0 vs 20006.7)
+it 58 plant 0 dims (2, 3, None) t0 20 cap 1500 pts 882131 predicted 141.5 real None changed 39 273s
+it 59 plant 1 dims (0, 1, 4) t0 20 cap 1500 no predicted gain (8883.5 vs 8883.5)
+it 60 plant 1 dims (2, 3, None) t0 20 cap 1500 pts 507434 predicted 165.6 real None changed 36 280s
+it 61 plant 2 dims (0, 1, 4) t0 20 cap 1500 pts 29013 predicted 111.9 real None changed 12 281s
+it 62 plant 2 dims (2, 3, None) t0 20 cap 1500 pts 304949 predicted 88.6 real None changed 24 285s
+it 63 plant 3 dims (0, 1, 4) t0 20 cap 1500 pts 42820 predicted 360.4 real None changed 68 286s
+it 64 plant 3 dims (2, 3, None) t0 20 cap 1500 pts 211472 predicted 129.0 real None changed 31 290s
+END U 880645913.977923 total gain 0.00
