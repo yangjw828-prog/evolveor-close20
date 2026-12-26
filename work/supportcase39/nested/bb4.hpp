@@ -84,9 +84,9 @@ struct BB {
     return 0;
   }
   int lp(Node &N, bool full = false) { // solve with row generation from the pool
-    for (;;) {
-      int s = dual(N); if (s) return s;
-      for (int r = N.m - 1; r >= 0; r--) if (N.bas[r] >= n && N.v[r] > 1e-6) droprow(N, r);
+    D zp = -INFD; for (int round = 0;; round++) {
+      if (round > 400) return 3; int s = dual(N); if (s) return s;
+      if (N.z > zp + 1e-9 * (1 + std::fabs(N.z))) { for (int r = N.m - 1; r >= 0; r--) if (N.bas[r] >= n && N.v[r] > 1e-6) droprow(N, r); } zp = std::max(zp, N.z);
       getx(N); int add = 0; std::vector<char> have; std::vector<std::pair<D, int>> vi;
       for (int i : pool) { D a = act(N, i); if (a < -1e-7) vi.push_back({a, i}); }
       if (vi.empty() && full) for (int i = 0; i < w.R(); i++) if (!inpool[i]) { D a = act(N, i); if (a < -1e-7) vi.push_back({a, i}); }
