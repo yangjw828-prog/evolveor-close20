@@ -1,0 +1,123 @@
+SUP 989 lot 460 cont []
+SUP 990 lot 640 cont [('ID201', 640.0, 2.067802343517542, 704.0, [('ID203', 2.067802343517542), ('ID338350', 0.0)])]
+SUP 993 lot 620 cont [('ID498', 620.0, 2.806000548414886, 682.0, [('ID500', 2.806000548414886), ('ID338506', 0.0)])]
+SUP 994 lot 56 cont []
+SUP 995 lot 30 cont [('ID905', 30.0, 2.6495382161810994, 32.85000000000001, [('ID907', 2.6495382161810994), ('ID338611', 0.0)]), ('ID908', 30.0, 1.148950601927936, 32.7, [('ID910', 1.148950601927936), ('ID338612', 0.0)])]
+SUP 997 lot 620 cont [('ID1156', 620.0, 2.7697795033454895, 682.0, [('ID1158', 2.7697795033454895), ('ID338714', 0.0)])]
+SUP 998 lot 56 cont []
+SUP 999 lot 30 cont [('ID1555', 30.0, 2.388879672624171, 33.0, [('ID1557', 2.388879672624171), ('ID338818', 0.0)]), ('ID1562', 30.0, 1.3020833199843764, 32.400000000000006, [('ID1564', 1.3020833199843764), ('ID338822', 0.0)])]
+SUP 1001 lot 620 cont [('ID1804', 620.0, 2.393272178247571, 682.0, [('ID1806', 2.393272178247571), ('ID338922', 0.0)])]
+SUP 1002 lot 56 cont []
+SUP 1003 lot 30 cont []
+SUP 1005 lot 620 cont [('ID2466', 620.0, 2.28700677677989, 682.0, [('ID2468', 2.28700677677989), ('ID339130', 0.0)])]
+SUP 1006 lot 56 cont []
+SUP 1007 lot 30 cont [('ID2877', 30.0, 2.0097701214253902, 32.85000000000001, [('ID2879', 2.0097701214253902), ('ID339235', 0.0)]), ('ID2884', 30.0, 2.707945743575692, 32.550000000000004, [('ID2886', 2.707945743575692), ('ID339237', 0.0)])]
+supplier cuts 414
+line sets 1872 Counter({('G', 'L'): 1836, ('L',): 36})
+hull [12.0, 16.5] 1000.0 [125, 90] [2, 2] pts 5582 facets 23 4s
+hull [12.0, 16.5] 1000.0 [125, 90] [2, 2] pts 5582 facets 15 4s
+hull [12.0, 16.5] 520.0 [65, 47] [2, 2] pts 1486 facets 24 5s
+hull [12.0, 16.5] 520.0 [65, 47] [2, 2] pts 1486 facets 16 5s
+hull [9.6, 5.8500000000000005] 1000.0 [156, 256] [2, 2] pts 19827 facets 33 7s
+hull [9.6, 5.8500000000000005] 1000.0 [156, 256] [2, 2] pts 19827 facets 20 9s
+hull [9.6, 5.8500000000000005] 520.0 [81, 133] [2, 2] pts 5312 facets 30 10s
+hull [9.6, 5.8500000000000005] 520.0 [81, 133] [2, 2] pts 5312 facets 20 10s
+hull [15.399999999999999] 1000.0 [97] [2] pts 97 facets 6 10s
+hull [15.399999999999999] 1000.0 [97] [2] pts 97 facets 4 10s
+hull [15.399999999999999] 520.0 [50] [2] pts 50 facets 6 10s
+hull [15.399999999999999] 520.0 [50] [2] pts 50 facets 4 10s
+hull [18.0, 24.0] 1000.0 [83, 62] [2, 2] pts 2544 facets 20 10s
+hull [18.0, 24.0] 1000.0 [83, 62] [2, 2] pts 2544 facets 14 10s
+hull [18.0, 24.0] 520.0 [43, 32] [2, 2] pts 674 facets 18 10s
+hull [18.0, 24.0] 520.0 [43, 32] [2, 2] pts 674 facets 13 11s
+hull [13.600000000000001, 8.1] 1000.0 [110, 185] [2, 2] pts 10067 facets 24 12s
+hull [13.600000000000001, 8.1] 1000.0 [110, 185] [2, 2] pts 10067 facets 17 12s
+hull [13.600000000000001, 8.1] 520.0 [57, 96] [2, 2] pts 2687 facets 23 13s
+hull [13.600000000000001, 8.1] 520.0 [57, 96] [2, 2] pts 2687 facets 17 13s
+hull [20.9] 1000.0 [71] [2] pts 71 facets 6 13s
+hull [20.9] 1000.0 [71] [2] pts 71 facets 4 13s
+hull [20.9] 520.0 [37] [2] pts 37 facets 6 13s
+hull [20.9] 520.0 [37] [2] pts 37 facets 4 13s
+hull [24.0, 31.5] 1000.0 [62, 47] [2, 2] pts 1437 facets 26 13s
+hull [24.0, 31.5] 1000.0 [62, 47] [2, 2] pts 1437 facets 17 13s
+hull [24.0, 31.5] 520.0 [32, 24] [2, 2] pts 376 facets 20 13s
+hull [24.0, 31.5] 520.0 [32, 24] [2, 2] pts 376 facets 14 13s
+hull [17.6, 10.35] 1000.0 [85, 144] [2, 2] pts 6065 facets 29 14s
+hull [17.6, 10.35] 1000.0 [85, 144] [2, 2] pts 6065 facets 19 14s
+hull [17.6, 10.35] 520.0 [44, 75] [2, 2] pts 1613 facets 28 14s
+hull [17.6, 10.35] 520.0 [44, 75] [2, 2] pts 1613 facets 18 14s
+hull [26.400000000000006] 1000.0 [56] [2] pts 56 facets 6 14s
+hull [26.400000000000006] 1000.0 [56] [2] pts 56 facets 4 14s
+hull [26.400000000000006] 520.0 [29] [2] pts 29 facets 6 14s
+hull [26.400000000000006] 520.0 [29] [2] pts 29 facets 4 14s
+hull [30.0, 39.0] 1000.0 [50, 38] [2, 2] pts 922 facets 24 14s
+hull [30.0, 39.0] 1000.0 [50, 38] [2, 2] pts 922 facets 17 15s
+hull [30.0, 39.0] 520.0 [26, 20] [2, 2] pts 241 facets 21 15s
+hull [30.0, 39.0] 520.0 [26, 20] [2, 2] pts 241 facets 14 15s
+hull [21.6, 12.6] 1000.0 [69, 119] [2, 2] pts 4044 facets 21 15s
+hull [21.6, 12.6] 1000.0 [69, 119] [2, 2] pts 4044 facets 15 15s
+hull [21.6, 12.6] 520.0 [36, 61] [2, 2] pts 1072 facets 21 15s
+hull [21.6, 12.6] 520.0 [36, 61] [2, 2] pts 1072 facets 15 15s
+hull [31.900000000000006] 1000.0 [47] [2] pts 47 facets 6 15s
+hull [31.900000000000006] 1000.0 [47] [2] pts 47 facets 4 15s
+hull [31.900000000000006] 520.0 [24] [2] pts 24 facets 6 15s
+hull [31.900000000000006] 520.0 [24] [2] pts 24 facets 4 15s
+warehouse->plant lag {2: 700}
+core ready: supplier cuts 414, hull pool 33950, 15s
+Running HiGHS 1.16.1 (git hash: ae2dc9e): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+strengthened root LP 879843798.6121 rows added 3559
+chain 989 lp 0.0 mip 0.0 0.0
+chain 990 lp 4339349.985122681 mip 4339349.985122681 4339349.985122681
+chain 993 lp 49972034.00172293 mip 49972034.00172293 49972034.00172293
+chain 994 lp 0.0 mip 0.0 0.0
+chain lemma 995 lp 2395466.454 value 2695466.300 tree nodes 5
+chain 997 lp 47726329.20742035 mip 47726329.20742035 47726329.20742035
+chain 998 lp 0.0 mip 0.0 0.0
+chain lemma 999 lp 2072888.978 value 2372888.800 tree nodes 5
+chain 1001 lp 24382875.0513494 mip 24382875.0513494 24382875.0513494
+chain 1002 lp 0.0 mip 0.0 0.0
+chain 1003 lp 0.0 mip 0.0 0.0
+chain 1005 lp 17794420.160353184 mip 17794420.160353184 17794420.160353184
+chain 1006 lp 0.0 mip 0.0 0.0
+chain 1007 lp 2153147.5950032473 mip 2153147.595003247 2153147.5950032473
+usage cuts: LP 880443768.28 -> 880495785.56, kept 7 of 26 ['U1008,5,24', 'U1008,7,24', 'U1008,8,24', 'U1009,2,117/2', 'U1009,10,3/2', 'U1009,12,3/2', 'U1020,2,11']
+cut round 0: demand 359 usage 0 hull 10 LP 880568529.3049
+cut round 1: demand 63 usage 0 hull 5 LP 880568532.7991
+cut round 2: demand 9 usage 0 hull 1 LP 880568532.7991
+cut loop: LP 880495785.56 -> 880568532.80, kept 216 of 447 {'M': 207, 'H': 9}
+agg stats {'lag2': 328, 'demands': 9861, 'd>cap': 3885, 'd>2cap': 0, 'overlap demands': 9861, 'lag0': 321, 'lag1': 321} groups 0 individual 9861 dropped volume rows 52 model 70939 cols 57469 rows 196622 nnz
+engine ready: ext rows 6558 exprs 2774 DA digits 18 DB digits 17 open columns 8606
+root 880568530.2808206 gap 77383.69710237607 79s
+block 2 3.0,3.1,3.4: ints 1548 LP 9924x10867 root ok 0.000 best solution pays 20938.90
+block 2 301s nodes 1583 open 1410 weak 0 gain 15853.21 of 20938.90
+block 2 601s nodes 3358 open 2962 weak 0 gain 16022.97 of 20938.90
+block 2 901s nodes 5135 open 4496 weak 0 gain 16104.76 of 20938.90
+block 2 1201s nodes 6909 open 5985 weak 0 gain 16157.19 of 20938.90
+block 2 1501s nodes 8670 open 7458 weak 0 gain 16197.76 of 20938.90
+block 2 1802s nodes 10408 open 8922 weak 0 gain 16228.45 of 20938.90
+block 2 2102s nodes 12174 open 10385 weak 0 gain 16254.36 of 20938.90
+block 2 2402s nodes 13943 open 11858 weak 0 gain 16276.34 of 20938.90
+block 2 2703s nodes 15712 open 13356 weak 0 gain 16295.74 of 20938.90
+block 2 3003s nodes 17447 open 14771 weak 0 gain 16313.94 of 20938.90
+block 2 3303s nodes 19198 open 16222 weak 0 gain 16329.54 of 20938.90
+block 2 3603s nodes 20942 open 17652 weak 0 gain 16343.88 of 20938.90
+block 2 3903s nodes 22668 open 19063 weak 0 gain 16356.21 of 20938.90
+block 2 4204s nodes 24395 open 20494 weak 0 gain 16367.48 of 20938.90
+block 2 4504s nodes 26094 open 21961 weak 0 gain 16377.82 of 20938.90
+block 2 4804s nodes 27813 open 23453 weak 0 gain 16386.88 of 20938.90
+block 2 5104s nodes 29538 open 24905 weak 0 gain 16394.60 of 20938.90
+block 2 5405s nodes 31242 open 26371 weak 0 gain 16402.86 of 20938.90
+block 2 5705s nodes 32972 open 27875 weak 0 gain 16409.77 of 20938.90
+block 2 6005s nodes 34716 open 29398 weak 0 gain 16416.34 of 20938.90
+block 2 6305s nodes 36437 open 30920 weak 0 gain 16422.25 of 20938.90
+block 2 6605s nodes 38175 open 32418 weak 0 gain 16428.15 of 20938.90
+block 2 6905s nodes 39956 open 33929 weak 0 gain 16433.15 of 20938.90
+block 2 7205s nodes 41692 open 35407 weak 0 gain 16438.14 of 20938.90
+block 2 7505s nodes 43392 open 36849 weak 0 gain 16442.83 of 20938.90
+block 2 7805s nodes 45106 open 38303 weak 0 gain 16447.58 of 20938.90
+block 2 8105s nodes 46836 open 39781 weak 0 gain 16452.22 of 20938.90
+block 2 8405s nodes 48566 open 41249 weak 0 gain 16456.30 of 20938.90
+block 2 8705s nodes 50306 open 42738 weak 0 gain 16460.58 of 20938.90
+BLOCK 2 3.0,3.1,3.4 nodes 50516 total 101033 open 42911 leaves 0 weak 0 gain 16461.024 of 20938.898  8742s [('W9', 9190), ('W46', 3548), ('W49', 2061), ('W47', 1702), ('C24', 1551), ('C45', 1422), ('C42', 1357), ('C30', 1290), ('C23', 1261), ('C49', 1224), ('C28', 1187), ('C12', 1108), ('C18', 1023), ('C34', 1007), ('C22', 926), ('W48', 902)]
+BOUND 880584991.3052 gap 60922.7 after blocks [2]
