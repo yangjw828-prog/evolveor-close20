@@ -1,0 +1,63 @@
+     1s nw_lp cols 505444 rows 309707 links 0
+     1s n_lp cols 512681 rows 311002 links 0
+     1s nw_mip cols 505444 rows 309707 links 0
+     1s full_lp cols 565874 rows 650952 links 310748
+Running HiGHS 1.16.1 (git hash: ae2dc9e): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+MIP has 309707 rows; 505444 cols; 1805694 nonzeros; 472748 integer variables (472672 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [1e+00, 1e+04]
+  Bound   [1e+00, 3e+00] (continuous)
+  Bound   [1e+00, 8e+01] (non-continuous)
+  RHS     [1e+00, 2e+02]
+Assessing feasibility of MIP solution using primal feasibility and integrality tolerances of 1e-06: feasible
+Presolving model
+309707 rows, 505444 cols, 1805694 nonzeros 0s
+301239 rows, 495007 cols, 1770192 nonzeros 16s
+301239 rows, 495007 cols, 1770192 nonzeros 16s
+Presolve reductions: rows 301239(-8468); columns 495007(-10437); nonzeros 1770192(-35502) 
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   301239 rows
+   495007 cols (462947 binary, 0 integer, 32060 implied int., 0 continuous, 0 domain fixed)
+   1770192 nonzeros
+   Thread count: 2 available cores, 4 logical processors, using up to 2 workers across 2 threads.
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   5988            121206            95.06%        0      0      0         0    52.1s
+   365s nw_lp LP 121023.2861 HighsModelStatus.kOptimal time 364 fractional {'x': 79025, 'z': 7828, 'a': 212, 'w': 0, 'c': 109, 'n': 0, 'd': 0, 'b': 0}
+   514s n_lp LP 121020.3607 HighsModelStatus.kOptimal time 513 fractional {'x': 78663, 'z': 7787, 'a': 210, 'w': 2733, 'c': 105, 'n': 0, 'd': 0, 'b': 0}
+         0       0         0   0.00%   121165.286111   121206             0.03%        0      0      2    163697   650.6s
+         0       0         0   0.00%   121189.697222   121206             0.01%     1003     93      2    174850   860.9s
+         1       0         1 100.00%   121194.6        121206             0.01%     1787    118      2    178625   940.6s
+
+Solving report
+  Status            Optimal
+  Primal bound      121206
+  Dual bound        121195
+  Gap               0.00908% (tolerance: 0.01%)
+  P-D integral      620.63
+  Solution status   feasible
+                    121206 (objective)
+  Timing            940.61
+                    34.65 (Presolve)
+                    905.95 (Solve)
+                    0.00 (Postsolve)
+  Max sub-MIP depth 0
+  Nodes             1
+  Repair LPs        0
+  LP iterations     178625
+                    0 (strong br.)
+                    14928 (separation)
+                    0 (heuristics)
+   943s nw_mip MIP 121053.0 121064.0 HighsModelStatus.kOptimal
+  1012s full_lp LP 120987.5694 HighsModelStatus.kOptimal time 1011 fractional {'x': 80290, 'z': 7809, 'a': 219, 'w': 3266, 'c': 110, 'n': 105, 'd': 0, 'b': 0}
