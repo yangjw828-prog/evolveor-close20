@@ -26,11 +26,11 @@ int main(int argc, char **v) {
     for (int j = 0; j < w.n; j++) { int g = CS[k][j].first; I c = CS[k][j].second; pos[g] = j; w.col.push_back(g); e.c.push_back(c); w.c.push_back((D)c / 1e18); w.l.push_back(l[g]); w.u.push_back(u[g]); }
     w.rs.push_back(0); std::vector<char> seen(R, 0);
     for (int g : w.col) for (int i : cr[g]) if (!seen[i]) { seen[i] = 1; I fav = 0, lo = 0; for (auto &q : row[i]) { I a = q.second, x0 = a * l[q.first], x1 = a * u[q.first]; if (pos[q.first] < 0) fav += x0 > x1 ? x0 : x1; else lo += x0 < x1 ? x0 : x1; }
-        I b = rb[i] - fav; if (lo >= b) continue; for (auto &q : row[i]) if (pos[q.first] >= 0) { w.ri.push_back(pos[q.first]); w.rv.push_back((D)q.second / 1e18); e.a.push_back(q.second); } w.rs.push_back(w.ri.size()); w.b.push_back((D)b / 1e18); e.b.push_back(b); } }
+        I b = rb[i] - fav; if (lo >= b) continue; for (auto &q : row[i]) if (pos[q.first] >= 0) { w.ri.push_back(pos[q.first]); w.rv.push_back((D)q.second / 1e18); e.a.push_back(q.second); } w.rs.push_back(w.ri.size()); w.b.push_back((D)b / 1e18); w.rid.push_back(i); e.b.push_back(b); } }
   std::vector<std::string> out(K); std::atomic<int> nx(0), fails(0); std::vector<std::thread> ts; std::mutex pm;
   for (int t = 0; t < th; t++) ts.emplace_back([&] { for (int k; (k = nx++) < K;) { Win &w = W[k]; Ex &e = E[k]; int n = w.n; auto T0 = std::chrono::steady_clock::now();
     // exact weak-duality value of node N (box optionally overridden for column fk) against beta
-    auto exact = [&](const Node &N, bool inf, int infr, bool infbelow, int fk, D flo, D fhi, I beta, I &marg) { std::vector<I> d(n); const D *t = inf ? &N.T[(size_t)infr * n] : nullptr;
+    auto exact = [&](const Node &N, bool inf, int infr, bool infbelow, int fk, D flo, D fhi, I beta, I &marg, std::string *cert) { std::vector<I> d(n); const D *t = inf ? &N.T[(size_t)infr * n] : nullptr;
       // modes 0-3: cost + lam*(infeasible row) ; 4: infeasible row alone (Farkas) ; 5: node multipliers rescaled, tested as a Farkas certificate
       int modes[6], nm = 0; if (inf) for (int a = 0; a < 5; a++) modes[nm++] = a; else modes[nm++] = 0; modes[nm++] = 5;
       for (int mi = 0; mi < nm; mi++) { int at = modes[mi]; bool pure = at >= 4; D lam = !inf || at == 5 ? 0 : at == 4 ? 1e4 : std::pow(100., at);
@@ -42,16 +42,20 @@ int main(int argc, char **v) {
         I val = 0; for (int j = 0; j < n; j++) d[j] = pure ? 0 : e.c[j] * (Y / p10);
         for (auto &q : ys) { LL m = std::llrint(q.second * sc); if (m <= 0) continue; int i = q.first; val += (I)m * e.b[i]; for (int z = w.rs[i]; z < w.rs[i + 1]; z++) d[w.ri[z]] -= (I)m * e.a[z]; }
         for (int j = 0; j < n; j++) { D lo = j == fk ? flo : N.l[j], hi = j == fk ? fhi : N.u[j]; val += d[j] * (I)(LL)(d[j] > 0 ? lo : hi); }
-        if (pure ? val > 0 : val >= beta / p10) { if (!pure) marg = (val - beta / p10) * p10; return true; } }
+        if (pure ? val > 0 : val >= beta / p10) { if (!pure) marg = (val - beta / p10) * p10;
+          if (cert) { char h[48]; int c = 0; for (auto &q : ys) c += std::llrint(q.second * sc) > 0; snprintf(h, 48, "%c %d %d", pure ? 'f' : 'c', k10, c); *cert = h;
+            for (auto &q : ys) { LL m = std::llrint(q.second * sc); if (m > 0) { snprintf(h, 48, " %d %lld", w.rid[q.first], m); *cert += h; } } }
+          return true; } }
       return false; };
     // one verified search with fixed target; returns true if the whole box is covered by exactly checked leaves
-    long tl_nodes = 0; std::string info;
-    auto attempt = [&](LL bf, double tl) { I beta = (I)bf * 1000000000000LL * Y; BB q(w); q.sbk = 4; q.fixing = true; q.cut = (D)bf / 1e6 + 1e-5; q.tl = tl; long lv = 0, bad = 0, redo = 0, fx = 0, fxr = 0, bs = 0; I worst = -1; D sv = 0;
+    long tl_nodes = 0; std::string info, dir = std::string(v[2]).substr(0, std::string(v[2]).rfind('/') + 1), tmp = dir + "tree_" + std::to_string(k) + ".tmp";
+    auto attempt = [&](LL bf, double tl) { FILE *tf = fopen(tmp.c_str(), "w"); std::vector<char> tbuf(1 << 20); setvbuf(tf, tbuf.data(), _IOFBF, tbuf.size()); fprintf(tf, "T %d %lld\n", k, bf); std::string cert, lastc; auto put = [&](const std::string &c) { if (c == lastc) return std::string("="); lastc = c; return c; }; I beta = (I)bf * 1000000000000LL * Y; BB q(w); q.sbk = 4; q.fixing = true; q.cut = (D)bf / 1e6 + 1e-5; q.tl = tl; long lv = 0, bad = 0, redo = 0, fx = 0, fxr = 0, bs = 0; I worst = -1; D sv = 0;
       q.onsol = [&](const std::vector<D> &, D z) { bad++; bs++; sv = z; q.stop = true; };
-      q.onfix = [&](const Node &N, int c, D a, D b) { I mg; bool ok = exact(N, false, 0, false, c, a, b, beta, mg); ok ? fx++ : fxr++; return ok; };
-      q.onleaf = [&](const Node &N, bool inf, bool fresh) { lv++; I mg = 0; bool ok = exact(N, inf, q.infr, q.infbelow, -1, 0, 0, beta, mg); if (ok && !inf && (worst < 0 || mg < worst)) worst = mg;
+      q.onfix = [&](const Node &N, int c, D a, D b) { I mg; bool ok = exact(N, false, 0, false, c, a, b, beta, mg, &cert); if (ok) fx++, fprintf(tf, "X %d %.0f %.0f %s\n", c, a, b, put(cert).c_str()); else fxr++; return ok; };
+      q.onbranch = [&](int c, D fl, bool df) { fprintf(tf, "B %d %.0f %d\n", c, fl, (int)df); };
+      q.onleaf = [&](const Node &N, bool inf, bool fresh) { lv++; I mg = 0; bool ok = exact(N, inf, q.infr, q.infbelow, -1, 0, 0, beta, mg, &cert); if (ok) fprintf(tf, "L %s\n", put(cert).c_str()); if (ok && !inf && (worst < 0 || mg < worst)) worst = mg;
         if (!ok) { if (fresh) bad++; else redo++, lv--; } return ok; };
-      q.run(); tl_nodes += q.nodes; bool ok = !bad && !q.stop && !q.incomplete; char h[240];
+      q.run(); tl_nodes += q.nodes; bool ok = !bad && !q.stop && !q.incomplete; fclose(tf); if (ok) rename(tmp.c_str(), (dir + "tree_" + std::to_string(k) + ".txt").c_str()); else remove(tmp.c_str()); char h[240];
       snprintf(h, 240, " [%s %.6f leaves %ld fix %ld/%ld rebuilt %ld nodes %ld%s", ok ? "ok" : "no", bf / 1e6, lv, fx, fxr, redo, q.nodes, bs ? " SOL" : bad ? " BADLEAF" : q.stop ? " time" : q.incomplete ? " NUM" : ""); info += h; if (bs) { snprintf(h, 240, " %.6f", sv); info += h; } info += "]"; return ok; };
     auto grid = [](D z) { return (LL)std::floor((z - 1e-4) * 1e6); };
     BB s(w); s.eps = eps; s.sbk = 4; s.tl = tl1; { std::vector<D> p; D z = 0; bool all = true; for (int j = 0; j < n; j++) { int x = inc[w.col[j]]; all &= x >= w.l[j] && x <= w.u[j]; p.push_back(x); z += w.c[j] * x; }

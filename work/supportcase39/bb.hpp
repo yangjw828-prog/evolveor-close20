@@ -111,6 +111,7 @@ struct BB {
         if (sc >= 1e12 + g) break; } }
     downfirst = cs[b].df; fl = std::floor(N.v[cs[b].r]); return cs[b].r;
   }
+  std::function<void(int, D, bool)> onbranch;              // column, floor value, down child first
   std::function<bool(const Node&, int, D, D)> onfix;     // reduced-cost fixing: column, excluded range ; false = keep the box
   void tighten(Node &N) const { if (cut == INFD || !fixing) return; D g = cut - N.z; for (int j = 0; j < n; j++) { int k = N.nb[j]; if (k >= n) continue; D dd = std::fabs(N.d[j]); if (dd < 1e-9) continue; D mv = std::floor(g / dd + 1e-9); if (mv < N.u[k] - N.l[k]) {
         if (onfix && !(N.up[j] ? onfix(N, k, N.l[k], N.u[k] - mv - 1) : onfix(N, k, N.l[k] + mv + 1, N.u[k]))) continue;
@@ -136,7 +137,7 @@ struct BB {
       if (val < U) { setb(N, p, val + 1, U); rec(N); }
       return;
     }
-    int k = N.bas[r]; hv[k]++; tighten(N); Node M = N; dep++;
+    int k = N.bas[r]; hv[k]++; tighten(N); if (onbranch) onbranch(k, fl, df); Node M = N; dep++;
     if (df) { M.u[k] = std::min(M.u[k], fl); rec(M); N.l[k] = std::max(N.l[k], fl + 1); rec(N); } else { M.l[k] = std::max(M.l[k], fl + 1); rec(M); N.u[k] = std::min(N.u[k], fl); rec(N); } dep--;
   }
   void setb(Node &N, int k, D a, D b2) const { int p = N.pos[k]; if (p >= 0) { D o = nbval(N, p); N.l[k] = a; N.u[k] = b2; D nw = N.up[p] ? b2 : a; if (nw != o) move(N, p, nw - o); } else N.l[k] = a, N.u[k] = b2; }

@@ -1,6 +1,6 @@
 """Exact global lower bound from a window cost split. usage: certify.py model.mps.gz lag.out outdir [threads eps tl_search tl_attempt [incumbent.sol]]
 L = offset + sum(beta_K) + sum over uncovered columns of the box minimum, where the window costs add up exactly to c."""
-import json, os, subprocess, sys
+import glob, hashlib, json, os, shutil, subprocess, sys, tempfile
 from fractions import Fraction as F
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'tools'))
 import mps, check_primal
@@ -30,7 +30,14 @@ with open(od + '/v.in', 'w') as f:
     for w in W: f.write('%d %s\n' % (len(w), ' '.join('%d %d' % q for q in w)))
     if len(sys.argv) > 8: f.write('inc %s\n' % ' '.join(str(int(x)) for x in check_primal.read_sol(m, sys.argv[8])))
 subprocess.run(['g++', '-O3', '-march=native', '-ffast-math', '-fno-finite-math-only', '-std=c++17', '-pthread', '-o', od + '/vwin', h + '/vwin.cpp'], check=True)
-subprocess.run([od + '/vwin', od + '/v.in', od + '/v.out', th, eps, tl1, tl2]); r = open(od + '/v.out').read().split('\n')[:K]
-if not all(t.startswith('OK ') for t in r): sys.exit('not all windows certified')
-b = m.offset + sum(F(int(t.split()[1]), 10 ** 6) for t in r) + sum(min(m.cost[j] * m.lb[j], m.cost[j] * m.ub[j]) for j in range(n) if j not in last)
-print(json.dumps({'model_sha256': m.sha256, 'L': str(b), 'L_float': float(b), 'windows': r}, indent=1)); json.dump({'model_sha256': m.sha256, 'L': str(b), 'windows': r}, open(od + '/window_bound.json', 'w'))
+subprocess.run(['g++', '-O2', '-std=c++17', '-o', od + '/tcheck', h + '/tcheck.cpp'], check=True)   # independent checker: no search code
+td = tempfile.mkdtemp(prefix='trees'); subprocess.run([od + '/vwin', od + '/v.in', td + '/v.out', th, eps, tl1, tl2]); shutil.copy(td + '/v.out', od + '/v.out'); r = open(od + '/v.out').read().split('\n')[:K]
+c = subprocess.run([od + '/tcheck', od + '/v.in', '-', td + '/v.out', td], capture_output=True, text=True); open(od + '/tcheck.txt', 'w').write(c.stdout + c.stderr); print(c.stdout[-3000:])
+for t in sorted(glob.glob(td + '/tree_*.txt')): print(os.path.basename(t), os.path.getsize(t), hashlib.sha256(open(t, 'rb').read()).hexdigest())
+ver = {}
+for t in c.stdout.split('\n'):
+    if t.startswith('VERIFIED '): k, bf = map(int, t.split()[1:3]); ver[k] = bf
+ok = c.returncode == 0 and len(ver) == K and all(r[k].startswith('OK %d ' % ver[k]) for k in range(K)); shutil.rmtree(td, ignore_errors=True)
+if not ok: sys.exit('not all windows verified by the independent checker')
+b = m.offset + sum(F(ver[k], 10 ** 6) for k in range(K)) + sum(min(m.cost[j] * m.lb[j], m.cost[j] * m.ub[j]) for j in range(n) if j not in last)
+print(json.dumps({'model_sha256': m.sha256, 'L': str(b), 'L_float': float(b), 'windows': r}, indent=1)); json.dump({'model_sha256': m.sha256, 'L': str(b), 'L_float': float(b), 'verified_by': 'tcheck.cpp', 'windows': r}, open(od + '/window_bound.json', 'w'))
