@@ -1,0 +1,11 @@
+     5s rows 165887 hard students 34 blocks 86 parts [1, 1, 43, 41]
+    25s phi 121040.1672 slow [(13.9, 186, 9), (4.1, 166, 10), (2.7, 184, 2), (1.5, 135, 11), (1.1, 134, 13), (0.9, 187, 13), (0.6, 161, 13), (0.6, 133, 13)]
+   381s n bounds changed 180 free n 329 of 441 courses with free n 25
+   394s start 121039.7689 slow [(12.5, 186, 9), (2.8, 184, 2), (2.2, 135, 11), (1.6, 134, 13), (0.6, 166, 10), (0.6, 161, 13)]
+   401s it 1 phi 121023.734 best 121039.769 model 121055.956 - t 0.015 atoms 452 fista 150 gap 0.32 sec 0+7
+   414s it 2 phi 121027.618 best 121039.769 model 121048.540 - t 0.015 atoms 620 fista 250 gap 0.23 sec 0+13
+   423s it 3 phi 121034.035 best 121039.769 model 121045.022 - t 0.015 atoms 789 fista 275 gap 0.15 sec 1+8
+   433s it 4 phi 121037.104 best 121039.769 model 121043.670 - t 0.015 atoms 956 fista 300 gap 0.11 sec 1+10
+   443s it 5 phi 121038.506 best 121039.769 model 121043.050 - t 0.015 atoms 1124 fista 325 gap 0.087 sec 1+9
+   454s it 6 phi 121039.540 best 121039.769 model 121042.652 - t 0.015 atoms 1289 fista 325 gap 0.086 sec 1+10
+   463s it 7 phi 121040.242 best 121040.242 model 121042.417 S t 0.015 atoms 1451 fista 350 gap 0.073 sec 1+8
