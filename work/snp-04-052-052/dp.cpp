@@ -18,18 +18,19 @@ L solve(int T, const int* R, const int* wk, const int* kind, const int* off, con
         int nr, const L* s, const L* lot, const L* base, const L* coef, const L* phi, const L* room, const L* lo, const L* hi,
         L cap, int back, int* path, L* leave, L* weekmin, L* final_dev) {
   int n0 = 2*R[0]+1, n1 = 2*R[1]+1, n2 = 2*R[2]+1; size_t N = (size_t)n0*n1*n2;
-  std::vector<L> A(N, INF), B(N); auto id = [&](int i,int j,int k){ return ((size_t)i*n1+j)*n2+k; };
+  std::vector<L> A(N, INF), B(N), rm((size_t)n0*n1); auto id = [&](int i,int j,int k){ return ((size_t)i*n1+j)*n2+k; };
   A[id(R[0],R[1],R[2])] = 0; *leave = INF; int S = wk[T];
   std::vector<uint16_t> bk; if (back) bk.assign((size_t)S*N, 65535);
   for (int w = 0; w < T; w++) {
     for (int st = wk[w]; st < wk[w+1]; st++) {
       std::fill(B.begin(), B.end(), INF); uint16_t* bp = back ? &bk[(size_t)st*N] : nullptr;
+      if (kind[st] == 0) for (int i = 0; i < n0; i++) for (int j = 0; j < n1; j++) { L m = INF; const L* a = &A[id(i,j,0)]; for (int k = 0; k < n2; k++) m = std::min(m, a[k]); rm[(size_t)i*n1+j] = m; }
       for (int p = off[st]; p < off[st+1]; p++) {
         L c = cost[p]; uint16_t tag = (uint16_t)(p-off[st]);
         if (kind[st] == 0) {
           for (int i = 0; i < n0; i++) { int i2 = i+da[p];
-            for (int j = 0; j < n1; j++) { int j2 = j+db[p]; const L* a = &A[id(i,j,0)];
-              if (i2 < 0 || i2 >= n0 || j2 < 0 || j2 >= n1) { L m = INF; for (int k = 0; k < n2; k++) m = std::min(m, a[k]); if (m < INF) *leave = std::min(*leave, m+c); continue; }
+            for (int j = 0; j < n1; j++) { int j2 = j+db[p]; L m = rm[(size_t)i*n1+j]; if (m >= INF) continue; const L* a = &A[id(i,j,0)];
+              if (m+c > cap || i2 < 0 || i2 >= n0 || j2 < 0 || j2 >= n1) { *leave = std::min(*leave, m+c); continue; }
               L* b = &B[id(i2,j2,0)];
               if (back) { uint16_t* q = bp+id(i2,j2,0); for (int k = 0; k < n2; k++) { L v = a[k]+c; if (a[k] < INF && v < b[k]) { b[k] = v; q[k] = tag; } } }
               else for (int k = 0; k < n2; k++) { L v = a[k] < INF ? a[k]+c : INF; b[k] = std::min(b[k], v); }
