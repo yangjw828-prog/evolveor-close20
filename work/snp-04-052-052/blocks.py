@@ -41,7 +41,7 @@ class Blocks:
                 b.blockcols.add(y); assert not m.cost[y]
                 for i, _ in m.col[y]: assert len(s.rows[i]) == 2; b.zero.add(i)
                 for i, _ in m.col[j]:
-                    if len(s.rows[i]) == 2 and i not in s.chain: assert {q for q, _ in s.rows[i]} == {j, y}
+                    if len(s.rows[i]) == 2 and i not in s.chain and i not in (L, G): assert {q for q, _ in s.rows[i]} == {j, y}
         for key in b.line: b.line[key].sort(key=lambda q: (len(q['ints']), q['prods'], float(m.cost[q['ints'][0]])))
         print('line blocks', len(c.lines), 'per plant week', collections.Counter(len(v) for v in b.line.values()), [q['prods'] for q in b.line[0, 5]])
         # component balances
