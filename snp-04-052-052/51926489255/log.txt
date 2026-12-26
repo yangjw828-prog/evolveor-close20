@@ -1,0 +1,369 @@
+SUP 989 lot 460 cont []
+SUP 990 lot 640 cont [('ID201', 640.0, 2.067802343517542, 704.0, [('ID203', 2.067802343517542), ('ID338350', 0.0)])]
+SUP 993 lot 620 cont [('ID498', 620.0, 2.806000548414886, 682.0, [('ID500', 2.806000548414886), ('ID338506', 0.0)])]
+SUP 994 lot 56 cont []
+SUP 995 lot 30 cont [('ID905', 30.0, 2.6495382161810994, 32.85000000000001, [('ID907', 2.6495382161810994), ('ID338611', 0.0)]), ('ID908', 30.0, 1.148950601927936, 32.7, [('ID910', 1.148950601927936), ('ID338612', 0.0)])]
+SUP 997 lot 620 cont [('ID1156', 620.0, 2.7697795033454895, 682.0, [('ID1158', 2.7697795033454895), ('ID338714', 0.0)])]
+SUP 998 lot 56 cont []
+SUP 999 lot 30 cont [('ID1555', 30.0, 2.388879672624171, 33.0, [('ID1557', 2.388879672624171), ('ID338818', 0.0)]), ('ID1562', 30.0, 1.3020833199843764, 32.400000000000006, [('ID1564', 1.3020833199843764), ('ID338822', 0.0)])]
+SUP 1001 lot 620 cont [('ID1804', 620.0, 2.393272178247571, 682.0, [('ID1806', 2.393272178247571), ('ID338922', 0.0)])]
+SUP 1002 lot 56 cont []
+SUP 1003 lot 30 cont []
+SUP 1005 lot 620 cont [('ID2466', 620.0, 2.28700677677989, 682.0, [('ID2468', 2.28700677677989), ('ID339130', 0.0)])]
+SUP 1006 lot 56 cont []
+SUP 1007 lot 30 cont [('ID2877', 30.0, 2.0097701214253902, 32.85000000000001, [('ID2879', 2.0097701214253902), ('ID339235', 0.0)]), ('ID2884', 30.0, 2.707945743575692, 32.550000000000004, [('ID2886', 2.707945743575692), ('ID339237', 0.0)])]
+supplier cuts 414
+line sets 1872 Counter({('G', 'L'): 1836, ('L',): 36})
+hull [12.0, 16.5] 1000.0 [125, 90] [2, 2] pts 5582 facets 23 5s
+hull [12.0, 16.5] 1000.0 [125, 90] [2, 2] pts 5582 facets 15 6s
+hull [12.0, 16.5] 520.0 [65, 47] [2, 2] pts 1486 facets 24 6s
+hull [12.0, 16.5] 520.0 [65, 47] [2, 2] pts 1486 facets 16 6s
+hull [9.6, 5.8500000000000005] 1000.0 [156, 256] [2, 2] pts 19827 facets 33 10s
+hull [9.6, 5.8500000000000005] 1000.0 [156, 256] [2, 2] pts 19827 facets 20 12s
+hull [9.6, 5.8500000000000005] 520.0 [81, 133] [2, 2] pts 5312 facets 30 13s
+hull [9.6, 5.8500000000000005] 520.0 [81, 133] [2, 2] pts 5312 facets 20 14s
+hull [15.399999999999999] 1000.0 [97] [2] pts 97 facets 6 14s
+hull [15.399999999999999] 1000.0 [97] [2] pts 97 facets 4 14s
+hull [15.399999999999999] 520.0 [50] [2] pts 50 facets 6 14s
+hull [15.399999999999999] 520.0 [50] [2] pts 50 facets 4 14s
+hull [18.0, 24.0] 1000.0 [83, 62] [2, 2] pts 2544 facets 20 14s
+hull [18.0, 24.0] 1000.0 [83, 62] [2, 2] pts 2544 facets 14 14s
+hull [18.0, 24.0] 520.0 [43, 32] [2, 2] pts 674 facets 18 15s
+hull [18.0, 24.0] 520.0 [43, 32] [2, 2] pts 674 facets 13 15s
+hull [13.600000000000001, 8.1] 1000.0 [110, 185] [2, 2] pts 10067 facets 24 16s
+hull [13.600000000000001, 8.1] 1000.0 [110, 185] [2, 2] pts 10067 facets 17 17s
+hull [13.600000000000001, 8.1] 520.0 [57, 96] [2, 2] pts 2687 facets 23 18s
+hull [13.600000000000001, 8.1] 520.0 [57, 96] [2, 2] pts 2687 facets 17 18s
+hull [20.9] 1000.0 [71] [2] pts 71 facets 6 18s
+hull [20.9] 1000.0 [71] [2] pts 71 facets 4 18s
+hull [20.9] 520.0 [37] [2] pts 37 facets 6 18s
+hull [20.9] 520.0 [37] [2] pts 37 facets 4 18s
+hull [24.0, 31.5] 1000.0 [62, 47] [2, 2] pts 1437 facets 26 18s
+hull [24.0, 31.5] 1000.0 [62, 47] [2, 2] pts 1437 facets 17 18s
+hull [24.0, 31.5] 520.0 [32, 24] [2, 2] pts 376 facets 20 18s
+hull [24.0, 31.5] 520.0 [32, 24] [2, 2] pts 376 facets 14 18s
+hull [17.6, 10.35] 1000.0 [85, 144] [2, 2] pts 6065 facets 29 19s
+hull [17.6, 10.35] 1000.0 [85, 144] [2, 2] pts 6065 facets 19 20s
+hull [17.6, 10.35] 520.0 [44, 75] [2, 2] pts 1613 facets 28 20s
+hull [17.6, 10.35] 520.0 [44, 75] [2, 2] pts 1613 facets 18 20s
+hull [26.400000000000006] 1000.0 [56] [2] pts 56 facets 6 20s
+hull [26.400000000000006] 1000.0 [56] [2] pts 56 facets 4 20s
+hull [26.400000000000006] 520.0 [29] [2] pts 29 facets 6 20s
+hull [26.400000000000006] 520.0 [29] [2] pts 29 facets 4 20s
+hull [30.0, 39.0] 1000.0 [50, 38] [2, 2] pts 922 facets 24 20s
+hull [30.0, 39.0] 1000.0 [50, 38] [2, 2] pts 922 facets 17 20s
+hull [30.0, 39.0] 520.0 [26, 20] [2, 2] pts 241 facets 21 20s
+hull [30.0, 39.0] 520.0 [26, 20] [2, 2] pts 241 facets 14 21s
+hull [21.6, 12.6] 1000.0 [69, 119] [2, 2] pts 4044 facets 21 21s
+hull [21.6, 12.6] 1000.0 [69, 119] [2, 2] pts 4044 facets 15 21s
+hull [21.6, 12.6] 520.0 [36, 61] [2, 2] pts 1072 facets 21 21s
+hull [21.6, 12.6] 520.0 [36, 61] [2, 2] pts 1072 facets 15 22s
+hull [31.900000000000006] 1000.0 [47] [2] pts 47 facets 6 22s
+hull [31.900000000000006] 1000.0 [47] [2] pts 47 facets 4 22s
+hull [31.900000000000006] 520.0 [24] [2] pts 24 facets 6 22s
+hull [31.900000000000006] 520.0 [24] [2] pts 24 facets 4 22s
+warehouse->plant lag {2: 700}
+core ready: supplier cuts 414, hull pool 33950, 22s
+Running HiGHS 1.16.1 (git hash: ae2dc9e): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+strengthened root LP 879843798.6121 rows added 3559
+chain 989 lp 0.0 mip 0.0 0.0
+chain 990 lp 4339349.985122681 mip 4339349.985122681 4339349.985122681
+chain 993 lp 49972034.00172293 mip 49972034.00172293 49972034.00172293
+chain 994 lp 0.0 mip 0.0 0.0
+chain lemma 995 lp 2395466.454 value 2695466.300 tree nodes 5
+chain 997 lp 47726329.20742035 mip 47726329.20742035 47726329.20742035
+chain 998 lp 0.0 mip 0.0 0.0
+chain lemma 999 lp 2072888.978 value 2372888.800 tree nodes 5
+chain 1001 lp 24382875.0513494 mip 24382875.0513494 24382875.0513494
+chain 1002 lp 0.0 mip 0.0 0.0
+chain 1003 lp 0.0 mip 0.0 0.0
+chain 1005 lp 17794420.160353184 mip 17794420.160353184 17794420.160353184
+chain 1006 lp 0.0 mip 0.0 0.0
+chain 1007 lp 2153147.5950032473 mip 2153147.595003247 2153147.5950032473
+usage cuts: LP 880443768.28 -> 880495785.56, kept 7 of 26 ['U1008,5,24', 'U1008,7,24', 'U1008,8,24', 'U1009,2,117/2', 'U1009,10,3/2', 'U1009,12,3/2', 'U1020,2,11']
+fixed demands 5662 of 9861 root 880495785.557695
+agg stats {'lag2': 328, 'demands': 9861, 'd>cap': 3885, 'd>2cap': 0, 'overlap demands': 9861, 'lag0': 321, 'lag1': 321} groups 0 individual 4199 dropped volume rows 52 model 43047 cols 34325 rows 124270 nnz
+engine ready: ext rows 6342 exprs 2774 DA digits 18 DB digits 17 open columns 8606
+root ok LP 880495783.0488393 exact 880495783.0357567 62s
+official root certificate ok 879624854.8313798
+exact root again 880495783.035757, 3.4s
+resumed 41039 nodes
+68s nodes=0 open=16752 closed=0 stuck=0 L=880534720.728 gap=111193.3 rel=0.000126
+  node 1 depth 32 b 880534720.7 branch ID1363=499.500 kids [879686034.1, 879686034.1]
+  node 2 depth 32 b 880534720.7 branch ID1363=499.500 kids [879678387.5, 879678387.5]
+  node 3 depth 32 b 880534720.7 branch ID67490=343.431 kids [879752882.8, 879752816.2]
+  node 4 depth 32 b 880534720.7 branch ID1363=499.500 kids [879760135.1, 879760135.1]
+  node 5 depth 33 b 880534720.7 branch C1042,5=157.500 kids ['dead', 879684528.2]
+  node 6 depth 33 b 880534720.7 branch C976,3=109.500 kids ['dead', 879604607.1]
+  node 7 depth 33 b 880534720.7 branch C1042,5=157.500 kids ['dead', 879758757.0]
+  node 8 depth 33 b 880534720.7 branch C970,9=7872.500 kids [879681167.7, 879678989.6]
+  node 9 depth 33 b 880534720.7 branch W1043,6=55.385 kids [879676248.4, 879736902.3]
+  node 10 depth 34 b 880534720.7 branch ID29=937.493 kids [879610278.4, 879610336.2]
+  node 11 depth 34 b 880534720.7 branch W1037,6=64.560 kids [879597290.6, 879596863.5]
+  node 12 depth 33 b 880534720.7 branch C983,5=2414.502 kids [879750359.8, 879750356.3]
+  node 13 depth 34 b 880534720.7 branch W1028,6=79.793 kids [879685094.5, 879685012.5]
+  node 14 depth 34 b 880534720.7 branch C970,9=7872.500 kids [879673532.2, 879671354.7]
+  node 15 depth 33 b 880534720.7 branch W1043,6=55.385 kids [879689156.7, 879753105.5]
+  node 16 depth 34 b 880534720.7 branch C984,13=777.485 kids [879624093.3, 879623387.1]
+  node 17 depth 34 b 880534720.7 branch W1038,6=70.811 kids [879609771.8, 879609791.0]
+  node 18 depth 33 b 880534720.7 branch C1034,3=322.514 kids [879763467.7, 879763260.3]
+  node 19 depth 34 b 880534720.7 branch W1042,6=55.800 kids [879699204.5, 879697885.2]
+  node 20 depth 34 b 880534720.7 branch W1035,3=372.500 kids [879683951.4, 879684071.1]
+  node 21 depth 33 b 880534720.7 branch C988,35=1929.503 kids [879615834.1, 879615101.0]
+  node 22 depth 34 b 880534720.7 branch C1043,12=372.515 kids [879549873.4, 879550086.9]
+  node 23 depth 34 b 880534720.7 branch W1042,6=55.800 kids [879537237.6, 879535904.7]
+  node 24 depth 33 b 880534720.7 branch C970,10=8858.497 kids [879701826.0, 879689482.1]
+  node 25 depth 34 b 880534720.7 branch W1042,6=55.800 kids [879625449.4, 879624116.6]
+  node 26 depth 34 b 880534720.7 branch W1035,3=372.500 kids [879610183.0, 879610302.7]
+  node 27 depth 32 b 880534720.7 branch C983,1=557.518 kids [879647487.8, 879647231.5]
+  node 28 depth 32 b 880534720.7 branch C1038,5=97.979 kids [879796878.5, 879722490.9]
+  node 29 depth 32 b 880534720.7 branch W1043,27=36.417 kids [879639985.7, 879639979.5]
+  node 30 depth 32 b 880534720.7 branch C982,2=1006.513 kids [879721989.6, 879714855.7]
+  node 31 depth 33 b 880534720.7 branch ID68350=365.479 kids [879566274.5, 879566325.7]
+  node 32 depth 33 b 880534720.7 branch W1042,6=57.100 kids [879640831.7, 879641181.1]
+  node 33 depth 34 b 880534720.7 branch W1042,6=57.100 kids [879572394.8, 879572744.2]
+  node 34 depth 34 b 880534720.7 branch W1034,5=274.542 kids [879558723.8, 879560732.9]
+  node 35 depth 34 b 880534720.7 branch W1043,8=82.467 kids [879635366.1, 879635921.8]
+  node 36 depth 34 b 880534720.7 branch W1042,6=57.100 kids [879738179.0, 879738528.4]
+  node 37 depth 34 b 880534720.7 branch ID1991=339.358 kids [879585130.2, 879585311.7]
+  node 38 depth 34 b 880534720.7 branch W1040,12=121.448 kids [879571242.2, 879571246.3]
+  node 39 depth 34 b 880534720.7 branch C1033,10=311.972 kids [879660154.6, 879659413.9]
+  node 40 depth 34 b 880534720.7 branch C988,4=246.480 kids [879646679.1, 879645614.4]
+  node 41 depth 34 b 880534720.7 branch C1037,10=329.496 kids [879511591.1, 879511525.2]
+  node 42 depth 34 b 880534720.7 branch ID2215=74.400 kids [879498571.8, 879497458.1]
+  node 43 depth 34 b 880534720.7 branch C1027,8=305.523 kids [879572310.5, 879571981.6]
+  node 44 depth 34 b 880534720.7 branch W1027,11=75.328 kids [879585889.5, 879585764.5]
+  node 45 depth 33 b 880534720.7 branch C1042,51=2261.090 kids [879609641.4, 879609679.0]
+  node 46 depth 33 b 880534720.7 branch ID1811=614.361 kids [879684250.1, 879684537.0]
+  node 47 depth 33 b 880534720.7 branch C982,3=1006.513 kids [879699659.0, 879692540.5]
+  node 48 depth 33 b 880534720.7 branch C976,6=381.519 kids [879618967.0, 879617856.6]
+  node 49 depth 33 b 880534720.7 branch C1042,5=157.500 kids ['dead', 879615441.3]
+  node 50 depth 33 b 880534720.7 branch C978,3=434.700 kids [879674741.2, 879649898.1]
+  node 51 depth 33 b 880534720.7 branch W1034,2=265.222 kids [879535874.6, 879594991.1]
+  node 52 depth 33 b 880534720.7 branch W1042,6=55.800 kids [879611498.8, 879610179.5]
+  node 53 depth 33 b 880534720.7 branch W1040,12=121.448 kids [879571355.1, 879571359.2]
+  node 54 depth 33 b 880534720.7 branch C982,3=1006.513 kids [879655279.9, 879648143.5]
+  node 55 depth 33 b 880534720.7 branch W1034,2=265.222 kids [879579532.7, 879638649.2]
+  node 56 depth 33 b 880534720.7 branch C1037,50=1967.504 kids [879654148.6, 879653859.1]
+  node 57 depth 33 b 880534720.7 branch W1045,5=107.904 kids [879497583.7, 879501177.4]
+  node 58 depth 33 b 880534720.7 branch C982,3=1003.610 kids [879580532.8, 879571951.6]
+  node 59 depth 33 b 880534720.7 branch W1034,2=265.222 kids [879607353.8, 879666470.3]
+  node 60 depth 34 b 880534720.7 branch W1034,2=265.222 kids [879541827.8, 879600944.3]
+368s nodes=194 open=16941 closed=0 stuck=0 L=880534720.728 gap=111193.3 rel=0.000126
+  node 200 depth 34 b 880534720.7 branch C974,3=621.174 kids [879582564.8, 879576674.3]
+669s nodes=396 open=17122 closed=0 stuck=0 L=880534720.728 gap=111193.3 rel=0.000126
+  node 400 depth 33 b 880534720.7 branch C974,3=618.271 kids [879643305.8, 879640818.9]
+  node 600 depth 31 b 880534720.7 branch W1042,4=40.164 kids [879869935.4, 879856113.9]
+971s nodes=600 open=17315 closed=0 stuck=0 L=880534720.728 gap=111193.3 rel=0.000126
+stuck node 1733 880534720.7275226 HighsModelStatus.kNotset
+stuck node 2029 880534720.7275226 HighsModelStatus.kNotset
+  node 800 depth 32 b 880534720.7 branch C1042,6=210.900 kids [879895441.0, 'dead']
+1272s nodes=801 open=17474 closed=0 stuck=2 L=880534720.728 gap=111193.3 rel=0.000126
+  node 1000 depth 32 b 880534720.7 branch C986,3=1001.110 kids [879921394.1, 879921084.6]
+1574s nodes=1005 open=17657 closed=0 stuck=2 L=880534720.728 gap=111193.3 rel=0.000126
+stuck node 2876 880534720.7275226 HighsModelStatus.kUnknown
+stuck node 2894 880534720.7275226 HighsModelStatus.kNotset
+  node 1200 depth 34 b 880534720.7 branch W1045,5=107.904 kids [879574981.3, 879578575.1]
+1875s nodes=1217 open=17817 closed=0 stuck=4 L=880534720.728 gap=111193.3 rel=0.000126
+  node 1400 depth 34 b 880534720.7 branch C978,2=434.700 kids [879635571.9, 879610728.8]
+2176s nodes=1420 open=18000 closed=0 stuck=4 L=880534720.728 gap=111193.3 rel=0.000126
+  node 1600 depth 33 b 880534720.7 branch ID66582=326.497 kids [879694951.5, 879677702.0]
+2478s nodes=1624 open=18188 closed=0 stuck=4 L=880534720.728 gap=111193.3 rel=0.000126
+  node 1800 depth 33 b 880534720.7 branch C1029,5=614.287 kids [879792766.5, 'dead']
+2780s nodes=1827 open=18369 closed=0 stuck=4 L=880534720.728 gap=111193.3 rel=0.000126
+stuck node 4679 880534720.7275226 HighsModelStatus.kNotset
+  node 2000 depth 32 b 880534720.7 branch C1037,8=288.097 kids [879636314.4, 879636303.2]
+3083s nodes=2029 open=18541 closed=0 stuck=5 L=880534720.728 gap=111193.3 rel=0.000126
+  node 2200 depth 34 b 880534720.7 branch C1037,8=289.332 kids [879628047.1, 879596204.6]
+3385s nodes=2230 open=18717 closed=0 stuck=5 L=880534720.728 gap=111193.3 rel=0.000126
+  node 2400 depth 34 b 880534720.7 branch C1037,8=289.332 kids [879666723.4, 879634877.7]
+3687s nodes=2428 open=18892 closed=0 stuck=5 L=880534720.728 gap=111193.3 rel=0.000126
+  node 2600 depth 34 b 880534720.7 branch C1037,8=289.332 kids [879702703.3, 879670639.5]
+3989s nodes=2628 open=19080 closed=0 stuck=5 L=880534720.728 gap=111193.3 rel=0.000126
+stuck node 6279 880534720.7275226 HighsModelStatus.kNotset
+stuck node 6390 880534720.7275226 HighsModelStatus.kNotset
+stuck node 6412 880534720.7275226 HighsModelStatus.kUnknown
+stuck node 6471 880534720.7275226 HighsModelStatus.kNotset
+  node 2800 depth 35 b 880534720.7 branch C1032,49=1923.515 kids [879885502.0, 879885708.0]
+4292s nodes=2827 open=19209 closed=0 stuck=9 L=880534720.728 gap=111193.3 rel=0.000126
+stuck node 6645 880534720.7275226 HighsModelStatus.kNotset
+stuck node 6849 880534720.7275226 HighsModelStatus.kUnknown
+stuck node 6857 880534720.7275226 HighsModelStatus.kNotset
+  node 3000 depth 35 b 880534720.7 branch W1045,5=107.904 kids [879780914.8, 879784508.3]
+stuck node 7090 880534720.7275226 HighsModelStatus.kNotset
+4595s nodes=3028 open=19344 closed=0 stuck=13 L=880534720.728 gap=111193.3 rel=0.000126
+  node 3200 depth 35 b 880534720.7 branch C1032,49=1923.515 kids [879679588.9, 879679794.9]
+stuck node 7611 880534720.7275226 HighsModelStatus.kNotset
+4896s nodes=3225 open=19512 closed=0 stuck=14 L=880534720.728 gap=111193.3 rel=0.000126
+stuck node 7809 880534720.7275226 HighsModelStatus.kUnknown
+  node 3400 depth 35 b 880534720.7 branch W1045,5=107.904 kids [879548637.2, 879552230.9]
+5197s nodes=3418 open=19671 closed=0 stuck=15 L=880534720.728 gap=111193.3 rel=0.000126
+stuck node 8691 880534720.7275226 HighsModelStatus.kUnknown
+stuck node 8772 880534720.7275226 HighsModelStatus.kUnknown
+  node 3600 depth 32 b 880534720.7 branch W1043,5=15.159 kids [879935303.8, 879973182.9]
+stuck node 8824 880534720.7275226 HighsModelStatus.kNotset
+5498s nodes=3619 open=19838 closed=0 stuck=18 L=880534720.728 gap=111193.3 rel=0.000126
+stuck node 9077 880534720.7275226 HighsModelStatus.kNotset
+stuck node 9105 880534720.7275226 HighsModelStatus.kUnknown
+stuck node 9112 880534720.7275226 HighsModelStatus.kNotset
+  node 3800 depth 34 b 880534720.7 branch C1029,5=614.281 kids [879797880.7, 'dead']
+5799s nodes=3819 open=19976 closed=0 stuck=21 L=880534720.728 gap=111193.3 rel=0.000126
+stuck node 9440 880534720.7275226 HighsModelStatus.kUnknown
+  node 4000 depth 35 b 880534720.7 branch C1037,8=289.332 kids [879747221.6, 879715375.9]
+6102s nodes=4022 open=20128 closed=0 stuck=22 L=880534720.728 gap=111193.3 rel=0.000126
+  node 4200 depth 35 b 880534720.7 branch C986,3=998.206 kids [879786712.5, 879779635.4]
+6404s nodes=4227 open=20304 closed=0 stuck=22 L=880534720.728 gap=111193.3 rel=0.000126
+stuck node 10628 880534720.7275226 HighsModelStatus.kUnknown
+  node 4400 depth 35 b 880534720.7 branch C1037,8=288.097 kids [879828049.5, 879828045.2]
+6708s nodes=4432 open=20451 closed=0 stuck=23 L=880534720.728 gap=111193.3 rel=0.000126
+  node 4600 depth 33 b 880534720.7 branch C1043,3=51.538 kids [879860871.8, 'dead']
+7011s nodes=4635 open=20627 closed=0 stuck=23 L=880534720.728 gap=111193.3 rel=0.000126
+  node 4800 depth 34 b 880534720.7 branch C1032,49=1923.515 kids [879857139.8, 879857345.8]
+7312s nodes=4842 open=20804 closed=0 stuck=23 L=880534720.728 gap=111193.3 rel=0.000126
+stuck node 12373 880534720.7275226 HighsModelStatus.kUnknown
+  node 5000 depth 34 b 880534720.7 branch C978,2=434.700 kids [879747834.6, 879722991.5]
+7617s nodes=5049 open=20965 closed=0 stuck=24 L=880534720.728 gap=111193.3 rel=0.000126
+stuck node 13000 880534720.7275226 HighsModelStatus.kNotset
+  node 5200 depth 33 b 880534720.7 branch C1037,8=289.332 kids [879738169.9, 879706504.7]
+7918s nodes=5261 open=21105 closed=0 stuck=25 L=880534720.728 gap=111193.3 rel=0.000126
+  node 5400 depth 34 b 880534720.7 branch C1037,8=289.097 kids [879635655.6, 879627819.5]
+8221s nodes=5461 open=21264 closed=0 stuck=25 L=880534720.728 gap=111193.3 rel=0.000126
+stuck node 14019 880534720.7275226 HighsModelStatus.kNotset
+  node 5600 depth 34 b 880534720.7 branch C1043,3=51.538 kids [879792568.0, 'dead']
+stuck node 14156 880534720.7275226 HighsModelStatus.kNotset
+8523s nodes=5672 open=21407 closed=0 stuck=27 L=880534720.728 gap=111193.3 rel=0.000126
+stuck node 14521 880534720.7275226 HighsModelStatus.kNotset
+stuck node 14565 880534720.7275226 HighsModelStatus.kNotset
+stuck node 14668 880534720.7275226 HighsModelStatus.kNotset
+  node 5800 depth 35 b 880534720.7 branch C978,3=434.700 kids [879600886.8, 879576043.8]
+8825s nodes=5882 open=21556 closed=0 stuck=30 L=880534720.728 gap=111193.3 rel=0.000126
+stuck node 14897 880534720.7275226 HighsModelStatus.kNotset
+  node 6000 depth 33 b 880534720.7 branch C1043,3=50.698 kids [879989503.7, 879910566.3]
+stuck node 15139 880534720.7275226 HighsModelStatus.kNotset
+9127s nodes=6091 open=21665 closed=0 stuck=32 L=880534720.728 gap=111193.3 rel=0.000126
+  node 6200 depth 34 b 880534720.7 branch C1043,3=52.308 kids [879622358.1, 879622135.5]
+9431s nodes=6302 open=21768 closed=0 stuck=32 L=880534720.728 gap=111193.3 rel=0.000126
+stuck node 16042 880534720.7275226 HighsModelStatus.kNotset
+  node 6400 depth 33 b 880534720.7 branch C1043,3=51.538 kids [879783980.2, 'dead']
+stuck node 16153 880534720.7275226 HighsModelStatus.kNotset
+9736s nodes=6501 open=21889 closed=0 stuck=34 L=880534720.728 gap=111193.3 rel=0.000126
+stuck node 16535 880534720.7275226 HighsModelStatus.kNotset
+  node 6600 depth 34 b 880534720.7 branch C974,2=328.497 kids [879770793.3, 879753543.8]
+stuck node 16803 880534720.7275226 HighsModelStatus.kUnknown
+stuck node 16885 880534720.7275226 HighsModelStatus.kNotset
+stuck node 16891 880534720.7275226 HighsModelStatus.kUnknown
+10040s nodes=6714 open=22003 closed=0 stuck=38 L=880534720.728 gap=111193.3 rel=0.000126
+  node 6800 depth 32 b 880534720.7 branch W1043,5=15.033 kids [879799339.3, 879844516.6]
+10342s nodes=6925 open=22137 closed=0 stuck=38 L=880534720.728 gap=111193.3 rel=0.000126
+stuck node 17594 880534720.7275226 HighsModelStatus.kUnknown
+  node 7000 depth 35 b 880534720.7 branch W1043,4=32.302 kids [877267363.1, 877240436.4]
+stuck node 17686 880534720.7275226 HighsModelStatus.kNotset
+stuck node 17844 880534720.7275226 HighsModelStatus.kNotset
+10644s nodes=7140 open=22275 closed=0 stuck=41 L=880534720.728 gap=111193.3 rel=0.000126
+  node 7200 depth 33 b 880534720.7 branch C1042,5=157.163 kids [879625728.9, 879690278.0]
+stuck node 18398 880534720.7275226 HighsModelStatus.kUnknown
+10947s nodes=7357 open=22417 closed=0 stuck=42 L=880534720.728 gap=111193.3 rel=0.000126
+stuck node 18588 880534720.7275226 HighsModelStatus.kNotset
+  node 7400 depth 34 b 880534720.7 branch C1042,5=157.163 kids [879588765.1, 879653314.5]
+11249s nodes=7580 open=22572 closed=0 stuck=43 L=880534720.728 gap=111193.3 rel=0.000126
+  node 7600 depth 34 b 880534720.7 branch C1043,3=51.538 kids [879574269.1, 'dead']
+  node 7800 depth 31 b 880534720.7 branch W1043,6=57.692 kids [879850836.1, 879881203.3]
+11551s nodes=7806 open=22750 closed=0 stuck=43 L=880534720.728 gap=111193.3 rel=0.000126
+stuck node 19767 880534720.7275226 HighsModelStatus.kNotset
+  node 8000 depth 31 b 880534720.7 branch W1037,5=53.765 kids [879813920.6, 879821287.6]
+11853s nodes=8037 open=22910 closed=0 stuck=44 L=880534720.728 gap=111193.3 rel=0.000126
+stuck node 20334 880534720.7275226 HighsModelStatus.kNotset
+  node 8200 depth 33 b 880534720.7 branch C1029,5=614.281 kids [879752988.3, 'dead']
+12154s nodes=8271 open=23047 closed=0 stuck=45 L=880534720.728 gap=111193.3 rel=0.000126
+  node 8400 depth 34 b 880534720.7 branch C1043,3=52.308 kids [879630691.2, 879630468.9]
+stuck node 21103 880534720.7275226 HighsModelStatus.kNotset
+12457s nodes=8511 open=23211 closed=0 stuck=46 L=880534720.728 gap=111193.3 rel=0.000126
+  node 8600 depth 34 b 880534720.7 branch ID66582=326.497 kids [879921241.2, 879903991.8]
+stuck node 21435 880534720.7275226 HighsModelStatus.kNotset
+stuck node 21703 880534720.7275226 HighsModelStatus.kNotset
+12759s nodes=8745 open=23342 closed=0 stuck=48 L=880534720.728 gap=111193.3 rel=0.000126
+  node 8800 depth 33 b 880534720.7 branch ID501=326.497 kids [879885954.5, 879868571.9]
+stuck node 21899 880534720.7275226 HighsModelStatus.kNotset
+stuck node 22054 880534720.7275226 HighsModelStatus.kUnknown
+stuck node 22100 880534720.7275226 HighsModelStatus.kNotset
+13060s nodes=8971 open=23486 closed=0 stuck=51 L=880534720.728 gap=111193.3 rel=0.000126
+  node 9000 depth 35 b 880534720.7 branch C1029,5=614.297 kids [879689381.1, 'dead']
+stuck node 22351 880534720.7275226 HighsModelStatus.kNotset
+stuck node 22393 880534720.7275226 HighsModelStatus.kNotset
+stuck node 22445 880534720.7275226 HighsModelStatus.kNotset
+stuck node 22514 880534720.7275226 HighsModelStatus.kNotset
+13362s nodes=9188 open=23600 closed=0 stuck=55 L=880534720.728 gap=111193.3 rel=0.000126
+  node 9200 depth 34 b 880534720.7 branch C1043,4=83.967 kids [-124374100141.5, -124374151473.4]
+stuck node 22841 880534720.7275226 HighsModelStatus.kNotset
+  node 9400 depth 34 b 880534720.7 branch C1043,4=83.302 kids [879693088.8, 879666387.8]
+13664s nodes=9408 open=23754 closed=0 stuck=56 L=880534720.728 gap=111193.3 rel=0.000126
+stuck node 23443 880534720.7275226 HighsModelStatus.kNotset
+stuck node 23600 880534720.7275226 HighsModelStatus.kNotset
+  node 9600 depth 35 b 880534720.7 branch C1032,49=1923.515 kids [879705264.3, 879705470.3]
+stuck node 23685 880534720.7275226 HighsModelStatus.kNotset
+13965s nodes=9629 open=23902 closed=0 stuck=59 L=880534720.728 gap=111193.3 rel=0.000126
+stuck node 23754 880534720.7275226 HighsModelStatus.kNotset
+  node 9800 depth 35 b 880534720.7 branch C1029,5=614.281 kids [879827241.0, 'dead']
+14267s nodes=9849 open=24046 closed=0 stuck=60 L=880534720.728 gap=111193.3 rel=0.000126
+  node 10000 depth 35 b 880534720.7 branch W1042,3=59.700 kids [879637639.4, 879664660.0]
+14570s nodes=10080 open=24252 closed=0 stuck=60 L=880534720.728 gap=111193.3 rel=0.000126
+  node 10200 depth 35 b 880534720.7 branch C1043,4=82.302 kids [879708163.6, 879681453.9]
+14872s nodes=10322 open=24471 closed=0 stuck=60 L=880534720.728 gap=111193.3 rel=0.000126
+  node 10400 depth 35 b 880534720.7 branch C1029,5=614.297 kids [879690694.5, 'dead']
+stuck node 25815 880534720.7275226 HighsModelStatus.kNotset
+15173s nodes=10558 open=24642 closed=0 stuck=61 L=880534720.728 gap=111193.3 rel=0.000126
+  node 10600 depth 34 b 880534720.7 branch C1043,4=83.967 kids [879707942.9, 879598012.6]
+stuck node 26229 880534720.7275226 HighsModelStatus.kNotset
+stuck node 26280 880534720.7275226 HighsModelStatus.kNotset
+15475s nodes=10785 open=24813 closed=0 stuck=63 L=880534720.728 gap=111193.3 rel=0.000126
+  node 10800 depth 35 b 880534720.7 branch C1043,4=83.967 kids [879751963.3, 879642032.4]
+stuck node 26742 880534720.7275226 HighsModelStatus.kUnknown
+stuck node 26979 880534720.7275226 HighsModelStatus.kUnknown
+  node 11000 depth 35 b 880534720.7 branch C1043,4=83.302 kids [879676373.8, 879649672.1]
+15778s nodes=11022 open=25018 closed=0 stuck=65 L=880534720.728 gap=111193.3 rel=0.000126
+stuck node 27373 880534720.7275226 HighsModelStatus.kNotset
+  node 11200 depth 34 b 880534720.7 branch W1043,4=30.967 kids [879710751.6, 879710418.9]
+16080s nodes=11255 open=25198 closed=0 stuck=66 L=880534720.728 gap=111193.3 rel=0.000126
+  node 11400 depth 35 b 880534720.7 branch C1043,4=83.967 kids [698000908.6, 697896630.6]
+16381s nodes=11480 open=25377 closed=0 stuck=66 L=880534720.728 gap=111193.3 rel=0.000126
+stuck node 28407 880534720.7275226 HighsModelStatus.kNotset
+  node 11600 depth 35 b 880534720.7 branch C1043,4=83.841 kids [879718869.6, 879625286.6]
+stuck node 28944 880534720.7275226 HighsModelStatus.kNotset
+16683s nodes=11717 open=25548 closed=0 stuck=68 L=880534720.728 gap=111193.3 rel=0.000126
+  node 11800 depth 33 b 880534720.7 branch C1043,3=51.538 kids [879729281.3, 'dead']
+stuck node 29541 880534720.7275226 HighsModelStatus.kNotset
+16984s nodes=11952 open=25703 closed=0 stuck=69 L=880534720.728 gap=111193.3 rel=0.000126
+  node 12000 depth 34 b 880534720.7 branch C1043,4=83.967 kids [879678322.4, 879568396.3]
+17285s nodes=12189 open=25902 closed=0 stuck=69 L=880534720.728 gap=111193.3 rel=0.000126
+  node 12200 depth 33 b 880534720.7 branch W1043,3=52.308 kids [879869707.5, 879869485.0]
+stuck node 30384 880534720.7275226 HighsModelStatus.kNotset
+stuck node 30388 880534720.7275226 HighsModelStatus.kNotset
+  node 12400 depth 35 b 880534720.7 branch C1043,3=50.698 kids [879814421.9, 879735483.8]
+17587s nodes=12419 open=26046 closed=0 stuck=71 L=880534720.728 gap=111193.3 rel=0.000126
+stuck node 30678 880534720.7275226 HighsModelStatus.kUnknown
+stuck node 30818 880534720.7275226 HighsModelStatus.kNotset
+stuck node 31056 880534720.7275226 HighsModelStatus.kNotset
+  node 12600 depth 33 b 880534720.7 branch C1042,3=58.836 kids [879701621.8, 879716808.2]
+stuck node 31153 880534720.7275226 HighsModelStatus.kNotset
+stuck node 31202 880534720.7275226 HighsModelStatus.kNotset
+17889s nodes=12657 open=26187 closed=0 stuck=76 L=880534720.728 gap=111193.3 rel=0.000126
+stuck node 31296 880534720.7275226 HighsModelStatus.kNotset
+stuck node 31499 880534720.7275226 HighsModelStatus.kNotset
+stuck node 31511 880534720.7275226 HighsModelStatus.kNotset
+  node 12800 depth 35 b 880534720.7 branch C1032,49=1923.515 kids [879575664.2, 879575870.2]
+18191s nodes=12894 open=26354 closed=0 stuck=79 L=880534720.728 gap=111193.3 rel=0.000126
+  node 13000 depth 35 b 880534720.7 branch W1043,3=52.308 kids [879573299.5, 879573077.0]
+18495s nodes=13128 open=26559 closed=0 stuck=79 L=880534720.728 gap=111193.3 rel=0.000126
+  node 13200 depth 35 b 880534720.7 branch C1043,4=83.967 kids [879703492.7, 879593562.1]
+18796s nodes=13359 open=26764 closed=0 stuck=79 L=880534720.728 gap=111193.3 rel=0.000126
+  node 13400 depth 35 b 880534720.7 branch W1043,3=50.698 kids [879745030.1, 879666091.8]
+19098s nodes=13591 open=26977 closed=0 stuck=79 L=880534720.728 gap=111193.3 rel=0.000126
+  node 13600 depth 35 b 880534720.7 branch W1043,3=51.538 kids [879785800.5, 'dead']
+stuck node 33692 880534720.7275226 HighsModelStatus.kNotset
+stuck node 34042 880534720.7275226 HighsModelStatus.kNotset
+  node 13800 depth 35 b 880534720.7 branch C1029,5=614.286 kids [879718435.8, 'dead']
+stuck node 34140 880534720.7275226 HighsModelStatus.kNotset
+19400s nodes=13812 open=27132 closed=0 stuck=82 L=880534720.728 gap=111193.3 rel=0.000126
+19502s nodes=13890 open=27195 closed=0 stuck=82 L=880534720.728 gap=111193.3 rel=0.000126
+branch use [('C5', 6062), ('C3', 5547), ('C4', 4651), ('W3', 3782), ('W5', 2204), ('W6', 1912), ('W4', 1854), ('C49', 1591), ('C8', 1440), ('C2', 1439), ('W2', 1134), ('I:S1', 669), ('I:B1', 642), ('C1', 588), ('C6', 406), ('C10', 242), ('C9', 40), ('I:B0', 29), ('C7', 8), ('C12', 7), ('C11', 6), ('I:B3', 4), ('I:y-9', 3), ('C14', 3), ('W11', 3), ('I:B6', 2), ('C17', 2), ('C35', 2), ('I:S5', 2), ('W8', 2), ('W12', 2), ('C20', 2), ('C24', 1), ('W7', 1), ('C44', 1), ('I:S2', 1), ('I:B4', 1), ('I:S9', 1), ('I:B9', 1), ('C13', 1)]
