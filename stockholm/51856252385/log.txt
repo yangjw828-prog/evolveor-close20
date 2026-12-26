@@ -1,0 +1,11 @@
+decoded: 416 nodes, 962 arcs, 45 commodities, 13094 used pairs
+decoded: 416 nodes, 962 arcs, 45 commodities, 13094 used pairs
+decoded: 416 nodes, 962 arcs, 45 commodities, 13094 used pairs
+decoded: 416 nodes, 962 arcs, 45 commodities, 13094 used pairs
+3053s mip core (6938, 363) forced 17 obj 116.000 bound 116.000 kOptimal tm 2342.2 t 3050.9 new 780 pool 7847 best 128 LB 116.00 cyc 1075
+3779s mip core (6938, 363) forced 17 obj 116.000 bound 116.000 kOptimal tm 2893.7 t 3777.3 new 920 pool 8767 best 130 LB 116.00 cyc 1225
+5000s mip core (6938, 363) forced 17 obj 116.000 bound 116.000 kOptimal tm 3839.6 t 4997.5 new 1292 pool 10059 best 128 LB 116.00 cyc 1111
+5199s mip core (6938, 363) forced 17 obj 116.000 bound 116.000 kOptimal tm 3992.9 t 5196.9 new 1312 pool 11371 best 129 LB 116.00 cyc 1070
+14481s mip core (9925, 364) forced 17 obj 116.000 bound 116.000 kOptimal tm 7285.2 t 9481.3 new 2469 pool 13840 best 126 LB 116.00 cyc 1160
+15815s mip core (7717, 363) forced 17 obj 116.000 bound 116.000 kOptimal tm 9813.7 t 12761.9 new 2840 pool 16680 best 126 LB 116.00 cyc 1167
+17262s mip core (8633, 364) forced 17 obj 116.000 bound 116.000 kOptimal tm 10365.8 t 13482.4 new 2714 pool 19394 best 127 LB 116.00 cyc 1292
