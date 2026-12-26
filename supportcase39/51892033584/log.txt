@@ -1,0 +1,15 @@
+splits/lag10.out 0 es 665266 [ok -53740.230208 leaves 46094 fix 449515/0 rebuilt 0 nodes 92187]",
+  "OK -18691391547 solved 1 best -18691.391447 time 0 nodes 4932 [ok -18691.391547 leaves 834 fix 4965/0 rebuilt 0 nodes 1667]",
+  "OK -8903095917 solved 1 best -8903.095816 time 13 nodes 2408604 [ok -8903.095917 leaves 25083 fix 26368/0 rebuilt 0 nodes 50165]",
+  "OK -12762047260 solved 1 best -12762.047160 time 0 nodes 8368 [ok -12762.047260 leaves 487 fix 579/0 rebuilt 0 nodes 973]",
+  "OK -20949330185 solved 1 best -20949.330084 time 0 nodes 1812 [ok -20949.330185 leaves 308 fix 681/0 rebuilt 0 nodes 615]"
+ ]
+}
+ 
+splits/lag20.out 0 67669 fix 23626647/0 rebuilt 0 nodes 5935381 time] [ok -70618.132902 leaves 2785778 fix 22046012/0 rebuilt 0 nodes 5571555] [ok -70617.921652 leaves 3297364 fix 26115177/0 rebuilt 0 nodes 6594727]",
+  "OK -43998851345 solved 1 best -43998.851245 time 0 nodes 3282 [ok -43998.851345 leaves 268 fix 573/0 rebuilt 0 nodes 535]",
+  "OK -53116768595 solved 1 best -53116.768495 time 2 nodes 137492 [ok -53116.768595 leaves 27638 fix 219106/0 rebuilt 0 nodes 55275]",
+  "OK -28647798094 solved 1 best -28647.797993 time 1 nodes 116566 [ok -28647.798094 leaves 8456 fix 32134/0 rebuilt 0 nodes 16911]"
+ ]
+}
+ 
