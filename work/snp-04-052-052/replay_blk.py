@@ -55,7 +55,10 @@ def addall(e, ck, save=None):
 def fetch(run, name, inst='snp-04-052-052'):
     for p in ('/home/claude/runs/%s/%s' % (run, name), 'prev/' + name):
         if os.path.exists(p): return open(p, 'rb').read()
-    return urllib.request.urlopen('https://raw.githubusercontent.com/%s/results/%s/%s/%s' % (os.environ.get('GITHUB_REPOSITORY', ''), inst, run, name)).read()
+    for k in range(8):
+        try: return urllib.request.urlopen('https://raw.githubusercontent.com/%s/results/%s/%s/%s' % (os.environ.get('GITHUB_REPOSITORY', ''), inst, run, name)).read()
+        except Exception as x: print('fetch', name, x, flush=True); time.sleep(20 * (k + 1))
+    raise RuntimeError('cannot fetch ' + name)
 def leafjob(t):
     """propose multipliers (search engine), evaluate them with the checker; weak leaves are tried again from the parent node"""
     B, box, rbox, want, par = t; b, q, ck, e, rows, inv = leafjob.ctx[B]; full = lambda c, r: {**c, **{inv[i]: w for i, w in r.items()}}
