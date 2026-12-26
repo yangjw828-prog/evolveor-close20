@@ -10,7 +10,7 @@ nm = {}
 for q in range(e.ncut):
     d, lo, _, tag = e.ext[q]
     if tag in e.c.mult: ck.add_cut({'name': tag, 'mult': e.c.mult[tag][0], 'flip': e.c.mult[tag][1]}); assert ck.lo[-1] == lo and {j: v for j, v in ck.rows[-1].items() if v} == d; nm[e.M + q] = tag
-    elif tag.startswith('LEM'): ck.add_cut({'name': tag, 'lemma': dict(x[1] for x in [(z[0][2], z[1]) for z in e.c.lemmas])[tag], 'lo': str(lo)}); nm[e.M + q] = tag
+    elif tag.startswith('LEM'): ck.add_cut({'name': tag, 'lemma': {z[0][2]: z[1] for z in e.c.lemmas}[tag], 'lo': str(lo)}); nm[e.M + q] = tag
     else: ck.add_cut({'name': 'HULL%d' % q, 'hull': {m.cname[j]: str(v) for j, v in d.items()}, 'lo': str(lo)}); nm[e.M + q] = 'HULL%d' % q
 print('cuts verified', e.ncut, '%.0fs' % (time.time() - T0), flush=True)
 expr = {x[3]: (e.n + e.ncut + q, x[0]) for q, x in enumerate(e.ext[e.ncut:])}; leaves = []; stk = [(J['tree'], {}, [])]
