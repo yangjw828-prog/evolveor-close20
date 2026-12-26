@@ -1,0 +1,50 @@
+decoded: 416 nodes, 962 arcs, 45 commodities, 13094 used pairs
+decoded: 416 nodes, 962 arcs, 45 commodities, 13094 used pairs
+   189s root 0.0 LP 107.6158 -> 110.4385 rows 6955 cols 380 modk 2067 covers +0 local +1 (regions/none/cut [93 92  1], size 60) frac 218
+decoded: 416 nodes, 962 arcs, 45 commodities, 13094 used pairs
+   333s root 0.1 LP 110.4638 -> 110.7512 rows 7019 cols 380 modk 1531 covers +0 local +1 (regions/none/cut [90 88  2], size 60) frac 196
+   342s root LP 110.7667 gives L = 111
+   343s certificate: cuts 348, chain 3 (lemmas 2 with 2 leaves), main leaves 1, bytes 445090
+   344s pass 1 target 111 root 110.7667 split 0 leaves 5 int 0 bounds 0.00..0.00
+   344s pass 1 ended: target 111, leaves 5 nodes 4 int 0 open 0 new covers 0
+   345s tree complete: L = 112
+   347s certificate: cuts 444, chain 4 (lemmas 2 with 2 leaves), main leaves 5, bytes 704058
+   363s pass 2 target 112 root 110.7667 split 3 leaves 61 int 0 bounds 111.95..111.98
+decoded: 416 nodes, 962 arcs, 45 commodities, 13094 used pairs
+   365s pass 2 ended: target 112, leaves 67 nodes 66 int 0 open 0 new covers 0
+   366s tree complete: L = 113
+   369s certificate: cuts 633, chain 2 (lemmas 2 with 2 leaves), main leaves 67, bytes 1418648
+   402s pass 3 target 113 root 110.7667 split 45 leaves 60 int 0 bounds 111.96..112.99
+decoded: 416 nodes, 962 arcs, 45 commodities, 13094 used pairs
+   416s pass 3 ended: target 113, leaves 427 nodes 426 int 0 open 0 new covers 0
+   417s tree complete: L = 114
+   424s certificate: cuts 1066, chain 2 (lemmas 2 with 2 leaves), main leaves 427, bytes 3906302
+   483s pass 4 target 114 root 110.7667 split 103 leaves 60 int 0 bounds 112.04..113.97
+   619s pass 4 ended: target 114, leaves 3443 nodes 3442 int 0 open 0 new covers 0
+   620s tree complete: L = 115
+   633s certificate: cuts 1610, chain 4 (lemmas 2 with 2 leaves), main leaves 3443, bytes 15124627
+   720s pass 5 target 115 root 110.7667 split 173 leaves 60 int 0 bounds 112.04..115.00
+  1020s   pass 5: jobs done 3 open 170 leaves 4399 nodes 4568 int 0 covers 0
+  1320s   pass 5: jobs done 13 open 164 leaves 13890 nodes 14053 int 0 covers 0
+  1620s   pass 5: jobs done 23 open 154 leaves 21893 nodes 22046 int 0 covers 0
+  1920s   pass 5: jobs done 44 open 133 leaves 28992 nodes 29124 int 0 covers 0
+  2179s pass 5 ended: target 115, leaves 37318 nodes 37317 int 0 open 0 new covers 0
+  2180s tree complete: L = 116
+  2218s certificate: cuts 2623, chain 4 (lemmas 2 with 2 leaves), main leaves 37318, bytes 119109556
+  2331s pass 6 target 116 root 110.7667 split 247 leaves 61 int 0 bounds 112.04..116.00
+  2631s   pass 6: jobs done 0 open 247 leaves 61 nodes 307 int 0 covers 0
+  2931s   pass 6: jobs done 4 open 286 leaves 6955 nodes 7246 int 3 covers 392
+  3231s   pass 6: jobs done 8 open 317 leaves 16753 nodes 17075 int 3 covers 392
+  3531s   pass 6: jobs done 12 open 351 leaves 26607 nodes 26965 int 4 covers 539
+  3831s   pass 6: jobs done 16 open 376 leaves 35759 nodes 36142 int 4 covers 539
+  4131s   pass 6: jobs done 20 open 400 leaves 45158 nodes 45565 int 4 covers 539
+  4204s pass 6 ended: target 116, leaves 50266 nodes 50696 int 7 open 417 new covers 916
+  4238s root 6.0 LP 110.7667 -> 110.7676 rows 7944 cols 381 modk 167 covers +0 local +1 (regions/none/cut [102 100   2], size 60) frac 196
+  4577s root 6.5 LP 110.8912 -> 110.9731 rows 7943 cols 381 modk 1364 covers +0 local +0 (regions/none/cut [98 98  0], size 60) frac 208
+  4825s root 6.8 LP 111.1987 -> 111.1993 rows 7939 cols 381 modk 173 covers +1 local +0 (regions/none/cut [95 95  0], size 60) frac 210
+  4946s pass 7 target 116 root 111.1993 split 250 leaves 61 int 0 bounds 112.30..115.92
+  5246s   pass 7: jobs done 0 open 250 leaves 61 nodes 310 int 0 covers 0
+  5546s   pass 7: jobs done 4 open 284 leaves 9136 nodes 9419 int 0 covers 0
+  5846s   pass 7: jobs done 8 open 326 leaves 18550 nodes 18875 int 0 covers 0
+  5940s pass 7 ended: target 116, leaves 27313 nodes 27676 int 0 open 364 new covers 0
+  5942s done L = 116
