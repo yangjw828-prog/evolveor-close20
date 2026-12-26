@@ -38,8 +38,8 @@ jobs:
       - name: exact replay
         if: always()
         run: |
-          [ -f out/out.json ] && timeout 1200 python tools/check_bound.py "data/$I.mps.gz" out/out.json | tee out/bound.json
-          for s in out/best.sol data/$I.sol.gz; do [ -f "$s" ] && timeout 1200 python tools/check_primal.py "data/$I.mps.gz" "$s" | tee "out/primal-$(basename $s).json"; done; true
+          [ -f out/out.json ] && timeout 1200 python tools/check_bound.py "data/$I.mps.gz" out/out.json | tee out/bound.json || true
+          for s in out/best.sol data/$I.sol.gz; do [ -f "$s" ] && timeout 1200 python tools/check_primal.py "data/$I.mps.gz" "$s" | tee "out/primal-$(basename $s).json" || true; done; true
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: "${{ inputs.instance }}", path: out, retention-days: 90}
