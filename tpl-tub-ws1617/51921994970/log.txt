@@ -1,0 +1,11 @@
+priced rows 15538 students 34
+  course 186 exact 12819.5743 mip 12819.5749 nodes 1 49s
+  course 152 exact 2068.0855 mip 2068.0855 nodes 25 7s
+  course 126 exact 2032.7125 mip 2032.7125 nodes 47 2s
+  course 134 exact 984.3208 mip 984.3209 nodes 25 12s
+  course 184 exact 12892.3600 mip 12892.3603 nodes 1 63s
+  course 180 exact 1666.3950 mip 1666.3978 nodes 425 7s
+exact bound (own arithmetic) 121043.671975
+certificate MB 1.098451
+ {"accepted": false, "error": "class of continuous columns b|195"}
+
