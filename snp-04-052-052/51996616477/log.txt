@@ -1,0 +1,185 @@
+SUP 989 lot 460 cont []
+SUP 990 lot 640 cont [('ID201', 640.0, 2.067802343517542, 704.0, [('ID203', 2.067802343517542), ('ID338350', 0.0)])]
+SUP 993 lot 620 cont [('ID498', 620.0, 2.806000548414886, 682.0, [('ID500', 2.806000548414886), ('ID338506', 0.0)])]
+SUP 994 lot 56 cont []
+SUP 995 lot 30 cont [('ID905', 30.0, 2.6495382161810994, 32.85000000000001, [('ID907', 2.6495382161810994), ('ID338611', 0.0)]), ('ID908', 30.0, 1.148950601927936, 32.7, [('ID910', 1.148950601927936), ('ID338612', 0.0)])]
+SUP 997 lot 620 cont [('ID1156', 620.0, 2.7697795033454895, 682.0, [('ID1158', 2.7697795033454895), ('ID338714', 0.0)])]
+SUP 998 lot 56 cont []
+SUP 999 lot 30 cont [('ID1555', 30.0, 2.388879672624171, 33.0, [('ID1557', 2.388879672624171), ('ID338818', 0.0)]), ('ID1562', 30.0, 1.3020833199843764, 32.400000000000006, [('ID1564', 1.3020833199843764), ('ID338822', 0.0)])]
+SUP 1001 lot 620 cont [('ID1804', 620.0, 2.393272178247571, 682.0, [('ID1806', 2.393272178247571), ('ID338922', 0.0)])]
+SUP 1002 lot 56 cont []
+SUP 1003 lot 30 cont []
+SUP 1005 lot 620 cont [('ID2466', 620.0, 2.28700677677989, 682.0, [('ID2468', 2.28700677677989), ('ID339130', 0.0)])]
+SUP 1006 lot 56 cont []
+SUP 1007 lot 30 cont [('ID2877', 30.0, 2.0097701214253902, 32.85000000000001, [('ID2879', 2.0097701214253902), ('ID339235', 0.0)]), ('ID2884', 30.0, 2.707945743575692, 32.550000000000004, [('ID2886', 2.707945743575692), ('ID339237', 0.0)])]
+supplier cuts 414
+line sets 1872 Counter({('G', 'L'): 1836, ('L',): 36})
+hull [12.0, 16.5] 1000.0 [125, 90] [2, 2] pts 5582 facets 23 5s
+hull [12.0, 16.5] 1000.0 [125, 90] [2, 2] pts 5582 facets 15 5s
+hull [12.0, 16.5] 520.0 [65, 47] [2, 2] pts 1486 facets 24 5s
+hull [12.0, 16.5] 520.0 [65, 47] [2, 2] pts 1486 facets 16 5s
+hull [9.6, 5.8500000000000005] 1000.0 [156, 256] [2, 2] pts 19827 facets 33 9s
+hull [9.6, 5.8500000000000005] 1000.0 [156, 256] [2, 2] pts 19827 facets 20 11s
+hull [9.6, 5.8500000000000005] 520.0 [81, 133] [2, 2] pts 5312 facets 30 11s
+hull [9.6, 5.8500000000000005] 520.0 [81, 133] [2, 2] pts 5312 facets 20 12s
+hull [15.399999999999999] 1000.0 [97] [2] pts 97 facets 6 12s
+hull [15.399999999999999] 1000.0 [97] [2] pts 97 facets 4 12s
+hull [15.399999999999999] 520.0 [50] [2] pts 50 facets 6 12s
+hull [15.399999999999999] 520.0 [50] [2] pts 50 facets 4 12s
+hull [18.0, 24.0] 1000.0 [83, 62] [2, 2] pts 2544 facets 20 12s
+hull [18.0, 24.0] 1000.0 [83, 62] [2, 2] pts 2544 facets 14 12s
+hull [18.0, 24.0] 520.0 [43, 32] [2, 2] pts 674 facets 18 12s
+hull [18.0, 24.0] 520.0 [43, 32] [2, 2] pts 674 facets 13 12s
+hull [13.600000000000001, 8.1] 1000.0 [110, 185] [2, 2] pts 10067 facets 24 14s
+hull [13.600000000000001, 8.1] 1000.0 [110, 185] [2, 2] pts 10067 facets 17 15s
+hull [13.600000000000001, 8.1] 520.0 [57, 96] [2, 2] pts 2687 facets 23 15s
+hull [13.600000000000001, 8.1] 520.0 [57, 96] [2, 2] pts 2687 facets 17 15s
+hull [20.9] 1000.0 [71] [2] pts 71 facets 6 15s
+hull [20.9] 1000.0 [71] [2] pts 71 facets 4 15s
+hull [20.9] 520.0 [37] [2] pts 37 facets 6 15s
+hull [20.9] 520.0 [37] [2] pts 37 facets 4 15s
+hull [24.0, 31.5] 1000.0 [62, 47] [2, 2] pts 1437 facets 26 15s
+hull [24.0, 31.5] 1000.0 [62, 47] [2, 2] pts 1437 facets 17 15s
+hull [24.0, 31.5] 520.0 [32, 24] [2, 2] pts 376 facets 20 15s
+hull [24.0, 31.5] 520.0 [32, 24] [2, 2] pts 376 facets 14 15s
+hull [17.6, 10.35] 1000.0 [85, 144] [2, 2] pts 6065 facets 29 16s
+hull [17.6, 10.35] 1000.0 [85, 144] [2, 2] pts 6065 facets 19 17s
+hull [17.6, 10.35] 520.0 [44, 75] [2, 2] pts 1613 facets 28 17s
+hull [17.6, 10.35] 520.0 [44, 75] [2, 2] pts 1613 facets 18 17s
+hull [26.400000000000006] 1000.0 [56] [2] pts 56 facets 6 17s
+hull [26.400000000000006] 1000.0 [56] [2] pts 56 facets 4 17s
+hull [26.400000000000006] 520.0 [29] [2] pts 29 facets 6 17s
+hull [26.400000000000006] 520.0 [29] [2] pts 29 facets 4 17s
+hull [30.0, 39.0] 1000.0 [50, 38] [2, 2] pts 922 facets 24 17s
+hull [30.0, 39.0] 1000.0 [50, 38] [2, 2] pts 922 facets 17 17s
+hull [30.0, 39.0] 520.0 [26, 20] [2, 2] pts 241 facets 21 17s
+hull [30.0, 39.0] 520.0 [26, 20] [2, 2] pts 241 facets 14 17s
+hull [21.6, 12.6] 1000.0 [69, 119] [2, 2] pts 4044 facets 21 18s
+hull [21.6, 12.6] 1000.0 [69, 119] [2, 2] pts 4044 facets 15 18s
+hull [21.6, 12.6] 520.0 [36, 61] [2, 2] pts 1072 facets 21 18s
+hull [21.6, 12.6] 520.0 [36, 61] [2, 2] pts 1072 facets 15 18s
+hull [31.900000000000006] 1000.0 [47] [2] pts 47 facets 6 18s
+hull [31.900000000000006] 1000.0 [47] [2] pts 47 facets 4 18s
+hull [31.900000000000006] 520.0 [24] [2] pts 24 facets 6 18s
+hull [31.900000000000006] 520.0 [24] [2] pts 24 facets 4 18s
+warehouse->plant lag {2: 700}
+core ready: supplier cuts 414, hull pool 33950, 18s
+Running HiGHS 1.16.1 (git hash: ae2dc9e): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+strengthened root LP 879843798.6121 rows added 3559
+chain 989 lp 0.0 mip 0.0 0.0
+chain 990 lp 4339349.985122681 mip 4339349.985122681 4339349.985122681
+chain 993 lp 49972034.00172293 mip 49972034.00172293 49972034.00172293
+chain 994 lp 0.0 mip 0.0 0.0
+chain lemma 995 lp 2395466.454 value 2695466.300 tree nodes 5
+chain 997 lp 47726329.20742035 mip 47726329.20742035 47726329.20742035
+chain 998 lp 0.0 mip 0.0 0.0
+chain lemma 999 lp 2072888.978 value 2372888.800 tree nodes 5
+chain 1001 lp 24382875.0513494 mip 24382875.0513494 24382875.0513494
+chain 1002 lp 0.0 mip 0.0 0.0
+chain 1003 lp 0.0 mip 0.0 0.0
+chain 1005 lp 17794420.160353184 mip 17794420.160353184 17794420.160353184
+chain 1006 lp 0.0 mip 0.0 0.0
+chain 1007 lp 2153147.5950032473 mip 2153147.595003247 2153147.5950032473
+usage cuts: LP 880443768.28 -> 880495785.56, kept 7 of 26 ['U1008,5,24', 'U1008,7,24', 'U1008,8,24', 'U1009,2,117/2', 'U1009,10,3/2', 'U1009,12,3/2', 'U1020,2,11']
+cut round 0: demand 359 usage 0 hull 10 LP 880568529.3049
+cut round 1: demand 63 usage 0 hull 5 LP 880568532.7991
+cut round 2: demand 9 usage 0 hull 1 LP 880568532.7991
+cut loop: LP 880495785.56 -> 880568532.80, kept 216 of 447 {'M': 207, 'H': 9}
+late cuts loaded 14
+agg stats {'lag2': 328, 'demands': 9861, 'd>cap': 3885, 'd>2cap': 0, 'overlap demands': 9861, 'lag0': 321, 'lag1': 321} groups 0 individual 9861 dropped volume rows 52 model 70939 cols 57469 rows 196622 nnz
+engine ready: ext rows 6572 exprs 2774 DA digits 18 DB digits 17 open columns 8606
+root 880575236.6765294 gap 70677.30139350331 101s
+block 0 2.0,2.1,2.4: ints 1552 LP 10115x11166 root ok -0.000 best solution pays 13926.64
+batches 3120 finished week - component week {0: 3120} without component row 0
+line blocks 1872 per plant week Counter({9: 208}) [(4,), (4,), (4,), (0, 1), (0, 1), (0, 1), (2, 3), (2, 3), (2, 3)]
+blocks ready 9948 block columns
+block 0 13s nodes 1 open 2 cuts 3 {'M': 1, 'D': 1, 'H': 1} cut lift/node 1.7 gain 249.13 of 13926.64
+block 0 23s nodes 2 open 2 cuts 9 {'M': 3, 'D': 1, 'H': 5} cut lift/node 0.8 gain 249.13 of 13926.64
+block 0 23s nodes 3 open 2 cuts 9 {'M': 3, 'D': 1, 'H': 5} cut lift/node 0.6 gain 485.70 of 13926.64
+block 0 41s nodes 4 open 2 cuts 9 {'M': 3, 'D': 1, 'H': 5} cut lift/node 0.4 gain 582.51 of 13926.64
+block 0 42s nodes 5 open 3 cuts 9 {'M': 3, 'D': 1, 'H': 5} cut lift/node 0.3 gain 582.51 of 13926.64
+block 0 43s nodes 6 open 4 cuts 9 {'M': 3, 'D': 1, 'H': 5} cut lift/node 0.3 gain 582.51 of 13926.64
+block 0 44s nodes 7 open 5 cuts 9 {'M': 3, 'D': 1, 'H': 5} cut lift/node 0.2 gain 587.88 of 13926.64
+block 0 54s nodes 8 open 6 cuts 9 {'M': 3, 'D': 1, 'H': 5} cut lift/node 0.2 gain 587.88 of 13926.64
+block 0 357s nodes 293 open 278 cuts 44 {'M': 8, 'D': 10, 'H': 26} cut lift/node 1.0 gain 4512.59 of 13926.64
+block 0 leaf HighsModelStatus.kUnknown 4572.304611608386
+block 0 leaf HighsModelStatus.kSolveError 4649.113139972091
+block 0 657s nodes 630 open 595 cuts 66 {'M': 10, 'D': 25, 'H': 31} cut lift/node 1.2 gain 4572.30 of 13926.64
+block 0 leaf HighsModelStatus.kUnknown 4665.789577290416
+block 0 leaf HighsModelStatus.kUnknown 4710.179770678282
+block 0 957s nodes 943 open 878 cuts 87 {'M': 12, 'D': 40, 'H': 35} cut lift/node 3.4 gain 4572.30 of 13926.64
+block 0 1258s nodes 1236 open 1089 cuts 115 {'M': 13, 'D': 56, 'H': 46} cut lift/node 5.2 gain 4572.30 of 13926.64
+block 0 leaf HighsModelStatus.kUnknown 4899.397412538528
+block 0 1561s nodes 1508 open 1309 cuts 137 {'M': 17, 'D': 71, 'H': 49} cut lift/node 5.1 gain 4572.30 of 13926.64
+block 0 leaf HighsModelStatus.kUnknown 4966.900377333164
+block 0 leaf HighsModelStatus.kSolveError 5019.741105869412
+block 0 leaf HighsModelStatus.kUnknown 5026.459020793438
+block 0 leaf HighsModelStatus.kUnknown 5030.493048146367
+block 0 leaf HighsModelStatus.kUnknown 5044.00883294642
+block 0 1861s nodes 1774 open 1530 cuts 159 {'M': 20, 'D': 86, 'H': 52, 'V': 1} cut lift/node 4.6 gain 4572.30 of 13926.64
+block 0 leaf HighsModelStatus.kUnknown 5060.9525442272425
+block 0 leaf HighsModelStatus.kUnknown 5066.218826413155
+block 0 leaf HighsModelStatus.kUnknown 5098.885783746839
+block 0 leaf HighsModelStatus.kUnknown 5108.435545116663
+block 0 2162s nodes 2011 open 1703 cuts 178 {'M': 24, 'D': 99, 'H': 54, 'V': 1} cut lift/node 4.5 gain 4572.30 of 13926.64
+block 0 leaf HighsModelStatus.kUnknown 5117.975731447339
+block 0 leaf HighsModelStatus.kUnknown 5133.2172986269
+block 0 leaf HighsModelStatus.kUnknown 5162.204660788178
+block 0 2463s nodes 2240 open 1878 cuts 194 {'M': 26, 'D': 111, 'H': 56, 'V': 1} cut lift/node 4.5 gain 4572.30 of 13926.64
+block 0 leaf HighsModelStatus.kUnknown 5197.531698808074
+block 0 2763s nodes 2457 open 2041 cuts 207 {'M': 28, 'D': 121, 'H': 57, 'V': 1} cut lift/node 4.6 gain 4572.30 of 13926.64
+block 0 leaf HighsModelStatus.kUnknown 5176.144281342626
+block 0 leaf HighsModelStatus.kUnknown 5219.0883349478245
+block 0 leaf HighsModelStatus.kSolveError 5221.162640035152
+block 0 leaf HighsModelStatus.kUnknown 5230.591872394085
+block 0 3069s nodes 2688 open 2183 cuts 224 {'M': 30, 'D': 135, 'H': 58, 'V': 1} cut lift/node 5.0 gain 4572.30 of 13926.64
+block 0 leaf HighsModelStatus.kUnknown 5268.180676534772
+block 0 3369s nodes 2887 open 2290 cuts 245 {'M': 35, 'D': 149, 'H': 60, 'V': 1} cut lift/node 4.9 gain 4572.30 of 13926.64
+block 0 leaf HighsModelStatus.kNotset 5317.065543144941
+block 0 3670s nodes 3108 open 2428 cuts 258 {'M': 35, 'D': 161, 'H': 61, 'V': 1} cut lift/node 5.1 gain 4572.30 of 13926.64
+block 0 leaf HighsModelStatus.kUnknown 5330.63918954134
+block 0 leaf HighsModelStatus.kUnknown 5346.928677290678
+block 0 leaf HighsModelStatus.kUnknown 5354.208039775491
+block 0 3971s nodes 3322 open 2546 cuts 274 {'M': 40, 'D': 169, 'H': 64, 'V': 1} cut lift/node 5.1 gain 4572.30 of 13926.64
+block 0 leaf HighsModelStatus.kUnknown 5359.5163320451975
+block 0 leaf HighsModelStatus.kUnknown 5361.502943113446
+block 0 leaf HighsModelStatus.kUnknown 5369.944586336613
+block 0 leaf HighsModelStatus.kUnknown 5372.804008513689
+block 0 leaf HighsModelStatus.kUnknown 5375.437353655696
+block 0 leaf HighsModelStatus.kUnknown 5375.6860238313675
+block 0 leaf HighsModelStatus.kUnknown 5378.313854798675
+block 0 4271s nodes 3528 open 2671 cuts 298 {'M': 43, 'D': 182, 'H': 72, 'V': 1} cut lift/node 5.0 gain 4572.30 of 13926.64
+block 0 leaf HighsModelStatus.kUnknown 5384.33615013957
+block 0 leaf HighsModelStatus.kSolveError 5386.114084035158
+block 0 leaf HighsModelStatus.kUnknown 5391.2617524415255
+block 0 4572s nodes 3759 open 2838 cuts 317 {'M': 46, 'D': 195, 'H': 75, 'V': 1} cut lift/node 5.2 gain 4572.30 of 13926.64
+block 0 leaf HighsModelStatus.kUnknown 5411.921913012862
+block 0 leaf HighsModelStatus.kUnknown 5413.481430485845
+block 0 leaf HighsModelStatus.kUnknown 5418.2185389995575
+block 0 leaf HighsModelStatus.kUnknown 5422.485397294164
+block 0 4875s nodes 3971 open 2972 cuts 330 {'M': 48, 'D': 206, 'H': 75, 'V': 1} cut lift/node 5.1 gain 4572.30 of 13926.64
+block 0 leaf HighsModelStatus.kSolveError 5441.547650054097
+block 0 leaf HighsModelStatus.kUnknown 5442.7591256946325
+block 0 leaf HighsModelStatus.kUnknown 5443.7248073369265
+block 0 leaf HighsModelStatus.kUnknown 5444.069526836276
+block 0 leaf HighsModelStatus.kUnknown 5448.08307184279
+block 0 5176s nodes 4142 open 3081 cuts 347 {'M': 53, 'D': 217, 'H': 76, 'V': 1} cut lift/node 5.2 gain 4572.30 of 13926.64
+block 0 leaf HighsModelStatus.kUnknown 5456.372661828995
+block 0 leaf HighsModelStatus.kUnknown 5469.088858425617
+block 0 leaf HighsModelStatus.kUnknown 5469.897246003151
+block 0 leaf HighsModelStatus.kUnknown 5471.6827542334795
+block 0 5477s nodes 4327 open 3201 cuts 365 {'M': 57, 'D': 229, 'H': 78, 'V': 1} cut lift/node 5.4 gain 4572.30 of 13926.64
+block 0 leaf HighsModelStatus.kUnknown 5487.29849486053
+block 0 leaf HighsModelStatus.kUnknown 5488.940910771489
+block 0 leaf HighsModelStatus.kUnknown 5492.155536398292
+block 0 5778s nodes 4521 open 3325 cuts 376 {'M': 59, 'D': 238, 'H': 78, 'V': 1} cut lift/node 5.3 gain 4572.30 of 13926.64
+block 0 leaf HighsModelStatus.kUnknown 5511.355521708727
+block 0 6081s nodes 4704 open 3444 cuts 391 {'M': 61, 'D': 251, 'H': 78, 'V': 1} cut lift/node 5.3 gain 4572.30 of 13926.64
+block 0 leaf HighsModelStatus.kUnknown 5527.795248106122
+block 0 leaf HighsModelStatus.kUnknown 5527.105406105518
+block 0 leaf HighsModelStatus.kUnknown 5539.651587769389
+block 0 leaf HighsModelStatus.kUnknown 5540.777612701058
+block 0 leaf HighsModelStatus.kUnknown 5541.350060150027
+BLOCK 0 2.0,2.1,2.4 nodes 4855 total 9583 open 3525 leaves 59 cuts 400 gain 4572.305 of 13926.640  6320s [('W49', 648), ('C5', 577), ('C3', 388), ('C6', 270), ('W4', 242), ('I:S1', 208), ('W8', 208), ('C4', 201), ('C48', 182), ('W6', 166), ('W7', 160), ('C2', 147), ('W5', 112), ('C8', 104), ('C46', 95), ('C49', 86)]
+BOUND 880579808.9811 gap 66105.0 after blocks [0]
