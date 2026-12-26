@@ -53,11 +53,16 @@ class Comps:
     def ev(s, c, ub, which=None, th=0):
         """c: costs over all columns of C (x, a, c used).  Returns values, picks (column of x per item or -1), exact flags"""
         w = np.arange(s.nc, dtype=np.int32) if which is None else np.ascontiguousarray(which, np.int32); val = np.zeros(len(w)); pick = -2 * np.ones(len(s.sv)); ex = np.zeros(len(w), np.int32); c = np.ascontiguousarray(c, float); ub = np.ascontiguousarray(ub, float); d = lambda z: z.ctypes.data_as(ct.POINTER(ct.c_double)); p = lambda z: z.ctypes.data_as(ct.POINTER(ct.c_int))
-        s.L.eval(d(c), d(ub), len(w), p(w), d(val), d(pick), p(ex), ct.c_long(s.lim), th or os.cpu_count()); pick = pick.astype(int); bad = np.flatnonzero(ex == 0); s.nbad = len(bad)
+        s.calls = getattr(s, 'calls', 0) + 1; h = getattr(s, 'hard', np.zeros(s.nc, bool)); h = np.zeros(s.nc, bool) if s.calls % 25 == 0 else h; g = np.flatnonzero(~h[w]); w1 = np.ascontiguousarray(w[g], np.int32); v1 = np.zeros(len(g)); e1 = np.zeros(len(g), np.int32)      # components that needed the integer program before go there directly
+        s.L.eval(d(c), d(ub), len(g), p(w1), d(v1), d(pick), p(e1), ct.c_long(s.lim), th or os.cpu_count()); val[:] = -np.inf; val[g] = v1; ex[g] = e1; pick = pick.astype(int); bad = np.flatnonzero(ex == 0); s.nbad = len(bad); s.hard = h.copy(); s.hard[w[bad]] = True
         for i, (v, pk, e) in zip(bad, s.pool.map(lambda i: s.exact(int(w[i]), c, ub), bad)):
             if v > val[i]: val[i] = v
             if e: ex[i] = 1; it = s.citems[int(w[i])]; pick[it] = pk
         return val, pick, ex
+    def excess(s, c, ub, val, room, which=None, lim=None):
+        """extra cost over val (component minima, or lower bounds) of the best schedule using each column (x or a); inf if above room"""
+        w = np.arange(s.nc, dtype=np.int32) if which is None else np.ascontiguousarray(which, np.int32); out = np.full(s.C.n, 1e18); ok = np.zeros(len(w), np.int32); c = np.ascontiguousarray(c, float); ub = np.ascontiguousarray(ub, float); val = np.ascontiguousarray(val, float); d = lambda z: z.ctypes.data_as(ct.POINTER(ct.c_double)); p = lambda z: z.ctypes.data_as(ct.POINTER(ct.c_int))
+        s.L.excess(d(c), d(ub), len(w), p(w), d(val), ct.c_double(room), d(out), p(ok), ct.c_long(lim or s.lim), os.cpu_count()); out[out > 1e17] = np.inf; return out, ok
     def exact(s, k, c, ub):
         """component k as an integer program (used when the search exceeds its limit)"""
         C = s.C

@@ -22,7 +22,7 @@ class Data:
             if n[0] == 'gm': g.setdefault(n[1], set()).add(si[n[2]])
             elif n[0] == 'gall': g.setdefault(n[1], set())
         s.g = {k: sorted(q) for k, q in g.items()}; assert all(len(q) in (1, 2, 3) for q in s.g.values()) and sum(map(len, s.g.values())) == len({q for m in s.g.values() for q in m}); s.g = s.g if groups else {}; L = [[(k, m) for k, m in s.g.items() if len(m) == z] for z in (1, 2, 3)]
-        s.gid = [[pos[C.cid['c', k]] for k, _ in l] for l in L]; s.solo, s.two, s.three = [np.array([m for _, m in l], int).reshape(-1, z + 1) for z, l in enumerate(L)]; s.solo = s.solo.ravel(); used = {q for l in L[1:] for _, m in l for q in m}; s.one = np.array([i for i in range(len(s.st)) if i not in used], int)
+        s.gid = [np.array([pos[C.cid['c', k]] for k, _ in l], int) for l in L]; s.solo, s.two, s.three = [np.array([m for _, m in l], int).reshape(-1, z + 1) for z, l in enumerate(L)]; s.solo = s.solo.ravel(); used = {q for l in L[1:] for _, m in l for q in m}; s.one = np.array([i for i in range(len(s.st)) if i not in used], int)
         s.ts = sorted({t for P in s.P for t in C.slots[P]}); ti = {t: i for i, t in enumerate(s.ts)}; s.PT = np.zeros((nP, len(s.ts)))
         for P in s.P:
             for t in C.slots[P]: s.PT[pi[P], ti[t]] = 1
@@ -50,17 +50,17 @@ class FastCourse:
         assert (s.wu <= 1).all(); s.x1 = np.argwhere(np.where(D.X >= 0, lb[D.X] > 0, False)); s.a0 = lb[D.ka] > 0; s.bad = bool((s.n0 > s.n1).any()); b = s.leaves[0] if hasattr(s, 'leaves') and s.leaves else None; s.leaves = [Leaf(s.n0, s.n1, b.mu if b else np.zeros(len(D.ts)), b.nu if b else np.zeros(len(D.P)))]
     # --- one evaluation at fixed prices
     def split(s, c, mu, nu, op):
-        D = s.D; Q = np.where(s.xok & op, c[D.X], BIG) + (D.PT @ mu - nu); a = np.where(s.aok, c[D.ka], BIG); a[D.solo] += 2
+        D = s.D; Q = np.where(s.xok & op, c[D.X], BIG) + (D.PT @ mu - nu); a = np.where(s.aok, c[D.ka], BIG); a[D.solo] += c[D.gid[0]]
         for i, p in s.x1: q = Q[i, p]; Q[i] = BIG; Q[i, p] = q; a[i] = BIG
         a[s.a0] -= 0; return Q, a
     def students(s, c, mu, nu, op):
         D = s.D; Q, a = s.split(c, mu, nu, op); m = Q.argmin(1); r = np.arange(len(m)); mv = Q[r, m]; ch = np.where(a < mv, -1, m); mv = np.minimum(a, mv); tot = mv[D.one].sum()
         if len(D.two):
-            i, k = D.two.T; Z = Q[i] + Q[k]; p = Z.argmin(1); same = Z[np.arange(len(p)), p]; dif = mv[i] + mv[k] + 2; z = same <= dif; tot += np.where(z, same, dif).sum(); ch[i[z]] = p[z]; ch[k[z]] = p[z]
+            i, k = D.two.T; Z = Q[i] + Q[k]; p = Z.argmin(1); same = Z[np.arange(len(p)), p]; dif = mv[i] + mv[k] + c[D.gid[1]]; z = same <= dif; tot += np.where(z, same, dif).sum(); ch[i[z]] = p[z]; ch[k[z]] = p[z]
         if len(D.three):
-            n = len(D.three); r = np.arange(n); I = D.three.T; A = Q[I[0]] + Q[I[1]] + Q[I[2]]; p = A.argmin(1); base = np.stack([ch[q] for q in I], 1); V = [A[r, p], mv[I[0]] + mv[I[1]] + mv[I[2]] + 4]; B = [np.stack([p, p, p], 1), base]
+            n = len(D.three); r = np.arange(n); g3 = c[D.gid[2]]; I = D.three.T; A = Q[I[0]] + Q[I[1]] + Q[I[2]]; p = A.argmin(1); base = np.stack([ch[q] for q in I], 1); V = [A[r, p], mv[I[0]] + mv[I[1]] + mv[I[2]] + 2 * g3]; B = [np.stack([p, p, p], 1), base]
             for f in range(3):
-                j, k = [q for q in range(3) if q != f]; Z = Q[I[j]] + Q[I[k]]; p = Z.argmin(1); b = base.copy(); b[:, j] = p; b[:, k] = p; V.append(Z[r, p] + mv[I[f]] + 2); B.append(b); b = base.copy(); b[:, f] = -1; V.append(a[I[f]] + mv[I[j]] + mv[I[k]] + 2); B.append(b)
+                j, k = [q for q in range(3) if q != f]; Z = Q[I[j]] + Q[I[k]]; p = Z.argmin(1); b = base.copy(); b[:, j] = p; b[:, k] = p; V.append(Z[r, p] + mv[I[f]] + g3); B.append(b); b = base.copy(); b[:, f] = -1; V.append(a[I[f]] + mv[I[j]] + mv[I[k]] + g3); B.append(b)
             V = np.stack(V, 1); e = V.argmin(1); tot += V[r, e].sum(); b = np.stack(B, 1)[r, e]
             for f in range(3): ch[I[f]] = b[:, f]
         return float(tot), ch
