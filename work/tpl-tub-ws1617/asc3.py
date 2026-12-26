@@ -12,6 +12,16 @@ class JointBlock:
         for z in res:
             if not any(np.abs(z - q).max() < 1e-6 for q in s.pts[-12:]): s.pts.append(z)
         s.pts = s.pts[-40:]; s.gap = o - b; return b, [(float(c @ z), z) for z in res]
+    def sides(s, c, L):
+        pos = {j: i for i, j in enumerate(s.J)}; out = {}
+        for j, q in L:
+            r = []
+            for lo, hi in ((s.lb[pos[j]], q), (q + 1, s.ub[pos[j]])):
+                l, u = s.lb.copy(), s.ub.copy(); l[pos[j]] = lo; u[pos[j]] = hi
+                if hi == 0: u[s.B.lk[s.B.lk[:, 1] == pos[j], 0]] = 0
+                r.append(s.B.lp(c, l, u)[0])
+            out[j, q] = tuple(r)
+        return out
     def rc(s, c): r = s.B.lp(c, s.lb, s.ub); q = np.array(r[2]); q[s.B.typ == 'a'] = np.maximum(q[s.B.typ == 'a'], 0); return q
 def single(C, v, lb, ub, fmin):
     """fixed tutorial counts or many columns: price oracle; otherwise the LP oracle"""
@@ -42,6 +52,24 @@ def nrange(C, v, c, lb, ub, room, fmin):
             K.L0[ip[i]] = a; K.U0[ip[i]] = b
             if b == 0: u0[B.lk[B.lk[:, 1] == i, 0]] = 0
     return out
+def sides(C, v, K, c, L, lb, ub):
+    """bounds of course v with one count on either side of q, at costs c"""
+    J = C.cols[v]; pos = {j: i for i, j in enumerate(J)}; out = {}
+    if isinstance(K, fast.FastCourse):
+        pi = {i: p for p, i in enumerate(K.D.kn)}; b = K.leaves[0]
+        for j, q in L:
+            r = []; p = pi[pos[j]]
+            for lo, hi in ((K.n0[p], q), (q + 1, K.n1[p])): n0, n1 = K.n0.copy(), K.n1.copy(); n0[p] = lo; n1[p] = hi; l = fast.Leaf(n0, n1, b.mu, b.nu, .5); K.leaf(c, l, tol=.02, itmax=150); r.append(l.val)
+            out[j, q] = tuple(r)
+        return out
+    for j, q in L:
+        r = []
+        for lo, hi in ((lb[j], q), (q + 1, ub[j])):
+            l, u = lb[J].copy(), ub[J].copy(); l[pos[j]] = lo; u[pos[j]] = hi
+            if hi == 0: u[K.B.lk[K.B.lk[:, 1] == pos[j], 0]] = 0
+            r.append(K.B.lp(c, l, u)[0])
+        out[j, q] = tuple(r)
+    return out
 def worker(conn, C, bl, lb, ub, tl, tol, fmin):
     try:
         D = {k: single(C, V[0], lb, ub, fmin) if len(V) == 1 else JointBlock(C, V, lb, ub, tl, tol) for k, V in bl}; H = {}; last = {}; VV = dict(bl)
@@ -61,6 +89,10 @@ def worker(conn, C, bl, lb, ub, tl, tol, fmin):
             elif k == 'nr':          # {block: (course costs over C, room)} -> ranges
                 out = {}
                 for b, (c, room) in z.items(): out.update(nrange(C, VV[b][0], c, lb, ub, room, fmin))
+                conn.send(out)
+            elif k == 'sb':          # {block: (costs, [(column, q)])} -> {(column, q): (bound for count <= q, bound for count >= q + 1)}
+                out = {}
+                for b, (c, L) in z.items(): out.update(D[b].sides(c, L) if isinstance(D[b], JointBlock) else sides(C, VV[b][0], D[b], c, L, lb, ub))
                 conn.send(out)
             elif k == 'box':         # new bounds for all blocks
                 lb, ub = z; [h.setub(ub) for h in H.values()]
