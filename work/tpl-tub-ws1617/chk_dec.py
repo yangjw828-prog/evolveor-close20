@@ -56,11 +56,10 @@ class Model:
                 if q: fam['|'.join((k,) + q.groups())].append(i); break
             else: s.names['room|' + nm] = i
         s.fam = fam; s.lb = {c: sum(lb[j] for j in M) for c, M in s.mem.items()}; s.ub = {c: None if any(ub[j] is None for j in M) else sum(ub[j] for j in M) for c, M in s.mem.items()}
-        for nm, i in zip(m.rname, range(len(rows))):                # sum over a whole class <= hi
-            r = rows[i]
-            if r and m.hi[i] is not None and nm.startswith('Max_number') and all(a == 1 for _, a in r):
-                c = s.cls[r[0][0]]
-                if sorted(j for j, _ in r) == sorted(s.mem[c]): s.ub[c] = min(s.ub[c], I(m.hi[i]))
+        for i, r in enumerate(rows):                # a class lying completely in a row  sum <= hi  with unit coefficients
+            if len(r) > 1 and m.hi[i] is not None and all(a == 1 for _, a in r):
+                for c, k in collections.Counter(s.cls[j] for j, _ in r).items():
+                    if k == len(s.mem[c]) and k > 1: s.ub[c] = min(s.ub[c], I(m.hi[i]))
         s.cache = {}; s.members = dd(set); s.opts = dd(set)
         for k in fam:
             if k.startswith('grp|'): _, g, st, P = k.split('|'); s.members[g].add(st)
@@ -159,7 +158,7 @@ class Proof:
         s.J = {v: np.flatnonzero(s.blk == v) for v in s.vs}; sj = dd(list)
         for j, c in enumerate(s.cols):
             if c[0] in 'xa': sj[c.split('|')[1]].append(j)
-        s.SJ = {k: np.array(q) for k, q in sj.items()}; s.leaves = s.nodes = s.rounds = 0; s.cut = cert['cutoff']; s.worst = None
+        s.SJ = {k: np.array(q) for k, q in sj.items()}; s.leaves = s.nodes = s.rounds = 0; s.cut = cert['cutoff']; s.last = None
         s.absA = abs(s.A)
     def comb(s, ids, y):
         """multipliers -> (sum y*side, A'y) in exact integers"""
@@ -202,6 +201,7 @@ class Proof:
                 need(str(v) in R['trees'], 'missing course', v); val[v] = s.tree(v, R['trees'][str(v)], rc, lb, ub, -LIM)[0]
                 if val[v] is None: return None
             L = tot + stu + sum(val.values()); best = max(best, L)
+            if s.rounds == 1: s.last = {str(v): round(val[v] / S, 3) for v in s.vs}
             if L > T: return None
             for v in s.vs:
                 _, l, u = s.tree(v, R['trees'][str(v)], rc, lb, ub, T - (L - val[v])); J = s.J[v]; box[v] = (np.maximum(lb[J], l), np.minimum(ub[J], u))
@@ -232,4 +232,4 @@ if __name__ == '__main__':
     # raw bound: optimum >= min(cutoff + 1, b) since the objective of some optimal point is an integer
     from fractions import Fraction as F
     raw = F(T + 1) if b is None else min(F(b, S), F(T + 1)); L = -((-raw.numerator) // raw.denominator)
-    print(json.dumps({'accepted': True, 'model_sha256': M.m.sha256, 'cutoff': T, 'closed': b is None, 'raw_bound': str(raw), 'raw_float': float(raw), 'lattice': lat, 'integer_bound': L, 'nodes': P.nodes, 'rounds': P.rounds, 'leaves': P.leaves, 'rows used': len(cert['rows'])}, indent=1))
+    print(json.dumps({'accepted': True, 'model_sha256': M.m.sha256, 'cutoff': T, 'closed': b is None, 'raw_bound': str(raw), 'raw_float': float(raw), 'lattice': lat, 'integer_bound': L, 'nodes': P.nodes, 'rounds': P.rounds, 'leaves': P.leaves, 'rows used': len(cert['rows']), 'course bounds': P.last}, indent=1))
