@@ -1,0 +1,19 @@
+    63s start phi 121016.3769 upper 121016.3946 atoms 309 slowest [(51.8, 184), (26.2, 186), (21.0, 135), (17.7, 134), (17.2, 166), (10.6, 209), (9.2, 161), (8.7, 176)]
+   116s it 1 phi 120994.545 best 121016.377 model 121045.794 null t 0.02 atoms 309 +215 fista 75 gap 1.4 master 0s eval 53s dy 31.6
+   170s it 2 phi 121000.454 best 121016.377 model 121032.787 null t 0.012 atoms 524 +207 fista 100 gap 0.646 master 0s eval 54s dy 30
+   218s it 3 phi 121008.603 best 121016.377 model 121023.760 null t 0.0072 atoms 731 +199 fista 125 gap 0.261 master 0s eval 48s dy 16.8
+   267s it 4 phi 121012.475 best 121016.377 model 121019.465 null t 0.00432 atoms 930 +199 fista 125 gap 0.138 master 0s eval 48s dy 8.81
+   316s it 5 phi 121014.922 best 121016.377 model 121017.651 null t 0.002592 atoms 1129 +206 fista 150 gap 0.0523 master 0s eval 49s dy 4.08
+   376s it 6 phi 121015.589 best 121016.377 model 121017.000 null t 0.001555 atoms 1335 +210 fista 175 gap 0.0241 master 0s eval 59s dy 2.09
+   426s it 7 phi 121015.978 best 121016.377 model 121016.704 null t 0.0009331 atoms 1545 +196 fista 200 gap 0.015 master 1s eval 50s dy 1.09
+   477s it 8 phi 121016.172 best 121016.377 model 121016.565 null t 0.0005599 atoms 1741 +198 fista 200 gap 0.00873 master 1s eval 50s dy 0.607
+   524s it 9 phi 121016.269 best 121016.377 model 121016.494 null t 0.0003359 atoms 1939 +208 fista 200 gap 0.00565 master 1s eval 47s dy 0.354
+   574s it 10 phi 121016.256 best 121016.377 model 121016.453 null t 0.0002016 atoms 2147 +211 fista 175 gap 0.0036 master 1s eval 48s dy 0.216
+   621s it 11 phi 121016.245 best 121016.377 model 121016.427 null t 0.0001209 atoms 2358 +244 fista 150 gap 0.00243 master 1s eval 47s dy 0.128
+   678s it 12 phi 121016.307 best 121016.377 model 121016.413 null t 7.256e-05 atoms 2602 +205 fista 125 gap 0.00171 master 0s eval 56s dy 0.0752
+   733s it 13 phi 121016.337 best 121016.377 model 121016.404 null t 4.354e-05 atoms 2807 +216 fista 100 gap 0.00135 master 0s eval 55s dy 0.0427
+   792s it 14 phi 121016.372 best 121016.377 model 121016.400 null t 2.612e-05 atoms 3023 +223 fista 75 gap 0.00134 master 0s eval 58s dy 0.0254
+   847s it 15 phi 121016.373 best 121016.377 model 121016.398 null t 2.22e-05 atoms 3246 +216 fista 50 gap 0.00179 master 0s eval 55s dy 0.0214
+   901s it 16 phi 121016.283 best 121016.377 model 121016.396 null t 1.887e-05 atoms 3462 +215 fista 75 gap 0.000966 master 0s eval 53s dy 0.0181
+   901s converged
+   901s BEST 121016.37692702931
