@@ -133,7 +133,7 @@ class Blocks:
                 if x['nmax'] is not None: room[w, z] = math.floor(x['J0'] + r['lot'] * x['nmax']) - us
         P = lambda a: a.ctypes.data_as(ctypes.c_void_p); I32 = lambda x: np.ascontiguousarray(np.array(x, np.int32)); I64 = lambda x: np.ascontiguousarray(np.array(x, np.int64)); arr = [I32(R), I32(wk), I32(kind), I32(off), I32(np.concatenate(da)), I32(np.concatenate(db)), I64(np.concatenate(cost))]
         rest = [I64(s), I64([int(r['lot']) for r in raws]), I64(base), I64(coef), I64(phi), I64(room), I64(lo), I64(hi)]; path = np.zeros(len(kind), np.int32); leave = np.zeros(1, np.int64); wm = np.zeros(T, np.int64); fd = np.zeros(3, np.int64)
-        g = lib().solve(T, *map(P, arr), nr, *map(P, rest), ctypes.c_int64(int(cap)), int(back), P(path), P(leave), P(wm), P(fd)); X = {}
+        g = lib().solve(T, *map(P, arr), nr, *map(P, rest), ctypes.c_int64(int(cap)), int(back), P(path), P(leave), P(wm), P(fd), None); X = {}
         if back and g < BIG:
             for (q, pts), i in zip(stages, path):
                 for j, x in zip(q['ints'], pts): X[j] = int(x[i])

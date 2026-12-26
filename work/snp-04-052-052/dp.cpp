@@ -16,7 +16,7 @@ extern "C" {
 // lo/hi[w*3+k]: bounds on the deviation of cumulative x_k at the end of week w
 L solve(int T, const int* R, const int* wk, const int* kind, const int* off, const int* da, const int* db, const L* cost,
         int nr, const L* s, const L* lot, const L* base, const L* coef, const L* phi, const L* room, const L* lo, const L* hi,
-        L cap, int back, int* path, L* leave, L* weekmin, L* final_dev) {
+        L cap, int back, int* path, L* leave, L* weekmin, L* final_dev, const L* dc) {
   int n0 = 2*R[0]+1, n1 = 2*R[1]+1, n2 = 2*R[2]+1; size_t N = (size_t)n0*n1*n2;
   std::vector<L> A(N, INF), B(N), rm((size_t)n0*n1); auto id = [&](int i,int j,int k){ return ((size_t)i*n1+j)*n2+k; };
   A[id(R[0],R[1],R[2])] = 0; *leave = INF; int S = wk[T];
@@ -47,7 +47,8 @@ L solve(int T, const int* R, const int* wk, const int* kind, const int* off, con
     L wm = INF;
     for (int i = 0; i < n0; i++) for (int j = 0; j < n1; j++) for (int k = 0; k < n2; k++) {
       L& v = A[id(i,j,k)]; if (v >= INF) continue; L x[3] = {i-R[0], j-R[1], k-R[2]};
-      bool ok = true; for (int q = 0; q < 3; q++) if (x[q] < lo[w*3+q] || x[q] > hi[w*3+q]) ok = false;
+      bool ok = true; if (dc) { const L* z = dc + (size_t)w*(n0+n1+n2); v += z[i] + z[n0+j] + z[n0+n1+k]; }
+      for (int q = 0; q < 3; q++) if (x[q] < lo[w*3+q] || x[q] > hi[w*3+q]) ok = false;
       if (ok) for (int r = 0; r < nr; r++) { L u = coef[r*3]*x[0]+coef[r*3+1]*x[1]+coef[r*3+2]*x[2]; if (u > room[w*nr+r]) { ok = false; break; }
         L sc = s[w*nr+r]; if (!sc) continue; L m = (base[w*nr+r]-u) % lot[r]; if (m < 0) m += lot[r];
         v += sc*m + (L)(((__int128)sc*phi[w*nr+r])/1000000); }
