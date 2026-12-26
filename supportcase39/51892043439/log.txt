@@ -1,0 +1,273 @@
+LP -1036773.2306985414 incumbent -1036533.0912269247
+16 windows core [10, 12, 10, 2, 11, 8, 12, 8, 10, 9, 6, 2, 7, 11, 6, 7] ext [4, 3, 7, 0, 2, 3, 6, 1, 3, 6, 1, 2, 1, 2, 3, 1]
+windows 18 rest -351652.796 UB -1036533.091227 T -1036534.091227 domain 261120
+(107,1611) (102,1631) (111,1886) (126,2116) (94,1354) (83,1103) (114,1926) (169,2582) (110,2173) (121,2436) (98,1443) (147,2797) (85,1535) (94,1526) (82,1471) (76,1404) (66,1191) (42,718) 
+49s start gap 49.412 valid-gap 97.892 unsolved 3
+139s round 1 gap 50.264 valid-gap 96.792 G 95.792 unsolved 2 domain 261120
+[0 0.00] [1 0.00] [2 *25.78] [3 0.00] [4 0.00] [5 0.00] [6 0.00] [7 *20.75] [8 0.00] [9 0.00] [10 0.00] [11 0.00] [12 0.00] [13 0.00] [14 0.00] [15 0.00] [16 0.00] [17 0.00] 
+domains: changed 943 fixed 0 size 44950 rest -351652.796
+(107,712) (102,393) (111,849) (126,365) (94,522) (83,389) (114,522) (169,901) (110,225) (121,345) (98,443) (147,620) (85,133) (94,612) (82,416) (76,603) (66,449) (42,374) 
+merge 4+5 (106 cols 525 rows) solved gain 1.488
+merge 8+11 (192 cols 732 rows) solved gain 1.843
+merge 3+9 (186 cols 580 rows) solved gain 0.821
+merge 12+14 (124 cols 459 rows) solved gain 1.033
+merged 4 pairs: 14 windows
+(107,712) (102,393) (111,849) (114,522) (169,901) (98,443) (94,612) (76,603) (66,449) (42,374) (106,525) (192,732) (186,580) (124,459) 
+208s after round 1 gap 45.173 valid-gap 91.494 unsolved 2
+253s it 1 - gap 45.173 (trial 1311.666 model -1289.499) unsolved 3 maxt 30.0 tot 158.5 pats 154 |e| 255.7 t 0.02
+313s it 2 - gap 45.173 (trial 273.341 model -136.399) unsolved 4 maxt 30.0 tot 154.5 pats 232 |e| 80.9 t 0.02
+344s it 3 - gap 45.173 (trial 116.614 model -33.878) unsolved 3 maxt 30.0 tot 120.7 pats 312 |e| 69.0 t 0.012
+374s it 4 - gap 45.173 (trial 75.537 model 11.338) unsolved 3 maxt 30.0 tot 113.5 pats 370 |e| 37.9 t 0.012
+404s it 5 - gap 45.173 (trial 81.120 model 23.525) unsolved 2 maxt 30.0 tot 92.8 pats 436 |e| 27.9 t 0.012
+494s round 2 gap 55.483 valid-gap 91.494 G 90.494 unsolved 2 domain 44950
+[0 0.00] [1 0.00] [2 *21.66] [3 0.00] [4 *14.35] [5 0.00] [6 0.00] [7 0.00] [8 0.00] [9 0.00] [10 0.00] [11 0.00] [12 0.00] [13 0.00] 
+domains: changed 403 fixed 0 size 44395 rest -351652.796
+(107,696) (102,388) (111,838) (114,514) (169,897) (98,440) (94,604) (76,602) (66,449) (42,373) (106,519) (192,726) (186,576) (124,458) 
+merge 1+12 (229 cols 741 rows) unsolved gain 0.000
+merge 7+11 (213 cols 1024 rows) unsolved gain 0.000
+merge 8+13 (154 cols 654 rows) solved gain 1.444
+merge 5+10 (171 cols 792 rows) unsolved gain 0.000
+merged 1 pairs: 13 windows
+(107,696) (102,388) (111,838) (114,514) (169,897) (98,440) (94,604) (76,602) (42,373) (106,519) (192,726) (186,576) (154,654) 
+674s after round 2 gap 54.038 valid-gap 90.050 unsolved 2
+713s it 6 - gap 54.038 (trial 235.788 model -133.525) unsolved 3 maxt 30.0 tot 127.4 pats 421 |e| 158.0 t 0.0072
+743s it 7 S gap 27.208 (trial 27.208 model -36.486) unsolved 3 maxt 30.0 tot 117.4 pats 473 |e| 95.7 t 0.0072
+773s it 8 - gap 27.208 (trial 87.689 model -38.425) unsolved 3 maxt 30.0 tot 114.5 pats 517 |e| 47.7 t 0.0072
+803s it 9 - gap 27.208 (trial 66.857 model -19.308) unsolved 3 maxt 30.0 tot 119.5 pats 563 |e| 77.5 t 0.0072
+833s it 10 - gap 27.208 (trial 26.143 model 5.494) unsolved 3 maxt 30.0 tot 119.0 pats 601 |e| 59.0 t 0.0072
+923s round 3 gap 126.098 valid-gap 2889.820 G 2888.820 unsolved 4 domain 44395
+[0 0.00] [1 0.00] [2 *28.55] [3 0.00] [4 *29.78] [5 0.00] [6 *2668.79] [7 0.00] [8 0.00] [9 0.00] [10 0.00] [11 0.00] [12 *36.60] 
+domains: changed 0 fixed 0 size 44395 rest -351652.796
+(107,696) (102,388) (111,838) (114,514) (169,897) (98,440) (94,604) (76,602) (42,373) (106,519) (192,726) (186,576) (154,654) 
+merge 1+11 (229 cols 741 rows) unsolved gain 0.000
+merge 7+10 (213 cols 1024 rows) unsolved gain 0.000
+merge 5+9 (171 cols 792 rows) unsolved gain 0.000
+merge 0+3 (200 cols 1038 rows) unsolved gain 0.000
+1073s after round 3 gap 126.098 valid-gap 2889.820 unsolved 4
+1103s it 11 S gap 33.987 (trial 33.987 model 7.164) unsolved 3 maxt 30.0 tot 119.9 pats 633 |e| 69.7 t 0.0072
+1133s it 12 - gap 33.987 (trial 37.729 model 8.560) unsolved 3 maxt 30.0 tot 119.6 pats 681 |e| 28.3 t 0.012
+1163s it 13 - gap 33.987 (trial 41.708 model 14.558) unsolved 3 maxt 30.0 tot 119.4 pats 713 |e| 23.2 t 0.012
+1193s it 14 S gap 24.418 (trial 24.418 model 19.237) unsolved 3 maxt 30.0 tot 120.4 pats 738 |e| 18.9 t 0.012
+1225s it 15 S gap 21.955 (trial 21.955 model 17.412) unsolved 4 maxt 30.0 tot 126.6 pats 779 |e| 11.7 t 0.018
+1315s round 4 gap 22.658 valid-gap 131.545 G 130.545 unsolved 3 domain 44395
+[0 0.00] [1 0.00] [2 *23.61] [3 0.00] [4 *32.53] [5 0.00] [6 0.00] [7 0.00] [8 0.00] [9 0.00] [10 0.00] [11 0.00] [12 *52.75] 
+domains: changed 1 fixed 0 size 44379 rest -351652.796
+(107,696) (102,388) (111,838) (114,514) (169,897) (98,440) (94,604) (76,602) (42,373) (106,519) (192,708) (186,576) (154,654) 
+merge 7+10 (213 cols 1006 rows) solved gain 1.670
+merge 0+1 (169 cols 950 rows) solved gain 2.930
+merge 5+9 (171 cols 792 rows) unsolved gain 0.000
+merge 6+8 (111 cols 757 rows) solved gain 1.827
+merged 3 pairs: 10 windows
+(111,838) (114,514) (169,897) (98,440) (106,519) (186,576) (154,654) (213,1006) (169,950) (111,757) 
+1527s after round 4 gap 16.231 valid-gap 4747.667 unsolved 4
+1587s it 16 - gap 16.231 (trial 687.288 model -954.941) unsolved 6 maxt 30.0 tot 195.2 pats 422 |e| 229.1 t 0.018
+1647s it 17 - gap 16.231 (trial 122.283 model -284.778) unsolved 7 maxt 30.0 tot 212.6 pats 467 |e| 97.0 t 0.018
+1707s it 18 - gap 16.231 (trial 100.448 model -155.005) unsolved 6 maxt 30.0 tot 205.1 pats 512 |e| 53.8 t 0.018
+1767s it 19 - gap 16.231 (trial 104.299 model -85.467) unsolved 5 maxt 30.0 tot 220.4 pats 558 |e| 47.8 t 0.018
+1827s it 20 - gap 16.231 (trial 91.363 model -50.048) unsolved 5 maxt 30.0 tot 206.5 pats 599 |e| 58.3 t 0.018
+[0 t30.0 n2465329*] [1 t0.1 n26787] [2 t30.0 n4011853*] [3 t3.4 n596483] [4 t1.8 n151891] [5 t21.3 n1448113] [6 t30.0 n4244519*] [7 t30.0 n2100797*] [8 t30.0 n2455377*] [9 t29.8 n3236489] 
+1937s round 5 gap 53.070 valid-gap 3472.365 G 3471.365 unsolved 4 domain 44379
+[0 *3327.94] [1 0.00] [2 *32.18] [3 0.00] [4 0.00] [5 0.00] [6 *16.93] [7 0.00] [8 *42.25] [9 0.00] 
+domains: changed 0 fixed 0 size 44379 rest -351652.796
+(111,838) (114,514) (169,897) (98,440) (106,519) (186,576) (154,654) (213,1006) (169,950) (111,757) 
+merge 7+9 (282 cols 1433 rows) unsolved gain 0.000
+merge 3+4 (171 cols 792 rows) unsolved gain 0.000
+merge 1+5 (290 cols 1090 rows) unsolved gain 0.000
+2106s after round 5 gap 53.070 valid-gap 2963.421 unsolved 4
+2166s it 21 S gap 28.983 (trial 28.983 model 7.986) unsolved 6 maxt 30.0 tot 204.2 pats 626 |e| 43.9 t 0.011
+2226s it 22 - gap 28.983 (trial 28.286 model 3.980) unsolved 6 maxt 30.0 tot 198.5 pats 654 |e| 20.0 t 0.018
+2286s it 23 - gap 28.983 (trial 40.852 model 6.198) unsolved 6 maxt 30.0 tot 194.8 pats 679 |e| 19.4 t 0.018
+2346s it 24 S gap 20.885 (trial 20.885 model 9.104) unsolved 6 maxt 30.0 tot 200.6 pats 704 |e| 23.2 t 0.018
+2406s it 25 S gap 13.598 (trial 13.598 model 5.887) unsolved 6 maxt 30.0 tot 198.9 pats 724 |e| 16.1 t 0.018
+2586s round 6 gap 24.203 valid-gap 4956.791 G 4955.791 unsolved 6 domain 44379
+[0 *19.31] [1 0.00] [2 *31.68] [3 0.00] [4 0.00] [5 0.00] [6 *28.62] [7 *47.82] [8 *62.55] [9 *4742.61] 
+domains: changed 0 fixed 0 size 44379 rest -351652.796
+(111,838) (114,514) (169,897) (98,440) (106,519) (186,576) (154,654) (213,1006) (169,950) (111,757) 
+merge 3+4 (171 cols 792 rows) unsolved gain 0.000
+merge 1+5 (290 cols 1090 rows) unsolved gain 0.000
+2766s after round 6 gap 24.226 valid-gap 4926.544 unsolved 6
+2826s it 26 S gap 12.304 (trial 12.304 model 10.212) unsolved 6 maxt 30.0 tot 197.5 pats 745 |e| 13.3 t 0.018
+2886s it 27 - gap 12.304 (trial 15.042 model 6.847) unsolved 6 maxt 30.0 tot 202.1 pats 771 |e| 10.8 t 0.028
+2946s it 28 - gap 12.304 (trial 16.919 model 7.210) unsolved 5 maxt 30.0 tot 170.6 pats 792 |e| 10.7 t 0.028
+3006s it 29 - gap 12.304 (trial 13.431 model 8.100) unsolved 5 maxt 30.0 tot 169.8 pats 807 |e| 11.6 t 0.028
+3066s it 30 S gap 9.947 (trial 9.947 model 8.643) unsolved 5 maxt 30.0 tot 166.3 pats 818 |e| 11.6 t 0.028
+3246s round 7 gap 14.583 valid-gap 207.087 G 206.087 unsolved 5 domain 44379
+[0 *25.01] [1 0.00] [2 *32.80] [3 0.00] [4 0.00] [5 0.00] [6 0.00] [7 *47.46] [8 *60.23] [9 *27.01] 
+domains: changed 0 fixed 0 size 44379 rest -351652.796
+(111,838) (114,514) (169,897) (98,440) (106,519) (186,576) (154,654) (213,1006) (169,950) (111,757) 
+merge 3+4 (171 cols 792 rows) unsolved gain 0.000
+merge 1+6 (255 cols 1164 rows) unsolved gain 0.000
+3426s after round 7 gap 14.583 valid-gap 207.087 unsolved 5
+3486s it 31 S gap 13.132 (trial 13.132 model 7.325) unsolved 5 maxt 30.0 tot 164.2 pats 856 |e| 7.6 t 0.045
+3547s it 32 S gap 6.645 (trial 6.645 model 5.179) unsolved 6 maxt 30.0 tot 163.7 pats 876 |e| 6.7 t 0.045
+3607s it 33 - gap 6.645 (trial 12.911 model 2.420) unsolved 5 maxt 30.0 tot 166.7 pats 900 |e| 6.3 t 0.072
+3667s it 34 S gap 4.830 (trial 4.830 model 4.106) unsolved 5 maxt 30.0 tot 167.2 pats 908 |e| 8.2 t 0.043
+3727s it 35 S gap 2.069 (trial 2.069 model 1.512) unsolved 5 maxt 30.0 tot 169.0 pats 919 |e| 6.1 t 0.07
+3907s round 8 gap 3.207 valid-gap 200.200 G 199.200 unsolved 5 domain 44379
+[0 *22.77] [1 0.00] [2 *27.82] [3 0.00] [4 0.00] [5 0.00] [6 0.00] [7 *50.13] [8 *70.53] [9 *25.75] 
+domains: changed 0 fixed 0 size 44379 rest -351652.796
+(111,838) (114,514) (169,897) (98,440) (106,519) (186,576) (154,654) (213,1006) (169,950) (111,757) 
+merge 3+4 (171 cols 792 rows) solved gain 1.752
+merge 1+6 (255 cols 1164 rows) unsolved gain 0.000
+merged 1 pairs: 9 windows
+(111,838) (114,514) (169,897) (186,576) (154,654) (213,1006) (169,950) (111,757) (171,792) 
+4147s after round 8 gap 1.525 valid-gap 220.059 unsolved 6
+4196s it 36 - gap 1.525 (trial 1326.520 model -691.241) unsolved 4 maxt 30.0 tot 157.5 pats 779 |e| 78.7 t 0.11
+4256s it 37 - gap 1.525 (trial 144.738 model -120.048) unsolved 6 maxt 30.0 tot 185.7 pats 801 |e| 34.0 t 0.067
+4316s it 38 S gap -3.238 (trial -3.238 model -13.320) unsolved 6 maxt 30.0 tot 198.9 pats 820 |e| 15.9 t 0.04
+4376s it 39 - gap -3.238 (trial 19.093 model -20.758) unsolved 6 maxt 30.0 tot 199.4 pats 849 |e| 14.9 t 0.04
+4436s it 40 S gap -6.902 (trial -6.902 model -14.915) unsolved 5 maxt 30.0 tot 198.0 pats 872 |e| 12.8 t 0.024
+[0 t30.0 n2537265*] [1 t0.1 n19459] [2 t30.0 n1905133*] [3 t29.6 n2528545] [4 t0.3 n19993] [5 t30.0 n1977411*] [6 t30.0 n2919733*] [7 t18.0 n3346177] [8 t30.0 n2483525*] 
+4616s round 9 gap 6.080 valid-gap 208.690 G 207.690 unsolved 5 domain 44379
+[0 *21.37] [1 0.00] [2 *26.87] [3 0.00] [4 0.00] [5 *51.63] [6 *57.48] [7 0.00] [8 *45.26] 
+domains: changed 0 fixed 0 size 44379 rest -351652.796
+(111,838) (114,514) (169,897) (186,576) (154,654) (213,1006) (169,950) (111,757) (171,792) 
+merge 1+4 (255 cols 1164 rows) unsolved gain 0.000
+4796s after round 9 gap 6.372 valid-gap 228.784 unsolved 6
+4856s it 41 - gap 6.372 (trial 6.108 model -9.478) unsolved 7 maxt 30.0 tot 210.4 pats 909 |e| 12.0 t 0.024
+4916s it 42 S gap 2.304 (trial 2.304 model -2.521) unsolved 6 maxt 30.0 tot 209.4 pats 879 |e| 12.9 t 0.024
+4976s it 43 - gap 2.304 (trial 18.499 model -2.263) unsolved 6 maxt 30.0 tot 206.9 pats 903 |e| 7.3 t 0.024
+5036s it 44 - gap 2.304 (trial 6.532 model 4.339) unsolved 6 maxt 30.0 tot 200.3 pats 917 |e| 16.4 t 0.014
+5216s round 10 gap 20.962 valid-gap 209.072 G 208.072 unsolved 5 domain 44379
+[0 *21.72] [1 0.00] [2 *14.59] [3 0.00] [4 0.00] [5 *52.36] [6 *74.43] [7 0.00] [8 *25.00] 
+domains: changed 0 fixed 0 size 44379 rest -351652.796
+(111,838) (114,514) (169,897) (186,576) (154,654) (213,1006) (169,950) (111,757) (171,792) 
+merge 1+4 (255 cols 1164 rows) unsolved gain 0.000
+5396s after round 10 gap 20.962 valid-gap 209.072 unsolved 5
+5456s it 45 S gap 6.185 (trial 6.185 model 5.186) unsolved 5 maxt 30.0 tot 195.5 pats 885 |e| 22.5 t 0.0087
+5636s round 11 gap 7.762 valid-gap 194.844 G 193.844 unsolved 5 domain 44379
+[0 *21.89] [1 0.00] [2 *14.62] [3 0.00] [4 0.00] [5 *50.97] [6 *74.75] [7 0.00] [8 *24.86] 
+domains: changed 0 fixed 0 size 44379 rest -351652.796
+(111,838) (114,514) (169,897) (186,576) (154,654) (213,1006) (169,950) (111,757) (171,792) 
+merge 1+4 (255 cols 1164 rows) unsolved gain 0.000
+5816s after round 11 gap 7.762 valid-gap 194.844 unsolved 5
+5876s it 46 - gap 7.762 (trial 10.706 model 4.948) unsolved 6 maxt 30.0 tot 195.3 pats 897 |e| 9.4 t 0.014
+5936s it 47 S gap 6.393 (trial 6.393 model 5.392) unsolved 6 maxt 30.0 tot 200.2 pats 906 |e| 9.1 t 0.0083
+5996s it 48 S gap 4.954 (trial 4.954 model 4.554) unsolved 7 maxt 30.0 tot 210.5 pats 915 |e| 8.2 t 0.013
+6056s it 49 S gap 4.646 (trial 4.646 model 3.634) unsolved 6 maxt 30.0 tot 205.2 pats 925 |e| 6.8 t 0.021
+6116s it 50 S gap 3.304 (trial 3.304 model 3.203) unsolved 7 maxt 30.0 tot 210.5 pats 926 |e| 5.3 t 0.021
+6296s round 12 gap 3.804 valid-gap 197.175 G 196.175 unsolved 5 domain 44379
+[0 *22.40] [1 0.00] [2 *20.18] [3 0.00] [4 0.00] [5 *50.23] [6 *74.63] [7 0.00] [8 *25.93] 
+domains: changed 0 fixed 0 size 44379 rest -351652.796
+(111,838) (114,514) (169,897) (186,576) (154,654) (213,1006) (169,950) (111,757) (171,792) 
+merge 1+4 (255 cols 1164 rows) unsolved gain 0.000
+6476s after round 12 gap 3.804 valid-gap 251.971 unsolved 7
+6536s it 51 S gap 2.693 (trial 2.693 model 2.427) unsolved 7 maxt 30.0 tot 200.3 pats 937 |e| 5.3 t 0.034
+6596s it 52 - gap 2.693 (trial 5.062 model 1.492) unsolved 6 maxt 30.0 tot 191.7 pats 950 |e| 4.7 t 0.054
+6656s it 53 - gap 2.693 (trial 5.331 model 1.756) unsolved 6 maxt 30.0 tot 202.8 pats 916 |e| 4.8 t 0.033
+6716s it 54 - gap 2.693 (trial 6.088 model 2.303) unsolved 6 maxt 30.0 tot 193.9 pats 923 |e| 5.9 t 0.02
+6776s it 55 - gap 2.693 (trial 7.136 model 4.453) unsolved 6 maxt 30.0 tot 188.8 pats 935 |e| 8.7 t 0.012
+6956s round 13 gap 10.537 valid-gap 2988.659 G 2987.659 unsolved 6 domain 44379
+[0 *22.29] [1 0.00] [2 *22.32] [3 0.00] [4 0.00] [5 *46.31] [6 *74.68] [7 *2787.08] [8 *25.44] 
+domains: changed 0 fixed 0 size 44379 rest -351652.796
+(111,838) (114,514) (169,897) (186,576) (154,654) (213,1006) (169,950) (111,757) (171,792) 
+merge 1+4 (255 cols 1164 rows) unsolved gain 0.000
+7136s after round 13 gap 10.537 valid-gap 2988.659 unsolved 6
+7196s it 56 S gap 5.646 (trial 5.646 model 4.422) unsolved 6 maxt 30.0 tot 198.9 pats 945 |e| 11.2 t 0.0071
+7256s it 57 S gap 4.069 (trial 4.069 model 3.969) unsolved 6 maxt 30.0 tot 200.6 pats 946 |e| 6.4 t 0.011
+7316s it 58 - gap 4.069 (trial 4.708 model 3.428) unsolved 5 maxt 30.0 tot 198.0 pats 959 |e| 5.0 t 0.018
+7376s it 59 S gap 3.896 (trial 3.896 model 3.780) unsolved 6 maxt 30.0 tot 195.9 pats 961 |e| 4.3 t 0.018
+7437s it 60 - gap 3.896 (trial 6.479 model 3.366) unsolved 6 maxt 30.0 tot 203.4 pats 974 |e| 4.1 t 0.029
+[0 t30.0 n2459961*] [1 t0.1 n21337] [2 t30.0 n2169377*] [3 t30.0 n2435657*] [4 t2.0 n143241] [5 t30.0 n2237763*] [6 t30.0 n2357561*] [7 t21.3 n2188943] [8 t30.0 n2335537*] 
+7617s round 14 gap 7.604 valid-gap 5202.649 G 5201.649 unsolved 6 domain 44379
+[0 *21.36] [1 0.00] [2 *23.37] [3 0.00] [4 0.00] [5 *47.19] [6 *74.74] [7 *5005.31] [8 *23.07] 
+domains: changed 0 fixed 0 size 44379 rest -351652.796
+(111,838) (114,514) (169,897) (186,576) (154,654) (213,1006) (169,950) (111,757) (171,792) 
+merge 1+4 (255 cols 1164 rows) unsolved gain 0.000
+7797s after round 14 gap 7.604 valid-gap 5223.109 unsolved 7
+7857s it 61 S gap 4.469 (trial 4.469 model 4.298) unsolved 7 maxt 30.0 tot 197.7 pats 985 |e| 5.4 t 0.017
+7917s it 62 S gap 3.916 (trial 3.916 model 3.552) unsolved 5 maxt 30.0 tot 193.0 pats 995 |e| 5.1 t 0.028
+7977s it 63 S gap 3.174 (trial 3.174 model 3.033) unsolved 6 maxt 30.0 tot 199.4 pats 957 |e| 3.9 t 0.044
+8037s it 64 - gap 3.174 (trial 6.035 model 2.189) unsolved 5 maxt 30.0 tot 202.8 pats 978 |e| 3.5 t 0.071
+8097s it 65 S gap 2.632 (trial 2.632 model 2.439) unsolved 6 maxt 30.0 tot 202.0 pats 938 |e| 3.6 t 0.043
+8277s round 15 gap 3.683 valid-gap 199.638 G 198.638 unsolved 5 domain 44379
+[0 *22.64] [1 0.00] [2 *25.36] [3 0.00] [4 0.00] [5 *46.82] [6 *76.84] [7 0.00] [8 *24.29] 
+domains: changed 0 fixed 0 size 44379 rest -351652.796
+(111,838) (114,514) (169,897) (186,576) (154,654) (213,1006) (169,950) (111,757) (171,792) 
+merge 1+4 (255 cols 1164 rows) unsolved gain 0.000
+8457s after round 15 gap 3.683 valid-gap 254.911 unsolved 7
+8517s it 66 S gap 3.238 (trial 3.238 model 2.222) unsolved 6 maxt 30.0 tot 204.5 pats 945 |e| 3.0 t 0.068
+8577s it 67 S gap 2.113 (trial 2.113 model 2.012) unsolved 5 maxt 30.0 tot 204.1 pats 946 |e| 2.8 t 0.068
+8637s it 68 - gap 2.113 (trial 3.247 model 0.884) unsolved 5 maxt 30.0 tot 193.7 pats 967 |e| 2.6 t 0.11
+8697s it 69 - gap 2.113 (trial 2.762 model 2.174) unsolved 6 maxt 30.0 tot 201.8 pats 973 |e| 2.4 t 0.11
+8877s round 16 gap 4.115 valid-gap 200.558 G 199.558 unsolved 5 domain 44379
+[0 *21.05] [1 0.00] [2 *26.40] [3 0.00] [4 0.00] [5 *46.56] [6 *77.87] [7 0.00] [8 *24.56] 
+domains: changed 0 fixed 0 size 44379 rest -351652.796
+(111,838) (114,514) (169,897) (186,576) (154,654) (213,1006) (169,950) (111,757) (171,792) 
+merge 1+4 (255 cols 1164 rows) unsolved gain 0.000
+9057s after round 16 gap 4.115 valid-gap 200.545 unsolved 5
+9117s it 70 S gap 1.821 (trial 1.821 model 1.661) unsolved 6 maxt 30.0 tot 199.9 pats 982 |e| 2.4 t 0.065
+9297s round 17 gap 9.297 valid-gap 5233.455 G 5232.455 unsolved 6 domain 44379
+[0 *15.93] [1 0.00] [2 *26.60] [3 0.00] [4 0.00] [5 *44.36] [6 *77.94] [7 *5034.70] [8 *24.63] 
+domains: changed 0 fixed 0 size 44379 rest -351652.796
+(111,838) (114,514) (169,897) (186,576) (154,654) (213,1006) (169,950) (111,757) (171,792) 
+merge 1+4 (255 cols 1164 rows) unsolved gain 0.000
+9477s after round 17 gap 9.297 valid-gap 5233.455 unsolved 6
+9537s it 71 S gap 3.862 (trial 3.862 model 3.137) unsolved 5 maxt 30.0 tot 196.8 pats 1011 |e| 3.0 t 0.1
+9597s it 72 S gap 3.122 (trial 3.122 model 2.582) unsolved 5 maxt 30.0 tot 193.6 pats 1023 |e| 2.1 t 0.17
+9657s it 73 S gap 2.577 (trial 2.577 model 1.469) unsolved 7 maxt 30.0 tot 208.9 pats 1037 |e| 2.0 t 0.27
+9717s it 74 - gap 2.577 (trial 16.750 model 0.836) unsolved 8 maxt 30.0 tot 238.2 pats 1022 |e| 1.8 t 0.27
+9778s it 75 - gap 2.577 (trial 5.844 model 4.634) unsolved 7 maxt 30.0 tot 198.6 pats 1031 |e| 2.2 t 0.16
+9958s round 18 gap 20.277 valid-gap 5215.873 G 5214.873 unsolved 6 domain 44379
+[0 *20.97] [1 0.00] [2 *24.51] [3 0.00] [4 0.00] [5 *32.30] [6 *75.99] [7 *5018.25] [8 *23.57] 
+domains: changed 0 fixed 0 size 44379 rest -351652.796
+(111,838) (114,514) (169,897) (186,576) (154,654) (213,1006) (169,950) (111,757) (171,792) 
+merge 1+4 (255 cols 1164 rows) unsolved gain 0.000
+10138s after round 18 gap 21.700 valid-gap 5234.924 unsolved 7
+10198s it 76 S gap 10.463 (trial 10.463 model 10.329) unsolved 6 maxt 30.0 tot 206.4 pats 1053 |e| 2.6 t 0.097
+10258s it 77 S gap 10.342 (trial 10.342 model 9.887) unsolved 7 maxt 30.0 tot 206.1 pats 1063 |e| 1.8 t 0.15
+10318s it 78 - gap 10.342 (trial 13.226 model 9.503) unsolved 7 maxt 30.0 tot 210.4 pats 1072 |e| 1.6 t 0.15
+10378s it 79 S gap 9.808 (trial 9.808 model 9.706) unsolved 7 maxt 30.0 tot 207.8 pats 1073 |e| 1.7 t 0.093
+10438s it 80 - gap 9.808 (trial 12.059 model 9.766) unsolved 7 maxt 30.0 tot 204.4 pats 1041 |e| 1.6 t 0.15
+[0 t30.0 n2517031*] [1 t0.1 n17461] [2 t30.0 n2536697*] [3 t30.0 n2274081*] [4 t0.3 n25101] [5 t30.0 n2059085*] [6 t30.0 n2766219*] [7 t24.0 n4327475*] [8 t30.0 n1469749*] 
+10618s round 19 gap 12.283 valid-gap 5181.752 G 5180.752 unsolved 6 domain 44379
+[0 *21.14] [1 0.00] [2 *28.22] [3 0.00] [4 0.00] [5 *43.31] [6 *70.12] [7 *4981.72] [8 *24.96] 
+domains: changed 0 fixed 0 size 44379 rest -351652.796
+(111,838) (114,514) (169,897) (186,576) (154,654) (213,1006) (169,950) (111,757) (171,792) 
+merge 1+4 (255 cols 1164 rows) unsolved gain 0.000
+10798s after round 19 gap 12.283 valid-gap 5211.066 unsolved 7
+10858s it 81 S gap 9.772 (trial 9.772 model 9.663) unsolved 6 maxt 30.0 tot 195.0 pats 1047 |e| 1.7 t 0.089
+10918s it 82 S gap 9.554 (trial 9.554 model 9.140) unsolved 7 maxt 30.0 tot 210.5 pats 1055 |e| 1.6 t 0.14
+10978s it 83 S gap 9.059 (trial 9.059 model 8.862) unsolved 7 maxt 30.0 tot 216.1 pats 1060 |e| 1.6 t 0.14
+11038s it 84 - gap 9.059 (trial 11.516 model 8.462) unsolved 7 maxt 30.0 tot 210.8 pats 1073 |e| 1.4 t 0.23
+11098s it 85 - gap 9.059 (trial 9.859 model 8.821) unsolved 7 maxt 30.0 tot 200.0 pats 1083 |e| 1.5 t 0.14
+11278s round 20 gap 11.319 valid-gap 5145.195 G 5144.195 unsolved 6 domain 44379
+[0 *22.11] [1 0.00] [2 *29.67] [3 0.00] [4 0.00] [5 *40.94] [6 *69.65] [7 *4946.56] [8 *24.95] 
+domains: changed 0 fixed 0 size 44379 rest -351652.796
+(111,838) (114,514) (169,897) (186,576) (154,654) (213,1006) (169,950) (111,757) (171,792) 
+merge 1+4 (255 cols 1164 rows) unsolved gain 0.000
+11458s after round 20 gap 11.319 valid-gap 5145.195 unsolved 6
+11518s it 86 S gap 9.400 (trial 9.400 model 8.978) unsolved 7 maxt 30.0 tot 210.7 pats 1094 |e| 1.5 t 0.082
+11578s it 87 S gap 8.800 (trial 8.800 model 8.628) unsolved 7 maxt 30.0 tot 210.9 pats 1096 |e| 1.4 t 0.13
+11638s it 88 - gap 8.800 (trial 12.569 model 8.196) unsolved 6 maxt 30.0 tot 200.9 pats 1108 |e| 1.4 t 0.21
+11699s it 89 S gap 8.729 (trial 8.729 model 8.621) unsolved 7 maxt 30.0 tot 210.8 pats 1109 |e| 2.2 t 0.13
+11759s it 90 S gap 8.596 (trial 8.596 model 8.343) unsolved 7 maxt 30.0 tot 210.8 pats 1113 |e| 1.4 t 0.13
+11939s round 21 gap 10.271 valid-gap 192.350 G 191.350 unsolved 5 domain 44379
+[0 *21.89] [1 0.00] [2 *29.82] [3 0.00] [4 0.00] [5 *39.21] [6 *66.07] [7 0.00] [8 *25.09] 
+domains: changed 0 fixed 0 size 44379 rest -351652.796
+(111,838) (114,514) (169,897) (186,576) (154,654) (213,1006) (169,950) (111,757) (171,792) 
+merge 1+4 (255 cols 1164 rows) unsolved gain 0.000
+12119s after round 21 gap 10.271 valid-gap 192.350 unsolved 5
+12179s it 91 S gap 8.584 (trial 8.584 model 8.352) unsolved 5 maxt 30.0 tot 205.6 pats 1126 |e| 1.5 t 0.13
+12239s it 92 S gap 8.177 (trial 8.177 model 8.037) unsolved 6 maxt 30.0 tot 199.6 pats 1129 |e| 1.3 t 0.2
+12299s it 93 - gap 8.177 (trial 21.217 model 7.825) unsolved 7 maxt 30.0 tot 210.6 pats 1142 |e| 1.3 t 0.32
+12359s it 94 - gap 8.177 (trial 18.714 model 8.034) unsolved 7 maxt 30.0 tot 203.9 pats 1154 |e| 1.4 t 0.19
+12419s it 95 - gap 8.177 (trial 8.910 model 8.430) unsolved 7 maxt 30.0 tot 210.5 pats 1115 |e| 4.5 t 0.12
+12599s round 22 gap 25.364 valid-gap 194.054 G 193.054 unsolved 5 domain 44379
+[0 *21.38] [1 0.00] [2 *29.88] [3 0.00] [4 0.00] [5 *38.96] [6 *53.30] [7 0.00] [8 *25.18] 
+domains: changed 0 fixed 0 size 44379 rest -351652.796
+(111,838) (114,514) (169,897) (186,576) (154,654) (213,1006) (169,950) (111,757) (171,792) 
+merge 1+4 (255 cols 1164 rows) unsolved gain 0.000
+12779s after round 22 gap 25.364 valid-gap 240.669 unsolved 7
+12839s it 96 S gap 12.015 (trial 12.015 model 8.661) unsolved 6 maxt 30.0 tot 202.2 pats 1131 |e| 6.5 t 0.07
+12899s it 97 S gap 11.212 (trial 11.212 model 7.982) unsolved 5 maxt 30.0 tot 203.5 pats 1140 |e| 1.5 t 0.11
+12959s it 98 S gap 7.969 (trial 7.969 model 7.869) unsolved 7 maxt 30.0 tot 210.7 pats 1098 |e| 1.3 t 0.11
+13019s it 99 S gap 7.882 (trial 7.882 model 7.653) unsolved 7 maxt 30.0 tot 210.7 pats 1101 |e| 1.2 t 0.18
+13079s it 100 - gap 7.882 (trial 8.467 model 7.444) unsolved 6 maxt 30.0 tot 210.8 pats 1108 |e| 1.2 t 0.18
+[0 t30.0 n2377007*] [1 t0.1 n15057] [2 t30.0 n2435623*] [3 t29.5 n1996623] [4 t1.2 n110399] [5 t30.0 n2216525*] [6 t30.0 n5425763*] [7 t30.0 n3446049*] [8 t30.0 n1713183*] 
+13259s round 23 gap 13.565 valid-gap 193.397 G 192.397 unsolved 5 domain 44379
+[0 *21.44] [1 0.00] [2 *32.36] [3 0.00] [4 0.00] [5 *36.99] [6 *64.64] [7 0.00] [8 *24.40] 
+domains: changed 0 fixed 0 size 44379 rest -351652.796
+(111,838) (114,514) (169,897) (186,576) (154,654) (213,1006) (169,950) (111,757) (171,792) 
+merge 1+4 (255 cols 1164 rows) unsolved gain 0.000
+13439s after round 23 gap 13.565 valid-gap 233.980 unsolved 7
