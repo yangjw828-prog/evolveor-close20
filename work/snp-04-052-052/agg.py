@@ -8,7 +8,7 @@ with the summed rank function, so the aggregation loses nothing for them. The ot
 from core import *
 class Agg: pass
 def build(c, keep_overlap=True, verbose=True, all_ind=False, fixed=None):
-    s, m = c.s, c.m; dropr = set(); dropc = set(); groups = {}; ind = []; cm = []; stat = collections.Counter()
+    s, m = c.s, c.m; dropr = set(); dropc = set(); groups = {}; ind = []; opt = {}; cm = []; stat = collections.Counter()
     for k, ch in enumerate(s.chains):
         if s.kind[k] != 'CUST': continue
         ship = {}; dc = None
@@ -50,6 +50,7 @@ def build(c, keep_overlap=True, verbose=True, all_ind=False, fixed=None):
             lc = m.cost[lost[0]]
             reach = tuple(sorted((s.t[ship[t][1]], cp + caps[t][1] + m.cost[ship[t][0]]) for t, cp, _ in parts if t in ship)); capv = {caps[t][0] for t, _, _ in parts}
             assert len(lost) == 1 and len(capv) == 1; capv = capv.pop(); stat['demands'] += 1; stat['d>cap'] += d > capv; stat['d>2cap'] += d > 2 * capv
+            opt[i3] = (k, lag, [p for _, _, p in sorted((s.t[ship[t][1]], cp + caps[t][1] + m.cost[ship[t][0]], p) for t, cp, p in parts if t in ship)] if False else [p for (_, _), p in sorted(((s.t[ship[t][1]], cp + caps[t][1] + m.cost[ship[t][0]]), p) for t, cp, p in parts if t in ship)], lost[0], [(t, p) for t, _, p in parts])
             if all_ind or (over and keep_overlap): ind.append((dc, k, reach, d, lc, capv, i3)); stat['overlap demands'] += 1
             else: groups.setdefault((dc, reach, lc), []).append((d, capv))
     A_fix = []
@@ -64,7 +65,7 @@ def build(c, keep_overlap=True, verbose=True, all_ind=False, fixed=None):
     for j in A.old: mm.cname.append(m.cname[j]); mm.lb.append(m.lb[j]); mm.ub.append(m.ub[j]); mm.isint.append(m.isint[j]); mm.cost.append(m.cost[j]); mm.col.append([(rn[i], v) for i, v in m.col[j] if i in rn])
     def col(name, cost, ent, ub=None): mm.cname.append(name); mm.lb.append(F(0)); mm.ub.append(ub); mm.isint.append(False); mm.cost.append(cost); mm.col.append(ent); return len(mm.cname) - 1
     def row(name, lo, hi): mm.rname.append(name); mm.lo.append(lo); mm.hi.append(hi); return len(mm.rname) - 1
-    A.groups = groups; A.ind = ind; A.cm = cm; A.capr = {}
+    A.groups = groups; A.ind = ind; A.opt = opt; A.ocol = {}; A.const = {}; A.cm = cm; A.capr = {}
     for g, ((dc, reach, lc), ds) in enumerate(sorted(groups.items())):
         tot = sum(d for d, _ in ds); r = row('G%d' % g, tot, tot); ents = [[(rn[s.chains[dc][t]], F(-1)), (r, F(1))] for t, _ in reach]
         for size in range(1, len(reach)):
@@ -79,17 +80,24 @@ def build(c, keep_overlap=True, verbose=True, all_ind=False, fixed=None):
         col('l%d' % g, lc, [(r, F(1))], tot)
     capr = A.capr; A.fix = A_fix
     for (dc, k, reach, d, lc, cp, i3), al in A_fix:           # demand served as in the root solution: constants in the depot rows
-        for z, amt in al: q = rn[s.chains[dc][reach[z][0]]]; mm.lo[q] += amt; mm.hi[q] += amt; mm.offset += amt * reach[z][1]
+        for z, amt in al: q = rn[s.chains[dc][reach[z][0]]]; mm.lo[q] += amt; mm.hi[q] += amt; mm.offset += amt * reach[z][1]; A.const[opt[i3][2][z]] = amt
     for g, (dc, k, reach, d, lc, cp, i3) in enumerate(ind):
         r = row('I%d' % g, d, d)
         for z, (t, cst) in enumerate(reach):
             if (k, t) not in capr: capr[k, t] = row('Q%d_%d' % (k, t), None, cp)
-            col('i%d_%d' % (g, z), cst, [(rn[s.chains[dc][t]], F(-1)), (r, F(1)), (capr[k, t], F(1))], d)
-        col('j%d' % g, lc, [(r, F(1))], d)
+            A.ocol[opt[i3][2][z]] = col('i%d_%d' % (g, z), cst, [(rn[s.chains[dc][t]], F(-1)), (r, F(1)), (capr[k, t], F(1))], d)
+        A.ocol[opt[i3][3]] = col('j%d' % g, lc, [(r, F(1))], d)
     mm.cid = {v: q for q, v in enumerate(mm.cname)}; mm.rid = {v: q for q, v in enumerate(mm.rname)}
     if verbose: print('agg stats', dict(stat), 'groups', len(groups), 'individual', len(ind), 'dropped volume rows', len(volume), 'model', len(mm.cname), 'cols', len(mm.rname), 'rows', sum(map(len, mm.col)), 'nnz', flush=True)
     return A
-def cut(A, c): return ({A.new[j]: v for j, v in c[0].items()}, c[1], c[2])
+def cut(A, c):
+    """row over original columns -> row over the aggregated columns (options without shipping are zero, fixed demands are constants)"""
+    d = {}; lo = c[1]
+    for j, v in c[0].items():
+        q = A.new.get(j, A.ocol.get(j))
+        if q is not None: d[q] = d.get(q, 0) + v
+        elif j in A.const: lo -= v * A.const[j]
+    return d, lo, c[2]
 if __name__ == '__main__':
     import argparse
     a = argparse.ArgumentParser(); a.add_argument('model'); a.add_argument('out'); a.add_argument('--minutes', type=float); a = a.parse_args()

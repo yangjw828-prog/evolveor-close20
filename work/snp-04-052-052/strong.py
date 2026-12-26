@@ -1,6 +1,6 @@
 """LP engine: aggregated strengthened LP -> dual vector on the ORIGINAL rows (plus proved cuts and integer expressions),
 and an exact integer-arithmetic evaluation of the resulting Lagrangian bound."""
-import agg, usecut
+import agg, usecut, mircut
 from core import *
 THREADS[0] = 1                       # single-threaded HiGHS so that worker processes can be forked safely
 INF = highspy.kHighsInf; Q = 10 * 2 ** 32
@@ -45,7 +45,7 @@ def lemmas(c):
     return out
 class Engine:
     def __init__(e, path, eps=2e-8, thin=0):
-        e.c = c = Core(path); e.m = m = c.m; s = c.s; e.eps = eps; c.root(); c.lemmas = lemmas(c); c.active = c.cuts + [q[0] for q in c.lemmas] + c.active[len(c.cuts):]; usecut.separate(c); e.A = A = agg.build(c, all_ind=True) if not thin else e.thin(c, thin); e.n = s.n; e.M = s.M
+        e.c = c = Core(path); e.m = m = c.m; s = c.s; e.eps = eps; c.root(); c.lemmas = lemmas(c); c.active = c.cuts + [q[0] for q in c.lemmas] + c.active[len(c.cuts):]; usecut.separate(c); mircut.loop(c); e.A = A = agg.build(c, all_ind=True) if not thin else e.thin(c, thin); e.n = s.n; e.M = s.M
         # extended rows: cuts (sup, hull) then integer expressions
         e.ext = [(d, lo, None, tag) for d, lo, tag in c.active]; e.ncut = len(e.ext)
         for k, ch in enumerate(s.chains):
@@ -90,21 +90,30 @@ class Engine:
         e.fbig = np.array([x[3] > x[5] for x, _ in A.fix], dtype=bool); e.fl = np.array([int(x[4] * Q) for x, _ in A.fix], dtype=np.int64); e.fi = np.array([x[6] for x, _ in A.fix], dtype=np.int64)
         for q, ((dc, k, reach, d, lc, cp, i3), _) in enumerate(A.fix):
             for z, (t, cs) in enumerate(reach): e.fk[q, z] = kix[k]; e.ft[q, z] = t + cm[kix[k]]['lag']; e.fdc[q, z] = s.chains[dc][t]; e.fc[q, z] = int(cs * Q); e.fhas[q, z] = True
+        e.fp = np.full((nf, 4), -1); e.fL = np.full(nf, -1)               # sales columns and lost column of the fixed demands (demand cuts touch them)
+        for q, (x, _) in enumerate(A.fix):
+            _, _, ps, lost, _ = A.opt[x[6]]; e.fL[q] = lost
+            for z, p in enumerate(ps): e.fp[q, z] = p
         e.kept = np.array(A.rows); e.nk = len(A.rows)
         e.dcrows = np.array([i for k, ch in enumerate(s.chains) if s.kind[k] == 'DC' for i in ch])
         e.newcol = np.full(s.n, -1); e.newcol[A.old] = np.arange(len(A.old))
         import scipy.sparse as sp
         r = [q for q, x in enumerate(e.ext) for _ in x[0]]; cc = [j for x in e.ext for j in x[0]]; v = [float(z) for x in e.ext for z in x[0].values()]
         e.E = sp.csr_matrix((v, (r, cc)), shape=(len(e.ext), s.n)); e.nA = len(A.m.rname)
+        sale = {p for _, _, ps, lost, pt in A.opt.values() for p in [lost] + [q for _, q in pt]}; tr = [(q, j, int(v_)) for q, x in enumerate(e.ext) for j, v_ in x[0].items() if j in sale]; assert all(x[0][j].denominator == 1 for x in e.ext for j in x[0] if j in sale)
+        e.cc = np.array(sorted({j for _, j, _ in tr}), dtype=int); ix = {j: q for q, j in enumerate(e.cc)}; e.CT = sp.csr_matrix(([v_ for *_, v_ in tr], ([ix[j] for _, j, _ in tr], [q for q, *_ in tr])), shape=(len(e.cc), len(e.ext)), dtype=np.int64)
         print('engine ready: ext rows', len(e.ext), 'exprs', len(e.ext) - e.ncut, 'DA digits', len(str(e.DA)), 'DB digits', len(str(e.DB)), 'open columns', len(e.open_), flush=True)
     def thin(e, c, first, marg=40.0):
         """Fix late demands whose service pattern is optimal with a clear price margin; only the search LP shrinks, bounds stay exact."""
         A = agg.build(c, all_ind=True, verbose=False); g = highs(A.m); g.setOptionValue('output_flag', False); c.add(g, [agg.cut(A, q) for q in c.active]); g.run(); y = np.array(g.getSolution().row_dual); s = c.s
-        rn = {i: q for q, i in enumerate(A.rows)}; load = collections.Counter(); plan = {}
+        rn = {i: q for q, i in enumerate(A.rows)}; load = collections.Counter(); plan = {}; w = collections.Counter(); nA = len(A.m.rname)
+        for q, x in enumerate(c.active):
+            if abs(y[nA + q]) > 1e-9:
+                for j, v in x[0].items(): w[j] += float(v) * y[nA + q]
         for g_, (dc, k, reach, d, lc, cp, i3) in enumerate(A.ind):
             if not reach or reach[0][0] < first: continue
-            o = sorted((float(cs) + y[rn[s.chains[dc][t]]], z) for z, (t, cs) in enumerate(reach)); o.append((float(lc), -1)); big = d > cp
-            if d > 2 * cp or (big and len(o) < 3) or o[1][0] - o[0][0] < marg or (big and o[2][0] - o[1][0] < marg) or o[1 if big else 0][1] < 0: continue
+            _, _, ps, lost, _ = A.opt[i3]; o = sorted([(float(cs) + y[rn[s.chains[dc][t]]] - w[ps[z]], z) for z, (t, cs) in enumerate(reach)] + [(float(lc) - w[lost], -1)]); big = d > cp
+            if d > 2 * cp or (big and len(o) < 3) or o[1][0] - o[0][0] < marg or (big and o[2][0] - o[1][0] < marg) or o[0][1] < 0 or (big and o[1][1] < 0): continue
             plan[g_] = [(o[0][1], min(d, cp))] + ([(o[1][1], d - cp)] if big else [])
         while True:                                            # until no fixed demand shares a sales week with any other demand
             load.clear()
@@ -117,10 +126,12 @@ class Engine:
     def start(e):
         g = highs(e.A.m, threads=1); g.setOptionValue('output_flag', False); f = lambda v, d: d if v is None else float(v)
         ptr = [0]; idx = []; val = []
-        for d, *_ in e.ext:
-            for j in sorted(d): idx.append(e.A.new[j]); val.append(float(d[j]))
+        e.shiftlo = np.zeros(len(e.ext))
+        for q, (d, lo, hi, tag) in enumerate(e.ext):
+            d2, lo2, _ = agg.cut(e.A, (d, F(0), tag)); e.shiftlo[q] = float(lo2)
+            for j in sorted(d2): idx.append(j); val.append(float(d2[j]))
             ptr.append(len(idx))
-        g.addRows(len(e.ext), np.array([f(x[1], -INF) for x in e.ext]), np.array([f(x[2], INF) for x in e.ext]), len(idx), np.array(ptr[:-1], dtype=np.int32), np.array(idx, dtype=np.int32), np.array(val))
+        g.addRows(len(e.ext), np.array([f(x[1], -INF) for x in e.ext]) + e.shiftlo, np.array([f(x[2], INF) for x in e.ext]), len(idx), np.array(ptr[:-1], dtype=np.int32), np.array(idx, dtype=np.int32), np.array(val))
         g.setOptionValue('dual_feasibility_tolerance', 1e-9); g.setOptionValue('primal_feasibility_tolerance', 1e-7); e.g = g; e.cur = {}; e.sh = 0; e.shift(e.eps); return g
     def shift(e, eps):
         e.sh = eps; e.g.changeColsCost(len(e.open_), e.open_, np.array([float(e.A.m.cost[q]) - eps for q in e.open_]))
@@ -140,7 +151,8 @@ class Engine:
         yi = np.rint(np.clip(yl, -1.5e8, 1.5e8) * Q / 4).astype(np.int64) * 4
         y = np.zeros(e.R, dtype=np.int64); y[e.kept] = yi[:e.nk]; y[e.M:] = yi[e.nA:]; u = yi[e.demr]; y[e.demo] = u
         if len(e.fi):
-            fcst = np.where(e.fhas, y[e.fdc] + fac * e.fc, 2 ** 62); o = np.sort(np.concatenate([fcst, (fac * e.fl)[:, None]], axis=1), axis=1); fu = np.where(e.fbig, o[:, 1], o[:, 0]); y[e.fi] = fu; u = np.concatenate([u, fu])
+            w = np.zeros(e.n, dtype=np.int64); w[e.cc] = (e.CT @ y[e.M:]); fl = fac * e.fl - w[e.fL]
+            fcst = np.where(e.fhas, y[e.fdc] + fac * e.fc - np.where(e.fhas, w[e.fp], 0), 2 ** 62); o = np.sort(np.concatenate([fcst, fl[:, None]], axis=1), axis=1); fu = np.where(e.fbig, o[:, 1], o[:, 0]); y[e.fi] = fu; u = np.concatenate([u, fu])
         big = int(max(0, u.max())) + Q; y[e.zero] = big
         T = e.rowk.shape[1]; mu = np.zeros(e.rowk.shape, dtype=np.int64); prev = np.full(e.K, big, dtype=np.int64)
         for t in range(T):
