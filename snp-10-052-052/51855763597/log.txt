@@ -1,0 +1,3 @@
+== data/snp-10-052-052.sol.gz printed point 6059084186.985549 violations 21345 max 2.106e-11
+rounded ints moved 0.0
+fixed LP obj 6059084186.985549 6.453503370285034
