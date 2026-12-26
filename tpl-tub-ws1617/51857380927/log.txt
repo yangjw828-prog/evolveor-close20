@@ -1,0 +1,13 @@
+start 121064.0 566941
+41s EXACT U 121064 violations 0 []
+1841s tasks 211 proved local optimum 141 U 121064.0
+1846s EXACT U 121064 violations 0 []
+3642s tasks 460 proved local optimum 327 U 121064.0
+3645s EXACT U 121064 violations 0 []
+5443s tasks 670 proved local optimum 487 U 121064.0
+5447s EXACT U 121064 violations 0 []
+7244s tasks 878 proved local optimum 639 U 121064.0
+7247s EXACT U 121064 violations 0 []
+9044s tasks 1070 proved local optimum 777 U 121064.0
+9048s EXACT U 121064 violations 0 []
+tasks 1147 proved 826 U 121064.0
