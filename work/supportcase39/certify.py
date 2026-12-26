@@ -1,10 +1,10 @@
-"""Exact global lower bound from a window cost split. usage: certify.py model.mps.gz lag.out outdir [threads eps tl]
+"""Exact global lower bound from a window cost split. usage: certify.py model.mps.gz lag.out outdir [threads eps tl_search tl_attempt [incumbent.sol]]
 L = offset + sum(beta_K) + sum over uncovered columns of the box minimum, where the window costs add up exactly to c."""
 import json, os, subprocess, sys
 from fractions import Fraction as F
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'tools'))
-import mps
-mp, lag, od = sys.argv[1:4]; th, eps, tl = (sys.argv[4:] + ['4', '0.01', '1200'])[:3] if len(sys.argv) > 4 else ('4', '0.01', '1200'); h = os.path.dirname(os.path.abspath(__file__)); S = 10 ** 18
+import mps, check_primal
+mp, lag, od = sys.argv[1:4]; th, eps, tl1, tl2 = (sys.argv[4:8] + ['4', '0.01', '600', '300'][len(sys.argv[4:8]):])[:4]; h = os.path.dirname(os.path.abspath(__file__)); S = 10 ** 18
 m = mps.read(mp); n = len(m.cname); row = [[] for _ in m.rname]
 def I(q): q = q * S; assert q.denominator == 1; return int(q)
 for j in range(n):
@@ -28,8 +28,9 @@ with open(od + '/v.in', 'w') as f:
     for i, r in enumerate(row): f.write('%d %d %s\n' % (len(r), I(m.lo[i]), ' '.join('%d %d' % q for q in r)))
     f.write('%d\n' % K)
     for w in W: f.write('%d %s\n' % (len(w), ' '.join('%d %d' % q for q in w)))
+    if len(sys.argv) > 8: f.write('inc %s\n' % ' '.join(str(int(x)) for x in check_primal.read_sol(m, sys.argv[8])))
 subprocess.run(['g++', '-O3', '-march=native', '-ffast-math', '-fno-finite-math-only', '-std=c++17', '-pthread', '-o', od + '/vwin', h + '/vwin.cpp'], check=True)
-subprocess.run([od + '/vwin', od + '/v.in', od + '/v.out', th, eps, tl]); r = open(od + '/v.out').read().split('\n')[:K]
+subprocess.run([od + '/vwin', od + '/v.in', od + '/v.out', th, eps, tl1, tl2]); r = open(od + '/v.out').read().split('\n')[:K]
 if not all(t.startswith('OK ') for t in r): sys.exit('not all windows certified')
 b = m.offset + sum(F(int(t.split()[1]), 10 ** 6) for t in r) + sum(min(m.cost[j] * m.lb[j], m.cost[j] * m.ub[j]) for j in range(n) if j not in last)
 print(json.dumps({'model_sha256': m.sha256, 'L': str(b), 'L_float': float(b), 'windows': r}, indent=1)); json.dump({'model_sha256': m.sha256, 'L': str(b), 'windows': r}, open(od + '/window_bound.json', 'w'))
