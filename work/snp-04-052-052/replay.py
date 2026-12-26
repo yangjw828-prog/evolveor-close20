@@ -3,7 +3,7 @@ import argparse, gzip, multiprocessing as mp
 from strong import *
 import check_strong
 a = argparse.ArgumentParser(); a.add_argument('model'); a.add_argument('out'); a.add_argument('--minutes', type=float); a.add_argument('--resume'); a.add_argument('--thin', type=int, default=0); a = a.parse_args(); T0 = time.time()
-J = json.load(gzip.open('prev/tree.json.gz', 'rt')); e = Engine(a.model, thin=a.thin); m = e.m; assert J['model_sha256'] == m.sha256; goal = F(J['bound']); print('claimed', float(goal))
+J = json.load(gzip.open('prev/tree.json.gz', 'rt')); e = Engine(a.model, thin=a.thin); m = e.m; assert J['model_sha256'] == m.sha256; goal = F(J['bound']); print('claimed', float(goal)); json.dump({'tree': 0}, open('out/none.json', 'w'))
 S_ = check_strong.Strong(mps.read(a.model)); ck = S_; ck.costly = {j for j, v in enumerate(m.cost) if v}
 for d, lo, _, tag in e.ext[:e.ncut]: pass
 nm = {}

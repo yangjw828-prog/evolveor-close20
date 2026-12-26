@@ -29,10 +29,11 @@ def lemmas(c):
             if cnt[0] > 3000: raise RuntimeError('lemma tree too large')
             for j in cn.values(): l, u = box.get(j, (mm.lb[j], mm.ub[j])); g.changeColBounds(j, float(l), inf if u is None else float(u))
             g.run(); st = g.getModelStatus(); nmr = lambda i: mm.rname[i] if i < len(rl) else sup[i - len(rl)][2]
+            side = lambda i, v: (mm.lo[i] if v > 0 else mm.hi[i]) is not None if i < len(rl) else v > 0
             if st == highspy.HighsModelStatus.kInfeasible:
-                ray = np.array(g.getDualRay()[2]); ray /= np.abs(ray).max(); return {'farkas': {nmr(i): str(F(round(v * 2 ** 30), 2 ** 30)) for i, v in enumerate(ray) if abs(v) > 1e-9}}
+                ray = np.array(g.getDualRay()[2]); ray /= np.abs(ray).max(); return {'farkas': {nmr(i): str(F(round(v * 2 ** 30), 2 ** 30)) for i, v in enumerate(ray) if abs(v) > 1e-9 and side(i, v)}}
             z = np.array(g.getSolution().col_value)
-            if g.getInfo().objective_function_value > goal + 1e-3: return {'mult': {nmr(i): str(F(round(v * 2 ** 30), 2 ** 30)) for i, v in enumerate(g.getSolution().row_dual) if abs(v) > 1e-9}}
+            if g.getInfo().objective_function_value > goal + 1e-3: return {'mult': {nmr(i): str(F(round(v * 2 ** 30), 2 ** 30)) for i, v in enumerate(g.getSolution().row_dual) if abs(v) > 1e-9 and side(i, v)}}
             cand = [y for x, y in biny.items() if 1e-6 < z[x] < 2 - 1e-6 and box.get(y, (0, 1))[0] != 1]
             if cand: j, f = cand[0], 0
             else: fr = [(abs(z[q] - round(z[q])), q) for q in range(len(cl)) if mm.isint[q] and q not in biny.values()]; mx, j = max(fr); f = math.floor(z[j])
@@ -150,6 +151,13 @@ class Engine:
         if len(e.fi): h_ = e.fhas; np.minimum.at(v, (e.fk[h_], e.ft[h_]), np.minimum((fcst - fu[:, None])[h_], 0))
         ok = e.spl >= 0; y[e.spl[ok]] = (mu + fac * e.csa - v)[ok]
         return y
+    def clean(e, y, box):
+        """drop rounding noise: multipliers whose sign points at a side that does not exist in this node"""
+        if y is None: return y
+        nlo, nhi = e.nlo.copy(), e.nhi.copy()
+        for k in box:
+            if k >= e.n: r = e.M + k - e.n; nlo[r] = box[k][0] is None; nhi[r] = box[k][1] is None
+        return np.where(((y > 0) & nlo) | ((y < 0) & nhi), 0, y)
     def value(e, y, box, fac=1):
         """Exact lower bound over the box; (None, columns) if a needed bound is missing."""
         yo = y.astype(object); lo, hi, nlo, nhi, L, U = e.LO, e.HI, e.nlo, e.nhi, e.L, e.Uu; bu, bl = e.bad_u, e.bad_l
@@ -170,6 +178,8 @@ class Engine:
         val += int(np.sum(d[neg] * U[neg])) + int(np.sum(d[pos] * L[pos]))
         return F(val, Q * e.DA * e.DB) + (e.m.offset if fac else 0), None
     def solve(e, box, basis=None):
+        st, v, z, y = e.solve_(box, basis); return st, v, z, e.clean(y, box)
+    def solve_(e, box, basis=None):
         """-> (status, exact bound or None, z (original columns) or None, y)"""
         e.setbox(box)
         if basis is not None: e.g.setBasis(basis)
