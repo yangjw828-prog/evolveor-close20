@@ -44,8 +44,8 @@ def lemmas(c):
         out.append(((obj, F(str(round(goal, 1))), 'LEM%d' % k), {'obj': {m.cname[j]: str(v) for j, v in obj.items()}, 'tree': tree}))
     return out
 class Engine:
-    def __init__(e, path, eps=2e-8, thin=0):
-        e.c = c = Core(path); e.m = m = c.m; s = c.s; e.eps = eps; c.root(); c.lemmas = lemmas(c); c.active = c.cuts + [q[0] for q in c.lemmas] + c.active[len(c.cuts):]; usecut.separate(c); mircut.loop(c); e.A = A = agg.build(c, all_ind=True) if not thin else e.thin(c, thin); e.n = s.n; e.M = s.M
+    def __init__(e, path, eps=2e-8, thin=0, dcuts=None):
+        e.c = c = Core(path); e.m = m = c.m; s = c.s; e.eps = eps; c.root(); c.lemmas = lemmas(c); c.active = c.cuts + [q[0] for q in c.lemmas] + c.active[len(c.cuts):]; usecut.separate(c); mircut.loop(c); e.dload(c, dcuts); e.A = A = agg.build(c, all_ind=True) if not thin else e.thin(c, thin); e.n = s.n; e.M = s.M
         # extended rows: cuts (sup, hull) then integer expressions
         e.ext = [(d, lo, None, tag) for d, lo, tag in c.active]; e.ncut = len(e.ext)
         for k, ch in enumerate(s.chains):
@@ -103,11 +103,16 @@ class Engine:
         sale = {p for _, _, ps, lost, pt in A.opt.values() for p in [lost] + [q for _, q in pt]}; tr = [(q, j, int(v_)) for q, x in enumerate(e.ext) for j, v_ in x[0].items() if j in sale]; assert all(x[0][j].denominator == 1 for x in e.ext for j in x[0] if j in sale)
         e.cc = np.array(sorted({j for _, j, _ in tr}), dtype=int); ix = {j: q for q, j in enumerate(e.cc)}; e.CT = sp.csr_matrix(([v_ for *_, v_ in tr], ([ix[j] for _, j, _ in tr], [q for q, *_ in tr])), shape=(len(e.cc), len(e.ext)), dtype=np.int64)
         print('engine ready: ext rows', len(e.ext), 'exprs', len(e.ext) - e.ncut, 'DA digits', len(str(e.DA)), 'DB digits', len(str(e.DB)), 'open columns', len(e.open_), flush=True)
+    def dload(e, c, f):
+        """late week cuts produced by dcut.py: (coefficients, right side, tag) scaled by rdp.SCL"""
+        if not f: return
+        import pickle, rdp
+        D, lam = pickle.load(open(f, 'rb')); rdp.LAM.update(lam); c.active = c.active + D; print('late cuts loaded', len(D), flush=True)
     def thin(e, c, first, marg=40.0):
         """Fix late demands whose service pattern is optimal with a clear price margin; only the search LP shrinks, bounds stay exact."""
-        A = agg.build(c, all_ind=True, verbose=False); g = highs(A.m); g.setOptionValue('output_flag', False); c.add(g, [agg.cut(A, q) for q in c.active]); g.run(); y = np.array(g.getSolution().row_dual); s = c.s
+        A = agg.build(c, all_ind=True, verbose=False); g = highs(A.m); g.setOptionValue('output_flag', False); act = [q if q[2][0] != 'D' else ({j: v / 1024000 for j, v in q[0].items()}, q[1] / 1024000, q[2]) for q in c.active]; c.add(g, [agg.cut(A, q) for q in act]); g.run(); y = np.array(g.getSolution().row_dual); s = c.s
         rn = {i: q for q, i in enumerate(A.rows)}; load = collections.Counter(); plan = {}; w = collections.Counter(); nA = len(A.m.rname)
-        for q, x in enumerate(c.active):
+        for q, x in enumerate(act):
             if abs(y[nA + q]) > 1e-9:
                 for j, v in x[0].items(): w[j] += float(v) * y[nA + q]
         for g_, (dc, k, reach, d, lc, cp, i3) in enumerate(A.ind):
@@ -126,12 +131,12 @@ class Engine:
     def start(e):
         g = highs(e.A.m, threads=1); g.setOptionValue('output_flag', False); f = lambda v, d: d if v is None else float(v)
         ptr = [0]; idx = []; val = []
-        e.shiftlo = np.zeros(len(e.ext))
+        e.shiftlo = np.zeros(len(e.ext)); e.rs = np.array([1024e3 if x[3][0] == 'D' else 1.0 for x in e.ext])
         for q, (d, lo, hi, tag) in enumerate(e.ext):
-            d2, lo2, _ = agg.cut(e.A, (d, F(0), tag)); e.shiftlo[q] = float(lo2)
-            for j in sorted(d2): idx.append(j); val.append(float(d2[j]))
+            d2, lo2, _ = agg.cut(e.A, (d, F(0), tag)); e.shiftlo[q] = float(lo2) / e.rs[q]
+            for j in sorted(d2): idx.append(j); val.append(float(d2[j]) / e.rs[q])
             ptr.append(len(idx))
-        g.addRows(len(e.ext), np.array([f(x[1], -INF) for x in e.ext]) + e.shiftlo, np.array([f(x[2], INF) for x in e.ext]), len(idx), np.array(ptr[:-1], dtype=np.int32), np.array(idx, dtype=np.int32), np.array(val))
+        g.addRows(len(e.ext), np.array([f(x[1], -INF) for x in e.ext]) / e.rs + e.shiftlo, np.array([f(x[2], INF) for x in e.ext]), len(idx), np.array(ptr[:-1], dtype=np.int32), np.array(idx, dtype=np.int32), np.array(val))
         g.setOptionValue('dual_feasibility_tolerance', 1e-9); g.setOptionValue('primal_feasibility_tolerance', 1e-7); e.g = g; e.cur = {}; e.sh = 0; e.shift(e.eps); return g
     def shift(e, eps):
         e.sh = eps; e.g.changeColsCost(len(e.open_), e.open_, np.array([float(e.A.m.cost[q]) - eps for q in e.open_]))
@@ -149,7 +154,7 @@ class Engine:
     def lift(e, yl, fac=1):
         """float duals of the aggregated LP -> integer duals (units 1/Q) on original + extended rows."""
         yi = np.rint(np.clip(yl, -1.5e8, 1.5e8) * Q / 4).astype(np.int64) * 4
-        y = np.zeros(e.R, dtype=np.int64); y[e.kept] = yi[:e.nk]; y[e.M:] = yi[e.nA:]; u = yi[e.demr]; y[e.demo] = u
+        y = np.zeros(e.R, dtype=np.int64); y[e.kept] = yi[:e.nk]; y[e.M:] = np.rint(np.clip(yl[e.nA:], -1.5e8, 1.5e8) / e.rs * Q).astype(np.int64); u = yi[e.demr]; y[e.demo] = u
         if len(e.fi):
             w = np.zeros(e.n, dtype=np.int64); w[e.cc] = (e.CT @ y[e.M:]); fl = fac * e.fl - w[e.fL]
             fcst = np.where(e.fhas, y[e.fdc] + fac * e.fc - np.where(e.fhas, w[e.fp], 0), 2 ** 62); o = np.sort(np.concatenate([fcst, fl[:, None]], axis=1), axis=1); fu = np.where(e.fbig, o[:, 1], o[:, 0]); y[e.fi] = fu; u = np.concatenate([u, fu])

@@ -11,7 +11,7 @@ def official(e, path):
     v, _ = e.value(y, {}); cert = {'model_sha256': e.m.sha256, 'cuts': [{'name': e.ext[q][3], 'mult': e.c.mult[e.ext[q][3]][0], 'flip': e.c.mult[e.ext[q][3]][1]} for q in sup], 'tree': {'mult': e.names(y)}}
     json.dump(cert, open(path, 'w')); print('official root certificate', st, float(v), flush=True)
     for q in range(e.ncut):
-        if q not in set(sup): g.changeRowBounds(e.nA + q, float(e.ext[q][1]) + e.shiftlo[q], INF)
+        if q not in set(sup): g.changeRowBounds(e.nA + q, float(e.ext[q][1]) / e.rs[q] + e.shiftlo[q], INF)
 def pk(b): return zlib.compress(pickle.dumps((np.array([int(x) for x in b.col_status], dtype=np.int8), np.array([int(x) for x in b.row_status], dtype=np.int8))), 1)
 BS = [highspy.HighsBasisStatus.kLower, highspy.HighsBasisStatus.kBasic, highspy.HighsBasisStatus.kUpper, highspy.HighsBasisStatus.kZero, highspy.HighsBasisStatus.kNonbasic]
 def upk(z):
