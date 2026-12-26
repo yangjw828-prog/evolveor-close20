@@ -53,6 +53,31 @@ class Prop:
         for (p, k, w), js in z.batch.items(): a[p, k, w] = sum(int(X[j]) for j in js)
         return a
     def complete(z, X, new):
+        """new batches -> all component decisions from a small integer model with the batches fixed"""
+        e = z.e; m = e.m; s = e.c.s
+        if not hasattr(z, 'sub'):
+            rows = {i for k, ch in enumerate(s.chains) if s.kind[k] in ('SUP', 'WH', 'BOM') for i in ch}; cols = {j for i in rows for j, _ in s.rows[i] if j not in z.b.pk}
+            for _ in range(2):
+                for j in list(cols):
+                    for i, _ in m.col[j]:
+                        if i not in s.chain and len(s.rows[i]) <= 10: rows.add(i); cols |= {q for q, _ in s.rows[i] if q not in z.b.pk}
+            rl = sorted(rows); cl = sorted(cols); rn = {i: q for q, i in enumerate(rl)}; mm = mps.Model(); mm.rname = [m.rname[i] for i in rl]; mm.lo = [m.lo[i] for i in rl]; mm.hi = [m.hi[i] for i in rl]; mm.offset = F(0); mm.cname = [m.cname[j] for j in cl]; mm.lb = [m.lb[j] for j in cl]; mm.ub = [m.ub[j] for j in cl]; mm.isint = [m.isint[j] for j in cl]; mm.cost = [m.cost[j] for j in cl]; mm.col = [[(rn[i], v) for i, v in m.col[j] if i in rn] for j in cl]
+            g = highs(mm, relax=False, threads=1); g.setOptionValue('output_flag', False); g.setOptionValue('mip_rel_gap', 1e-9); g.setOptionValue('mip_abs_gap', 1.0); g.setOptionValue('time_limit', 40.0); z.sub = (g, rl, cl, rn, mm); print('component model', len(rl), 'rows', len(cl), 'cols', sum(mm.isint), 'ints', flush=True)
+        g, rl, cl, rn, mm = z.sub; x = list(X); sh = np.zeros(len(rl))
+        for j, v in new.items(): x[j] = F(v)
+        for j in z.b.pk:
+            if x[j]:
+                for i, v in m.col[j]:
+                    if i in rn: sh[rn[i]] += float(v * x[j])
+        lo = np.array([-INF if v is None else float(v) for v in mm.lo]) - sh; hi = np.array([INF if v is None else float(v) for v in mm.hi]) - sh
+        for i in range(len(rl)): g.changeRowBounds(i, lo[i], hi[i])
+        t = time.time(); g.run(); inf_ = g.getInfo(); z.why = (str(g.getModelStatus()), round(inf_.objective_function_value, 2), round(inf_.mip_dual_bound, 2), round(time.time() - t, 1))
+        if inf_.primal_solution_status != 2: return None
+        v = np.array(g.getSolution().col_value)
+        for q, j in enumerate(cl):
+            if m.isint[j]: x[j] = F(int(round(v[q])))
+        return x
+    def complete_rule(z, X, new):
         """new batches -> component lots by the smallest cumulative number of lots, purchases follow"""
         x = list(X)
         for j, v in new.items(): x[j] = F(v)
@@ -121,7 +146,7 @@ def main():
         x = z.complete(X, new); r = None
         if x is not None:
             r = c.exact(np.array([float(v) for v in x]))
-        elif it < 3: print('   cannot complete', z.why)
+        if it < 9: print('   component model', z.why)
         print('it %d plant %d dims %s t0 %d cap %g pts %d predicted %.1f real %s changed %d %.0fs' % (it, p, dims, t0, cp, npt, inc - g, None if not r else round(float(U - r[0]), 2), sum(int(X[j]) != v for j, v in new.items()), time.time() - T0), flush=True)
         if r and r[0] < U: U, X = r; fails = 0; exactfix.write(c, X, 'out/best.sol'); print('NEW U %.6f  total gain %.2f' % (float(U), float(U0 - U)), flush=True); V.update(evalV([(p, k) for k in dims if k is not None])); it -= 1
     print('END U %.6f total gain %.2f' % (float(U), float(U0 - U)))
