@@ -1,0 +1,111 @@
+SUP 989 lot 460 cont []
+SUP 990 lot 640 cont [('ID201', 640.0, 2.067802343517542, 704.0, [('ID203', 2.067802343517542), ('ID338350', 0.0)])]
+SUP 993 lot 620 cont [('ID498', 620.0, 2.806000548414886, 682.0, [('ID500', 2.806000548414886), ('ID338506', 0.0)])]
+SUP 994 lot 56 cont []
+SUP 995 lot 30 cont [('ID905', 30.0, 2.6495382161810994, 32.85000000000001, [('ID907', 2.6495382161810994), ('ID338611', 0.0)]), ('ID908', 30.0, 1.148950601927936, 32.7, [('ID910', 1.148950601927936), ('ID338612', 0.0)])]
+SUP 997 lot 620 cont [('ID1156', 620.0, 2.7697795033454895, 682.0, [('ID1158', 2.7697795033454895), ('ID338714', 0.0)])]
+SUP 998 lot 56 cont []
+SUP 999 lot 30 cont [('ID1555', 30.0, 2.388879672624171, 33.0, [('ID1557', 2.388879672624171), ('ID338818', 0.0)]), ('ID1562', 30.0, 1.3020833199843764, 32.400000000000006, [('ID1564', 1.3020833199843764), ('ID338822', 0.0)])]
+SUP 1001 lot 620 cont [('ID1804', 620.0, 2.393272178247571, 682.0, [('ID1806', 2.393272178247571), ('ID338922', 0.0)])]
+SUP 1002 lot 56 cont []
+SUP 1003 lot 30 cont []
+SUP 1005 lot 620 cont [('ID2466', 620.0, 2.28700677677989, 682.0, [('ID2468', 2.28700677677989), ('ID339130', 0.0)])]
+SUP 1006 lot 56 cont []
+SUP 1007 lot 30 cont [('ID2877', 30.0, 2.0097701214253902, 32.85000000000001, [('ID2879', 2.0097701214253902), ('ID339235', 0.0)]), ('ID2884', 30.0, 2.707945743575692, 32.550000000000004, [('ID2886', 2.707945743575692), ('ID339237', 0.0)])]
+supplier cuts 414
+line sets 1872 Counter({('G', 'L'): 1836, ('L',): 36})
+hull [12.0, 16.5] 1000.0 [125, 90] [2, 2] pts 5582 facets 23 4s
+hull [12.0, 16.5] 1000.0 [125, 90] [2, 2] pts 5582 facets 15 5s
+hull [12.0, 16.5] 520.0 [65, 47] [2, 2] pts 1486 facets 24 5s
+hull [12.0, 16.5] 520.0 [65, 47] [2, 2] pts 1486 facets 16 5s
+hull [9.6, 5.8500000000000005] 1000.0 [156, 256] [2, 2] pts 19827 facets 33 8s
+hull [9.6, 5.8500000000000005] 1000.0 [156, 256] [2, 2] pts 19827 facets 20 10s
+hull [9.6, 5.8500000000000005] 520.0 [81, 133] [2, 2] pts 5312 facets 30 10s
+hull [9.6, 5.8500000000000005] 520.0 [81, 133] [2, 2] pts 5312 facets 20 11s
+hull [15.399999999999999] 1000.0 [97] [2] pts 97 facets 6 11s
+hull [15.399999999999999] 1000.0 [97] [2] pts 97 facets 4 11s
+hull [15.399999999999999] 520.0 [50] [2] pts 50 facets 6 11s
+hull [15.399999999999999] 520.0 [50] [2] pts 50 facets 4 11s
+hull [18.0, 24.0] 1000.0 [83, 62] [2, 2] pts 2544 facets 20 11s
+hull [18.0, 24.0] 1000.0 [83, 62] [2, 2] pts 2544 facets 14 11s
+hull [18.0, 24.0] 520.0 [43, 32] [2, 2] pts 674 facets 18 11s
+hull [18.0, 24.0] 520.0 [43, 32] [2, 2] pts 674 facets 13 11s
+hull [13.600000000000001, 8.1] 1000.0 [110, 185] [2, 2] pts 10067 facets 24 12s
+hull [13.600000000000001, 8.1] 1000.0 [110, 185] [2, 2] pts 10067 facets 17 13s
+hull [13.600000000000001, 8.1] 520.0 [57, 96] [2, 2] pts 2687 facets 23 14s
+hull [13.600000000000001, 8.1] 520.0 [57, 96] [2, 2] pts 2687 facets 17 14s
+hull [20.9] 1000.0 [71] [2] pts 71 facets 6 14s
+hull [20.9] 1000.0 [71] [2] pts 71 facets 4 14s
+hull [20.9] 520.0 [37] [2] pts 37 facets 6 14s
+hull [20.9] 520.0 [37] [2] pts 37 facets 4 14s
+hull [24.0, 31.5] 1000.0 [62, 47] [2, 2] pts 1437 facets 26 14s
+hull [24.0, 31.5] 1000.0 [62, 47] [2, 2] pts 1437 facets 17 14s
+hull [24.0, 31.5] 520.0 [32, 24] [2, 2] pts 376 facets 20 14s
+hull [24.0, 31.5] 520.0 [32, 24] [2, 2] pts 376 facets 14 14s
+hull [17.6, 10.35] 1000.0 [85, 144] [2, 2] pts 6065 facets 29 15s
+hull [17.6, 10.35] 1000.0 [85, 144] [2, 2] pts 6065 facets 19 15s
+hull [17.6, 10.35] 520.0 [44, 75] [2, 2] pts 1613 facets 28 15s
+hull [17.6, 10.35] 520.0 [44, 75] [2, 2] pts 1613 facets 18 15s
+hull [26.400000000000006] 1000.0 [56] [2] pts 56 facets 6 15s
+hull [26.400000000000006] 1000.0 [56] [2] pts 56 facets 4 15s
+hull [26.400000000000006] 520.0 [29] [2] pts 29 facets 6 15s
+hull [26.400000000000006] 520.0 [29] [2] pts 29 facets 4 15s
+hull [30.0, 39.0] 1000.0 [50, 38] [2, 2] pts 922 facets 24 16s
+hull [30.0, 39.0] 1000.0 [50, 38] [2, 2] pts 922 facets 17 16s
+hull [30.0, 39.0] 520.0 [26, 20] [2, 2] pts 241 facets 21 16s
+hull [30.0, 39.0] 520.0 [26, 20] [2, 2] pts 241 facets 14 16s
+hull [21.6, 12.6] 1000.0 [69, 119] [2, 2] pts 4044 facets 21 16s
+hull [21.6, 12.6] 1000.0 [69, 119] [2, 2] pts 4044 facets 15 16s
+hull [21.6, 12.6] 520.0 [36, 61] [2, 2] pts 1072 facets 21 16s
+hull [21.6, 12.6] 520.0 [36, 61] [2, 2] pts 1072 facets 15 16s
+hull [31.900000000000006] 1000.0 [47] [2] pts 47 facets 6 16s
+hull [31.900000000000006] 1000.0 [47] [2] pts 47 facets 4 16s
+hull [31.900000000000006] 520.0 [24] [2] pts 24 facets 6 16s
+hull [31.900000000000006] 520.0 [24] [2] pts 24 facets 4 16s
+warehouse->plant lag {2: 700}
+core ready: supplier cuts 414, hull pool 33950, 17s
+Running HiGHS 1.16.1 (git hash: ae2dc9e): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+strengthened root LP 879843798.6121 rows added 3559
+chain 989 lp 0.0 mip 0.0 0.0
+chain 990 lp 4339349.985122681 mip 4339349.985122681 4339349.985122681
+chain 993 lp 49972034.00172293 mip 49972034.00172293 49972034.00172293
+chain 994 lp 0.0 mip 0.0 0.0
+chain lemma 995 lp 2395466.454 value 2695466.300 tree nodes 5
+chain 997 lp 47726329.20742035 mip 47726329.20742035 47726329.20742035
+chain 998 lp 0.0 mip 0.0 0.0
+chain lemma 999 lp 2072888.978 value 2372888.800 tree nodes 5
+chain 1001 lp 24382875.0513494 mip 24382875.0513494 24382875.0513494
+chain 1002 lp 0.0 mip 0.0 0.0
+chain 1003 lp 0.0 mip 0.0 0.0
+chain 1005 lp 17794420.160353184 mip 17794420.160353184 17794420.160353184
+chain 1006 lp 0.0 mip 0.0 0.0
+chain 1007 lp 2153147.5950032473 mip 2153147.595003247 2153147.5950032473
+usage cuts: LP 880443768.28 -> 880495785.56, kept 7 of 26 ['U1008,5,24', 'U1008,7,24', 'U1008,8,24', 'U1009,2,117/2', 'U1009,10,3/2', 'U1009,12,3/2', 'U1020,2,11']
+cut round 0: demand 359 usage 0 hull 10 LP 880568529.3049
+cut round 1: demand 63 usage 0 hull 5 LP 880568532.7991
+cut round 2: demand 9 usage 0 hull 1 LP 880568532.7991
+cut loop: LP 880495785.56 -> 880568532.80, kept 216 of 447 {'M': 207, 'H': 9}
+late cuts loaded 14
+agg stats {'lag2': 328, 'demands': 9861, 'd>cap': 3885, 'd>2cap': 0, 'overlap demands': 9861, 'lag0': 321, 'lag1': 321} groups 0 individual 9861 dropped volume rows 52 model 70939 cols 57469 rows 196622 nnz
+engine ready: ext rows 6572 exprs 2774 DA digits 18 DB digits 17 open columns 8606
+root 880575236.677 gap 70677.3 88s
+it 1 master 880603501.0 | LP at y 880575133.3 model 880615658.6 plans found 880608099.6 solver bound 880589075.7 | per block over LP: model [7569, 14836, 15561, 2560] found [7495, 7427, 15513, 2532] bound [1220, 1590, 10984, 148] known [13942, 18800, 19899, 6804] | new [1, 1, 1, 1] nodes [466, 290, 1266, 1696]  lp 12s total 285s
+  best so far 880608099.6 (gap 37814.4); exact value of the stored prices 880575124.9456043
+it 2 master 880598311.4 | LP at y 880575237.7 model 880608200.1 plans found 880607589.1 solver bound 880591314.1 | per block over LP: model [7495, 7426, 15512, 2530] found [7495, 6815, 15512, 2530] bound [2997, 1682, 11164, 234] known [13926, 18788, 19875, 6799] | new [1, 1, 1, 1] nodes [3817, 6368, 3646, 6884]  lp 2s total 655s
+it 3 master 880597883.7 | LP at y 880575237.7 model 880607589.1 plans found 880607268.5 solver bound 880592396.3 | per block over LP: model [7495, 6815, 15512, 2530] found [7495, 6815, 15512, 2209] bound [3556, 1750, 11602, 251] known [13926, 18788, 19875, 6799] | new [1, 1, 1, 1] nodes [13801, 19826, 13990, 32204]  lp 7s total 1402s
+it 4 master 880597685.7 | LP at y 880574467.9 model 880607636.2 plans found 880604703.8 solver bound 880592282.7 | per block over LP: model [7680, 6896, 16320, 2273] found [6260, 6228, 16028, 1720] bound [3606, 1830, 12111, 268] known [14111, 18675, 20683, 6684] | new [1, 1, 1, 1] nodes [27768, 32817, 22529, 49186]  lp 4s total 2894s
+it 5 master 880596194.9 | LP at y 880572791.1 model 880606225.0 plans found 880603840.8 solver bound 880590432.1 | per block over LP: model [9112, 6227, 16368, 1727] found [7246, 5900, 16337, 1566] bound [3668, 2020, 11703, 250] known [15544, 18805, 20731, 6719] | new [1, 1, 1, 1] nodes [89369, 84047, 62481, 105574]  lp 7s total 5882s
+Traceback (most recent call last):
+  File "/home/runner/work/evolveor-close20/evolveor-close20/work/snp-04-052-052/dw.py", line 79, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/home/runner/work/evolveor-close20/evolveor-close20/work/snp-04-052-052/dw.py", line 67, in main
+    r = ask({B: ('mip', cost[B], pool[B][th[B][1]][2].astype(float), each) for B in BB}); LB = {B: r[B][0] for B in BB}; Sy = obj - sum(mu * LB[B] + (1 - mu) * th[B][0] for B in BB); pr = {B: min(th[B][0], r[B][2]) if r[B][2] is not None else th[B][0] for B in BB}; val = Sy + sum(pr.values()); low = Sy + sum(LB.values()); dl = Sy + sum(max(r[B][3], LB[B]) for B in BB); known = {B: pool[B][0][0] - yK @ pool[B][0][1] for B in BB}
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/evolveor-close20/evolveor-close20/work/snp-04-052-052/dw.py", line 55, in ask
+    while len(r) < len(BB): B, v = qo.get(timeout=3600); r[B] = v; assert not isinstance(v, str), v
+                                   ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/multiprocessing/queues.py", line 114, in get
+    raise Empty
+_queue.Empty
