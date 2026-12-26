@@ -61,7 +61,7 @@ class Course:
         s.leaves = [(z[1], z[2], z[3]) for z in out]
         if not out: s.bad = True; return inf, []
         m = out[0][0]; pts = [(z[0], z[4]) for z in out[:6] if z[0] <= m + near]
-        if len(s.leaves) > 150: s.leaves = [(s.L0.copy(), s.U0.copy(), None)]
+        if len(s.leaves) > 60: s.leaves = [(s.L0.copy(), s.U0.copy(), None)]
         return m, pts
 
 class Student:

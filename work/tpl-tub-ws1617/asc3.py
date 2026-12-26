@@ -1,6 +1,6 @@
 """Bundle ascent with blocks of several courses (joint blocks are solved as integer programs, single courses by engine.Course)."""
 import sys, os, time, json, argparse, multiprocessing as mp, traceback, numpy as np, scipy.sparse as sp
-import core, blocks, engine, cluster, ascend
+import core, blocks, engine, cluster, ascend, fast
 inf = float('inf')
 class JointBlock:
     """integer program over a set of courses; keeps earlier solutions as starting points"""
@@ -13,31 +13,66 @@ class JointBlock:
             if not any(np.abs(z - q).max() < 1e-6 for q in s.pts[-12:]): s.pts.append(z)
         s.pts = s.pts[-40:]; s.gap = o - b; return b, [(float(c @ z), z) for z in res]
     def rc(s, c): r = s.B.lp(c, s.lb, s.ub); q = np.array(r[2]); q[s.B.typ == 'a'] = np.maximum(q[s.B.typ == 'a'], 0); return q
-def worker(conn, C, bl, lb, ub, tl, tol):
+def single(C, v, lb, ub, fmin):
+    """fixed tutorial counts or many columns: price oracle; otherwise the LP oracle"""
+    J = C.cols[v]; k = C.typ[J] == 'n'; return fast.FastCourse(C, v, lb, ub) if (lb[J][k] == ub[J][k]).all() or len(J) >= fmin else engine.Course(C, v, lb, ub)
+def nrange(C, v, c, lb, ub, room, fmin):
+    """ranges of the tutorial counts of course v for points of value <= room at costs c: {column: (low, high)}"""
+    J = C.cols[v]; big = len(J) >= fmin; l0, u0 = lb[J].copy(), ub[J].copy(); out = {}; B = None if big else blocks.Block(C, v); Q = fast.FastCourse(C, v, lb, ub) if big else None; pos = {j: i for i, j in enumerate(J)}
+    if big: Q.leaf(c, Q.leaves[0]); pi = {i: p for p, i in enumerate(Q.D.kn)}
+    def low(i, a, b):
+        if big:
+            if i not in pi: return -inf
+            n0, n1 = Q.n0.copy(), Q.n1.copy(); n0[pi[i]] = a; n1[pi[i]] = b; q = fast.Leaf(n0, n1, Q.leaves[0].mu, Q.leaves[0].nu, .5); Q.leaf(c, q, tol=.02, itmax=150, stop=room); return q.val
+        l, u = l0.copy(), u0.copy(); l[i] = a; u[i] = b
+        if b == 0: x = B.lk[B.lk[:, 1] == i, 0]; u[x] = 0
+        return B.mip(c, l, u, tl=20, stop=room, gap=.05)[0]
+    for i in np.flatnonzero((C.typ[J] == 'n') & (l0 < u0)):
+        a = b = int(C.inc[J[i]]); lo, hi = int(l0[i]), int(u0[i])
+        while a > lo and low(i, lo, a - 1) <= room: a -= 1
+        while b < hi and low(i, b + 1, hi) <= room: b += 1
+        out[int(J[i])] = (a, b); l0[i], u0[i] = a, b
+        if big: Q.n0[pi[i]] = a if i in pi else 0; Q.n1[pi[i]] = b
+        if b == 0 and not big: u0[B.lk[B.lk[:, 1] == i, 0]] = 0
+    return out
+def worker(conn, C, bl, lb, ub, tl, tol, fmin):
     try:
-        D = {k: engine.Course(C, V[0], lb, ub) if len(V) == 1 else JointBlock(C, V, lb, ub, tl, tol) for k, V in bl}; H = {}; last = {}
+        D = {k: single(C, V[0], lb, ub, fmin) if len(V) == 1 else JointBlock(C, V, lb, ub, tl, tol) for k, V in bl}; H = {}; last = {}; VV = dict(bl)
         while True:
             k, z = conn.recv()
             if k == 'ev':
                 out = {}
-                for b in D: t = time.time(); m, p = D[b].ev(z[b]); last[b] = z[b]; out[b] = (m, p, time.time() - t, len(D[b].leaves) if hasattr(D[b], 'on') else round(D[b].gap, 2))
+                for b in D: t = time.time(); m, p = D[b].ev(z[b]); last[b] = z[b]; out[b] = (m, p, time.time() - t, round(D[b].gap, 2) if hasattr(D[b], 'gap') else len(D[b].leaves))
                 conn.send(out)
-            elif k == 'rc': conn.send({b: engine.redcost(K) if isinstance(K, engine.Course) else K.rc(last[b]) for b, K in D.items()})
+            elif k == 'rc': conn.send({b: engine.redcost(K) if isinstance(K, engine.Course) else K.redcost(last[b]) if isinstance(K, fast.FastCourse) else K.rc(last[b]) for b, K in D.items()})
             elif k == 'st':
                 out = {}
                 for st, u in z.items():
                     if st not in H: H[st] = engine.Student(C, st, C.srows.get(st, ()), ub)
                     out[st] = H[st].ev([float(q) for q in u])
                 conn.send(out)
+            elif k == 'nr':          # {block: (course costs over C, room)} -> ranges
+                out = {}
+                for b, (c, room) in z.items(): out.update(nrange(C, VV[b][0], c, lb, ub, room, fmin))
+                conn.send(out)
+            elif k == 'box':         # new bounds for all blocks
+                lb, ub = z; [h.setub(ub) for h in H.values()]
+                for b, V in VV.items():
+                    J = np.sort(np.concatenate([C.cols[v] for v in V])); o = D[b]
+                    if (o.lb != lb[J]).any() or (o.ub != ub[J]).any():
+                        if len(V) == 1 and not isinstance(o, fast.FastCourse): D[b] = single(C, V[0], lb, ub, fmin)
+                        else: o.setbox(lb[J], ub[J])
+                conn.send(1)
             else: break
     except Exception: conn.send(traceback.format_exc()); raise
 class Engine3(engine.Engine):
-    def __init__(s, C, sets, lb, ub, nw=4, tl=200, tol=.03, est={}):
+    def __init__(s, C, sets, lb, ub, nw=4, tl=200, tol=.03, est={}, fmin=9000):
+        s.fmin = fmin; s.lb, s.ub = lb, ub
         s.C = C; s.nw = nw; inj = {v for V in sets for v in V}; bl = {1000 + i: list(V) for i, V in enumerate(sets)}; bl.update({v: [v] for v in C.vs if v not in inj}); s.bl = bl; s.J = {k: np.sort(np.concatenate([C.cols[v] for v in V])) for k, V in bl.items()}; s.own = {v: k for k, V in bl.items() for v in V}
         w = lambda k: est.get(k, 30. if k >= 1000 else 25. * (len(s.J[k]) / 90000) ** 1.3 * 2); load = [0.] * nw; s.part = [[] for _ in range(nw)]
         for k in sorted(bl, key=lambda k: -w(k)): i = int(np.argmin(load)); s.part[i].append(k); load[i] += w(k)
         cb = np.array([s.own[v] for v in C.blk]); M = C.M; s.cross = np.array([len(set(cb[M.indices[M.indptr[i]:M.indptr[i + 1]]])) > 1 for i in np.flatnonzero(C.coup)]); s.crow = np.flatnonzero(C.coup)[s.cross]; s.p = []
-        for ks in s.part: a, b = mp.Pipe(); q = mp.Process(target=worker, args=(b, C, [(k, bl[k]) for k in ks], lb, ub, tl, tol), daemon=True); q.start(); s.p.append(a)
+        for ks in s.part: a, b = mp.Pipe(); q = mp.Process(target=worker, args=(b, C, [(k, bl[k]) for k in ks], lb, ub, tl, tol, fmin), daemon=True); q.start(); s.p.append(a)
         s.tim = {}; s.nl = {}; s.setup([])
     def setup(s, hard):
         C = s.C; s.hard = sorted(hard); hs = set(s.hard); s.R = np.array([i for i in s.crow if not (C.rn[i][0] == 'clq' and C.rn[i][1] in hs)], int); s.EJ = np.concatenate([C.scols[h] for h in s.hard]).astype(int) if s.hard else np.zeros(0, int); q = len(s.EJ); s.nR = len(s.R); s.ep = {}; k = s.nR
@@ -49,6 +84,13 @@ class Engine3(engine.Engine):
         if s.hard:
             for h, (m, ch) in s.students({h: y[s.ep[h][0]:s.ep[h][1]] for h in s.hard}).items(): out['s', h] = (m, [(m, ch)])
         return float(s.hi @ y) + sum(o[0] for o in out.values()), out
+    def shrink(s, y, val, L, T):
+        """tighten tutorial counts: every point of value <= T at prices y; returns the number of changed bounds"""
+        C = s.C; rc = C.cost - s.AT @ y; free = [k for k in s.J if k < 1000 and ((C.typ[s.J[k]] == 'n') & (s.lb[s.J[k]] < s.ub[s.J[k]])).any()]; z = [{k: (rc[s.J[k]], T - L + val[k]) for k in ks if k in free} for ks in s.part]; lb, ub = s.lb.copy(), s.ub.copy()
+        for j, (a, b) in s.ask('nr', z).items(): lb[j] = max(lb[j], a); ub[j] = min(ub[j], b)
+        q = C.links[ub[C.links[:, 1]] == 0]; ub[q[:, 0]] = 0; ch = int((lb != s.lb).sum() + ((ub != s.ub) & (C.typ == 'n')).sum())
+        if ch: s.lb, s.ub = lb, ub; s.ask('box', [(lb, ub)] * s.nw)
+        return ch
     def price(s, y):
         C = s.C; full = np.zeros(C.m); full[s.R] = y[:s.nR]; rf = np.zeros(C.n); U = {}; val = {}; hs = set(s.hard)
         for k, r in s.ask('rc', [None] * s.nw).items(): rf[s.J[k]] = r
@@ -63,7 +105,7 @@ def load3(f, C, E):
     for h in hard: z[E.ep[h][0]:E.ep[h][1]] = U[h]
     return z
 if __name__ == '__main__':
-    ap = argparse.ArgumentParser(); ap.add_argument('model'); ap.add_argument('out'); ap.add_argument('--minutes', type=float); ap.add_argument('--resume'); ap.add_argument('--start', default='best_b.npz'); ap.add_argument('--sets', required=True); ap.add_argument('--t', type=float, default=.01); ap.add_argument('--tl', type=float, default=200); ap.add_argument('--tol', type=float, default=.03); ap.add_argument('--harden', type=int, default=12); ap.add_argument('--fix', default='')
+    ap = argparse.ArgumentParser(); ap.add_argument('model'); ap.add_argument('out'); ap.add_argument('--minutes', type=float); ap.add_argument('--resume'); ap.add_argument('--start', default='best_b.npz'); ap.add_argument('--sets', required=True); ap.add_argument('--t', type=float, default=.01); ap.add_argument('--tl', type=float, default=200); ap.add_argument('--tol', type=float, default=.03); ap.add_argument('--harden', type=int, default=12); ap.add_argument('--fix', default=''); ap.add_argument('--fmin', type=int, default=9000); ap.add_argument('--cut', type=float, default=0); ap.add_argument('--every', type=float, default=1500)
     a = ap.parse_args(); t0 = time.time(); left = lambda: a.minutes * 60 - (time.time() - t0); say = lambda *z: print('%6.0fs' % (time.time() - t0), *z, flush=True); os.makedirs('out', exist_ok=True)
     C = core.slim(core.strengthen(core.get(a.model))); f = a.start
     if os.path.exists('prev/core.xz'): __import__('shutil').copy('prev/core.xz', 'out/core.xz')
@@ -72,6 +114,16 @@ if __name__ == '__main__':
     lb, ub = C.lb.copy(), C.ub.copy()
     if a.fix:
         k = np.isin(C.typ, list(a.fix)); lb[k] = ub[k] = C.inc[k]; q = C.links[ub[C.links[:, 1]] == 0]; ub[q[C.typ[q[:, 0]] == 'x', 0]] = 0
-    sets = [[int(q) for q in s.split(',')] for s in a.sets.split('/')] if a.sets != '-' else []; E = Engine3(C, sets, lb, ub, os.cpu_count(), a.tl, a.tol); y = load3(f, C, E); say('rows', len(E.hi), 'hard students', len(E.hard), 'blocks', len(E.bl), 'parts', [len(p) for p in E.part])
-    def store(y, ph, t): ascend.save_start('out/best_y.npz', C, E, y, phi=ph, t=t); json.dump({'best_float_bound': ph, 'U': C.U, 't': t, 'sets': sets, 'sec': {str(k): round(v, 1) for k, v in E.tim.items() if v > 10}}, open('out/progress.json', 'w'))
-    y, ph, val, M, t = ascend.ascend(C, E, y, say, left, a.t, store=store, harden=a.harden); say('BEST', ph); E.close()
+    sets = [[int(q) for q in s.split(',')] for s in a.sets.split('/')] if a.sets != '-' else []; 
+    if 'n0' in np.load(f).files: z = np.load(f); k = np.flatnonzero(C.typ == 'n'); lb[k] = np.maximum(lb[k], z['n0']); ub[k] = np.minimum(ub[k], z['n1']); q = C.links[ub[C.links[:, 1]] == 0]; ub[q[:, 0]] = 0
+    E = Engine3(C, sets, lb, ub, os.cpu_count(), a.tl, a.tol, fmin=a.fmin); y = load3(f, C, E); say('rows', len(E.hi), 'hard students', len(E.hard), 'blocks', len(E.bl), 'parts', [len(p) for p in E.part])
+    def store(y, ph, t): k = C.typ == 'n'; ascend.save_start('out/best_y.npz', C, E, y, phi=ph, t=t, n0=E.lb[k], n1=E.ub[k]); json.dump({'best_float_bound': ph, 'U': C.U, 't': t, 'sets': sets, 'sec': {str(k): round(v, 1) for k, v in E.tim.items() if v > 10}}, open('out/progress.json', 'w'))
+    M = None; t = a.t
+    while left() > 120:
+        if a.cut:
+            ph, o = E.ev(y); val = {k: q[0] for k, q in o.items()}; k = (C.typ == 'n'); say('phi %.4f' % ph, 'slow', sorted(((round(q, 1), v, E.nl[v]) for v, q in E.tim.items()), reverse=True)[:8]); ch = E.shrink(y, val, ph, a.cut + .01); say('n bounds changed', ch, 'free n', int((E.lb[k] < E.ub[k]).sum()), 'of', int((C.lb[k] < C.ub[k]).sum()), 'courses with free n', len(set(C.blk[k & (E.lb < E.ub)] if 0 else C.blk[np.flatnonzero(k)[E.lb[k] < E.ub[k]]])))
+            if ch and M: M = None
+        end = time.time() + a.every if a.cut else 1e18
+        y, ph, val, M, t = ascend.ascend(C, E, y, say, lambda: min(left(), end - time.time() + 60), t, store=store, harden=a.harden, M=M, stall=.002); say('BEST', ph, 'slow', sorted(((round(q, 1), v, E.nl[v]) for v, q in E.tim.items()), reverse=True)[:8])
+        if not a.cut or ph > a.cut + .01: break
+    E.close()

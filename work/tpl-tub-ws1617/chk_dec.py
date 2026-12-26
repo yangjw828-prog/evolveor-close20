@@ -9,7 +9,8 @@ Relaxation used (every step below is verified on the original rows):
    the split is free, both parts are bounded separately (Lagrangian decomposition).
  * lnk: x[s,v,P] <= n[v,P].  gm/gall: m[g,P] = product of the members' x[.,P];  c_g + sum_P m[g,P] >= 1.
 All arithmetic is integer: multipliers are integers over S = 2^20.
-A block (course) bound comes from a branching tree on integer classes with an exact dual bound or a Farkas proof at every leaf.
+A block (one or several courses, or one student) is bounded by a branching tree on integer classes; a leaf is an exact dual bound, a Farkas
+proof, or again a decomposition of the block into parts.
 """
 import sys, os, re, json, gzip, collections, numpy as np, scipy.sparse as sp
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'tools'))
@@ -115,6 +116,8 @@ class Model:
                 r, lo, hi = s.agg('stu|%s|%s' % (st, v)); need(lo == hi == 1 and r == {**{'x|%s|%s|%s' % (st, v, P): 1 for P in s.opts[st, v]}, 'a|%s|%s' % (st, v): 1}, 'stu', st, v)
                 for P in s.opts[st, v]: r, lo, hi = s.agg('grp|%s|%s|%s' % (g, st, P)); need(lo == 0 and r == {'z|%s|%s' % (g, P): 1, 'x|%s|%s|%s' % (st, v, P): -1} and one.get('z|%s|%s' % (g, P)) == 1, 'grp', g, st, P)
             return {**{'m|%s|%s' % (g, P): 1 for P in com}, cg: 1}, 1, None
+        if t[0] == 'sub':                 # a packing row restricted to some courses (all columns are nonnegative)
+            vs = set(t[1].split(',')); r, lo, hi = s.row('|'.join(t[2:])); need(t[2] == 'room' and hi is not None and all(a > 0 and c[0] == 'w' for c, a in r.items()), 'restricted row', k); return {c: a for c, a in r.items() if c.split('|')[1] in vs}, None, hi
         return s.agg(k)
     def optg(s, g, st):
         if not hasattr(s, 'og'):
@@ -158,27 +161,54 @@ class Proof:
         s.J = {v: np.flatnonzero(s.blk == v) for v in s.vs}; sj = dd(list)
         for j, c in enumerate(s.cols):
             if c[0] in 'xa': sj[c.split('|')[1]].append(j)
-        s.SJ = {k: np.array(q) for k, q in sj.items()}; s.leaves = s.nodes = s.rounds = 0; s.cut = cert['cutoff']; s.last = None
+        s.SJ = {k: np.array(q) for k, q in sj.items()}; s.leaves = s.nodes = s.rounds = 0; s.cut = cert['cutoff']; s.last = None; s.JB = {}
         s.absA = abs(s.A)
     def comb(s, ids, y):
         """multipliers -> (sum y*side, A'y) in exact integers"""
         ids = np.array(ids, int); y = np.array(y, np.int64); tot = 0
         for i, v in zip(ids, y.tolist()): side = s.lo[i] if v > 0 else s.hi[i]; need(v == 0 or side is not None, 'multiplier on an infinite side', s.cert['rows'][i]); tot += v * side if v else 0
         z = np.zeros(s.A.shape[0], np.int64); np.add.at(z, ids, y); need(float((s.absA.T.astype(float) @ np.abs(z).astype(float)).max(initial=0)) < LIM / 4, 'overflow'); return tot, s.A.T @ z
-    def tree(s, v, t, rc, lb, ub, thr):
-        """bound over the box and, given thr, implied tighter bounds for points of value <= thr; v = course or 's|student'"""
-        J = s.SJ[v[2:]] if isinstance(v, str) else s.J[v]
+    def cols_of(s, key):
+        """columns of a block: 's|student' or a comma separated list of courses"""
+        if key not in s.JB: s.JB[key] = s.SJ[key[2:]] if key.startswith('s|') else np.flatnonzero(np.isin(s.blk, [int(v) for v in key.split(',')]))
+        return s.JB[key]
+    def dec(s, key, R, rc, lb, ub, thr):
+        """Lagrangian decomposition of a block: multipliers on rows inside the block, split costs of some students, one proof per part.
+        Returns the bound, the bounds of the parts and the implied boxes; None if some part is empty."""
+        J = s.cols_of(key); ids, y = R['y']; tot, g = s.comb(ids, y); z = g != 0; z[J] = False; need(not z.any(), 'priced row leaves the block', key); r = rc - g; stu = 0
+        need(sorted(v for k in R['trees'] for v in k.split(',')) == sorted(key.split(',')), 'the parts are no partition of', key)
+        for h, (js, us) in R.get('u', {}).items():
+            w = np.zeros(len(s.cols), np.int64); cj = [s.cid[c] for c in js]; need(len(set(cj)) == len(cj) and all(c[0] in 'xa' and c.split('|')[1] == h for c in js) and all(type(q) is int and abs(q) < 1 << 45 for q in us), 'student columns', h); w[cj] = us; z = w != 0; z[J] = False; need(not z.any(), 'student column outside the block', h)
+            r = r - w; b = s.tree('s|' + h, R['st'][h], w, lb, ub, -LIM)[0]
+            if b is None: return None
+            stu += b
+        val = {}
+        for k in R['trees']:
+            val[k] = s.tree(k, R['trees'][k], r, lb, ub, -LIM)[0]
+            if val[k] is None: return None
+        L = tot + stu + sum(val.values()); nl, nu = lb[J], ub[J]
+        if thr > -LIM and L <= thr:
+            for k in R['trees']: _, l, u = s.tree(k, R['trees'][k], r, lb, ub, thr - (L - val[k])); q = np.searchsorted(J, s.cols_of(k)); nl[q] = np.maximum(nl[q], l); nu[q] = np.minimum(nu[q], u)
+        return L, nl, nu, val, r
+    def tree(s, key, t, rc, lb, ub, thr):
+        """bound over the box and, given thr, implied tighter bounds for points of value <= thr"""
+        J = s.cols_of(key)
         if 'q' in t:
             j = s.cid[t['q']]; k = t['k']; need((J == j).any() and s.isint[j] and type(k) is int, 'branch'); out = []
-            for d, key in ((0, 'l'), (1, 'r')):
+            for d, sd in ((0, 'l'), (1, 'r')):
                 l, u = lb, ub
                 if d: l = lb.copy(); l[j] = max(l[j], k + 1)
                 else: u = ub.copy(); u[j] = min(u[j], k)
                 if l[j] > u[j]: continue
-                out.append(s.tree(v, t[key], rc, l, u, thr))
+                out.append(s.tree(key, t[sd], rc, l, u, thr))
             out = [o for o in out if o[0] is not None]
             if not out: return None, None, None
             return min(o[0] for o in out), np.min([o[1] for o in out], 0), np.max([o[2] for o in out], 0)
+        if 'd' in t:
+            o = s.dec(key, t['d'], rc, lb, ub, thr)
+            if o is None: return None, None, None
+            if o[0] > thr and thr > -LIM: return o[0], np.full(len(J), BIG), np.full(len(J), -BIG)
+            return o[0], o[1], o[2]
         s.leaves += 1; fk = 'f' in t; ids, y = t['f'] if fk else t['y']
         tot, g = s.comb(ids, y); r = (0 if fk else rc[J]) - g[J]; l, u = lb[J], ub[J]
         z = g != 0; z[J] = False; need(not z.any(), 'foreign column'); p, n = r > 0, r < 0; need(not (n & (u >= BIG)).any(), 'negative reduced cost on an unbounded column'); need(float((np.abs(r[p]).astype(float) * l[p]).sum() + (np.abs(r[n]).astype(float) * u[n]).sum()) < LIM / 4, 'overflow')
@@ -189,28 +219,19 @@ class Proof:
         q = p & it; nu[q] = np.minimum(u[q], l[q] + room // r[q]); q = n & it; nl[q] = np.maximum(l[q], u[q] - room // (-r[q])); return val, nl, nu
     def node(s, N, lb, ub, depth=0):
         """integer (scaled) lower bound valid for all points of the box with objective <= cutoff; None if there are none"""
-        s.nodes += 1; best = -BIG * S; lb, ub = lb.copy(), ub.copy(); T = s.cut * S
+        s.nodes += 1; best = -BIG * S; lb, ub = lb.copy(), ub.copy(); T = s.cut * S; top = ','.join(map(str, s.vs))
         for R in N.get('rounds', []):
-            s.rounds += 1; ids, y = R['y']; tot, g = s.comb(ids, y); rc = s.cost - g; val = {}; box = {}; stu = 0
-            for h, (js, us) in R.get('u', {}).items():          # split costs of student h
-                w = np.zeros(len(s.cols), np.int64); cj = [s.cid[c] for c in js]; need(len(set(cj)) == len(cj) and all(c[0] in 'xa' and c.split('|')[1] == h for c in js) and all(type(q) is int and abs(q) < 1 << 45 for q in us), 'student columns', h); w[cj] = us
-                rc = rc - w; b = s.tree('s|' + h, R['st'][h], w, lb, ub, -LIM)[0]
-                if b is None: return None
-                stu += b
-            for v in s.vs:
-                need(str(v) in R['trees'], 'missing course', v); val[v] = s.tree(v, R['trees'][str(v)], rc, lb, ub, -LIM)[0]
-                if val[v] is None: return None
-            L = tot + stu + sum(val.values()); best = max(best, L)
-            if s.rounds == 1: s.last = {str(v): round(val[v] / S, 3) for v in s.vs}
+            s.rounds += 1; o = s.dec(top, R, s.cost, lb, ub, T)
+            if o is None: return None
+            L, l, u, val, rc = o; best = max(best, L)
+            if s.rounds == 1: s.last = {k: round(b / S, 3) for k, b in val.items()}
             if L > T: return None
-            for v in s.vs:
-                _, l, u = s.tree(v, R['trees'][str(v)], rc, lb, ub, T - (L - val[v])); J = s.J[v]; box[v] = (np.maximum(lb[J], l), np.minimum(ub[J], u))
-            for v, (l, u) in box.items(): lb[s.J[v]] = l; ub[s.J[v]] = u
+            J = s.cols_of(top); lb[J] = np.maximum(lb[J], l); ub[J] = np.minimum(ub[J], u); own = {int(v): k for k in val for v in k.split(',')}
             for P in R.get('probe', []):
-                j = s.cid[P['q']]; v = int(s.blk[j]); k = P['k']; need(s.isint[j] and type(k) is int, 'probe'); l, u = lb.copy(), ub.copy()
+                j = s.cid[P['q']]; key = own[int(s.blk[j])]; k = P['k']; need(s.isint[j] and type(k) is int, 'probe'); l, u = lb.copy(), ub.copy()
                 if P['side'] == 'u': l[j] = max(l[j], k + 1)          # show x_j >= k+1 impossible
                 else: u[j] = min(u[j], k - 1)
-                if l[j] <= u[j]: b = s.tree(v, P['tree'], rc, l, u, -LIM)[0]; need(b is None or L - val[v] + b > T, 'probe too weak', P['q'])
+                if l[j] <= u[j]: b = s.tree(key, P['tree'], rc, l, u, -LIM)[0]; need(b is None or L - val[key] + b > T, 'probe too weak', P['q'])
                 if P['side'] == 'u': ub[j] = min(ub[j], k)
                 else: lb[j] = max(lb[j], k)
             if (lb > ub).any(): return None
