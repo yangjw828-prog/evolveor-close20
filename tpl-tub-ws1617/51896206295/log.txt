@@ -1,0 +1,13 @@
+     3s rows 165570 hard students 26
+    32s start 121039.9158 slow [(26.1, 184, 3), (20.7, 186, 3), (5.6, 209, 1), (2.8, 135, 13), (2.6, 195, 1), (2.5, 166, 13)]
+    44s it 1 phi 121032.849 best 121039.916 model 121047.499 - t 0.003 atoms 508 fista 125 gap 0.15 sec 0+12
+    58s it 2 phi 121036.032 best 121039.916 model 121042.676 - t 0.003 atoms 705 fista 275 gap 0.077 sec 0+13
+    72s it 3 phi 121037.988 best 121039.916 model 121041.420 - t 0.003 atoms 901 fista 350 gap 0.038 sec 0+14
+    93s it 4 phi 121038.915 best 121039.916 model 121040.975 - t 0.003 atoms 1096 fista 400 gap 0.03 sec 1+20
+   114s it 5 phi 121039.244 best 121039.916 model 121040.775 - t 0.003 atoms 1293 fista 400 gap 0.025 sec 1+21
+   137s it 6 phi 121039.297 best 121039.916 model 121040.645 - t 0.003 atoms 1487 fista 475 gap 0.022 sec 1+22
+   152s students with an integer gain 3 sum 0.014 new 3
+   156s hard students 29 phi 121040.4497
+   194s it 7 phi 121039.632 best 121040.450 model 121040.569 - t 0.003 atoms 1838 fista 1575 gap 0.0035 sec 3+35
+   233s it 8 phi 121039.872 best 121040.450 model 121040.478 - t 0.003 atoms 2035 fista 1650 gap 0.003 sec 3+35
+   233s BEST 121040.44970225132
