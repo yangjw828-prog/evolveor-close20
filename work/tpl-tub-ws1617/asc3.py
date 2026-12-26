@@ -18,22 +18,29 @@ def single(C, v, lb, ub, fmin):
     J = C.cols[v]; k = C.typ[J] == 'n'; return fast.FastCourse(C, v, lb, ub) if (lb[J][k] == ub[J][k]).all() or len(J) >= fmin else engine.Course(C, v, lb, ub)
 def nrange(C, v, c, lb, ub, room, fmin):
     """ranges of the tutorial counts of course v for points of value <= room at costs c: {column: (low, high)}"""
-    J = C.cols[v]; big = len(J) >= fmin; l0, u0 = lb[J].copy(), ub[J].copy(); out = {}; B = None if big else blocks.Block(C, v); Q = fast.FastCourse(C, v, lb, ub) if big else None; pos = {j: i for i, j in enumerate(J)}
-    if big: Q.leaf(c, Q.leaves[0]); pi = {i: p for p, i in enumerate(Q.D.kn)}
+    J = C.cols[v]; big = len(J) >= fmin; l0, u0 = lb[J].copy(), ub[J].copy(); out = {}; pos = {j: i for i, j in enumerate(J)}
+    if big: Q = fast.FastCourse(C, v, lb, ub); Q.leaf(c, Q.leaves[0]); pi = {i: p for p, i in enumerate(Q.D.kn)}
+    else:
+        K = engine.Course(C, v, lb, ub); K.const = float(c @ K.base); K.h.changeColsCost(len(K.free), np.arange(len(K.free), dtype=np.int32), c[K.free]); bas = K.lp(K.L0, K.U0, None)[2]; ip = {j: q for q, j in enumerate(K.iv)}; B = K.B
     def low(i, a, b):
         if big:
             if i not in pi: return -inf
-            n0, n1 = Q.n0.copy(), Q.n1.copy(); n0[pi[i]] = a; n1[pi[i]] = b; q = fast.Leaf(n0, n1, Q.leaves[0].mu, Q.leaves[0].nu, .5); Q.leaf(c, q, tol=.02, itmax=150, stop=room); return q.val
-        l, u = l0.copy(), u0.copy(); l[i] = a; u[i] = b
-        if b == 0: x = B.lk[B.lk[:, 1] == i, 0]; u[x] = 0
-        return B.mip(c, l, u, tl=20, stop=room, gap=.05)[0]
+            n0, n1 = Q.n0.copy(), Q.n1.copy(); n0[pi[i]] = a; n1[pi[i]] = b; q = fast.Leaf(n0, n1, Q.leaves[0].mu, Q.leaves[0].nu, .5); Q.leaf(c, q, tol=.02, itmax=100, stop=room); return q.val
+        l, u = K.L0.copy(), K.U0.copy(); l[ip[i]] = a; u[ip[i]] = b; r = K.lp(l, u, bas)[0]
+        if r <= room and r > room - 6:
+            l, u = l0.copy(), u0.copy(); l[i] = a; u[i] = b
+            if b == 0: u[B.lk[B.lk[:, 1] == i, 0]] = 0
+            r = max(r, B.mip(c, l, u, tl=4, stop=room, gap=.05)[0])
+        return r
     for i in np.flatnonzero((C.typ[J] == 'n') & (l0 < u0)):
         a = b = int(C.inc[J[i]]); lo, hi = int(l0[i]), int(u0[i])
         while a > lo and low(i, lo, a - 1) <= room: a -= 1
         while b < hi and low(i, b + 1, hi) <= room: b += 1
         out[int(J[i])] = (a, b); l0[i], u0[i] = a, b
-        if big: Q.n0[pi[i]] = a if i in pi else 0; Q.n1[pi[i]] = b
-        if b == 0 and not big: u0[B.lk[B.lk[:, 1] == i, 0]] = 0
+        if big and i in pi: Q.n0[pi[i]] = a; Q.n1[pi[i]] = b
+        if not big:
+            K.L0[ip[i]] = a; K.U0[ip[i]] = b
+            if b == 0: u0[B.lk[B.lk[:, 1] == i, 0]] = 0
     return out
 def worker(conn, C, bl, lb, ub, tl, tol, fmin):
     try:
