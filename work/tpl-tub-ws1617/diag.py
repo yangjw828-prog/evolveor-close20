@@ -1,9 +1,10 @@
 """Where is the gap? LPs and a MIP with all tutorial times fixed as in the incumbent."""
 import sys, os, time, json, argparse, multiprocessing as mp, numpy as np, scipy.sparse as sp
 import core, blocks
-ap = argparse.ArgumentParser(); ap.add_argument('model'); ap.add_argument('out'); ap.add_argument('--minutes', type=float); ap.add_argument('--resume'); a = ap.parse_args(); t0 = time.time()
+ap = argparse.ArgumentParser(); ap.add_argument('model'); ap.add_argument('out'); ap.add_argument('--minutes', type=float); ap.add_argument('--resume'); ap.add_argument('--group', type=int, default=0); a = ap.parse_args(); t0 = time.time()
 say = lambda *z: print('%6.0fs' % (time.time() - t0), *z, flush=True)
 C = core.get(a.model)
+if a.group: core.strengthen(C); say('group columns', C.n, C.m)
 def model(fixn, fixw):
     lb, ub = C.lb.copy(), C.ub.copy(); k = np.zeros(C.n, bool)
     if fixn: k |= C.typ == 'n'
@@ -23,5 +24,5 @@ def job(name, fixn, fixw, mip):
     else:
         f = np.abs(x - np.round(x)) > 1e-4; say(name, 'LP %.4f' % (I.objective_function_value + const), h.getModelStatus(), 'time %.0f' % (time.time() - t), 'fractional', {k: int((f & (C.typ[free] == k)).sum()) for k in 'xzawcndb'})
         y = np.zeros(C.m); d = np.array(h.getSolution().row_dual); k = need < C.m; y[need[k]] = d[k]; np.savez_compressed('out/%s.npz' % name, y=y, x=x, free=free)
-ps = [mp.Process(target=job, args=z) for z in (('nw_lp', 1, 1, 0), ('n_lp', 1, 0, 0), ('full_lp', 0, 0, 0), ('nw_mip', 1, 1, 1))]
+ps = [mp.Process(target=job, args=z) for z in (('nw_lp', 1, 1, 0), ('n_lp', 1, 0, 0), ('full_lp', 0, 0, 0)) + ((('nw_mip', 1, 1, 1),) if not a.group else ())]
 [p.start() for p in ps]; [p.join() for p in ps]

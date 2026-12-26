@@ -42,8 +42,8 @@ def get(path):
     C = build(path); os.makedirs('out', exist_ok=True); dump(C, 'out/core.xz'); return finish(C)
 
 def finish(C):
-    C.n = len(C.cn); C.m = len(C.rn); cid = C.cid = {n: j for j, n in enumerate(C.cn)}
-    C.blk = np.array([C.gv[n[1]] if n[0] in 'cz' else (n[2] if n[0] in 'xa' else n[1]) for n in C.cn]); C.typ = np.array([n[0] for n in C.cn])
+    C.n = len(C.cn); C.m = len(C.rn); C.rset = set(C.rn); cid = C.cid = {n: j for j, n in enumerate(C.cn)}
+    C.blk = np.array([C.gv[n[1]] if n[0] in 'czm' else (n[2] if n[0] in 'xa' else n[1]) for n in C.cn]); C.typ = np.array([n[0] for n in C.cn])
     M = C.M; rows = np.repeat(np.arange(C.m), np.diff(M.indptr)); b = C.blk[M.indices]
     first = b[M.indptr[:-1].clip(max=len(b) - 1)]; C.coup = np.zeros(C.m, bool); C.coup[rows[b != first[rows]]] = True; C.rblk = np.where(C.coup, -1, first)
     assert all(C.rn[i][0] in ('clq', 'room') for i in np.flatnonzero(C.coup))
@@ -58,3 +58,23 @@ def finish(C):
 
 if __name__ == '__main__':
     os.makedirs('out', exist_ok=True); C = get(sys.argv[1]); print('cols', C.n, 'rows', C.m, 'coupling', C.coup.sum(), 'links', len(C.links), 'U', C.U, collections.Counter(C.typ), collections.Counter(n[0] for n in C.rn), os.path.getsize('out/core.xz'), flush=True)
+
+def strengthen(C):
+    """Group rows: extra columns m[g,P] = 1 iff every member of g takes P.  m <= x_s for all members, c_g + sum_P m >= 1.
+    Valid: if no period is shared by all members, some member is unassigned (c >= a) or two periods are used (c >= sum z - 1)."""
+    mem = dd(set); opt = dd(set)
+    for n in C.rn:
+        if n[0] == 'grp': mem[n[1]].add(n[2]); opt[n[1], n[2]].add(n[3])
+    xo = dd(set)
+    for n in C.cn:
+        if n[0] == 'x': xo[n[1], n[2]].add(n[3])
+    ri, rj, rv, rn, lo, cn, inc = [], [], [], [], [], [], []; n0 = C.n; m0 = C.m; cid = C.cid
+    for g in sorted(mem):
+        v = C.gv[g]; ss = sorted(mem[g]); assert all(opt[g, s] == xo[s, v] for s in ss) and all(('gpen', g, s) in C.rset for s in ss)
+        com = sorted(set.intersection(*(xo[s, v] for s in ss))); r = m0 + len(rn); rn.append(('gall', g)); lo.append(1.); ri.append(r); rj.append(cid['c', g]); rv.append(1.); 
+        for P in com:
+            j = n0 + len(cn); cn.append(('m', g, P)); ri.append(r); rj.append(j); rv.append(1.); inc.append(min(C.inc[cid['x', s, v, P]] for s in ss))
+            for s in ss: q = m0 + len(rn); rn.append(('gm', g, s, P)); lo.append(0.); ri += [q, q]; rj += [cid['x', s, v, P], j]; rv += [1., -1.]
+    k, q = len(cn), len(rn); E = sp.csr_matrix((rv, (np.array(ri) - m0, rj)), shape=(q, n0 + k)); C.M = sp.vstack([sp.hstack([C.M, sp.csr_matrix((m0, k))]).tocsr(), E]).tocsr()
+    C.cn += cn; C.rn += rn; C.lo = np.r_[C.lo, lo]; C.hi = np.r_[C.hi, np.full(q, inf)]; C.cost = np.r_[C.cost, np.zeros(k)]; C.lb = np.r_[C.lb, np.zeros(k)]; C.ub = np.r_[C.ub, np.ones(k)]; C.isint = np.r_[C.isint, np.zeros(k, bool)]; C.inc = np.r_[C.inc, inc]
+    return finish(C)
