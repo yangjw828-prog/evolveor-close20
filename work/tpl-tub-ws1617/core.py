@@ -52,7 +52,7 @@ def finish(C):
     for j, n in enumerate(C.cn):
         k = cid.get(('n', n[2], n[3])) if n[0] == 'x' else cid.get(('n', C.gv[n[1]], n[2])) if n[0] == 'z' else None
         if k is not None: lk.append((j, k))
-        elif n[0] in 'xz': C.ub[j] = 0 if n[0] == 'x' else C.ub[j]      # no tutorial can cover this option
+        else: assert n[0] != 'x'
     C.links = np.array(lk); C.U = float(C.cost @ C.inc); act = M @ C.inc; assert (act >= C.lo).all() and (act <= C.hi).all() and (C.inc <= C.ub).all()
     return C
 
