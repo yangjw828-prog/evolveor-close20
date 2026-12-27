@@ -1,0 +1,124 @@
+it 1 best gap 169.212 trial 185.723 model gain 169.209 |e| 152.8 tp 0.001 unfinished 3 nodes 2159456 time 15
+it 2 best gap 169.212 trial 183.185 model gain 157.604 |e| 207.6 tp 0.001 unfinished 3 nodes 3160598 time 22
+it 3 best gap 169.212 trial 190.858 model gain 135.711 |e| 222.9 tp 0.001 unfinished 3 nodes 4227802 time 29
+it 5 best gap 169.212 trial 170.860 model gain 103.866 |e| 154.4 tp 0.001 unfinished 3 nodes 6271898 time 42
+it 10 best gap 154.683 trial 160.381 model gain 75.508 |e| 112.2 tp 0.001 unfinished 3 nodes 10905434 time 75
+it 15 best gap 154.683 trial 153.113 model gain 67.225 |e| 88.5 tp 0.001 unfinished 3 nodes 15560084 time 107
+it 20 best gap 154.683 trial 152.698 model gain 66.829 |e| 87.1 tp 0.001 unfinished 3 nodes 20041170 time 140
+it 25 best gap 154.683 trial 152.552 model gain 66.814 |e| 87.0 tp 0.001 unfinished 3 nodes 24485660 time 172
+it 30 best gap 154.683 trial 152.476 model gain 66.772 |e| 87.2 tp 0.001 unfinished 3 nodes 29003537 time 205
+it 35 best gap 154.683 trial 152.433 model gain 66.771 |e| 87.2 tp 0.001 unfinished 3 nodes 33528615 time 237
+it 40 best gap 154.683 trial 152.429 model gain 66.751 |e| 87.2 tp 0.001 unfinished 3 nodes 38026765 time 270
+it 45 best gap 154.683 trial 152.377 model gain 66.808 |e| 87.2 tp 0.001 unfinished 3 nodes 42573865 time 302
+it 50 best gap 154.683 trial 152.406 model gain 66.778 |e| 87.2 tp 0.001 unfinished 3 nodes 47071413 time 335
+it 55 best gap 154.683 trial 152.394 model gain 66.789 |e| 87.3 tp 0.001 unfinished 3 nodes 51593275 time 368
+it 60 best gap 154.683 trial 152.372 model gain 66.810 |e| 87.3 tp 0.001 unfinished 3 nodes 56054989 time 400
+it 65 best gap 154.683 trial 152.384 model gain 66.818 |e| 87.2 tp 0.001 unfinished 3 nodes 60596687 time 433
+it 70 best gap 154.683 trial 152.381 model gain 66.823 |e| 87.3 tp 0.001 unfinished 3 nodes 65142167 time 465
+it 75 best gap 154.683 trial 152.386 model gain 66.817 |e| 87.5 tp 0.001 unfinished 3 nodes 69613183 time 498
+it 80 best gap 154.683 trial 152.376 model gain 66.811 |e| 87.4 tp 0.001 unfinished 3 nodes 74105079 time 530
+it 85 best gap 154.683 trial 152.359 model gain 66.826 |e| 87.5 tp 0.001 unfinished 3 nodes 78597279 time 563
+it 90 best gap 154.683 trial 152.355 model gain 66.828 |e| 87.4 tp 0.001 unfinished 3 nodes 83093497 time 595
+it 95 best gap 154.683 trial 152.355 model gain 66.829 |e| 87.4 tp 0.001 unfinished 3 nodes 87570667 time 628
+it 100 best gap 154.683 trial 152.351 model gain 66.833 |e| 87.4 tp 0.001 unfinished 3 nodes 92042665 time 660
+it 105 best gap 154.683 trial 152.379 model gain 66.809 |e| 87.4 tp 0.001 unfinished 3 nodes 96521801 time 692
+it 110 best gap 154.683 trial 152.358 model gain 66.826 |e| 87.4 tp 0.001 unfinished 3 nodes 101030737 time 725
+it 115 best gap 154.683 trial 152.351 model gain 66.835 |e| 87.5 tp 0.001 unfinished 3 nodes 105507635 time 757
+it 120 best gap 154.683 trial 152.342 model gain 66.843 |e| 87.5 tp 0.001 unfinished 3 nodes 110018115 time 790
+it 125 best gap 154.683 trial 152.348 model gain 66.834 |e| 87.5 tp 0.001 unfinished 3 nodes 114454681 time 822
+it 130 best gap 154.683 trial 152.342 model gain 66.842 |e| 87.5 tp 0.001 unfinished 3 nodes 118953465 time 855
+it 135 best gap 154.683 trial 152.341 model gain 66.844 |e| 87.5 tp 0.001 unfinished 3 nodes 123446463 time 887
+it 140 best gap 154.683 trial 152.342 model gain 66.843 |e| 87.5 tp 0.001 unfinished 3 nodes 127975259 time 920
+it 145 best gap 154.683 trial 152.338 model gain 66.847 |e| 87.5 tp 0.001 unfinished 3 nodes 132441423 time 952
+it 150 best gap 154.683 trial 152.349 model gain 66.836 |e| 87.5 tp 0.001 unfinished 3 nodes 136967113 time 985
+it 155 best gap 154.683 trial 152.337 model gain 66.849 |e| 87.5 tp 0.001 unfinished 3 nodes 141414094 time 1017
+it 160 best gap 154.683 trial 152.339 model gain 66.847 |e| 87.5 tp 0.001 unfinished 3 nodes 145905523 time 1050
+it 165 best gap 154.683 trial 152.340 model gain 66.846 |e| 87.5 tp 0.001 unfinished 3 nodes 150392099 time 1082
+it 170 best gap 154.683 trial 152.343 model gain 66.841 |e| 87.5 tp 0.001 unfinished 3 nodes 154826310 time 1115
+it 175 best gap 154.683 trial 152.344 model gain 66.842 |e| 87.5 tp 0.001 unfinished 3 nodes 159288205 time 1147
+it 180 best gap 154.683 trial 152.345 model gain 66.840 |e| 87.5 tp 0.001 unfinished 3 nodes 163736865 time 1180
+it 185 best gap 154.683 trial 152.343 model gain 66.842 |e| 87.5 tp 0.001 unfinished 3 nodes 168190379 time 1212
+it 190 best gap 154.683 trial 152.356 model gain 66.829 |e| 87.5 tp 0.001 unfinished 3 nodes 172700623 time 1245
+it 195 best gap 154.683 trial 152.355 model gain 66.828 |e| 87.5 tp 0.001 unfinished 3 nodes 177214147 time 1277
+it 200 best gap 154.683 trial 152.353 model gain 66.830 |e| 87.4 tp 0.001 unfinished 3 nodes 181681531 time 1310
+it 205 best gap 154.683 trial 152.351 model gain 66.833 |e| 87.5 tp 0.001 unfinished 3 nodes 186183221 time 1342
+it 210 best gap 154.683 trial 152.345 model gain 66.837 |e| 87.5 tp 0.001 unfinished 3 nodes 190639925 time 1375
+it 215 best gap 154.683 trial 152.347 model gain 66.836 |e| 87.4 tp 0.001 unfinished 3 nodes 195138629 time 1407
+it 220 best gap 154.683 trial 152.343 model gain 66.840 |e| 87.5 tp 0.001 unfinished 3 nodes 199623131 time 1440
+it 225 best gap 154.683 trial 152.345 model gain 66.838 |e| 87.4 tp 0.001 unfinished 3 nodes 204079829 time 1472
+it 230 best gap 154.683 trial 152.348 model gain 66.835 |e| 87.4 tp 0.001 unfinished 3 nodes 208596771 time 1505
+it 235 best gap 154.683 trial 152.354 model gain 66.828 |e| 87.4 tp 0.001 unfinished 3 nodes 213130745 time 1537
+it 240 best gap 154.683 trial 152.350 model gain 66.834 |e| 87.4 tp 0.001 unfinished 3 nodes 217574273 time 1570
+it 245 best gap 154.683 trial 152.349 model gain 66.834 |e| 87.4 tp 0.001 unfinished 3 nodes 222013239 time 1603
+it 250 best gap 154.683 trial 152.348 model gain 66.836 |e| 87.4 tp 0.001 unfinished 3 nodes 226494063 time 1635
+it 255 best gap 154.683 trial 152.349 model gain 66.835 |e| 87.4 tp 0.001 unfinished 3 nodes 230973485 time 1668
+it 260 best gap 154.683 trial 152.346 model gain 66.838 |e| 87.4 tp 0.001 unfinished 3 nodes 235467175 time 1700
+it 265 best gap 154.683 trial 152.346 model gain 66.838 |e| 87.4 tp 0.001 unfinished 3 nodes 239957455 time 1733
+it 270 best gap 154.683 trial 152.345 model gain 66.837 |e| 87.4 tp 0.001 unfinished 3 nodes 244413377 time 1765
+it 275 best gap 154.683 trial 152.345 model gain 66.839 |e| 87.4 tp 0.001 unfinished 3 nodes 248898109 time 1798
+it 280 best gap 154.683 trial 152.343 model gain 66.841 |e| 87.4 tp 0.001 unfinished 3 nodes 253388971 time 1830
+it 285 best gap 154.683 trial 152.345 model gain 66.839 |e| 87.4 tp 0.001 unfinished 3 nodes 257992951 time 1863
+it 290 best gap 154.683 trial 152.344 model gain 66.840 |e| 87.4 tp 0.001 unfinished 3 nodes 262472911 time 1896
+it 295 best gap 154.683 trial 152.344 model gain 66.840 |e| 87.4 tp 0.001 unfinished 3 nodes 267024691 time 1928
+it 300 best gap 154.683 trial 152.343 model gain 66.840 |e| 87.4 tp 0.001 unfinished 3 nodes 271575087 time 1961
+it 305 best gap 154.683 trial 152.346 model gain 66.839 |e| 87.4 tp 0.001 unfinished 3 nodes 276060347 time 1993
+it 310 best gap 154.683 trial 152.352 model gain 66.832 |e| 87.4 tp 0.001 unfinished 3 nodes 280513457 time 2026
+it 315 best gap 154.683 trial 152.342 model gain 66.842 |e| 87.4 tp 0.001 unfinished 3 nodes 285034337 time 2058
+it 320 best gap 154.683 trial 152.343 model gain 66.840 |e| 87.4 tp 0.001 unfinished 3 nodes 289502477 time 2091
+it 325 best gap 154.683 trial 152.343 model gain 66.841 |e| 87.4 tp 0.001 unfinished 3 nodes 294025923 time 2123
+it 330 best gap 154.683 trial 152.345 model gain 66.839 |e| 87.4 tp 0.001 unfinished 3 nodes 298512193 time 2156
+it 335 best gap 154.683 trial 152.343 model gain 66.842 |e| 87.4 tp 0.001 unfinished 3 nodes 302989629 time 2188
+it 340 best gap 154.683 trial 152.341 model gain 66.844 |e| 87.4 tp 0.001 unfinished 3 nodes 307532989 time 2221
+it 345 best gap 154.683 trial 152.342 model gain 66.843 |e| 87.4 tp 0.001 unfinished 3 nodes 311975511 time 2254
+it 350 best gap 154.683 trial 152.341 model gain 66.843 |e| 87.4 tp 0.001 unfinished 3 nodes 316499281 time 2286
+it 355 best gap 154.683 trial 152.337 model gain 66.848 |e| 87.4 tp 0.001 unfinished 3 nodes 320977829 time 2319
+it 360 best gap 154.683 trial 152.340 model gain 66.846 |e| 87.4 tp 0.001 unfinished 3 nodes 325453611 time 2351
+it 365 best gap 154.683 trial 152.341 model gain 66.844 |e| 87.4 tp 0.001 unfinished 3 nodes 329970209 time 2384
+-1036702.303->-1036687.775 (+14.529) it 369 nodes 332685813 time 2403.3
+added 229 columns for connectivity
+blocks 12 regions 102 124 173 228 150 144 149 198 154 149 151 164
+lines 77 31 82 115 95 40 36 121 47 88 130
+UB -1036533.0912
+60s eval iter 0 gap 10963466.9088 best 10963466.9088 cells 11 (max 1) tuples 12 splits 0 tilts 0 solves 12 unfinished 1
+391s refine iter 1 gap 134.5878 best 134.5878 cells 11 (max 1) tuples 12 splits 0 tilts 4 solves 92 unfinished 5
+1043s refine iter 2 gap 129.0280 best 129.0280 cells 8 (max 1) tuples 12 splits 3 tilts 5 solves 226 unfinished 14
+1657s refine iter 3 gap 127.0028 best 127.0028 cells 11 (max 2) tuples 16 splits 5 tilts 8 solves 372 unfinished 25
+2577s refine iter 4 gap 124.0501 best 124.0501 cells 10 (max 2) tuples 20 splits 10 tilts 8 solves 560 unfinished 43
+3499s refine iter 5 gap 121.5926 best 121.5926 cells 15 (max 3) tuples 32 splits 15 tilts 8 solves 724 unfinished 58
+4354s refine iter 6 gap 119.9679 best 119.9679 cells 19 (max 4) tuples 43 splits 20 tilts 8 solves 934 unfinished 72
+4965s refine iter 8 gap 117.4911 best 117.4911 cells 23 (max 5) tuples 55 splits 24 tilts 8 solves 1208 unfinished 84
+5758s refine iter 10 gap 117.1274 best 117.1274 cells 27 (max 6) tuples 73 splits 28 tilts 8 solves 1480 unfinished 99
+6415s refine iter 11 gap 116.8046 best 116.8046 cells 29 (max 7) tuples 90 splits 33 tilts 8 solves 1785 unfinished 112
+6945s refine iter 13 gap 115.9284 best 115.9284 cells 33 (max 8) tuples 104 splits 37 tilts 8 solves 2048 unfinished 122
+7415s refine iter 14 gap 115.4722 best 115.4722 cells 34 (max 9) tuples 119 splits 42 tilts 8 solves 2286 unfinished 134
+8212s refine iter 15 gap 115.2753 best 115.2753 cells 39 (max 10) tuples 143 splits 47 tilts 8 solves 2554 unfinished 149
+8734s refine iter 20 gap 114.9286 best 114.9286 cells 44 (max 11) tuples 167 splits 52 tilts 8 solves 2956 unfinished 161
+9309s refine iter 22 gap 114.4495 best 114.4495 cells 50 (max 12) tuples 190 splits 56 tilts 8 solves 3243 unfinished 173
+10046s refine iter 25 gap 113.6404 best 113.6404 cells 52 (max 13) tuples 220 splits 61 tilts 8 solves 3574 unfinished 189
+10680s refine iter 26 gap 113.4664 best 113.4664 cells 58 (max 14) tuples 246 splits 65 tilts 8 solves 3798 unfinished 205
+11400s refine iter 27 gap 113.4106 best 113.4106 cells 60 (max 15) tuples 281 splits 70 tilts 8 solves 4033 unfinished 215
+11665s refine iter 31 gap 113.0364 best 113.0364 cells 63 (max 16) tuples 307 splits 74 tilts 8 solves 4342 unfinished 221
+12060s refine iter 36 gap 112.7909 best 112.7909 cells 66 (max 17) tuples 349 splits 78 tilts 8 solves 4639 unfinished 228
+12337s refine iter 38 gap 112.6690 best 112.6690 cells 69 (max 18) tuples 391 splits 82 tilts 8 solves 4931 unfinished 233
+12842s refine iter 41 gap 112.5277 best 112.5277 cells 71 (max 18) tuples 430 splits 86 tilts 8 solves 5207 unfinished 245
+13203s refine iter 43 gap 112.4227 best 112.4227 cells 74 (max 19) tuples 465 splits 90 tilts 8 solves 5457 unfinished 254
+13241s eval iter 47 gap 124.6294 best 112.4227 cells 80 (max 21) tuples 496 splits 90 tilts 8 solves 5473 unfinished 254
+13668s refine iter 50 gap 112.1677 best 112.1677 cells 76 (max 20) tuples 496 splits 94 tilts 8 solves 5727 unfinished 259
+14183s refine iter 59 gap 111.4954 best 111.4954 cells 78 (max 21) tuples 534 splits 98 tilts 8 solves 6039 unfinished 269
+14908s refine iter 61 gap 111.4733 best 111.4733 cells 81 (max 22) tuples 569 splits 102 tilts 8 solves 6384 unfinished 282
+15324s refine iter 66 gap 111.1109 best 111.1109 cells 84 (max 23) tuples 614 splits 106 tilts 8 solves 6698 unfinished 290
+16044s refine iter 68 gap 111.0609 best 111.0609 cells 87 (max 24) tuples 649 splits 110 tilts 8 solves 7012 unfinished 303
+16044s time iter 69 gap 110.9801 best 110.9801 cells 94 (max 26) tuples 685 splits 110 tilts 8 solves 7012 unfinished 303
+BOUND -1036644.071319 UB -1036533.091227 gap 110.980092 best gap 110.980092
+block 0 solves 1 nodes 219 time 0.0 tuples 1 cells 1
+block 1 solves 21 nodes 4245 time 0.1 tuples 8 cells 19
+block 2 solves 66 nodes 140041058 time 3216.9 tuples 90 cells 33
+block 3 solves 457 nodes 22950033 time 624.0 tuples 129 cells 19
+block 4 solves 1956 nodes 111002508 time 4062.8 tuples 150 cells 33
+block 5 solves 1000 nodes 977994 time 21.4 tuples 124 cells 19
+block 6 solves 133 nodes 3353517 time 61.4 tuples 10 cells 1
+block 7 solves 657 nodes 44487719 time 1306.3 tuples 26 cells 53
+block 8 solves 658 nodes 714844121 time 14120.2 tuples 26 cells 1
+block 9 solves 220 nodes 9303885 time 257.2 tuples 9 cells 19
+block 10 solves 393 nodes 315464264 time 6781.7 tuples 16 cells 33
+block 11 solves 1450 nodes 101228846 time 1846.2 tuples 96 cells 0
