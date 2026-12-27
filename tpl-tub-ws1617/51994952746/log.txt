@@ -1,0 +1,461 @@
+     5s rows 185207 hard students 451 blocks 86 parts [1, 1, 43, 41]
+    23s phi 121049.1001 slow [(18.1, 186, 11), (4.1, 166, 7), (2.7, 184, 2), (2.2, 135, 13), (1.3, 134, 13), (1.0, 206, 13), (1.0, 187, 13), (0.7, 161, 13)]
+    68s n bounds changed 1 free n 290 of 441 courses with free n 25
+    71s start 121049.6439 slow [(2.2, 186, 11), (1.8, 134, 13), (1.3, 184, 2), (1.1, 135, 25), (0.6, 166, 7), (0.5, 206, 25)]
+    80s it 1 phi 121037.863 best 121049.644 model 121059.703 - t 0.0127 atoms 1718 fista 450 gap 0.24 sec 1+8
+    89s it 2 phi 121037.844 best 121049.644 model 121055.161 - t 0.0127 atoms 2300 fista 575 gap 0.16 sec 1+9
+    99s it 3 phi 121043.122 best 121049.644 model 121052.743 - t 0.0127 atoms 2866 fista 675 gap 0.092 sec 1+8
+   107s it 4 phi 121045.672 best 121049.644 model 121051.822 - t 0.0127 atoms 3402 fista 775 gap 0.062 sec 2+5
+   115s it 5 phi 121047.148 best 121049.644 model 121051.387 - t 0.0127 atoms 3907 fista 825 gap 0.051 sec 2+6
+   123s it 6 phi 121048.226 best 121049.644 model 121051.164 - t 0.0127 atoms 4377 fista 825 gap 0.045 sec 2+6
+   133s it 7 phi 121048.652 best 121049.644 model 121051.048 - t 0.0127 atoms 4830 fista 950 gap 0.04 sec 3+7
+   143s it 8 phi 121048.308 best 121049.644 model 121050.968 - t 0.0127 atoms 5275 fista 1050 gap 0.038 sec 3+7
+   154s it 9 phi 121048.226 best 121049.644 model 121050.737 - t 0.0127 atoms 5892 fista 1775 gap 0.032 sec 6+5
+   166s it 10 phi 121048.462 best 121049.644 model 121050.609 - t 0.0127 atoms 6465 fista 1700 gap 0.028 sec 6+5
+   173s students with an integer gain 1381 sum 0.204 new 0
+   244s it 16 phi 121049.764 best 121049.764 model 121050.224 S t 0.00759 atoms 9179 fista 1175 gap 0.017 sec 6+5
+   296s it 20 phi 121049.569 best 121049.802 model 121050.422 - t 0.00759 atoms 11292 fista 1400 gap 0.018 sec 9+5
+   301s students with an integer gain 1429 sum 0.189 new 0
+   330s it 22 phi 121049.885 best 121049.885 model 121050.394 S t 0.00759 atoms 12168 fista 1225 gap 0.017 sec 9+4
+   398s it 26 phi 121049.992 best 121049.992 model 121050.541 S t 0.00759 atoms 13916 fista 1150 gap 0.018 sec 10+5
+   430s it 28 phi 121050.061 best 121050.061 model 121050.611 S t 0.00759 atoms 14883 fista 1200 gap 0.018 sec 11+5
+   463s it 30 phi 121050.091 best 121050.091 model 121050.679 - t 0.00759 atoms 15769 fista 1300 gap 0.018 sec 12+4
+   466s students with an integer gain 1442 sum 0.167 new 0
+   500s it 32 phi 121050.165 best 121050.165 model 121050.738 S t 0.00759 atoms 16578 fista 1225 gap 0.019 sec 14+4
+   533s it 34 phi 121050.240 best 121050.240 model 121050.792 S t 0.00759 atoms 16941 fista 1075 gap 0.019 sec 12+5
+   569s it 36 phi 121050.317 best 121050.317 model 121050.841 S t 0.00759 atoms 17921 fista 1125 gap 0.018 sec 12+5
+   644s it 40 phi 121050.451 best 121050.451 model 121050.926 S t 0.00759 atoms 19612 fista 1100 gap 0.017 sec 15+5
+   647s students with an integer gain 1270 sum 0.120 new 0
+   682s it 42 phi 121050.513 best 121050.513 model 121050.969 S t 0.00759 atoms 20011 fista 1000 gap 0.015 sec 12+4
+   720s it 44 phi 121050.602 best 121050.602 model 121051.010 S t 0.00759 atoms 20962 fista 1100 gap 0.015 sec 16+5
+   961s it 50 phi 121050.520 best 121050.602 model 121050.970 - t 0.00759 atoms 23179 fista 2200 gap 0.011 sec 34+4
+   966s students with an integer gain 1362 sum 0.106 new 0
+  1201s it 57 phi 121050.723 best 121050.723 model 121051.042 S t 0.00456 atoms 25721 fista 1375 gap 0.012 sec 23+4
+  1252s it 59 phi 121050.760 best 121050.760 model 121051.070 S t 0.00456 atoms 26729 fista 1300 gap 0.01 sec 22+4
+  1282s it 60 phi 121050.746 best 121050.760 model 121051.097 - t 0.00456 atoms 27202 fista 1450 gap 0.01 sec 25+4
+  1286s students with an integer gain 1211 sum 0.069 new 1
+  1289s hard students 452 phi 121050.6815
+  1340s it 61 phi 121050.764 best 121050.764 model 121051.075 S t 0.00456 atoms 28367 fista 2575 gap 0.012 sec 47+4
+  1577s BEST 121050.76436054753 slow [(3.5, 186, 12), (1.5, 184, 3), (1.2, 135, 37), (1.1, 133, 1), (0.7, 166, 7), (0.6, 161, 1), (0.6, 134, 49), (0.5, 126, 1)]
+  1580s phi 121050.4180 slow [(2.7, 186, 12), (1.7, 184, 3), (1.1, 135, 40), (0.8, 134, 1), (0.7, 166, 7), (0.5, 187, 1), (0.4, 206, 18), (0.4, 161, 13)]
+  1641s n bounds changed 9 free n 286 of 441 courses with free n 25
+  1655s start 121050.5497 slow [(14.2, 186, 11), (2.5, 184, 2), (1.1, 134, 13), (0.9, 158, 1), (0.7, 152, 13), (0.6, 187, 13)]
+  1664s it 1 phi 121042.081 best 121050.550 model 121056.506 - t 0.00456 atoms 1736 fista 200 gap 0.18 sec 0+8
+  1673s it 2 phi 121045.921 best 121050.550 model 121052.823 - t 0.00456 atoms 2312 fista 550 gap 0.066 sec 1+8
+  1681s it 3 phi 121048.141 best 121050.550 model 121051.782 - t 0.00456 atoms 2872 fista 700 gap 0.036 sec 2+7
+  1687s it 4 phi 121049.285 best 121050.550 model 121051.410 - t 0.00456 atoms 3402 fista 700 gap 0.025 sec 2+5
+  1695s it 5 phi 121049.704 best 121050.550 model 121051.258 - t 0.00456 atoms 3907 fista 825 gap 0.021 sec 2+5
+  1703s it 6 phi 121050.006 best 121050.550 model 121051.173 - t 0.00456 atoms 4368 fista 850 gap 0.017 sec 2+6
+  1712s it 7 phi 121049.778 best 121050.550 model 121051.118 - t 0.00456 atoms 4821 fista 900 gap 0.016 sec 3+7
+  1724s it 8 phi 121049.761 best 121050.550 model 121050.961 - t 0.00456 atoms 5275 fista 1850 gap 0.012 sec 6+5
+  1733s it 9 phi 121049.897 best 121050.550 model 121050.846 - t 0.00456 atoms 5892 fista 1575 gap 0.0089 sec 5+4
+  1743s it 10 phi 121050.150 best 121050.550 model 121050.761 - t 0.00456 atoms 6442 fista 1675 gap 0.0062 sec 6+4
+  1749s students with an integer gain 1315 sum 0.067 new 1
+  1752s hard students 453 phi 121050.7361
+  1771s BEST 121050.73608016153 slow [(2.8, 186, 11), (1.6, 135, 46), (1.5, 184, 2), (1.3, 133, 1), (1.1, 206, 59), (1.0, 152, 48), (0.8, 166, 7), (0.5, 178, 26)]
+  1776s phi 121050.7395 slow [(2.2, 186, 11), (1.8, 135, 58), (1.4, 184, 2), (1.1, 206, 59), (0.8, 152, 48), (0.7, 166, 7), (0.6, 134, 1), (0.5, 187, 1)]
+  1840s n bounds changed 1 free n 286 of 441 courses with free n 25
+  1854s start 121050.7495 slow [(13.1, 186, 11), (1.2, 184, 2), (0.9, 135, 1), (0.9, 134, 13), (0.6, 187, 13), (0.6, 166, 7)]
+  1862s it 1 phi 121042.774 best 121050.750 model 121056.519 - t 0.00456 atoms 1736 fista 350 gap 0.17 sec 1+8
+  1870s it 2 phi 121045.966 best 121050.750 model 121052.947 - t 0.00456 atoms 2315 fista 550 gap 0.066 sec 1+7
+  1879s it 3 phi 121047.861 best 121050.750 model 121051.895 - t 0.00456 atoms 2870 fista 675 gap 0.034 sec 2+7
+  1888s it 4 phi 121048.916 best 121050.750 model 121051.374 - t 0.00456 atoms 3398 fista 1050 gap 0.019 sec 2+6
+  1897s it 5 phi 121049.282 best 121050.750 model 121051.106 - t 0.00456 atoms 3893 fista 1400 gap 0.0098 sec 4+6
+  1908s it 6 phi 121049.615 best 121050.750 model 121050.921 - t 0.00456 atoms 4382 fista 1900 gap 0.005 sec 5+6
+  1920s it 7 phi 121049.776 best 121050.750 model 121050.823 - t 0.00456 atoms 4869 fista 2200 gap 0.003 sec 6+5
+  1932s it 8 phi 121050.014 best 121050.750 model 121050.745 - t 0.00456 atoms 5306 fista 2100 gap 0.0029 sec 7+5
+  1932s BEST 121050.74952053186 slow [(3.5, 186, 11), (1.8, 184, 2), (1.3, 135, 37), (1.2, 133, 1), (1.0, 206, 39), (0.8, 166, 7), (0.6, 187, 49), (0.6, 152, 50)]
+  1937s phi 121050.7350 slow [(2.8, 186, 11), (1.4, 135, 49), (1.3, 184, 2), (1.1, 206, 42), (0.8, 134, 1), (0.7, 166, 7), (0.6, 178, 26), (0.6, 152, 50)]
+  2001s n bounds changed 0 free n 286 of 441 courses with free n 25
+  2004s start 121050.7413 slow [(1.6, 186, 11), (1.1, 184, 2), (1.1, 134, 13), (0.8, 135, 1), (0.6, 187, 13), (0.6, 166, 7)]
+  2019s it 1 phi 121050.123 best 121050.741 model 121050.699 - t 0.00456 atoms 6496 fista 2525 gap 0.003 sec 9+6
+  2019s BEST 121050.74128516344 slow [(3.2, 186, 11), (1.7, 135, 13), (1.6, 184, 2), (1.5, 206, 54), (0.9, 133, 37), (0.8, 166, 7), (0.7, 152, 50), (0.6, 178, 26)]
+  2025s phi 121050.7537 slow [(2.4, 186, 11), (1.6, 206, 54), (1.6, 184, 2), (1.2, 133, 49), (1.1, 135, 25), (0.9, 166, 7), (0.7, 161, 1), (0.6, 152, 50)]
+  2090s n bounds changed 0 free n 286 of 441 courses with free n 25
+  2093s start 121050.3464 slow [(1.6, 186, 11), (1.3, 184, 2), (0.6, 166, 7), (0.5, 161, 13), (0.5, 135, 31), (0.5, 133, 1)]
+  2104s it 1 phi 121050.332 best 121050.346 model 121050.654 - t 0.00456 atoms 7146 fista 1450 gap 0.0091 sec 6+5
+  2115s it 2 phi 121050.466 best 121050.466 model 121050.631 S t 0.00456 atoms 7631 fista 1300 gap 0.0083 sec 6+5
+  2127s it 3 phi 121050.164 best 121050.466 model 121050.755 - t 0.00456 atoms 8127 fista 1650 gap 0.0084 sec 7+6
+  2142s it 4 phi 121050.342 best 121050.466 model 121050.731 - t 0.00456 atoms 8603 fista 1900 gap 0.0077 sec 9+5
+  2154s it 5 phi 121050.490 best 121050.490 model 121050.715 - t 0.00456 atoms 9034 fista 1575 gap 0.0073 sec 7+5
+  2167s it 6 phi 121050.326 best 121050.490 model 121050.804 - t 0.00456 atoms 9479 fista 1850 gap 0.0092 sec 9+4
+  2179s it 7 phi 121050.445 best 121050.490 model 121050.790 - t 0.00456 atoms 9883 fista 1525 gap 0.0089 sec 8+5
+  2191s it 8 phi 121050.541 best 121050.541 model 121050.779 S t 0.00456 atoms 10262 fista 1475 gap 0.0086 sec 8+4
+  2207s it 9 phi 121050.459 best 121050.541 model 121050.852 - t 0.00456 atoms 10881 fista 1750 gap 0.0093 sec 11+5
+  2222s it 10 phi 121050.583 best 121050.583 model 121050.842 S t 0.00456 atoms 11426 fista 1475 gap 0.009 sec 9+5
+  2225s students with an integer gain 1333 sum 0.367 new 2
+  2228s hard students 455 phi 121049.4941
+  2261s it 12 phi 121049.612 best 121049.612 model 121049.941 S t 0.00456 atoms 13139 fista 1325 gap 0.013 sec 9+5
+  2370s it 18 phi 121049.758 best 121049.758 model 121050.203 S t 0.00456 atoms 15765 fista 1200 gap 0.016 sec 12+5
+  2407s it 20 phi 121049.781 best 121049.781 model 121050.262 - t 0.00456 atoms 16750 fista 1200 gap 0.015 sec 13+4
+  2410s students with an integer gain 1358 sum 0.165 new 2
+  2413s hard students 457 phi 121049.7806
+  2453s it 22 phi 121049.856 best 121049.856 model 121050.314 S t 0.00456 atoms 18425 fista 1150 gap 0.016 sec 16+4
+  2501s it 24 phi 121049.937 best 121049.937 model 121050.369 S t 0.00456 atoms 19351 fista 1350 gap 0.015 sec 19+5
+  2614s it 29 phi 121050.020 best 121050.020 model 121050.445 S t 0.00456 atoms 21105 fista 1450 gap 0.014 sec 21+4
+  2635s it 30 phi 121049.937 best 121050.020 model 121050.502 - t 0.00456 atoms 21539 fista 1125 gap 0.014 sec 16+5
+  2641s students with an integer gain 1316 sum 0.122 new 1
+  2643s hard students 458 phi 121049.6092
+  2804s it 36 phi 121049.716 best 121049.716 model 121050.185 S t 0.00456 atoms 24370 fista 1200 gap 0.016 sec 18+4
+  2843s it 38 phi 121049.817 best 121049.817 model 121050.234 S t 0.00456 atoms 25240 fista 875 gap 0.015 sec 13+5
+  2882s it 40 phi 121049.867 best 121049.867 model 121050.286 S t 0.00456 atoms 26049 fista 1025 gap 0.014 sec 15+4
+  2885s students with an integer gain 1253 sum 0.108 new 0
+  2928s it 42 phi 121049.944 best 121049.944 model 121050.334 S t 0.00456 atoms 26104 fista 1175 gap 0.014 sec 17+5
+  2969s it 44 phi 121049.994 best 121049.994 model 121050.381 S t 0.00456 atoms 27063 fista 925 gap 0.013 sec 15+4
+  3008s it 46 phi 121050.072 best 121050.072 model 121050.425 S t 0.00456 atoms 27926 fista 925 gap 0.012 sec 16+4
+  3097s it 50 phi 121050.041 best 121050.112 model 121050.588 - t 0.00456 atoms 28899 fista 975 gap 0.014 sec 17+4
+  3102s students with an integer gain 1376 sum 0.110 new 0
+  3413s it 58 phi 121050.185 best 121050.185 model 121050.411 S t 0.00456 atoms 31603 fista 1250 gap 0.0078 sec 21+3
+  3484s it 60 phi 121050.151 best 121050.185 model 121050.465 - t 0.00456 atoms 32608 fista 1425 gap 0.0084 sec 27+4
+  3489s students with an integer gain 1228 sum 0.074 new 0
+  3549s it 62 phi 121050.218 best 121050.218 model 121050.453 S t 0.00456 atoms 33464 fista 1300 gap 0.008 sec 26+4
+  3612s BEST 121050.22071826551 slow [(2.5, 186, 11), (1.5, 184, 3), (1.2, 135, 49), (0.8, 166, 8), (0.8, 133, 37), (0.7, 206, 32), (0.4, 187, 25), (0.4, 178, 31)]
+  3615s phi 121050.2222 slow [(1.5, 186, 11), (1.1, 184, 3), (0.9, 135, 1), (0.6, 206, 44), (0.6, 166, 8), (0.4, 187, 37), (0.3, 134, 37), (0.3, 133, 49)]
+  3663s n bounds changed 0 free n 286 of 441 courses with free n 25
+  3666s start 121050.2215 slow [(1.5, 186, 11), (1.4, 135, 13), (1.1, 184, 3), (0.7, 166, 8), (0.5, 134, 49), (0.4, 206, 47)]
+  3692s it 1 phi 121050.181 best 121050.221 model 121050.556 - t 0.00456 atoms 34567 fista 1075 gap 0.0098 sec 22+4
+  3717s it 2 phi 121050.248 best 121050.248 model 121050.551 - t 0.00456 atoms 35082 fista 1050 gap 0.0099 sec 21+5
+  3747s it 3 phi 121050.212 best 121050.248 model 121050.600 - t 0.00456 atoms 35558 fista 1225 gap 0.01 sec 25+5
+  3775s it 4 phi 121050.285 best 121050.285 model 121050.595 S t 0.00456 atoms 35979 fista 1100 gap 0.01 sec 23+5
+  3813s it 5 phi 121049.985 best 121050.285 model 121050.640 - t 0.00456 atoms 36423 fista 1425 gap 0.01 sec 31+6
+  3871s it 6 phi 121050.279 best 121050.285 model 121050.607 - t 0.00456 atoms 36867 fista 2450 gap 0.0096 sec 54+4
+  3920s it 7 phi 121050.334 best 121050.334 model 121050.590 S t 0.00456 atoms 37276 fista 1950 gap 0.0091 sec 45+4
+  3963s it 8 phi 121050.322 best 121050.334 model 121050.633 - t 0.00456 atoms 37676 fista 1625 gap 0.0089 sec 38+4
+  3995s it 9 phi 121050.411 best 121050.411 model 121050.622 S t 0.00456 atoms 37070 fista 1300 gap 0.0084 sec 27+5
+  4033s it 10 phi 121050.408 best 121050.411 model 121050.664 - t 0.00456 atoms 37626 fista 1550 gap 0.0074 sec 34+5
+  4038s students with an integer gain 1206 sum 0.079 new 0
+  4071s it 11 phi 121050.477 best 121050.477 model 121050.658 S t 0.00456 atoms 38135 fista 1375 gap 0.0074 sec 29+4
+  4142s it 13 phi 121050.523 best 121050.523 model 121050.695 S t 0.00456 atoms 39094 fista 1300 gap 0.0064 sec 29+4
+  4343s it 17 phi 121050.607 best 121050.607 model 121050.759 S t 0.00456 atoms 39947 fista 1575 gap 0.0063 sec 35+4
+  4448s it 19 phi 121050.645 best 121050.645 model 121050.794 S t 0.00456 atoms 40932 fista 2500 gap 0.0056 sec 58+5
+  4495s it 20 phi 121050.663 best 121050.663 model 121050.832 - t 0.00456 atoms 41388 fista 1850 gap 0.0056 sec 43+4
+  4498s students with an integer gain 1232 sum 0.082 new 0
+  4544s it 21 phi 121050.692 best 121050.692 model 121050.868 S t 0.00456 atoms 41855 fista 1775 gap 0.0061 sec 42+5
+  4598s it 22 phi 121050.731 best 121050.731 model 121050.904 S t 0.00456 atoms 42283 fista 1950 gap 0.0063 sec 49+5
+  4648s it 23 phi 121050.765 best 121050.765 model 121050.940 S t 0.00456 atoms 42692 fista 1775 gap 0.0062 sec 44+5
+  4697s it 24 phi 121050.787 best 121050.787 model 121050.975 S t 0.00456 atoms 43104 fista 1700 gap 0.0062 sec 45+4
+  4741s it 25 phi 121050.820 best 121050.820 model 121051.008 S t 0.00456 atoms 42732 fista 1650 gap 0.0066 sec 40+5
+  5011s it 30 phi 121050.235 best 121050.856 model 121051.057 - t 0.00456 atoms 45182 fista 3825 gap 0.0059 sec 100+4
+  5017s students with an integer gain 1235 sum 0.086 new 0
+  5241s BEST 121050.85615016054 slow [(2.7, 186, 11), (1.6, 184, 3), (1.6, 135, 13), (1.2, 133, 1), (0.8, 166, 10), (0.6, 152, 59), (0.5, 206, 22), (0.4, 178, 32)]
+  5246s phi 121050.8558 slow [(2.6, 186, 11), (1.7, 184, 3), (1.2, 135, 25), (1.1, 152, 1), (0.7, 134, 1), (0.6, 166, 10), (0.5, 206, 22), (0.5, 178, 32)]
+  5315s n bounds changed 3 free n 284 of 441 courses with free n 25
+  5318s start 121050.6307 slow [(1.7, 134, 13), (1.5, 186, 11), (1.1, 184, 3), (0.7, 135, 37), (0.5, 176, 13), (0.5, 166, 10)]
+  5327s it 1 phi 121043.035 best 121050.631 model 121056.404 - t 0.00456 atoms 1766 fista 400 gap 0.17 sec 1+9
+  5337s it 2 phi 121046.181 best 121050.631 model 121052.946 - t 0.00456 atoms 2352 fista 575 gap 0.058 sec 1+9
+  5348s it 3 phi 121048.432 best 121050.631 model 121051.921 - t 0.00456 atoms 2930 fista 700 gap 0.037 sec 2+9
+  5356s it 4 phi 121049.586 best 121050.631 model 121051.551 - t 0.00456 atoms 3476 fista 725 gap 0.027 sec 2+6
+  5364s it 5 phi 121049.770 best 121050.631 model 121051.396 - t 0.00456 atoms 3984 fista 800 gap 0.023 sec 2+6
+  5373s it 6 phi 121050.026 best 121050.631 model 121051.274 - t 0.00456 atoms 4469 fista 975 gap 0.019 sec 3+6
+  5383s it 7 phi 121050.271 best 121050.631 model 121051.199 - t 0.00456 atoms 4932 fista 1150 gap 0.017 sec 4+7
+  5395s it 8 phi 121050.352 best 121050.631 model 121051.149 - t 0.00456 atoms 5372 fista 1275 gap 0.015 sec 4+7
+  5405s it 9 phi 121050.535 best 121050.631 model 121051.103 - t 0.00456 atoms 6003 fista 1300 gap 0.014 sec 5+5
+  5415s it 10 phi 121050.551 best 121050.631 model 121051.069 - t 0.00456 atoms 6582 fista 1150 gap 0.013 sec 4+5
+  5421s students with an integer gain 1234 sum 0.085 new 0
+  5432s it 11 phi 121050.740 best 121050.740 model 121051.048 S t 0.00456 atoms 7110 fista 1000 gap 0.012 sec 4+7
+  5562s it 20 phi 121050.840 best 121050.840 model 121051.092 S t 0.00456 atoms 11673 fista 1850 gap 0.0097 sec 11+5
+  5566s students with an integer gain 1327 sum 0.149 new 1
+  5569s hard students 459 phi 121050.7118
+  5636s it 24 phi 121050.807 best 121050.807 model 121051.164 S t 0.00456 atoms 14368 fista 1325 gap 0.013 sec 12+6
+  5761s it 30 phi 121050.921 best 121050.921 model 121051.260 S t 0.00456 atoms 17173 fista 1350 gap 0.012 sec 17+6
+  5766s students with an integer gain 1220 sum 0.113 new 0
+  5813s it 32 phi 121050.973 best 121050.973 model 121051.289 S t 0.00456 atoms 18020 fista 1425 gap 0.011 sec 19+5
+  5858s it 34 phi 121051.028 best 121051.028 model 121051.318 S t 0.00456 atoms 18498 fista 1225 gap 0.01 sec 17+6
+  5955s it 38 phi 121051.112 best 121051.112 model 121051.369 S t 0.00456 atoms 20430 fista 1225 gap 0.0096 sec 18+6
+  6006s it 40 phi 121051.150 best 121051.150 model 121051.397 S t 0.00456 atoms 21297 fista 1325 gap 0.0085 sec 20+4
+  6010s students with an integer gain 1206 sum 0.095 new 3
+  6013s hard students 462 phi 121050.8303
+  6164s it 45 phi 121050.926 best 121050.926 model 121051.178 S t 0.00456 atoms 23642 fista 1300 gap 0.0093 sec 21+6
+  6402s it 50 phi 121050.817 best 121050.926 model 121051.055 - t 0.00456 atoms 25202 fista 3350 gap 0.0039 sec 51+5
+  6408s students with an integer gain 1276 sum 0.075 new 0
+  6774s it 59 phi 121050.956 best 121050.956 model 121051.106 S t 0.00273 atoms 28708 fista 1350 gap 0.0049 sec 26+5
+  6814s it 60 phi 121050.905 best 121050.956 model 121051.137 - t 0.00273 atoms 29201 fista 1775 gap 0.0054 sec 35+5
+  6820s students with an integer gain 1174 sum 0.070 new 2
+  6823s hard students 464 phi 121050.7613
+  6824s BEST 121050.76130275824 slow [(1.6, 186, 11), (1.3, 166, 12), (1.1, 184, 3), (1.0, 135, 13), (0.4, 206, 58), (0.4, 187, 37), (0.4, 134, 1), (0.3, 133, 13)]
+  6826s phi 121050.7409 slow [(1.6, 186, 11), (1.3, 166, 12), (1.2, 134, 13), (1.1, 184, 3), (0.6, 135, 25), (0.4, 206, 58), (0.4, 187, 49), (0.3, 133, 25)]
+  6895s n bounds changed 0 free n 284 of 441 courses with free n 25
+  6898s start 121050.7806 slow [(1.6, 186, 11), (1.3, 166, 12), (1.1, 184, 3), (0.5, 135, 37), (0.5, 134, 25), (0.4, 206, 58)]
+  6949s it 1 phi 121050.704 best 121050.781 model 121051.090 - t 0.00273 atoms 30456 fista 2275 gap 0.0092 sec 45+6
+  6985s it 2 phi 121050.838 best 121050.838 model 121051.068 S t 0.00273 atoms 30972 fista 1500 gap 0.0084 sec 31+6
+  7025s it 3 phi 121050.836 best 121050.838 model 121051.094 - t 0.00273 atoms 31465 fista 1650 gap 0.0075 sec 35+5
+  7055s it 4 phi 121050.911 best 121050.911 model 121051.089 S t 0.00273 atoms 31928 fista 1150 gap 0.0072 sec 25+5
+  7093s it 5 phi 121050.914 best 121050.914 model 121051.111 - t 0.00273 atoms 32380 fista 1550 gap 0.006 sec 33+5
+  7135s it 6 phi 121050.931 best 121050.931 model 121051.129 - t 0.00273 atoms 32812 fista 1625 gap 0.0063 sec 36+5
+  7177s it 7 phi 121050.930 best 121050.931 model 121051.146 - t 0.00273 atoms 33238 fista 1575 gap 0.0064 sec 36+5
+  7228s it 8 phi 121050.907 best 121050.931 model 121051.142 - t 0.00273 atoms 33627 fista 1975 gap 0.0063 sec 46+5
+  7266s it 9 phi 121050.886 best 121050.931 model 121051.134 - t 0.00273 atoms 32291 fista 1700 gap 0.006 sec 33+5
+  7294s it 10 phi 121050.909 best 121050.931 model 121051.128 - t 0.00273 atoms 32844 fista 1175 gap 0.0058 sec 24+4
+  7299s students with an integer gain 1197 sum 0.070 new 0
+  7417s it 14 phi 121050.958 best 121050.958 model 121051.141 S t 0.00273 atoms 34715 fista 1050 gap 0.0062 sec 23+5
+  7479s it 16 phi 121050.984 best 121050.984 model 121051.159 S t 0.00273 atoms 35568 fista 1050 gap 0.0059 sec 24+5
+  7531s it 18 phi 121051.014 best 121051.014 model 121051.175 S t 0.00273 atoms 35829 fista 900 gap 0.0056 sec 19+4
+  7584s it 20 phi 121051.036 best 121051.036 model 121051.192 S t 0.00273 atoms 36819 fista 950 gap 0.0052 sec 21+5
+  7587s students with an integer gain 1061 sum 0.053 new 0
+  7690s it 22 phi 121051.058 best 121051.058 model 121051.202 S t 0.00273 atoms 37732 fista 1725 gap 0.0049 sec 40+4
+  7784s it 24 phi 121051.084 best 121051.084 model 121051.217 S t 0.00273 atoms 38551 fista 1700 gap 0.0047 sec 40+5
+  7869s it 26 phi 121051.117 best 121051.117 model 121051.231 S t 0.00273 atoms 38490 fista 1800 gap 0.0044 sec 40+4
+  7945s it 28 phi 121051.145 best 121051.145 model 121051.247 S t 0.00273 atoms 39441 fista 1225 gap 0.0039 sec 28+4
+  8022s it 30 phi 121051.164 best 121051.164 model 121051.262 S t 0.00273 atoms 40315 fista 1250 gap 0.0035 sec 30+4
+  8025s students with an integer gain 1069 sum 0.043 new 1
+  8028s hard students 465 phi 121051.1151
+  8387s it 38 phi 121051.147 best 121051.147 model 121051.275 S t 0.00273 atoms 44073 fista 1175 gap 0.0045 sec 31+5
+  8430s BEST 121051.14746463834 slow [(2.4, 186, 11), (1.4, 184, 3), (1.4, 166, 12), (1.4, 135, 49), (0.5, 206, 21), (0.5, 178, 41), (0.5, 134, 1), (0.4, 133, 13)]
+  8435s phi 121051.1437 slow [(2.5, 186, 11), (1.4, 184, 3), (1.3, 135, 1), (1.2, 166, 12), (1.1, 134, 13), (0.5, 206, 21), (0.4, 178, 41), (0.4, 133, 25)]
+  8508s n bounds changed 4 free n 283 of 441 courses with free n 25
+  8511s start 121051.0517 slow [(1.4, 186, 11), (1.3, 135, 13), (1.3, 134, 13), (1.2, 166, 12), (1.0, 187, 13), (1.0, 184, 3)]
+  8521s it 1 phi 121045.361 best 121051.052 model 121055.041 - t 0.00273 atoms 1791 fista 225 gap 0.1 sec 0+9
+  8531s it 2 phi 121048.215 best 121051.052 model 121052.506 - t 0.00273 atoms 2399 fista 650 gap 0.042 sec 1+9
+  8539s it 3 phi 121049.757 best 121051.052 model 121051.864 - t 0.00273 atoms 2969 fista 700 gap 0.023 sec 2+7
+  8549s it 4 phi 121050.410 best 121051.052 model 121051.663 - t 0.00273 atoms 3521 fista 675 gap 0.017 sec 2+7
+  8557s it 5 phi 121050.571 best 121051.052 model 121051.575 - t 0.00273 atoms 4030 fista 700 gap 0.016 sec 2+7
+  8567s it 6 phi 121050.598 best 121051.052 model 121051.515 - t 0.00273 atoms 4517 fista 975 gap 0.014 sec 3+6
+  8576s it 7 phi 121050.714 best 121051.052 model 121051.465 - t 0.00273 atoms 4970 fista 1150 gap 0.012 sec 4+6
+  8585s it 8 phi 121050.906 best 121051.052 model 121051.432 - t 0.00273 atoms 5413 fista 925 gap 0.011 sec 3+5
+  8594s it 9 phi 121051.002 best 121051.052 model 121051.412 - t 0.00273 atoms 6052 fista 900 gap 0.011 sec 3+5
+  8604s it 10 phi 121051.040 best 121051.052 model 121051.401 - t 0.00273 atoms 6590 fista 925 gap 0.01 sec 4+6
+  8610s students with an integer gain 1118 sum 0.046 new 0
+  8619s it 11 phi 121051.104 best 121051.104 model 121051.391 S t 0.00273 atoms 7117 fista 900 gap 0.01 sec 4+6
+  8650s it 14 phi 121051.151 best 121051.151 model 121051.470 S t 0.00273 atoms 8538 fista 950 gap 0.011 sec 5+6
+  8739s it 20 phi 121051.112 best 121051.160 model 121051.498 - t 0.00273 atoms 11626 fista 1275 gap 0.0099 sec 10+5
+  8745s students with an integer gain 1132 sum 0.066 new 0
+  8847s it 27 phi 121051.273 best 121051.273 model 121051.603 S t 0.00164 atoms 14869 fista 1000 gap 0.012 sec 10+5
+  8881s it 29 phi 121051.326 best 121051.326 model 121051.623 S t 0.00164 atoms 15835 fista 900 gap 0.01 sec 12+5
+  8900s it 30 phi 121051.317 best 121051.326 model 121051.649 - t 0.00164 atoms 16304 fista 1300 gap 0.0096 sec 15+5
+  8905s students with an integer gain 1266 sum 0.065 new 0
+  8922s it 31 phi 121051.372 best 121051.372 model 121051.643 S t 0.00164 atoms 16721 fista 1125 gap 0.0095 sec 12+5
+  8958s it 33 phi 121051.412 best 121051.412 model 121051.663 S t 0.00164 atoms 17093 fista 850 gap 0.0086 sec 11+5
+  8991s it 35 phi 121051.458 best 121051.458 model 121051.682 S t 0.00164 atoms 18140 fista 875 gap 0.0078 sec 11+4
+  9098s it 40 phi 121051.421 best 121051.458 model 121051.676 - t 0.00164 atoms 20260 fista 1300 gap 0.0064 sec 21+5
+  9104s students with an integer gain 1191 sum 0.053 new 0
+  9202s it 45 phi 121051.493 best 121051.493 model 121051.682 S t 0.00164 atoms 22026 fista 875 gap 0.0063 sec 13+4
+  9303s it 50 phi 121051.515 best 121051.523 model 121051.732 - t 0.00164 atoms 23444 fista 1050 gap 0.0062 sec 13+5
+  9309s students with an integer gain 1189 sum 0.051 new 0
+  9327s it 51 phi 121051.558 best 121051.558 model 121051.730 S t 0.00164 atoms 23929 fista 875 gap 0.0061 sec 14+5
+  9403s it 54 phi 121051.605 best 121051.605 model 121051.777 S t 0.00164 atoms 25304 fista 1375 gap 0.0056 sec 21+5
+  9537s it 60 phi 121051.544 best 121051.613 model 121051.792 - t 0.00164 atoms 27360 fista 1075 gap 0.0053 sec 17+5
+  9543s students with an integer gain 1265 sum 0.059 new 1
+  9546s hard students 466 phi 121051.1247
+  9641s it 63 phi 121051.161 best 121051.161 model 121051.393 S t 0.00164 atoms 29571 fista 975 gap 0.0077 sec 18+5
+  9696s it 65 phi 121051.190 best 121051.190 model 121051.420 S t 0.00164 atoms 29870 fista 850 gap 0.0076 sec 15+5
+  9739s it 67 phi 121051.238 best 121051.238 model 121051.444 S t 0.00164 atoms 30937 fista 800 gap 0.0074 sec 14+5
+  9790s it 69 phi 121051.273 best 121051.273 model 121051.467 S t 0.00164 atoms 31851 fista 900 gap 0.0067 sec 19+6
+  9816s it 70 phi 121051.280 best 121051.280 model 121051.492 - t 0.00164 atoms 32312 fista 1000 gap 0.0065 sec 21+5
+  9820s students with an integer gain 1186 sum 0.043 new 0
+ 10028s BEST 121051.32829799573 slow [(2.0, 186, 11), (1.4, 166, 16), (1.3, 184, 3), (1.1, 135, 49), (0.5, 206, 21), (0.5, 187, 1), (0.5, 178, 41), (0.5, 134, 1)]
+ 10031s phi 121051.3267 slow [(1.2, 186, 11), (1.1, 166, 16), (1.0, 184, 3), (1.0, 134, 13), (0.6, 135, 1), (0.5, 187, 13), (0.3, 133, 37), (0.2, 178, 41)]
+ 10104s n bounds changed 4 free n 283 of 441 courses with free n 25
+ 10107s start 121051.3155 slow [(2.2, 184, 2), (1.4, 135, 13), (1.2, 186, 11), (1.2, 166, 16), (0.8, 158, 1), (0.3, 133, 49)]
+ 10118s it 1 phi 121047.464 best 121051.315 model 121054.225 - t 0.00164 atoms 1788 fista 200 gap 0.07 sec 0+10
+ 10127s it 2 phi 121049.629 best 121051.315 model 121052.250 - t 0.00164 atoms 2382 fista 550 gap 0.028 sec 1+7
+ 10135s it 3 phi 121050.499 best 121051.315 model 121051.847 - t 0.00164 atoms 2953 fista 600 gap 0.016 sec 1+7
+ 10143s it 4 phi 121050.863 best 121051.315 model 121051.723 - t 0.00164 atoms 3490 fista 725 gap 0.012 sec 2+7
+ 10152s it 5 phi 121050.960 best 121051.315 model 121051.666 - t 0.00164 atoms 3991 fista 800 gap 0.01 sec 2+6
+ 10160s it 6 phi 121051.073 best 121051.315 model 121051.626 - t 0.00164 atoms 4457 fista 825 gap 0.0093 sec 2+6
+ 10167s it 7 phi 121051.203 best 121051.315 model 121051.602 - t 0.00164 atoms 4899 fista 750 gap 0.0085 sec 2+5
+ 10175s it 8 phi 121051.247 best 121051.315 model 121051.589 - t 0.00164 atoms 5313 fista 775 gap 0.0081 sec 3+5
+ 10184s it 9 phi 121051.278 best 121051.315 model 121051.580 - t 0.00164 atoms 5952 fista 875 gap 0.0079 sec 3+6
+ 10193s it 10 phi 121051.285 best 121051.315 model 121051.574 - t 0.00164 atoms 6502 fista 800 gap 0.0076 sec 3+6
+ 10199s students with an integer gain 1245 sum 0.042 new 0
+ 10208s it 11 phi 121051.345 best 121051.345 model 121051.568 S t 0.00164 atoms 7005 fista 750 gap 0.0075 sec 3+5
+ 10258s it 16 phi 121051.374 best 121051.374 model 121051.613 S t 0.00164 atoms 9335 fista 950 gap 0.0078 sec 5+5
+ 10330s it 20 phi 121051.287 best 121051.374 model 121051.481 - t 0.00164 atoms 11537 fista 3100 gap 0.0032 sec 20+5
+ 10335s students with an integer gain 1088 sum 0.045 new 0
+ 10450s it 25 phi 121051.391 best 121051.391 model 121051.475 S t 0.00164 atoms 13710 fista 1800 gap 0.003 sec 17+4
+ 10560s it 29 phi 121051.404 best 121051.404 model 121051.476 S t 0.00164 atoms 15677 fista 2100 gap 0.003 sec 23+5
+ 10589s it 30 phi 121051.357 best 121051.404 model 121051.506 - t 0.00164 atoms 16114 fista 2225 gap 0.0031 sec 25+4
+ 10594s students with an integer gain 1085 sum 0.054 new 0
+ 10650s it 32 phi 121051.435 best 121051.435 model 121051.494 S t 0.00164 atoms 16974 fista 2000 gap 0.003 sec 20+5
+ 10697s it 34 phi 121051.446 best 121051.446 model 121051.515 S t 0.00164 atoms 17572 fista 1700 gap 0.003 sec 18+5
+ 10883s it 40 phi 121051.421 best 121051.449 model 121051.547 - t 0.00164 atoms 20211 fista 2225 gap 0.0029 sec 28+4
+ 10888s students with an integer gain 1089 sum 0.047 new 0
+ 10911s it 41 phi 121051.467 best 121051.467 model 121051.544 S t 0.00164 atoms 19874 fista 1650 gap 0.0029 sec 19+4
+ 10969s it 43 phi 121051.479 best 121051.479 model 121051.561 S t 0.00164 atoms 20921 fista 1925 gap 0.003 sec 23+4
+ 11062s it 46 phi 121051.497 best 121051.497 model 121051.573 S t 0.00164 atoms 22284 fista 1975 gap 0.003 sec 29+5
+ 11128s it 48 phi 121051.507 best 121051.507 model 121051.587 S t 0.00164 atoms 23098 fista 2300 gap 0.003 sec 32+4
+ 11185s it 50 phi 121051.509 best 121051.509 model 121051.600 - t 0.00164 atoms 23133 fista 1950 gap 0.0029 sec 26+5
+ 11189s students with an integer gain 1162 sum 0.058 new 1
+ 11192s hard students 467 phi 121051.3337
+ 11323s it 54 phi 121051.381 best 121051.381 model 121051.564 S t 0.00164 atoms 25826 fista 1650 gap 0.0061 sec 29+6
+ 11392s it 56 phi 121051.432 best 121051.432 model 121051.596 S t 0.00164 atoms 26719 fista 1650 gap 0.0059 sec 29+5
+ 11424s it 57 phi 121051.455 best 121051.455 model 121051.612 S t 0.00164 atoms 26364 fista 1725 gap 0.0054 sec 27+5
+ 11558s it 60 phi 121051.387 best 121051.455 model 121051.546 - t 0.00164 atoms 27904 fista 2525 gap 0.0029 sec 42+5
+ 11563s students with an integer gain 1210 sum 0.071 new 1
+ 11566s hard students 468 phi 121051.1185
+ 11644s BEST 121051.11852730648 slow [(2.4, 186, 11), (1.5, 135, 1), (1.3, 166, 16), (1.2, 184, 2), (1.1, 206, 51), (1.0, 134, 13), (0.6, 187, 13), (0.6, 133, 37)]
+ 11648s phi 121051.1168 slow [(2.4, 186, 11), (1.5, 166, 16), (1.1, 184, 2), (1.1, 135, 13), (1.0, 206, 51), (0.6, 133, 49), (0.4, 178, 41), (0.4, 126, 49)]
+ 11718s n bounds changed 0 free n 283 of 441 courses with free n 25
+ 11721s start 121051.1200 slow [(1.5, 186, 11), (1.1, 166, 16), (0.9, 184, 2), (0.5, 135, 25), (0.4, 206, 51), (0.4, 134, 37)]
+ 11780s it 1 phi 121051.143 best 121051.143 model 121051.206 S t 0.00164 atoms 29732 fista 2825 gap 0.0029 sec 55+4
+ 11825s it 2 phi 121051.074 best 121051.143 model 121051.238 - t 0.00164 atoms 30204 fista 2100 gap 0.003 sec 41+4
+ 11871s it 3 phi 121051.120 best 121051.143 model 121051.232 - t 0.00164 atoms 30650 fista 2175 gap 0.003 sec 41+5
+ 11918s it 4 phi 121051.133 best 121051.143 model 121051.228 - t 0.00164 atoms 31080 fista 2075 gap 0.003 sec 43+5
+ 11961s it 5 phi 121051.143 best 121051.143 model 121051.225 - t 0.00164 atoms 31483 fista 1800 gap 0.003 sec 38+5
+ 12019s it 6 phi 121051.087 best 121051.143 model 121051.253 - t 0.00164 atoms 31882 fista 2675 gap 0.0033 sec 54+4
+ 12068s it 7 phi 121051.130 best 121051.143 model 121051.249 - t 0.00164 atoms 32230 fista 2125 gap 0.0032 sec 44+4
+ 12108s it 8 phi 121051.143 best 121051.143 model 121051.247 - t 0.00164 atoms 32579 fista 1575 gap 0.003 sec 35+4
+ 12145s it 9 phi 121051.157 best 121051.157 model 121051.245 S t 0.00164 atoms 31716 fista 1825 gap 0.003 sec 33+4
+ 12181s it 10 phi 121051.121 best 121051.157 model 121051.271 - t 0.00164 atoms 32255 fista 1800 gap 0.0033 sec 32+4
+ 12186s students with an integer gain 1093 sum 0.046 new 0
+ 12353s it 14 phi 121051.183 best 121051.183 model 121051.286 S t 0.00164 atoms 33998 fista 2500 gap 0.0036 sec 50+4
+ 12437s it 16 phi 121051.203 best 121051.203 model 121051.306 S t 0.00164 atoms 34757 fista 1800 gap 0.0037 sec 39+4
+ 12537s BEST 121051.20299409796 slow [(2.1, 186, 11), (1.5, 166, 16), (1.2, 135, 13), (1.0, 184, 2), (0.8, 206, 33), (0.7, 133, 49), (0.6, 178, 41), (0.5, 161, 23)]
+ 12542s phi 121051.2041 slow [(2.0, 186, 11), (1.1, 184, 2), (1.1, 166, 16), (0.9, 133, 1), (0.8, 206, 39), (0.7, 135, 25), (0.6, 187, 37), (0.5, 178, 41)]
+ 12612s n bounds changed 0 free n 283 of 441 courses with free n 25
+ 12615s start 121051.2031 slow [(1.3, 186, 11), (1.0, 166, 16), (0.9, 184, 2), (0.6, 135, 37), (0.5, 187, 49), (0.4, 134, 49)]
+ 12655s it 1 phi 121051.151 best 121051.203 model 121051.127 - t 0.00164 atoms 35021 fista 1975 gap 0.0029 sec 36+5
+ 12656s BEST 121051.20307344594 slow [(2.3, 186, 11), (1.3, 166, 16), (1.2, 135, 49), (1.1, 206, 51), (1.1, 184, 2), (0.6, 133, 25), (0.5, 178, 41), (0.5, 134, 1)]
+ 12661s phi 121051.2017 slow [(2.1, 186, 11), (1.6, 135, 1), (1.2, 166, 16), (1.1, 184, 2), (1.0, 206, 52), (0.8, 134, 13), (0.7, 133, 37), (0.5, 178, 41)]
+ 12732s n bounds changed 0 free n 283 of 441 courses with free n 25
+ 12735s start 121051.2009 slow [(1.4, 186, 11), (1.3, 135, 13), (1.0, 166, 16), (0.9, 184, 2), (0.3, 206, 52), (0.3, 187, 25)]
+ 12783s it 1 phi 121051.187 best 121051.201 model 121051.113 - t 0.00164 atoms 35592 fista 2025 gap 0.003 sec 42+5
+ 12783s BEST 121051.20088129025 slow [(2.1, 186, 11), (1.3, 166, 16), (1.2, 206, 1), (1.1, 184, 2), (1.0, 133, 1), (0.9, 135, 25), (0.7, 161, 1), (0.6, 178, 41)]
+ 12787s phi 121050.9314 slow [(2.1, 186, 11), (1.1, 184, 2), (1.1, 166, 16), (1.0, 135, 37), (0.5, 206, 12), (0.5, 161, 13), (0.5, 134, 49), (0.4, 178, 41)]
+ 12851s n bounds changed 0 free n 283 of 441 courses with free n 25
+ 12854s start 121051.2028 slow [(1.3, 186, 11), (1.1, 166, 16), (1.0, 184, 2), (0.9, 135, 49), (0.4, 134, 1), (0.3, 187, 1)]
+ 12898s it 1 phi 121051.209 best 121051.209 model 121051.107 S t 0.00164 atoms 36130 fista 1825 gap 0.003 sec 39+5
+ 12899s BEST 121051.20882772631 slow [(1.7, 186, 11), (1.5, 135, 1), (1.3, 166, 16), (1.2, 184, 2), (0.8, 134, 13), (0.7, 133, 37), (0.6, 187, 13), (0.5, 178, 41)]
+ 12902s phi 121051.2099 slow [(1.2, 186, 11), (1.2, 135, 13), (1.0, 184, 2), (1.0, 166, 16), (0.3, 134, 25), (0.3, 133, 49), (0.3, 126, 49), (0.2, 187, 25)]
+ 12966s n bounds changed 0 free n 283 of 441 courses with free n 25
+ 12969s start 121051.2108 slow [(1.2, 186, 11), (1.0, 184, 2), (1.0, 166, 16), (0.5, 135, 25), (0.4, 133, 1), (0.3, 134, 37)]
+ 13057s it 1 phi 121051.026 best 121051.211 model 121051.186 - t 0.00279 atoms 36588 fista 3925 gap 0.003 sec 85+4
+ 13057s BEST 121051.21075446345 slow [(2.4, 186, 11), (1.4, 166, 16), (1.2, 184, 2), (0.8, 187, 49), (0.7, 135, 37), (0.5, 134, 49), (0.4, 206, 16), (0.4, 178, 41)]
+ 13062s phi 121051.2087 slow [(1.7, 186, 11), (1.3, 166, 16), (1.1, 135, 49), (1.0, 184, 2), (0.6, 134, 1), (0.6, 133, 25), (0.4, 187, 1), (0.4, 178, 41)]
+ 13127s n bounds changed 0 free n 283 of 441 courses with free n 25
+ 13129s start 121051.2085 slow [(1.4, 186, 11), (1.0, 166, 16), (0.8, 184, 2), (0.8, 134, 13), (0.7, 187, 13), (0.6, 135, 1)]
+ 13213s it 1 phi 121051.086 best 121051.209 model 121051.175 - t 0.00279 atoms 37106 fista 3525 gap 0.003 sec 79+5
+ 13213s BEST 121051.20850166772 slow [(2.2, 186, 11), (1.5, 166, 16), (1.2, 184, 2), (1.2, 135, 13), (0.7, 133, 49), (0.5, 178, 41), (0.5, 126, 49), (0.4, 206, 19)]
+ 13218s phi 121051.2105 slow [(1.9, 186, 11), (1.2, 166, 16), (1.0, 184, 2), (0.9, 133, 1), (0.8, 135, 25), (0.5, 187, 37), (0.5, 178, 41), (0.4, 206, 19)]
+ 13283s n bounds changed 0 free n 283 of 441 courses with free n 25
+ 13285s start 121051.2099 slow [(1.2, 186, 11), (1.0, 166, 16), (0.9, 184, 2), (0.6, 135, 37), (0.5, 187, 49), (0.4, 133, 13)]
+ 13379s it 1 phi 121051.122 best 121051.210 model 121051.166 - t 0.00279 atoms 37604 fista 3850 gap 0.003 sec 90+4
+ 13380s BEST 121051.2098747429 slow [(2.2, 186, 11), (1.3, 166, 16), (1.2, 184, 2), (1.1, 135, 49), (0.7, 206, 27), (0.5, 187, 1), (0.5, 178, 41), (0.5, 133, 25)]
+ 13384s phi 121051.2076 slow [(1.9, 186, 11), (1.3, 166, 16), (1.1, 184, 2), (1.0, 135, 1), (1.0, 134, 13), (0.6, 133, 37), (0.5, 206, 28), (0.5, 178, 41)]
+ 13450s n bounds changed 0 free n 283 of 441 courses with free n 25
+ 13453s start 121051.2075 slow [(1.3, 135, 13), (1.2, 186, 11), (1.1, 166, 16), (1.0, 184, 2), (0.4, 134, 25), (0.4, 133, 49)]
+ 13511s it 1 phi 121051.145 best 121051.208 model 121051.160 - t 0.00279 atoms 38117 fista 2225 gap 0.003 sec 53+5
+ 13511s BEST 121051.20752321393 slow [(2.2, 186, 11), (1.4, 166, 16), (1.2, 184, 2), (1.1, 133, 1), (0.8, 135, 25), (0.6, 206, 28), (0.5, 126, 1), (0.4, 178, 41)]
+ 13515s phi 121051.2091 slow [(2.0, 186, 11), (1.2, 166, 16), (1.0, 184, 2), (0.8, 135, 37), (0.5, 206, 28), (0.5, 187, 49), (0.5, 134, 49), (0.5, 133, 13)]
+ 13580s n bounds changed 0 free n 283 of 441 courses with free n 25
+ 13583s start 121051.2098 slow [(1.4, 186, 11), (1.0, 166, 16), (0.9, 184, 2), (0.6, 135, 49), (0.4, 187, 1), (0.4, 134, 1)]
+ 13647s it 1 phi 121051.168 best 121051.210 model 121051.156 - t 0.00279 atoms 38583 fista 2375 gap 0.003 sec 59+5
+ 13647s BEST 121051.2097923134 slow [(2.4, 186, 11), (1.4, 135, 1), (1.3, 184, 2), (1.3, 166, 16), (1.0, 134, 13), (0.6, 206, 28), (0.6, 187, 13), (0.6, 133, 37)]
+ 13651s phi 121051.2097 slow [(2.0, 186, 11), (1.3, 166, 16), (1.2, 135, 13), (1.1, 184, 2), (0.7, 133, 49), (0.5, 206, 28), (0.5, 178, 41), (0.4, 134, 25)]
+ 13717s n bounds changed 0 free n 283 of 441 courses with free n 25
+ 13720s start 121051.2106 slow [(1.2, 186, 11), (1.1, 166, 16), (0.9, 184, 2), (0.4, 135, 25), (0.4, 133, 1), (0.3, 206, 28)]
+ 13781s it 1 phi 121051.180 best 121051.211 model 121051.154 - t 0.00279 atoms 39027 fista 2200 gap 0.003 sec 58+4
+ 13781s BEST 121051.21060269396 slow [(2.2, 186, 11), (1.2, 166, 16), (1.1, 184, 2), (0.9, 135, 37), (0.6, 206, 28), (0.5, 178, 41), (0.4, 187, 49), (0.4, 134, 49)]
+ 13786s phi 121051.2090 slow [(1.9, 186, 11), (1.3, 135, 49), (1.2, 166, 16), (1.1, 184, 2), (0.5, 206, 29), (0.5, 133, 25), (0.4, 187, 60), (0.4, 178, 41)]
+ 13851s n bounds changed 0 free n 283 of 441 courses with free n 25
+ 13854s start 121051.2090 slow [(1.2, 186, 11), (1.1, 166, 16), (1.1, 134, 13), (0.9, 184, 2), (0.8, 135, 1), (0.3, 133, 37)]
+ 13908s it 1 phi 121051.195 best 121051.209 model 121051.152 - t 0.00279 atoms 39489 fista 1850 gap 0.003 sec 50+5
+ 13909s BEST 121051.20900494163 slow [(2.0, 186, 11), (1.3, 166, 16), (1.3, 135, 13), (1.2, 184, 2), (0.7, 206, 32), (0.7, 133, 49), (0.5, 187, 1), (0.4, 178, 41)]
+ 13913s phi 121051.2110 slow [(2.1, 186, 11), (1.2, 166, 16), (1.1, 184, 2), (0.9, 133, 1), (0.6, 206, 32), (0.6, 187, 13), (0.6, 135, 25), (0.5, 178, 41)]
+ 13979s n bounds changed 0 free n 283 of 441 courses with free n 25
+ 13982s start 121051.2115 slow [(1.2, 186, 11), (1.1, 166, 16), (0.8, 184, 2), (0.6, 135, 37), (0.4, 134, 49), (0.4, 133, 13)]
+ 14033s it 1 phi 121051.206 best 121051.212 model 121051.150 S t 0.00279 atoms 39920 fista 1675 gap 0.003 sec 47+4
+ 14033s BEST 121051.21150394273 slow [(2.2, 186, 11), (1.2, 184, 2), (1.2, 166, 16), (1.2, 135, 49), (0.8, 206, 39), (0.5, 178, 41), (0.5, 134, 1), (0.4, 133, 25)]
+ 14038s phi 121051.2102 slow [(1.8, 186, 11), (1.3, 135, 1), (1.2, 166, 16), (1.0, 184, 2), (0.9, 134, 13), (0.8, 206, 40), (0.5, 178, 41), (0.5, 133, 37)]
+ 14104s n bounds changed 0 free n 283 of 441 courses with free n 25
+ 14107s start 121051.2117 slow [(1.2, 135, 13), (1.1, 186, 11), (1.1, 166, 16), (0.9, 184, 2), (0.3, 206, 40), (0.3, 187, 1)]
+ 14186s it 1 phi 121051.160 best 121051.212 model 121051.185 - t 0.00474 atoms 40326 fista 2700 gap 0.003 sec 74+4
+ 14186s BEST 121051.21174478601 slow [(2.5, 186, 11), (1.2, 184, 2), (1.1, 166, 16), (1.0, 206, 41), (0.9, 133, 1), (0.6, 135, 25), (0.6, 134, 37), (0.5, 178, 41)]
+ 14190s phi 121051.1910 slow [(2.1, 186, 11), (1.4, 166, 16), (1.0, 184, 2), (1.0, 135, 37), (0.8, 206, 41), (0.5, 178, 41), (0.5, 134, 49), (0.3, 176, 13)]
+ 14256s n bounds changed 0 free n 283 of 441 courses with free n 25
+ 14259s start 121051.2083 slow [(1.3, 186, 11), (1.2, 166, 16), (0.8, 184, 2), (0.6, 135, 49), (0.3, 206, 41), (0.3, 134, 1)]
+ 14324s it 1 phi 121051.184 best 121051.208 model 121051.183 - t 0.00474 atoms 40763 fista 1975 gap 0.003 sec 60+5
+ 14324s BEST 121051.20832269103 slow [(2.1, 186, 11), (1.8, 135, 1), (1.1, 184, 2), (1.1, 166, 16), (1.0, 134, 13), (0.7, 206, 41), (0.6, 133, 37), (0.4, 178, 41)]
+ 14328s phi 121051.2084 slow [(1.8, 186, 11), (1.4, 135, 13), (1.2, 166, 16), (1.1, 184, 2), (0.8, 206, 41), (0.8, 133, 49), (0.4, 187, 43), (0.4, 178, 41)]
+ 14395s n bounds changed 0 free n 283 of 441 courses with free n 25
+ 14398s start 121051.2101 slow [(1.3, 186, 11), (1.1, 166, 16), (0.9, 184, 2), (0.5, 135, 25), (0.5, 134, 37), (0.4, 187, 55)]
+ 14464s it 1 phi 121051.198 best 121051.210 model 121051.182 - t 0.00474 atoms 41172 fista 1975 gap 0.003 sec 62+4
+ 14464s BEST 121051.21014742018 slow [(1.9, 186, 11), (1.2, 184, 2), (1.1, 166, 16), (0.9, 135, 37), (0.8, 206, 43), (0.7, 134, 49), (0.4, 178, 41), (0.4, 133, 13)]
+ 14468s phi 121050.9139 slow [(1.9, 186, 11), (1.3, 166, 16), (1.2, 135, 49), (1.1, 184, 2), (0.8, 206, 43), (0.6, 134, 1), (0.5, 187, 1), (0.4, 178, 41)]
+ 14531s n bounds changed 0 free n 283 of 441 courses with free n 25
+ 14534s start 121051.2082 slow [(1.3, 186, 11), (1.2, 166, 16), (0.9, 184, 2), (0.8, 134, 13), (0.7, 135, 1), (0.5, 187, 13)]
+ 14600s it 1 phi 121051.204 best 121051.208 model 121051.181 - t 0.00474 atoms 41567 fista 2000 gap 0.003 sec 61+4
+ 14600s BEST 121051.2081925713 slow [(2.0, 186, 11), (1.3, 135, 13), (1.2, 206, 55), (1.1, 184, 2), (1.1, 166, 16), (0.7, 133, 49), (0.5, 178, 41), (0.3, 187, 25)]
+ 14604s phi 121051.2108 slow [(2.0, 186, 11), (1.3, 166, 16), (1.2, 184, 2), (1.0, 206, 55), (0.9, 133, 1), (0.5, 187, 37), (0.5, 135, 25), (0.5, 134, 37)]
+ 14671s n bounds changed 0 free n 283 of 441 courses with free n 25
+ 14674s start 121051.2086 slow [(1.3, 186, 11), (1.2, 166, 16), (1.0, 184, 2), (0.5, 135, 37), (0.4, 206, 55), (0.4, 134, 49)]
+ 14751s it 1 phi 121051.212 best 121051.212 model 121051.180 S t 0.00474 atoms 41984 fista 2325 gap 0.003 sec 73+4
+ 14751s BEST 121051.2121190466 slow [(2.2, 186, 11), (1.4, 206, 1), (1.2, 135, 49), (1.1, 184, 2), (1.1, 166, 16), (0.6, 134, 1), (0.5, 178, 41), (0.4, 187, 1)]
+ 14754s phi 121051.2087 slow [(1.5, 186, 11), (1.0, 166, 16), (1.0, 134, 13), (0.9, 184, 2), (0.7, 135, 1), (0.5, 206, 11), (0.5, 187, 13), (0.3, 133, 37)]
+ 14827s n bounds changed 0 free n 283 of 441 courses with free n 25
+ 14830s start 121051.2096 slow [(1.3, 186, 11), (1.3, 135, 13), (1.0, 166, 16), (0.9, 184, 2), (0.3, 187, 25), (0.3, 176, 13)]
+ 14956s it 1 phi 121051.061 best 121051.210 model 121051.307 - t 0.00806 atoms 42349 fista 3875 gap 0.003 sec 121+5
+ 15089s it 2 phi 121051.126 best 121051.210 model 121051.302 - t 0.00806 atoms 42657 fista 3999 gap 0.003 sec 129+4
+ 15224s it 3 phi 121051.158 best 121051.210 model 121051.300 - t 0.00806 atoms 42953 fista 3999 gap 0.0036 sec 130+4
+ 15349s it 4 phi 121051.176 best 121051.210 model 121051.299 - t 0.00806 atoms 43227 fista 3800 gap 0.003 sec 121+4
+ 15485s it 5 phi 121051.150 best 121051.210 model 121051.298 - t 0.00806 atoms 43494 fista 3975 gap 0.003 sec 130+5
+ 15620s it 6 phi 121051.160 best 121051.210 model 121051.294 - t 0.00806 atoms 43782 fista 3999 gap 0.0035 sec 130+4
+ 15750s it 7 phi 121051.165 best 121051.210 model 121051.294 - t 0.00806 atoms 44059 fista 3800 gap 0.003 sec 127+4
+ 15892s it 8 phi 121051.167 best 121051.210 model 121051.292 - t 0.00806 atoms 44328 fista 3999 gap 0.0035 sec 137+5
+ 15976s it 9 phi 121051.175 best 121051.210 model 121051.292 - t 0.00806 atoms 40004 fista 3000 gap 0.003 sec 79+5
+ 16055s it 10 phi 121051.180 best 121051.210 model 121051.292 - t 0.00806 atoms 40506 fista 2725 gap 0.003 sec 74+5
+ 16060s students with an integer gain 1039 sum 0.048 new 0
+ 16371s BEST 121051.20961538842 slow [(1.9, 186, 11), (1.5, 135, 13), (1.3, 166, 16), (1.2, 184, 2), (0.8, 133, 49), (0.7, 206, 31), (0.4, 187, 25), (0.4, 178, 41)]
+ 16375s phi 121051.2105 slow [(1.8, 186, 11), (1.2, 184, 2), (1.1, 166, 16), (1.0, 133, 1), (0.9, 206, 43), (0.7, 135, 25), (0.4, 187, 37), (0.4, 178, 41)]
+ 16447s n bounds changed 0 free n 283 of 441 courses with free n 25
+ 16450s start 121051.2096 slow [(1.2, 186, 11), (1.0, 184, 2), (1.0, 166, 16), (0.6, 135, 37), (0.4, 206, 46), (0.4, 133, 13)]
+ 16540s it 1 phi 121051.141 best 121051.210 model 121051.244 - t 0.00483 atoms 43023 fista 2950 gap 0.003 sec 86+5
+ 16627s it 2 phi 121051.144 best 121051.210 model 121051.244 - t 0.00483 atoms 43381 fista 2750 gap 0.003 sec 83+4
+ 16717s it 3 phi 121051.152 best 121051.210 model 121051.243 - t 0.00483 atoms 43733 fista 2825 gap 0.003 sec 85+5
+ 16813s it 4 phi 121051.161 best 121051.210 model 121051.243 - t 0.00483 atoms 44040 fista 3000 gap 0.003 sec 92+4
+ 16877s it 5 phi 121051.164 best 121051.210 model 121051.242 - t 0.00483 atoms 44360 fista 2000 gap 0.003 sec 61+3
+ 16958s it 6 phi 121051.176 best 121051.210 model 121051.242 - t 0.00483 atoms 44652 fista 2475 gap 0.003 sec 77+4
+ 17033s it 7 phi 121051.185 best 121051.210 model 121051.242 - t 0.00483 atoms 44948 fista 2250 gap 0.003 sec 71+4
+ 17118s it 8 phi 121051.188 best 121051.210 model 121051.242 - t 0.00483 atoms 45229 fista 2475 gap 0.003 sec 80+4
+ 17157s it 9 phi 121051.197 best 121051.210 model 121051.241 - t 0.00483 atoms 43141 fista 1300 gap 0.003 sec 35+4
+ 17192s it 10 phi 121051.195 best 121051.210 model 121051.241 - t 0.00483 atoms 43637 fista 1150 gap 0.003 sec 31+4
+ 17197s students with an integer gain 1033 sum 0.052 new 0
+ 17363s BEST 121051.20959938318 slow [(2.0, 186, 11), (1.2, 184, 2), (1.2, 133, 1), (1.0, 166, 16), (0.8, 206, 39), (0.6, 135, 25), (0.5, 178, 44), (0.5, 134, 37)]
+ 17367s phi 121051.2079 slow [(2.0, 186, 11), (1.1, 184, 2), (1.1, 166, 16), (0.9, 206, 51), (0.9, 135, 37), (0.6, 134, 49), (0.4, 187, 49), (0.4, 178, 44)]
+ 17438s n bounds changed 0 free n 283 of 441 courses with free n 25
+ 17441s start 121051.2092 slow [(1.4, 186, 11), (1.1, 184, 2), (1.0, 166, 16), (0.9, 135, 49), (0.6, 206, 1), (0.6, 134, 1)]
+ 17489s it 1 phi 121051.197 best 121051.209 model 121051.209 - t 0.0029 atoms 45728 fista 1450 gap 0.0029 sec 42+5
+ 17489s BEST 121051.20915836119 slow [(1.8, 186, 11), (1.6, 135, 1), (1.2, 184, 2), (1.1, 166, 16), (1.1, 134, 13), (0.7, 133, 37), (0.5, 206, 13), (0.5, 187, 13)]
+ 17493s phi 121051.2108 slow [(2.0, 186, 11), (1.4, 135, 13), (1.2, 184, 2), (1.1, 166, 16), (0.7, 133, 49), (0.5, 206, 22), (0.5, 134, 25), (0.4, 178, 44)]
+ 17564s n bounds changed 0 free n 283 of 441 courses with free n 25
+ 17567s start 121051.2112 slow [(1.2, 186, 11), (1.1, 166, 16), (1.0, 184, 2), (0.5, 135, 25), (0.4, 134, 37), (0.4, 133, 1)]
+ 17617s it 1 phi 121051.202 best 121051.211 model 121051.208 - t 0.0029 atoms 46193 fista 1600 gap 0.003 sec 46+4
+ 17617s BEST 121051.21120163775 slow [(1.7, 186, 11), (1.1, 184, 2), (1.0, 166, 16), (0.9, 135, 37), (0.7, 206, 31), (0.6, 134, 49), (0.4, 187, 49), (0.4, 178, 44)]
+ 17621s phi 121051.2101 slow [(1.8, 186, 11), (1.1, 135, 49), (1.0, 184, 2), (1.0, 166, 16), (0.9, 206, 43), (0.5, 134, 1), (0.4, 187, 1), (0.4, 178, 44)]
+ 17693s n bounds changed 0 free n 283 of 441 courses with free n 25
+ 17695s start 121051.2101 slow [(1.1, 186, 11), (1.1, 166, 16), (0.9, 134, 13), (0.8, 184, 2), (0.6, 135, 1), (0.5, 206, 49)]
+ 17737s it 1 phi 121051.208 best 121051.210 model 121051.209 - t 0.0029 atoms 46615 fista 1275 gap 0.003 sec 37+5
+ 17737s BEST 121051.21010901779 slow [(2.1, 186, 11), (1.5, 135, 13), (1.2, 184, 2), (1.0, 206, 52), (1.0, 166, 16), (0.9, 133, 49), (0.4, 178, 44), (0.4, 126, 49)]
+ 17742s phi 121051.2099 slow [(1.9, 186, 11), (1.2, 206, 1), (1.1, 184, 2), (1.1, 166, 16), (0.9, 133, 1), (0.8, 135, 25), (0.5, 178, 44), (0.5, 126, 1)]
+ 17813s n bounds changed 0 free n 283 of 441 courses with free n 25
+ 17816s start 121051.2068 slow [(1.2, 186, 11), (1.1, 166, 16), (0.9, 184, 2), (0.6, 135, 37), (0.5, 206, 11), (0.4, 133, 13)]
+ 17856s it 1 phi 121051.210 best 121051.210 model 121051.208 S t 0.0029 atoms 47043 fista 1175 gap 0.0029 sec 36+4
+ 17856s BEST 121051.21009869967 slow [(1.7, 186, 11), (1.2, 135, 49), (1.1, 184, 2), (1.1, 166, 16), (0.7, 134, 1), (0.5, 206, 19), (0.5, 187, 1), (0.5, 133, 25)]
+ 17859s phi 121051.2091 slow [(1.3, 186, 11), (1.0, 166, 16), (0.9, 134, 13), (0.8, 184, 2), (0.6, 135, 1), (0.5, 187, 13), (0.3, 133, 37), (0.2, 178, 44)]
+ 17931s n bounds changed 0 free n 283 of 441 courses with free n 25
+ 17934s start 121051.2101 slow [(1.2, 186, 11), (1.2, 135, 13), (1.0, 166, 16), (0.8, 184, 2), (0.3, 187, 25), (0.3, 134, 25)]
+ 18042s it 1 phi 121051.169 best 121051.210 model 121051.287 - t 0.00493 atoms 47502 fista 3300 gap 0.003 sec 103+5
+ 18103s it 2 phi 121051.201 best 121051.210 model 121051.286 - t 0.00493 atoms 47851 fista 1800 gap 0.003 sec 57+4
+ 18156s it 3 phi 121051.215 best 121051.215 model 121051.285 - t 0.00493 atoms 48186 fista 1500 gap 0.003 sec 48+4
+ 18252s it 4 phi 121051.199 best 121051.215 model 121051.346 - t 0.00493 atoms 48592 fista 2800 gap 0.0039 sec 91+5
+ 18318s it 5 phi 121051.244 best 121051.244 model 121051.343 S t 0.00493 atoms 48957 fista 1875 gap 0.0038 sec 62+5
+ 18403s it 6 phi 121051.202 best 121051.244 model 121051.393 - t 0.00493 atoms 49332 fista 2375 gap 0.0044 sec 80+5
+ 18485s it 7 phi 121051.249 best 121051.249 model 121051.388 - t 0.00493 atoms 49679 fista 2225 gap 0.0043 sec 78+4
+ 18591s it 8 phi 121051.220 best 121051.249 model 121051.427 - t 0.00493 atoms 50042 fista 2900 gap 0.0053 sec 102+5
+ 18666s it 9 phi 121051.260 best 121051.260 model 121051.423 - t 0.00493 atoms 48523 fista 2275 gap 0.0052 sec 70+5
+ 18727s it 10 phi 121051.230 best 121051.260 model 121051.455 - t 0.00493 atoms 49087 fista 1800 gap 0.0058 sec 56+5
+ 18732s students with an integer gain 1149 sum 0.055 new 0
+ 19247s BEST 121051.26601470239 slow [(2.4, 186, 11), (1.3, 166, 16), (1.1, 184, 2), (1.0, 133, 1), (0.6, 206, 13), (0.6, 135, 25), (0.5, 178, 45), (0.5, 126, 1)]
+ 19252s phi 121051.2661 slow [(2.2, 186, 11), (1.4, 166, 16), (1.2, 184, 2), (1.1, 135, 37), (0.6, 206, 24), (0.5, 178, 45), (0.4, 187, 37), (0.4, 161, 39)]
+ 19322s n bounds changed 0 free n 283 of 441 courses with free n 25
+ 19324s start 121051.2667 slow [(1.4, 186, 11), (1.2, 166, 16), (1.0, 184, 2), (0.7, 135, 49), (0.4, 187, 49), (0.4, 134, 1)]
+ 19456s it 1 phi 121051.174 best 121051.267 model 121051.246 - t 0.00493 atoms 51957 fista 3800 gap 0.003 sec 126+5
+ 19456s BEST 121051.26668069628 slow [(2.5, 186, 11), (1.4, 166, 16), (1.2, 135, 1), (1.1, 184, 2), (1.1, 134, 13), (0.8, 206, 36), (0.7, 133, 37), (0.5, 187, 1)]
+ 19461s phi 121051.2672 slow [(2.2, 186, 11), (1.3, 166, 16), (1.3, 135, 13), (1.1, 184, 2), (0.7, 133, 49), (0.6, 206, 37), (0.5, 187, 13), (0.5, 178, 46)]
+ 19530s n bounds changed 0 free n 283 of 441 courses with free n 25
+ 19533s start 121051.2678 slow [(1.3, 186, 11), (1.1, 166, 16), (0.9, 184, 2), (0.4, 135, 25), (0.3, 134, 37), (0.3, 133, 1)]
+ 19670s it 1 phi 121051.215 best 121051.268 model 121051.238 - t 0.00493 atoms 52446 fista 3925 gap 0.003 sec 132+5
+ 19670s BEST 121051.26778953406 slow [(2.3, 186, 11), (1.5, 166, 16), (1.2, 135, 37), (1.1, 184, 2), (0.7, 206, 37), (0.5, 178, 46), (0.5, 161, 53), (0.4, 187, 37)]
+ 19675s phi 121051.2665 slow [(2.2, 186, 11), (1.4, 166, 16), (1.2, 135, 49), (1.1, 184, 2), (0.7, 206, 37), (0.6, 161, 1), (0.5, 178, 46), (0.4, 134, 1)]
+ 19746s n bounds changed 0 free n 283 of 441 courses with free n 25
+ 19750s start 121050.3217 slow [(1.5, 186, 11), (1.2, 166, 16), (1.0, 184, 2), (1.0, 134, 13), (0.8, 135, 1), (0.5, 161, 13)]
+ 19750s BEST 121050.32167611714 slow [(1.5, 186, 11), (1.2, 166, 16), (1.0, 184, 2), (1.0, 134, 13), (0.8, 135, 1), (0.5, 161, 13), (0.3, 206, 37), (0.3, 187, 1)]
