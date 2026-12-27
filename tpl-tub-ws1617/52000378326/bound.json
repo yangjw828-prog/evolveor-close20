@@ -1,0 +1,10 @@
+{
+ "accepted": true,
+ "infeasible": false,
+ "model_sha256": "b1364d3147834de324008686b08508b915e702096141c469b952f9b659691c97",
+ "leaves": 1,
+ "raw_bound": "-12324",
+ "lattice_step": "None",
+ "lower_bound_min_sense": "-12324",
+ "lower_bound_float": -12324.0
+}
