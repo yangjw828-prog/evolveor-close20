@@ -1,0 +1,109 @@
+blocks 32 regions 46 85 102 120 162 57 43 41 44 100 99 138 152 172 138 146 139 103 101 87 151 145 107 97 98 134 90 68 109 146 143 112
+lines 42 85 74 107 137 52 39 41 29 75 31 132 77 97 105 95 40 59 83 36 115 102 97 47 90 81 82 68 104 118 111
+UB -1036533.0912
+resumed 15 segments, best gap 106.1438, tuples 977
+22s eval iter 1 gap 106.1438 best 106.1438 cells 200 (max 19) tuples 977 splits 195 tilts 2 solves 32 unfinished 0
+92s eval iter 5 gap 105.9659 best 105.9659 cells 200 (max 19) tuples 977 splits 195 tilts 2 solves 64 unfinished 2
+872s refine iter 11 gap 104.5938 best 104.5938 cells 190 (max 18) tuples 977 splits 205 tilts 4 solves 1473 unfinished 6
+906s eval iter 12 gap 597.3248 best 104.5938 cells 207 (max 20) tuples 1077 splits 205 tilts 4 solves 1485 unfinished 6
+937s eval iter 13 gap 583.6260 best 104.5938 cells 207 (max 20) tuples 1077 splits 205 tilts 4 solves 1494 unfinished 6
+997s eval iter 14 gap 238.1642 best 104.5938 cells 207 (max 20) tuples 1077 splits 205 tilts 4 solves 1502 unfinished 7
+1028s eval iter 15 gap 234.1989 best 104.5938 cells 207 (max 20) tuples 1077 splits 205 tilts 4 solves 1510 unfinished 7
+1058s eval iter 16 gap 233.1720 best 104.5938 cells 207 (max 20) tuples 1077 splits 205 tilts 4 solves 1518 unfinished 7
+1119s eval iter 20 gap 186.4426 best 104.5938 cells 207 (max 20) tuples 1077 splits 205 tilts 4 solves 1550 unfinished 8
+2174s refine iter 24 gap 103.8761 best 103.8761 cells 196 (max 19) tuples 1069 splits 216 tilts 4 solves 2760 unfinished 18
+2196s eval iter 30 gap 127.2959 best 103.8761 cells 216 (max 21) tuples 1184 splits 216 tilts 4 solves 2821 unfinished 18
+2660s refine iter 44 gap 101.8122 best 101.8122 cells 205 (max 20) tuples 1182 splits 227 tilts 4 solves 3974 unfinished 25
+2720s eval iter 45 gap 203.4095 best 101.8122 cells 226 (max 22) tuples 1295 splits 227 tilts 4 solves 3982 unfinished 27
+3842s refine iter 50 gap 99.8834 best 99.8834 cells 214 (max 21) tuples 1295 splits 239 tilts 4 solves 5471 unfinished 32
+3865s eval iter 51 gap 108.1729 best 99.8834 cells 238 (max 23) tuples 1480 splits 239 tilts 4 solves 5479 unfinished 32
+3925s eval iter 52 gap 99.5942 best 99.5942 cells 238 (max 23) tuples 1480 splits 239 tilts 4 solves 5487 unfinished 33
+5294s refine iter 53 gap 99.5942 best 99.5942 cells 226 (max 22) tuples 1480 splits 251 tilts 4 solves 6824 unfinished 47
+5331s eval iter 55 gap 130.6033 best 99.5942 cells 248 (max 24) tuples 1648 splits 251 tilts 4 solves 6840 unfinished 47
+5531s refine iter 62 gap 98.9026 best 98.9026 cells 236 (max 23) tuples 1648 splits 263 tilts 4 solves 7867 unfinished 50
+5580s eval iter 63 gap 115.1983 best 98.9026 cells 256 (max 25) tuples 1785 splits 263 tilts 4 solves 7875 unfinished 50
+5643s eval iter 67 gap 104.1652 best 98.9026 cells 256 (max 25) tuples 1784 splits 263 tilts 4 solves 7907 unfinished 51
+6079s refine iter 72 gap 96.1112 best 96.1112 cells 245 (max 24) tuples 1784 splits 274 tilts 4 solves 9103 unfinished 56
+6110s eval iter 74 gap 134.5777 best 96.1112 cells 265 (max 26) tuples 1946 splits 274 tilts 4 solves 9119 unfinished 56
+6136s eval iter 75 gap 133.4233 best 96.1112 cells 265 (max 26) tuples 1946 splits 274 tilts 4 solves 9127 unfinished 56
+6161s eval iter 77 gap 96.9820 best 96.1112 cells 265 (max 26) tuples 1946 splits 274 tilts 4 solves 9143 unfinished 56
+6971s refine iter 81 gap 95.1851 best 95.1851 cells 253 (max 25) tuples 1946 splits 286 tilts 4 solves 10669 unfinished 68
+6996s eval iter 85 gap 170.7987 best 95.1851 cells 276 (max 27) tuples 2093 splits 286 tilts 4 solves 10701 unfinished 68
+7034s eval iter 88 gap 167.9927 best 95.1851 cells 276 (max 27) tuples 2093 splits 286 tilts 4 solves 10725 unfinished 68
+7060s eval iter 89 gap 164.6477 best 95.1851 cells 276 (max 27) tuples 2093 splits 286 tilts 4 solves 10733 unfinished 68
+7099s eval iter 93 gap 133.2623 best 95.1851 cells 276 (max 27) tuples 2093 splits 286 tilts 4 solves 10765 unfinished 68
+7135s eval iter 96 gap 101.4461 best 95.1851 cells 276 (max 27) tuples 2088 splits 286 tilts 4 solves 10789 unfinished 68
+7163s eval iter 98 gap 100.5322 best 95.1851 cells 276 (max 27) tuples 2088 splits 286 tilts 4 solves 10805 unfinished 68
+7192s eval iter 100 gap 99.3636 best 95.1851 cells 276 (max 27) tuples 2088 splits 286 tilts 4 solves 10816 unfinished 68
+7228s eval iter 104 gap 97.1426 best 95.1851 cells 276 (max 27) tuples 2088 splits 286 tilts 4 solves 10831 unfinished 68
+7250s eval iter 105 gap 96.8620 best 95.1851 cells 276 (max 27) tuples 2088 splits 286 tilts 4 solves 10834 unfinished 68
+8332s refine iter 108 gap 94.1831 best 94.1831 cells 264 (max 26) tuples 2088 splits 298 tilts 4 solves 12238 unfinished 79
+8364s eval iter 112 gap 119.3602 best 94.1831 cells 286 (max 28) tuples 2218 splits 298 tilts 4 solves 12270 unfinished 79
+8402s eval iter 117 gap 111.6135 best 94.1831 cells 286 (max 28) tuples 2218 splits 298 tilts 4 solves 12310 unfinished 79
+8425s eval iter 122 gap 107.2000 best 94.1831 cells 286 (max 28) tuples 2218 splits 298 tilts 4 solves 12343 unfinished 79
+8457s eval iter 123 gap 106.8927 best 94.1831 cells 286 (max 28) tuples 2218 splits 298 tilts 4 solves 12351 unfinished 79
+8482s eval iter 129 gap 101.0197 best 94.1831 cells 286 (max 28) tuples 2218 splits 298 tilts 4 solves 12363 unfinished 79
+9482s refine iter 138 gap 93.2539 best 93.2539 cells 275 (max 28) tuples 2218 splits 309 tilts 5 solves 13963 unfinished 93
+9505s eval iter 148 gap 190.8741 best 93.2539 cells 294 (max 28) tuples 2472 splits 309 tilts 5 solves 14043 unfinished 93
+9525s eval iter 157 gap 106.7052 best 93.2539 cells 294 (max 28) tuples 2459 splits 309 tilts 5 solves 14115 unfinished 93
+11016s refine iter 170 gap 92.8221 best 92.8221 cells 282 (max 27) tuples 2455 splits 321 tilts 5 solves 15888 unfinished 106
+11044s eval iter 172 gap 138.8534 best 92.8221 cells 304 (max 29) tuples 2698 splits 321 tilts 5 solves 15904 unfinished 106
+11068s eval iter 174 gap 116.5965 best 92.8221 cells 304 (max 29) tuples 2698 splits 321 tilts 5 solves 15920 unfinished 106
+11090s eval iter 181 gap 101.4974 best 92.8221 cells 304 (max 29) tuples 2698 splits 321 tilts 5 solves 15976 unfinished 106
+11138s eval iter 183 gap 99.9915 best 92.8221 cells 304 (max 29) tuples 2698 splits 321 tilts 5 solves 15987 unfinished 106
+12318s refine iter 190 gap 92.0570 best 92.0570 cells 292 (max 28) tuples 2698 splits 333 tilts 5 solves 17692 unfinished 123
+12363s eval iter 191 gap 131.6564 best 92.0570 cells 315 (max 30) tuples 2979 splits 333 tilts 5 solves 17700 unfinished 123
+12387s eval iter 195 gap 129.5778 best 92.0570 cells 315 (max 30) tuples 2979 splits 333 tilts 5 solves 17732 unfinished 123
+12408s eval iter 201 gap 103.6656 best 92.0570 cells 315 (max 30) tuples 2979 splits 333 tilts 5 solves 17776 unfinished 123
+12431s eval iter 204 gap 100.9651 best 92.0570 cells 315 (max 30) tuples 2979 splits 333 tilts 5 solves 17797 unfinished 123
+13606s refine iter 217 gap 91.3204 best 91.3204 cells 304 (max 29) tuples 2979 splits 344 tilts 5 solves 19354 unfinished 139
+15161s refine iter 220 gap 91.0332 best 91.0332 cells 314 (max 31) tuples 3171 splits 356 tilts 5 solves 20930 unfinished 154
+15221s eval iter 221 gap 239.9263 best 91.0332 cells 335 (max 31) tuples 3472 splits 356 tilts 5 solves 20940 unfinished 155
+15256s eval iter 222 gap 236.4940 best 91.0332 cells 335 (max 31) tuples 3472 splits 356 tilts 5 solves 20949 unfinished 155
+15280s eval iter 224 gap 216.2970 best 91.0332 cells 335 (max 31) tuples 3472 splits 356 tilts 5 solves 20965 unfinished 155
+15356s eval iter 234 gap 183.5660 best 91.0332 cells 335 (max 31) tuples 3472 splits 356 tilts 5 solves 21045 unfinished 156
+15385s eval iter 247 gap 157.3229 best 91.0332 cells 335 (max 31) tuples 3472 splits 356 tilts 5 solves 21149 unfinished 156
+15406s eval iter 271 gap 106.6616 best 91.0332 cells 335 (max 31) tuples 3470 splits 356 tilts 5 solves 21273 unfinished 156
+15444s eval iter 281 gap 102.9718 best 91.0332 cells 335 (max 31) tuples 3438 splits 356 tilts 5 solves 21341 unfinished 156
+15471s eval iter 287 gap 99.6083 best 91.0332 cells 335 (max 31) tuples 3438 splits 356 tilts 5 solves 21359 unfinished 156
+15932s refine iter 299 gap 91.2328 best 91.0332 cells 327 (max 30) tuples 3438 splits 364 tilts 9 solves 22612 unfinished 163
+16672s refine iter 301 gap 90.5540 best 90.5540 cells 330 (max 31) tuples 3646 splits 376 tilts 9 solves 24013 unfinished 167
+16695s eval iter 302 gap 131.6247 best 90.5540 cells 352 (max 33) tuples 3879 splits 376 tilts 9 solves 24021 unfinished 167
+16727s eval iter 304 gap 129.7105 best 90.5540 cells 352 (max 33) tuples 3879 splits 376 tilts 9 solves 24037 unfinished 167
+16779s eval iter 306 gap 127.1750 best 90.5540 cells 352 (max 33) tuples 3879 splits 376 tilts 9 solves 24053 unfinished 167
+16848s eval iter 309 gap 115.6922 best 90.5540 cells 352 (max 33) tuples 3879 splits 376 tilts 9 solves 24077 unfinished 171
+18015s refine iter 310 gap 90.3042 best 90.3042 cells 340 (max 32) tuples 3879 splits 388 tilts 9 solves 25663 unfinished 180
+18015s time iter 311 gap 97.7977 best 90.3042 cells 363 (max 34) tuples 4122 splits 388 tilts 9 solves 25663 unfinished 180
+BOUND -1036630.888970 UB -1036533.091227 gap 97.797743 best gap 90.304201
+block 0 solves 50 nodes 84550 time 0.5 tuples 7 cells 13
+block 1 solves 50 nodes 13864 time 0.1 tuples 4 cells 7
+block 2 solves 639 nodes 372887 time 3.6 tuples 91 cells 61
+block 3 solves 896 nodes 280518 time 2.8 tuples 96 cells 7
+block 4 solves 873 nodes 13377013 time 262.9 tuples 112 cells 55
+block 5 solves 124 nodes 3516 time 0.0 tuples 6 cells 39
+block 6 solves 1 nodes 29 time 0.0 tuples 1 cells 1
+block 7 solves 1 nodes 39 time 0.0 tuples 1 cells 1
+block 8 solves 27 nodes 41605 time 0.1 tuples 6 cells 13
+block 9 solves 323 nodes 30589 time 0.4 tuples 34 cells 67
+block 10 solves 513 nodes 84719 time 0.9 tuples 68 cells 3
+block 11 solves 1704 nodes 34567715 time 515.9 tuples 141 cells 53
+block 12 solves 1760 nodes 28648470 time 387.4 tuples 195 cells 17
+block 13 solves 979 nodes 404461 time 3.9 tuples 101 cells 25
+block 14 solves 1279 nodes 2038848 time 27.3 tuples 258 cells 43
+block 15 solves 1521 nodes 85480439 time 1676.2 tuples 298 cells 27
+block 16 solves 732 nodes 302388 time 5.3 tuples 79 cells 3
+block 17 solves 245 nodes 181861 time 1.4 tuples 16 cells 35
+block 18 solves 1013 nodes 167137 time 2.1 tuples 248 cells 33
+block 19 solves 17 nodes 6499 time 0.1 tuples 17 cells 1
+block 20 solves 1158 nodes 294914 time 6.5 tuples 163 cells 13
+block 21 solves 1205 nodes 489164502 time 6531.0 tuples 108 cells 33
+block 22 solves 1629 nodes 1131979811 time 8564.2 tuples 272 cells 33
+block 23 solves 1785 nodes 35881183 time 270.3 tuples 706 cells 23
+block 24 solves 1262 nodes 2382766 time 21.8 tuples 169 cells 35
+block 25 solves 1746 nodes 184235956 time 2207.3 tuples 177 cells 25
+block 26 solves 1 nodes 245 time 0.0 tuples 1 cells 1
+block 27 solves 157 nodes 2990761 time 27.2 tuples 24 cells 47
+block 28 solves 1127 nodes 29586371 time 305.0 tuples 276 cells 23
+block 29 solves 654 nodes 695798757 time 10638.1 tuples 100 cells 29
+block 30 solves 836 nodes 15940146 time 193.2 tuples 180 cells 41
+block 31 solves 1356 nodes 471055072 time 3328.8 tuples 167 cells 0
